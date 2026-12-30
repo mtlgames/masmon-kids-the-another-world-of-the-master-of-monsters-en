@@ -1,0 +1,217 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 36,
+ "start": 83968,
+ "entries": [
+  {
+   "id": "comd_014804",
+   "offset": 83972,
+   "ptr": [
+    84892
+   ],
+   "jp": "{portrait:11}エクリプス様、{nl}カイリ達が迫って参りまし{nl}たよ。{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014838",
+   "offset": 84024,
+   "ptr": [
+    84896
+   ],
+   "jp": "{portrait:13}そういうお前は、{nl}何故ここにいる？！{nl}何故、戦わぬのだ？！{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014874",
+   "offset": 84084,
+   "ptr": [
+    84900
+   ],
+   "jp": "{portrait:11}私が戦えば洗脳もできなく{nl}なりますよ、{nl}クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0148AC",
+   "offset": 84140,
+   "ptr": [
+    84904
+   ],
+   "jp": "{portrait:14}クッ！{nl}・・・この男を使ったのが、{nl}そもそも間違いだったよう{nl}だな。{end}",
+   "en": "",
+   "max": 68,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0148F4",
+   "offset": 84212,
+   "ptr": [
+    84908
+   ],
+   "jp": "{portrait:16}しかし、洗脳して魔力の素{nl}養のある人間から、魔力を{nl}集めねば鉄槌は起動できない{nl}と、レイマー様が・・・。{end}",
+   "en": "",
+   "max": 104,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014960",
+   "offset": 84320,
+   "ptr": [
+    84912
+   ],
+   "jp": "{portrait:14}わかっている！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014974",
+   "offset": 84340,
+   "ptr": [
+    84916
+   ],
+   "jp": "{portrait:11}そのために、エクリプス様{nl}自身が魔力鍵（キー）として、{nl}魔法を封じ、その身に魔力を{nl}集積しているのでは？{page}クッヒヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 123,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0149F0",
+   "offset": 84464,
+   "ptr": [
+    84920
+   ],
+   "jp": "{portrait:14}失せろ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014A00",
+   "offset": 84480,
+   "ptr": [
+    84924
+   ],
+   "jp": "{portrait:11}クヒヒヒヒッ！{nl}言われなくとも退散します{nl}とも、エクリプス様、この{nl}作戦は失敗でございますな。{page}どうやらあの司祭では持ち{nl}こたえられなかったようで、{nl}それでは、失敬、{nl}クヒヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 180,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014AB8",
+   "offset": 84664,
+   "ptr": [
+    84928
+   ],
+   "jp": "{portrait:14}クッ！{nl}・・・忌々しい奴め！！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014ADC",
+   "offset": 84700,
+   "ptr": [
+    84932
+   ],
+   "jp": "{portrait:15}！{end}",
+   "en": "",
+   "max": 5,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014AE4",
+   "offset": 84708,
+   "ptr": [
+    84936
+   ],
+   "jp": "{portrait:01}エクリプス！　キール！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014B00",
+   "offset": 84736,
+   "ptr": [
+    84940
+   ],
+   "jp": "{portrait:0B}覚悟するニャ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014B14",
+   "offset": 84756,
+   "ptr": [
+    84944
+   ],
+   "jp": "{portrait:16}エクリプス様、{nl}私めにお任せください。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014B40",
+   "offset": 84800,
+   "ptr": [
+    84948
+   ],
+   "jp": "{portrait:14}ガリのような輩を相手にし{nl}ていたとはいえ、ここまで{nl}来た奴等だ、キール、ぬか{nl}るでないぞ！{end}",
+   "en": "",
+   "max": 90,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 33,
+ "start": 73728,
+ "entries": [
+  {
+   "id": "comd_012004",
+   "offset": 73732,
+   "ptr": [
+    75016
+   ],
+   "jp": "{portrait:16}ミラ！！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012010",
+   "offset": 73744,
+   "ptr": [
+    75020
+   ],
+   "jp": "{portrait:00}ミラ！　大丈夫？！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012028",
+   "offset": 73768,
+   "ptr": [
+    75024
+   ],
+   "jp": "{portrait:15}カイリ様、ひどいですわ！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012044",
+   "offset": 73796,
+   "ptr": [
+    75028
+   ],
+   "jp": "{portrait:21}アンナ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_21",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012054",
+   "offset": 73812,
+   "ptr": [
+    75032
+   ],
+   "jp": "{portrait:00}アンナ、大丈夫？！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01206C",
+   "offset": 73836,
+   "ptr": [
+    75036
+   ],
+   "jp": "{portrait:20}カイリ様、ひどいわ！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_20",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012084",
+   "offset": 73860,
+   "ptr": [
+    75040
+   ],
+   "jp": "{portrait:06}誤解なのよ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012094",
+   "offset": 73876,
+   "ptr": [
+    75044
+   ],
+   "jp": "{portrait:09}おおむね、お前たちは、{nl}ガリに操られていたことさえ{nl}記憶にないんだろ？{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0120DC",
+   "offset": 73948,
+   "ptr": [
+    75048
+   ],
+   "jp": "{portrait:1E}？！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0120E4",
+   "offset": 73956,
+   "ptr": [
+    75052
+   ],
+   "jp": "{portrait:19}そういえば、ロッタイトの{nl}神殿にガリ様が御宣託が{nl}欲しいと・・・。{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012128",
+   "offset": 74024,
+   "ptr": [
+    75056
+   ],
+   "jp": "{portrait:1D}・・・そこから・・・、{nl}・・・記憶がないわ！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012158",
+   "offset": 74072,
+   "ptr": [
+    75060
+   ],
+   "jp": "{portrait:04}・・・でしょ？！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01216C",
+   "offset": 74092,
+   "ptr": [
+    75064
+   ],
+   "jp": "{portrait:0B}あの助平オヤジの{color14}人形{nl}{color15}にされていたのさ。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01219C",
+   "offset": 74140,
+   "ptr": [
+    75068
+   ],
+   "jp": "{portrait:17}いやーん！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0121AC",
+   "offset": 74156,
+   "ptr": [
+    75072
+   ],
+   "jp": "{portrait:20}あのウソツキ野郎、{nl}必ず殺す！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_20",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0121D0",
+   "offset": 74192,
+   "ptr": [
+    75076
+   ],
+   "jp": "{portrait:0A}まさか、カイリが元凶だと{nl}言っていたのは？{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012200",
+   "offset": 74240,
+   "ptr": [
+    75080
+   ],
+   "jp": "{portrait:18}・・・ガリの奴ですわ・・・。{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012220",
+   "offset": 74272,
+   "ptr": [
+    75084
+   ],
+   "jp": "{portrait:00}・・・。アンナ、ミラ、{nl}あなた達は必ずロッタイトに{nl}連れて帰ってあげるから、{nl}私たちに力を貸して。{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012284",
+   "offset": 74372,
+   "ptr": [
+    75088
+   ],
+   "jp": "{portrait:14}カイリ様！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012294",
+   "offset": 74388,
+   "ptr": [
+    75092
+   ],
+   "jp": "{portrait:1F}カイリ様！{nl}ご迷惑をおかけいたしました。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_1F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0122C0",
+   "offset": 74432,
+   "ptr": [
+    75096
+   ],
+   "jp": "{portrait:14}是非、私たちもお役に立た{nl}せてください。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0122EC",
+   "offset": 74476,
+   "ptr": [
+    75100
+   ],
+   "jp": "{portrait:02}うれしいわ。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0122FC",
+   "offset": 74492,
+   "ptr": [
+    75104
+   ],
+   "jp": "{portrait:08}ところで、最近、{nl}レイマーの噂は聞かないか？{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01232C",
+   "offset": 74540,
+   "ptr": [
+    75108
+   ],
+   "jp": "{portrait:1D}レイマーって、{nl}あの執政長官の？{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012350",
+   "offset": 74576,
+   "ptr": [
+    75112
+   ],
+   "jp": "{portrait:07}そうそう、{nl}この世界では首相だがな。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012378",
+   "offset": 74616,
+   "ptr": [
+    75116
+   ],
+   "jp": "{portrait:19}えーっ！　あの方が{nl}レイマー様なんですか？！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0123A8",
+   "offset": 74664,
+   "ptr": [
+    75120
+   ],
+   "jp": "{portrait:0C}首相ってあなた達の知り合{nl}いなの？{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0123D0",
+   "offset": 74704,
+   "ptr": [
+    75124
+   ],
+   "jp": "{portrait:09}知り合いには違いないが、{nl}正確には{color14}敵{color15}だな。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012400",
+   "offset": 74752,
+   "ptr": [
+    75128
+   ],
+   "jp": "{portrait:00}そのレイマーはこの世界で{nl}また何か企んでいるみたい{nl}なのよ。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012440",
+   "offset": 74816,
+   "ptr": [
+    75132
+   ],
+   "jp": "{portrait:14}そういえば、首相の講演会が{nl}公会堂であるって。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012474",
+   "offset": 74868,
+   "ptr": [
+    75136
+   ],
+   "jp": "{portrait:1A}お客さんも言ってたね。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_012490",
+   "offset": 74896,
+   "ptr": [
+    75140
+   ],
+   "jp": "{portrait:10}間違いなさそうだニャ。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0124AC",
+   "offset": 74924,
+   "ptr": [
+    75144
+   ],
+   "jp": "{portrait:13}うむ、そうとわかれば、{nl}乗り込むだけじゃ！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0124DC",
+   "offset": 74972,
+   "ptr": [
+    75148
+   ],
+   "jp": "{portrait:0F}・・・とうさん！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0124F0",
+   "offset": 74992,
+   "ptr": [
+    75152
+   ],
+   "jp": "{portrait:04}・・・いきましょう。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

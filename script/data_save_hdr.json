@@ -1,0 +1,18 @@
+{
+ "file": "SLPS_014.26",
+ "stride": 39,
+ "entries": [
+  {
+   "id": "exe_0D5D14",
+   "offset": 875796,
+   "ptr": [],
+   "jp": "マスモンＫＩＤＳのセーブ・データです。{nul}",
+   "en": "",
+   "max": 39,
+   "box": "data_save_hdr",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

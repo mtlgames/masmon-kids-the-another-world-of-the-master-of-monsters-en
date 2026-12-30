@@ -1,0 +1,301 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 53,
+ "start": 129024,
+ "entries": [
+  {
+   "id": "comd_01F804",
+   "offset": 129028,
+   "ptr": [
+    129940
+   ],
+   "jp": "{portrait:0F}うぉぉぉぉっ！{nl}・・・なんで・・・。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F82C",
+   "offset": 129068,
+   "ptr": [
+    129944
+   ],
+   "jp": "{portrait:0F}エ・・・エンケル！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F844",
+   "offset": 129092,
+   "ptr": [
+    129948
+   ],
+   "jp": "{portrait:00}エンケル？！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F854",
+   "offset": 129108,
+   "ptr": [
+    129952
+   ],
+   "jp": "{portrait:10}雑兵とはいえ、ここまで来れ{nl}たことは誉めてやる。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F888",
+   "offset": 129160,
+   "ptr": [
+    129956
+   ],
+   "jp": "{portrait:0F}ち、ちょうどいい・・・{nl}エンケル！{nl}・・・鉄槌を・・・、{nl}奴等の力を侮るな！！{end}",
+   "en": "",
+   "max": 78,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F8D8",
+   "offset": 129240,
+   "ptr": [
+    129960
+   ],
+   "jp": "{portrait:11}私は貴様のような{color14}魔道狂い{color15}{nl}とは違う、要らぬ世話だ！{page}レイマー様も、おまえが裏切{nl}りに走る事はすでにお見通し{nl}なのさ。{end}",
+   "en": "",
+   "max": 117,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F950",
+   "offset": 129360,
+   "ptr": [
+    129964
+   ],
+   "jp": "{portrait:0F}う、裏切りなど、・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F96C",
+   "offset": 129388,
+   "ptr": [
+    129968
+   ],
+   "jp": "{portrait:0E}そ、そうか！・・・、{nl}判ったぞ！！{nl}キ、キサマは、{nl}・・・死んで・・・！！{end}",
+   "en": "",
+   "max": 74,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F9B8",
+   "offset": 129464,
+   "ptr": [
+    129972
+   ],
+   "jp": "{portrait:0F}エン・・・ケル・・・、{nl}何をっ・・・！！{nl}奴が・・・！！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01F9F4",
+   "offset": 129524,
+   "ptr": [
+    129976
+   ],
+   "jp": "{portrait:12}ギャァァァーッ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FA0C",
+   "offset": 129548,
+   "ptr": [
+    129980
+   ],
+   "jp": "{portrait:14}ひどいっ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FA1C",
+   "offset": 129564,
+   "ptr": [
+    129984
+   ],
+   "jp": "{portrait:09}狂ってるぜ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FA2C",
+   "offset": 129580,
+   "ptr": [
+    129988
+   ],
+   "jp": "{portrait:10}失敗したものは死して償えば{nl}いい！！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FA54",
+   "offset": 129620,
+   "ptr": [
+    129992
+   ],
+   "jp": "{portrait:10}そう、裏切り者にも、{nl}死をくれてやるわ！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FA80",
+   "offset": 129664,
+   "ptr": [
+    129996
+   ],
+   "jp": "{portrait:03}おわッ！！、{nl}危ない下がれ！！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FAA4",
+   "offset": 129700,
+   "ptr": [
+    130000
+   ],
+   "jp": "{portrait:11}エスカルドゥ！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FAB8",
+   "offset": 129720,
+   "ptr": [
+    130004
+   ],
+   "jp": "{portrait:03}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FAC4",
+   "offset": 129732,
+   "ptr": [
+    130008
+   ],
+   "jp": "{portrait:11}今こそ竜騎士団の敵を討つが{nl}いい！！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FAEC",
+   "offset": 129772,
+   "ptr": [
+    130012
+   ],
+   "jp": "{portrait:0B}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FAF8",
+   "offset": 129784,
+   "ptr": [
+    130016
+   ],
+   "jp": "{portrait:10}せいぜい逃げ回るがいい！{nl}このビルの下敷きか？！{nl}復讐鬼エスカルドゥに殺られ{nl}るか？{page}どちらにしろお前らはここで{nl}死ぬのだよ、ハッハッハ！{end}",
+   "en": "",
+   "max": 136,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01FB84",
+   "offset": 129924,
+   "ptr": [
+    130020
+   ],
+   "jp": "{portrait:03}エンケル！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

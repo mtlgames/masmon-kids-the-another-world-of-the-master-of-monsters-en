@@ -1,0 +1,287 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 32,
+ "start": 71680,
+ "entries": [
+  {
+   "id": "comd_011804",
+   "offset": 71684,
+   "ptr": [
+    72448
+   ],
+   "jp": "{portrait:0C}ここが駅前よ。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011818",
+   "offset": 71704,
+   "ptr": [
+    72452
+   ],
+   "jp": "{portrait:12}この動いてるでかいのは{nl}何だニャ？！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011840",
+   "offset": 71744,
+   "ptr": [
+    72456
+   ],
+   "jp": "{portrait:0D}えっ？！　あれは車よ。{nl}人が乗って移動するのよ。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011874",
+   "offset": 71796,
+   "ptr": [
+    72460
+   ],
+   "jp": "{portrait:00}へーっ・・・。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011888",
+   "offset": 71816,
+   "ptr": [
+    72464
+   ],
+   "jp": "{portrait:11}強いのかニャ？{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01189C",
+   "offset": 71836,
+   "ptr": [
+    72468
+   ],
+   "jp": "{portrait:0E}強いとかじゃなくって、でも、{nl}ぶつかると大怪我するわね。{end}",
+   "en": "",
+   "max": 58,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0118D8",
+   "offset": 71896,
+   "ptr": [
+    72472
+   ],
+   "jp": "{portrait:1B}カイリ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0118E4",
+   "offset": 71908,
+   "ptr": [
+    72476
+   ],
+   "jp": "{portrait:02}アンナ！　ミラ！{nl}あなた達も来ていたのね！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011914",
+   "offset": 71956,
+   "ptr": [
+    72480
+   ],
+   "jp": "{portrait:1B}何をしらばっくれているのよ！{nl}私たちをこんな所に連れてき{nl}た張本人のくせに！{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011964",
+   "offset": 72036,
+   "ptr": [
+    72484
+   ],
+   "jp": "{portrait:05}えっ？！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011970",
+   "offset": 72048,
+   "ptr": [
+    72488
+   ],
+   "jp": "{portrait:15}ここで会ったからには、{nl}あなたを許しませんわ！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0119A4",
+   "offset": 72100,
+   "ptr": [
+    72492
+   ],
+   "jp": "{portrait:1B}なんでみこの私たちが、{nl}ウェイトレスなんかしなく{nl}ちゃいけないのよ！{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0119EC",
+   "offset": 72172,
+   "ptr": [
+    72496
+   ],
+   "jp": "{portrait:11}似合っているニャ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011A04",
+   "offset": 72196,
+   "ptr": [
+    72500
+   ],
+   "jp": "{portrait:15}うるさいですわ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011A18",
+   "offset": 72216,
+   "ptr": [
+    72504
+   ],
+   "jp": "{portrait:1B}私たちをロッタイトに{nl}連れて帰って！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011A40",
+   "offset": 72256,
+   "ptr": [
+    72508
+   ],
+   "jp": "{portrait:01}待って！　待って！{nl}何か話が違うわ！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011A68",
+   "offset": 72296,
+   "ptr": [
+    72512
+   ],
+   "jp": "{portrait:15}問答無用ですわ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011A80",
+   "offset": 72320,
+   "ptr": [
+    72516
+   ],
+   "jp": "{portrait:08}聞く耳もってないな、{nl}こりゃ・・・。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011AA8",
+   "offset": 72360,
+   "ptr": [
+    72520
+   ],
+   "jp": "{portrait:1B}ロッタイトの魔星使いの力{nl}思い知らせてあげるわ！！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011AE0",
+   "offset": 72416,
+   "ptr": [
+    72524
+   ],
+   "jp": "{portrait:15}カイリ様！{nl}覚悟ですわ！！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

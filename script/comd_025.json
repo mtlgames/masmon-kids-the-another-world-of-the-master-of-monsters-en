@@ -1,0 +1,133 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 25,
+ "start": 57344,
+ "entries": [
+  {
+   "id": "comd_00E004",
+   "offset": 57348,
+   "ptr": [
+    57892
+   ],
+   "jp": "{portrait:10}しかし魔法って本当にある{nl}のね、{nl}びっくりしちゃった。{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E03C",
+   "offset": 57404,
+   "ptr": [
+    57896
+   ],
+   "jp": "{portrait:00}使い方次第で、人は平和に{nl}なることもできるし、{nl}・・・戦いも起こるわ・・・。{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E08C",
+   "offset": 57484,
+   "ptr": [
+    57900
+   ],
+   "jp": "{portrait:14}そういえば、私の学校も、{nl}最近変なことが多いのよ。{page}みんな、魔法だとか占い{nl}だとか、変に流行っている{nl}し、性格が変わっちゃう子{nl}もいるのよ。{page}まるで、操られているみた{nl}いなのよ。{end}",
+   "en": "",
+   "max": 174,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E13C",
+   "offset": 57660,
+   "ptr": [
+    57904
+   ],
+   "jp": "{portrait:05}怪しいな、{nl}操られる・・・か。{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E160",
+   "offset": 57696,
+   "ptr": [
+    57908
+   ],
+   "jp": "{portrait:01}・・・人形遣い。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E174",
+   "offset": 57716,
+   "ptr": [
+    57912
+   ],
+   "jp": "{portrait:0E}ねぇ、{nl}一度見に行かない？{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E194",
+   "offset": 57748,
+   "ptr": [
+    57916
+   ],
+   "jp": "{portrait:03}それじゃ、{nl}行ってみましょう。{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E1B8",
+   "offset": 57784,
+   "ptr": [
+    57920
+   ],
+   "jp": "{portrait:0C}でも、その格好じゃ、{nl}カイリの方が逆に怪しまれ{nl}ちゃうから、私の制服を貸{nl}してあげるわ。{end}",
+   "en": "",
+   "max": 88,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E214",
+   "offset": 57876,
+   "ptr": [
+    57924
+   ],
+   "jp": "{portrait:00}ありがとう。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

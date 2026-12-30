@@ -58,14 +58,15 @@ Masking these ranges plus the font tables/bitmaps leaves **0 Japanese runs** (`j
 | `data_results` | `0x801B4CFC..0x801B4ED1` | `0x0D54FC..0x0D56D1` | 30 | 32-bit ptr table `0x801B4EE0..0x801B4F70` (22 ptrs + code refs); stage results & enemy class names |
 | `data_memcard` | `0x801B5144..0x801B540F` | `0x0D5944..0x0D5C0F` | 25 | 32-bit ptr table `0x801B5410..0x801B54B8` (24 ptrs); summon errors & Memory Card messages |
 | `data_save_hdr` | `0x801B5514..0x801B553B` | `0x0D5D14..0x0D5D3B` | 1 | PS1 Memory Card BIOS title (`マスモンＫＩＤＳのセーブ・データです。` — keep Shift-JIS/full-width ASCII for PS1 BIOS compatibility!) |
-| `data_treasure` | `0x801B7282..0x801B72CD` | `0x0D7A82..0x0D7ACD` | 3 | 32-bit ptr table `0x801B72D0..0x801B72D8` (3 ptrs); treasure chest pickups |
-| `data_prologue` | `0x801CBEAC..0x801CC877` | `0x0EC6AC..0x0ED077` | 5 | 32-bit ptr table `0x801CC864..0x801CC874` (5 ptrs); prologue & intermission narration |
+| `data_treasure` | `0x801B7284..0x801B72CC` | `0x0D7A84..0x0D7ACC` | 3 | 32-bit ptr table `0x801B72D0..0x801B72D8` (3 ptrs); treasure chest pickups |
+| `data_level` | `0x801CBD90..0x801CBD9C` | `0x0EC590..0x0EC59C` | 1 | PRE code at file `0x1F88` copies 13 bytes and fills in the level digits |
+| `data_prologue` | `0x801CBEAC..0x801CC860` | `0x0EC6AC..0x0ED060` | 5 | 32-bit ptr table `0x801CC864..0x801CC874` (5 ptrs); prologue & intermission narration |
 | `data_hero_vars` | `0x801CC878..0x801CC8CD` | `0x0ED078..0x0ED0CD` | 9 | 32-bit ptr table `0x801CC8D0..0x801CC8F0` (9 ptrs, `0x1F`-terminated); Holy Knight names for control code `0x1E` |
 | `data_bosses` | `0x801CF62C..0x801CF73D` | `0x0EFE2C..0x0EFF3D` | 22 | 32-bit ptrs in struct table `0x801CF740..0x801CF840` (boss/master names) |
 | `data_monsters` | `0x801D024C..0x801D090D` | `0x0F0A4C..0x0F110D` | ~124 | 32-bit ptrs in monster struct table starting `0x801D0C88` |
 | `data_spells` | `0x801D3D28..0x801D4EEF` | `0x0F4528..0x0F56EF` | ~300 | 32-bit ptr tables `0x801D4EF0..0x801D5558`, `0x801D5588..0x801D5B28`, `0x801D5B58..0x801D60A8` (spell & spellbook names) |
 | `data_events` | `0x801D60B8..0x801D7121` | `0x0F68B8..0x0F7921` | 106 | 32-bit ptr tables `0x801D6310..0x801D6338` (11 ptrs) & `0x801D7124..0x801D729C` (95 ptrs); in-game/tutorial/ending lines |
-| `data_uistrs` | `0x801DFCB4..0x801E0145` | `0x1004B4..0x100945` | ~144 | 32-bit ptr tables `0x801B4D08..0x801B4D1C` & `0x801B4ED4..0x801B50D4` (113 ptrs + code refs); battle/status UI labels |
+| `data_uistrs` | `0x801DFCB4..0x801E0145` | `0x1004B4..0x100945` | 148 | 32-bit ptr tables `0x801B4D08..0x801B4D1C` & `0x801B4ED4..0x801B50D4` (113 ptrs + code refs); battle/status UI labels |
 | `data_misc` | `0x801E037C..0x801E04E3` | `0x100B7C..0x100CE3` | ~45 | 32-bit ptrs in `0x801CF768..0x801CF830` & struct refs (character/book names) |
 
 ### B. `COMD.BIN` (68 event dialogue & script chunks)
@@ -73,7 +74,7 @@ Masking these ranges plus the font tables/bitmaps leaves **0 Japanese runs** (`j
 - Loaded to fixed RAM base **`0x80012000`** (8 KB arena `0x80012000..0x80013FFF`).
 - Per-chunk binary layout (verified on chunks `0..67`):
   1. `+0x0000`: `uint32` event chunk ID (`0x07..0x4A`).
-  2. `+0x0004..pool_end`: 4-byte-aligned Shift-JIS strings (terminated by `0x02` + `0x00` padding to 4 bytes; ~1,203 lines total across all 68 chunks).
+  2. `+0x0004..pool_end` holds 1,203 strings in 67 chunks. Each includes a final `0x02`, then at least one NUL and padding to 4 bytes. Chunk 63 only has a portrait stub (`16 0D 00 00`) and its pointer. Leave it unchanged.
   3. `ptrtbl_off..bytecode_off`: Array of 32-bit RAM pointers (`0x80012xxx`) pointing to each string in the chunk.
   4. `bytecode_off..end`: Event script bytecode (4-byte commands, ending with `00 80 10 00` / `00 80 7C 00`) followed by zero padding to the sector boundary.
 - `SLPS_014.26` holds 621 pointers into `0x80012xxx` (`0x801CC8F4..0x801CDC54`) pointing to each chunk's `ptrtbl_off` and `bytecode_off`. Leaving `ptrtbl_off` and `bytecode_off` untouched while relocating any overflowing English strings into the chunk's unused trailing zeros (up to 8 KB, expanding sectors in `COMD.BIN` + `0x801CAE98` if ever needed) preserves all 621 EXE pointers untouched.
@@ -81,12 +82,26 @@ Masking these ranges plus the font tables/bitmaps leaves **0 Japanese runs** (`j
 ### C. `CHR.BIN` (34 battle-quote dialogue chunks)
 - Indexed by `int16` sector table at `0x801A9308` (374 entries, 2,938 sectors). Non-TIM 1-sector chunks with `uint32[0]` in `0x9F..0xBF` (34 chunks total, starting at slot `[221]` sec 1969, `0x3D8800`) hold character battle quotes.
 - Loaded to fixed RAM base **`0x80016000`** (8 KB arena `0x80016000..0x80017FFF`).
-- Identical layout to `COMD.BIN` with RAM base `0x80016000` (`+0x0000` chunk ID, `+0x0004..` strings, then `0x80016xxx` string pointer table, then small metadata/bytecode).
+- Same initial layout as `COMD.BIN` with RAM base `0x80016000`. In 17 chunks, another pool follows the first pointer table and sometimes intervening commands. Collect pointers throughout each chunk to reach all 283 quotes. Slots 362 and 366 both carry ID `0xBE`.
 - `SLPS_014.26` holds 136 pointers into `0x80016xxx` (`0x800E3AD0..0x800E3BDC` and `0x800E44D4..0x800E45E0`). Same in-place-table + tail-relocation strategy applies.
 
 ### D. `PRE.BIN` slot `[0]` (Prep/Shop/Spellbook/Config overlay)
 - Sectors `0..41` (`0x00000..0x14FFF`, 86,016 B), loaded to **`0x80020000`** (`0x80020000..0x80034FFF`).
-- Two text pools (159 strings total; masked `jp_left.py --sjis` confirms 0 remaining runs):
-  1. `0x8002001C..0x80021020` (file `+0x0001C..+0x01020`): Spell/book descriptions, pointed to by 217 32-bit pointers at `0x80032DF0..0x80033150`.
-  2. `0x80031000..0x80034C83` (file `+0x11000..+0x14C83`): Prep/shop/equip/discard UI prompts & Holy Knight name list, pointed to by 140 32-bit pointers at `0x800219F0..0x80021A74`, `0x80032A2C..0x80032B48`, `0x80032BF0..0x80032C74` (plus direct `lui`/`addiu` refs).
+- The overlay has 360 records. File offsets below use exclusive ends.
+  - `[0x1C,0x1020)` contains 85 descriptions, including the blank at `0x101C`. The 218 pointers start at `0x12DEC`.
+  - `[0x11AFC,0x11D10)` contains 40 shop labels and prompts. There are 38 pointers at `0x12A2C..0x12AC0`. The tables at `0x19F0` and `0x12BF0` lead to other data.
+  - `[0x12C7C,0x12DEC)` contains four terminated prompts and the 18-byte suffix at `0x12DC0`. Code at `0x1CD0` copies the suffix and appends the terminator.
+  - `[0x13154,0x14BBA)` holds 218 fixed records, each a colour byte and 15 glyphs. The first is blank. All other records end in 回. Code at `0x2344` indexes by 31 bytes. Code at `0xC8C4` reads just 18 bytes starting at the first glyph. Keep both layouts in mind when fitting names.
+  - Three menu lists surround nine 12-byte names in `[0x14BF4,0x14C60)`. The copy loop at `0x2184` uses a 12-byte stride.
 - Relocation option: `PRE.BIN[0]` has 892 B free at `0x80034C84..0x80034FFF` AND can also point directly into the always-resident main EXE kanji-font free space (`0x801BA20C..0x801CA0D7`)!
+
+## 4. Extraction and insertion constraints
+
+`python -X utf8 tools/extract.py` reads the verified original track. It refuses to overwrite existing files unless given `--force`, which erases translations. The committed JSON uses `en` as the translation field. Use `--lang` for a different field on a fresh dump. The codec combines `tbl/jp.tbl` and CP932 via `extract.japanese()`.
+
+- IDs are based on the original file offset. Both `offset` and all `ptr` locations are absolute byte offsets in the named ISO file. Pointers store little-endian RAM addresses. Subtract the chunk's `start` from its file offset before adding the load base.
+- `max` initially records the original byte length including controls and any terminator, excluding alignment. Phase 5 still needs to measure pixel widths. `stride` identifies fixed records. Empty `ptr` means no absolute data pointer was found. Code references, indexed lists and fixed copies need separate handling before relocation.
+- Five blank templates have `status=data`, including the five-space buffer at EXE `0x3D80`. Preserve their spacing. The BIOS title includes a NUL and needs a full-width Shift-JIS translation. Leave the save identifier at `0xD5D3C` intact.
+- The first text table in each COMD and CHR chunk is independently indexed at EXE offsets `0xED0F4 + 8*n` and `0x42D0 + 4*n` respectively, where n counts dialogue chunks including the stub. The nine pointers at COMD[62] `+0x1998` target commands. PRE `0x12BC7` only looks like an interior pointer to `0x14001` because it spans two coordinate records. Neither is a relocation site.
+
+`python -X utf8 -m unittest tests.test_extract` checks 2,746 records (90,849 bytes) and 2,582 pointer locations against the original. It also checks padding, boundaries and residual Shift-JIS runs. Code-generated strings, artwork and actual display widths still require marker and emulator checks.

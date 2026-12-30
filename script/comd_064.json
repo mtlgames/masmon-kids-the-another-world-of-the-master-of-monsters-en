@@ -1,0 +1,259 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 64,
+ "start": 159744,
+ "entries": [
+  {
+   "id": "comd_027004",
+   "offset": 159748,
+   "ptr": [
+    160356
+   ],
+   "jp": "{portrait:16}あれを見るニャ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02701C",
+   "offset": 159772,
+   "ptr": [
+    160360
+   ],
+   "jp": "{portrait:17}鉄槌が・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027030",
+   "offset": 159792,
+   "ptr": [
+    160364
+   ],
+   "jp": "{portrait:1E}鉄槌が・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027044",
+   "offset": 159812,
+   "ptr": [
+    160368
+   ],
+   "jp": "{portrait:06}鉄槌のフィールドが！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02705C",
+   "offset": 159836,
+   "ptr": [
+    160372
+   ],
+   "jp": "{portrait:28}カイリ様！　鉄槌が！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_28",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027078",
+   "offset": 159864,
+   "ptr": [
+    160376
+   ],
+   "jp": "{portrait:23}鉄槌が・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_23",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02708C",
+   "offset": 159884,
+   "ptr": [
+    160380
+   ],
+   "jp": "{portrait:2B}・・・鉄槌が！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_2B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0270A0",
+   "offset": 159904,
+   "ptr": [
+    160384
+   ],
+   "jp": "{portrait:20}鉄槌が・・・、鉄槌が！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_20",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0270BC",
+   "offset": 159932,
+   "ptr": [
+    160388
+   ],
+   "jp": "{portrait:10}グワッ！！鉄槌が！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0270D4",
+   "offset": 159956,
+   "ptr": [
+    160392
+   ],
+   "jp": "{portrait:0D}鉄槌がー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0270E4",
+   "offset": 159972,
+   "ptr": [
+    160396
+   ],
+   "jp": "{portrait:02}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0270F0",
+   "offset": 159984,
+   "ptr": [
+    160400
+   ],
+   "jp": "{portrait:30}クッ！鉄槌の力が！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_30",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027108",
+   "offset": 160008,
+   "ptr": [
+    160404
+   ],
+   "jp": "{portrait:01}閉じていくわ・・・。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027120",
+   "offset": 160032,
+   "ptr": [
+    160408
+   ],
+   "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
+   "en": "",
+   "max": 76,
+   "box": "dialogue",
+   "speaker": "portrait_32",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027170",
+   "offset": 160112,
+   "ptr": [
+    160412
+   ],
+   "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
+   "en": "",
+   "max": 76,
+   "box": "dialogue",
+   "speaker": "portrait_32",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0271C0",
+   "offset": 160192,
+   "ptr": [
+    160416
+   ],
+   "jp": "{portrait:30}クッ！！{nl}鉄槌の力が閉じたかッ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_30",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0271E8",
+   "offset": 160232,
+   "ptr": [
+    160420
+   ],
+   "jp": "{portrait:01}何？！{nl}結晶？！{end}",
+   "en": "",
+   "max": 18,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0271FC",
+   "offset": 160252,
+   "ptr": [
+    160424
+   ],
+   "jp": "{portrait:31}ガルードの使ったにえか？！{nl}クックック、丁度いい！{nl}{color14}にえとされし魔の魂よ、{nl}我と血の盟約を交さん！！{color15}{end}",
+   "en": "",
+   "max": 102,
+   "box": "dialogue",
+   "speaker": "portrait_31",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

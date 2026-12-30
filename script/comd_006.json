@@ -1,0 +1,343 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 6,
+ "start": 14336,
+ "entries": [
+  {
+   "id": "comd_003804",
+   "offset": 14340,
+   "ptr": [
+    15356
+   ],
+   "jp": "{portrait:0A}カイリ殿、{nl}少しお待ちを・・・。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003828",
+   "offset": 14376,
+   "ptr": [
+    15360
+   ],
+   "jp": "{portrait:00}バール、{nl}どうかしたのですか？{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00384C",
+   "offset": 14412,
+   "ptr": [
+    15364
+   ],
+   "jp": "{portrait:0A}この流域でルモック河を{nl}越えられるのは{nl}この辺だけです。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003888",
+   "offset": 14472,
+   "ptr": [
+    15368
+   ],
+   "jp": "{portrait:03}つまり、{nl}待ち伏せされやすいって{nl}ことだニャ。{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0038B8",
+   "offset": 14520,
+   "ptr": [
+    15372
+   ],
+   "jp": "{portrait:01}！！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0038C0",
+   "offset": 14528,
+   "ptr": [
+    15376
+   ],
+   "jp": "{portrait:05}大丈夫、それニャら、{nl}おいらが斥候にでるニャ。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0038F4",
+   "offset": 14580,
+   "ptr": [
+    15380
+   ],
+   "jp": "{portrait:04}大丈夫みたいだニャ。{nl}考えたら、こんないかにも{nl}待ち伏せしてそうな場所で、{page}わざわざ待ち伏せしている{nl}わけ無いニャ。{end}",
+   "en": "",
+   "max": 115,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003968",
+   "offset": 14696,
+   "ptr": [
+    15384
+   ],
+   "jp": "{portrait:09}行きましょう。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00397C",
+   "offset": 14716,
+   "ptr": [
+    15388
+   ],
+   "jp": "{portrait:06}うわぁっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00398C",
+   "offset": 14732,
+   "ptr": [
+    15392
+   ],
+   "jp": "{portrait:0F}でぁっ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00399C",
+   "offset": 14748,
+   "ptr": [
+    15396
+   ],
+   "jp": "{portrait:0B}どうした！{nl}ボルト！！{end}",
+   "en": "",
+   "max": 24,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0039B8",
+   "offset": 14776,
+   "ptr": [
+    15400
+   ],
+   "jp": "{portrait:08}思ったとおり、{nl}敵だニャ！！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0039D8",
+   "offset": 14808,
+   "ptr": [
+    15404
+   ],
+   "jp": "{portrait:0E}フッ！{nl}ばれてしまったら仕方がない！{page}ここから先は{nl}この魔剣士クアトロ様を{nl}倒して通るがいい！{end}",
+   "en": "",
+   "max": 93,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003A38",
+   "offset": 14904,
+   "ptr": [
+    15408
+   ],
+   "jp": "{portrait:03}こんなミエミエの待ち伏せ、{nl}気がつかない方が{nl}どうかしてるニャ。{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003A7C",
+   "offset": 14972,
+   "ptr": [
+    15412
+   ],
+   "jp": "{portrait:10}ケダモノのくせに一言多いね、{nl}キミは。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003AA8",
+   "offset": 15016,
+   "ptr": [
+    15416
+   ],
+   "jp": "{portrait:07}ケダモノだとーっ！！{nl}オレ本気で怒ったニャ！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003ADC",
+   "offset": 15068,
+   "ptr": [
+    15420
+   ],
+   "jp": "{portrait:11}それなら、ネコ君、{nl}正々堂々と勝負だ！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B08",
+   "offset": 15112,
+   "ptr": [
+    15424
+   ],
+   "jp": "{portrait:07}望むところニャ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B20",
+   "offset": 15136,
+   "ptr": [
+    15428
+   ],
+   "jp": "{portrait:0A}ボルト、止めろ、{nl}こっちで合流するんだ！！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B50",
+   "offset": 15184,
+   "ptr": [
+    15432
+   ],
+   "jp": "{portrait:12}そうはさせるか！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B68",
+   "offset": 15208,
+   "ptr": [
+    15436
+   ],
+   "jp": "{portrait:0A}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B74",
+   "offset": 15220,
+   "ptr": [
+    15440
+   ],
+   "jp": "{portrait:01}挟み撃ちだわ！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003B88",
+   "offset": 15240,
+   "ptr": [
+    15444
+   ],
+   "jp": "{portrait:07}キ、キ、キッタネーニャ！！{nl}何が正々堂々だニャ！！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_003BC0",
+   "offset": 15296,
+   "ptr": [
+    15448
+   ],
+   "jp": "{portrait:12}フッ、{nl}そんなこと言ったかね？{nl}戦いとは常に非情なものさ！{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract the Japanese text. Last build was the unmodified Japanese disc at `build/masmon_kids_en.cue` on 2026-12-31 at 01:18:55 AEDT.
+- **Phase:** 5. Engine spike and marker build. Last build was the unmodified Japanese disc at `build/masmon_kids_en.cue` on 2026-12-31 at 01:18:55 AEDT.
 - **Done:**
   - Phase 0 (setup): repo wired (`rom.sha1`, hooks, decisions D1-D9); tools in `tools/`; original disc boots and passes `--selfcheck`.
   - Phase 1 (research and recon): full RE documented in `docs/re/` (`disc-and-memory.md`, `text.md`, `graphics.md`, `game-state.md`, indexed in `docs/re/README.md`).
@@ -13,6 +13,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Verified `python -X utf8 tools/debug/check_phase2.py` (`scene_states.py regen`) exit 0: **38/38 ok** (36 cold-boot states + proof shots in `work/states/`, 2 edited saves loading to stages 5 and 12 via `801E0888=03`).
   - Phase 3 (identity build) passed `python -X utf8 -m unittest tests.test_identity`. `tools/build.py` verifies both originals with `check_rom.check()`, extracts with dumpsxiso and rebuilds with mkpsxiso 2.30. The 220,008,432-byte BIN matched byte for byte (SHA-1 `c5f59777f6e6389ec777324960733ec8f9581e20`). The CUE references the new basename. A separate temporary build showed that edits to the extracted `COMD.BIN` reach the disc. Pass future edits to `rebuild(output, edit)` and keep the no-edit path for the test.
     - All five tests passed via `tools/check.py`. PCSX-Redux cold boot reached the intro at frame 1500 (`work/qa/smoke/final.png`).
-- **Next:** phase 4. Use the ranges and pointer tables in `docs/re/text.md` to extract `SLPS_014.26`, `PRE.BIN[0]`, `COMD.BIN` and `CHR.BIN`. Test byte-exact decode/encode round trips and full coverage against the original disc.
+  - Phase 4 passed `python -X utf8 -m unittest tests.test_extract` and the full `tools/check.py` suite. `tools/extract.py` produced 126 JSON files in `script/` with 900 EXE, 360 PRE, 1,203 COMD and 283 CHR records. All 90,849 bytes round-trip. Five blank templates are marked data. See `docs/re/text.md` §4 for the format and exceptions.
+    - Fixed the viewer's early cut at portrait 02 on both RAM and COMD paths. Verified both on the original in PCSX-Redux (`work/qa/extract_viewer/viewer_sheet.png`).
+- **Next:** phase 5. Hook the shared renderer, build an ID marker disc, verify from cold boot and measure each box for the width gate. Check PRE's fixed book and name copies, the level template at EXE `0xEC590`, numeric tables and the BIOS title separately. `max` still records source bytes. Look for Japanese built by code or drawn as graphics.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing. Non-blocking notes: (1) keyboard input in PCSX-Redux GUI unconfirmed (unattended run; pad input proven); (2) `MOV.STR` opening anime FMV has Masaaki Endoh's vocal song with no burned-in text — re-encoding it to add song subtitles would carry ~24 MB into the xdelta patch (above `patchaudit.py`'s 16 MB default), so decide in Phase 6/9 whether to add runtime subtitles, leave song unsubtitled, or approve carry limit; (3) `MAP.BIN` has 7 diegetic 3D modern-Japan map signs (including Prime Minister Reima's banner `MAP.BIN[037]`) — default to redrawing story-relevant banners and keeping/redrawing minor signs per Phase 6 review.

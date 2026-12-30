@@ -1,0 +1,105 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 47,
+ "start": 112640,
+ "entries": [
+  {
+   "id": "comd_01B804",
+   "offset": 112644,
+   "ptr": [
+    113008
+   ],
+   "jp": "{portrait:05}クアトロの奴・・・{nl}馬鹿しやがって・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B834",
+   "offset": 112692,
+   "ptr": [
+    113012
+   ],
+   "jp": "{portrait:0A}・・・彼もこの戦いの{nl}犠牲者なんだ・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B864",
+   "offset": 112740,
+   "ptr": [
+    113016
+   ],
+   "jp": "{portrait:07}みんな・・・{nl}そうなのねー・・・。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B88C",
+   "offset": 112780,
+   "ptr": [
+    113020
+   ],
+   "jp": "{portrait:03}カイリ、先を急ごう。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B8A4",
+   "offset": 112804,
+   "ptr": [
+    113024
+   ],
+   "jp": "{portrait:12}・・・そうですわ、{nl}ミラが聖騎士様をみつけて{nl}くれてますわ！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B8E4",
+   "offset": 112868,
+   "ptr": [
+    113028
+   ],
+   "jp": "{portrait:0A}早くレイマーから鉄槌を奪還{nl}しなければ、犠牲者が増える{nl}だけだ。{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B928",
+   "offset": 112936,
+   "ptr": [
+    113032
+   ],
+   "jp": "{portrait:01}そうね・・・、{nl}行きましょう。{nl}そして、我々の世界に{nl}戻りましょう。{end}",
+   "en": "",
+   "max": 68,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

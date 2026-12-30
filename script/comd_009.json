@@ -1,0 +1,315 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 9,
+ "start": 20480,
+ "entries": [
+  {
+   "id": "comd_005004",
+   "offset": 20484,
+   "ptr": [
+    21392
+   ],
+   "jp": "{portrait:0A}しかし、{nl}よくわからない女だったニャ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005030",
+   "offset": 20528,
+   "ptr": [
+    21396
+   ],
+   "jp": "{portrait:02}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00503C",
+   "offset": 20540,
+   "ptr": [
+    21400
+   ],
+   "jp": "{portrait:0E}それよりも、早くリーマーを{nl}解凍しましょう。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00506C",
+   "offset": 20588,
+   "ptr": [
+    21404
+   ],
+   "jp": "{portrait:00}そうね。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005078",
+   "offset": 20600,
+   "ptr": [
+    21408
+   ],
+   "jp": "{portrait:03}{color14}アル{nl}エイデ{nl}ネ{nl}リーマー・ダグ！{color15}{page}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0050D8",
+   "offset": 20696,
+   "ptr": [
+    21412
+   ],
+   "jp": "{portrait:0D}久しぶりだニャ、{nl}リーマー！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0050F8",
+   "offset": 20728,
+   "ptr": [
+    21416
+   ],
+   "jp": "{portrait:10}リーマー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005108",
+   "offset": 20744,
+   "ptr": [
+    21420
+   ],
+   "jp": "{portrait:11}よぉ・・・！{nl}・・・あまりに{nl}変わらな過ぎると、{nl}なんだか感慨がないな。{end}",
+   "en": "",
+   "max": 72,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005154",
+   "offset": 20820,
+   "ptr": [
+    21424
+   ],
+   "jp": "{portrait:0C}ニャハハハハ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005168",
+   "offset": 20840,
+   "ptr": [
+    21428
+   ],
+   "jp": "{portrait:0E}こっちが、ロッタイト{nl}現魔法騎士団長のカイリ。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00519C",
+   "offset": 20892,
+   "ptr": [
+    21432
+   ],
+   "jp": "{portrait:04}えっ？　{nl}{color14}現{color15}って？{end}",
+   "en": "",
+   "max": 22,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0051B4",
+   "offset": 20916,
+   "ptr": [
+    21436
+   ],
+   "jp": "{portrait:0D}リーマーは、昔の昔、{nl}魔法騎士団長だったんだニャ。{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0051EC",
+   "offset": 20972,
+   "ptr": [
+    21440
+   ],
+   "jp": "{portrait:00}じゃぁ、{nl}大先輩ってことですね。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005210",
+   "offset": 21008,
+   "ptr": [
+    21444
+   ],
+   "jp": "{portrait:12}・・・なんだか、{nl}テレくさいな。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005234",
+   "offset": 21044,
+   "ptr": [
+    21448
+   ],
+   "jp": "{portrait:0E}早速だけど、{nl}クランクはどこにいるか{nl}知っている？{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005268",
+   "offset": 21096,
+   "ptr": [
+    21452
+   ],
+   "jp": "{portrait:11}あぁ、クランクは確か{nl}ハナンに行くといってたな。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00529C",
+   "offset": 21148,
+   "ptr": [
+    21456
+   ],
+   "jp": "{portrait:0B}ハナン？！{nl}って、海の上かニャ？！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0052C4",
+   "offset": 21188,
+   "ptr": [
+    21460
+   ],
+   "jp": "{portrait:00}孤島ですね。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0052D4",
+   "offset": 21204,
+   "ptr": [
+    21464
+   ],
+   "jp": "{portrait:11}さぁ、ハナンに急ごう、{nl}カイリ殿。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0052FC",
+   "offset": 21244,
+   "ptr": [
+    21468
+   ],
+   "jp": "{portrait:00}わかりました、{nl}急ぎましょう。{nl}あと、私はカイリでいいです、{nl}先輩。{end}",
+   "en": "",
+   "max": 68,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005344",
+   "offset": 21316,
+   "ptr": [
+    21472
+   ],
+   "jp": "{portrait:13}ははは・・・、{nl}先輩はやめよう、{nl}私もリーマーでいい。{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00537C",
+   "offset": 21372,
+   "ptr": [
+    21476
+   ],
+   "jp": "{portrait:0C}ニャハハハハ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

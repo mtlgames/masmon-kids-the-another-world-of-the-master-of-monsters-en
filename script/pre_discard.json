@@ -1,0 +1,53 @@
+{
+ "file": "PRE.BIN",
+ "entries": [
+  {
+   "id": "pre_012C7C",
+   "offset": 76924,
+   "ptr": [],
+   "jp": "この呪文書を捨ててよろしいですか？{nl}　　　　　　　　　　　　　　　　　{nl}　　　　は　い　　　いいえ　　　　{end}",
+   "en": "",
+   "max": 105,
+   "box": "pre_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_012CE8",
+   "offset": 77032,
+   "ptr": [],
+   "jp": "　　　　　　　　　　　　　　　　　{nl}　捨てる呪文書を選んでください。　{nl}　　　　　　　　　　　　　　　　　{end}",
+   "en": "",
+   "max": 105,
+   "box": "pre_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_012D54",
+   "offset": 77140,
+   "ptr": [],
+   "jp": "　　　　　　　　　　　　　　　　　{nl}　　呪文書を持っていません。　　　{nl}　　　　　　　　　　　　　　　　　{end}",
+   "en": "",
+   "max": 105,
+   "box": "pre_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_012DD4",
+   "offset": 77268,
+   "ptr": [],
+   "jp": "誰も装備していません。{end}",
+   "en": "",
+   "max": 23,
+   "box": "pre_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -11,41 +11,25 @@ Usage examples:
   python -X utf8 tools/debug/view_strings.py --tsv work/qa/my_strings.tsv --out work/qa/viewer_custom
 """
 import argparse
-import struct
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import extract  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
 DEFAULT_CUE = ROOT / "rom/MasMon Kids - The Another World of the Master of Monsters (Japan).cue"
-DISC_DIR = ROOT / "work/disc"
-EXE_BASE = 0x800DF800
 
 
 def parse_comd_strings(comd_bytes: bytes, exe_bytes: bytes, chunk_idx: int) -> list[tuple[str, bytes]]:
-    s0, s1 = struct.unpack_from("<hh", exe_bytes, 0x801CAE98 + chunk_idx * 2 - EXE_BASE)
-    chunk = comd_bytes[s0 * 2048:s1 * 2048]
-    # Find strings between +4 and pointer table (first 0x80012xxx pointer)
-    # Locate first aligned 0x80012xxx pointer after the string pool
-    out = []
-    pos = 4
-    n = 0
-    while pos < len(chunk):
-        w = struct.unpack_from("<I", chunk, pos)[0]
-        if 0x80012004 <= w < 0x80014000:
-            break
-        end = chunk.find(b"\x02", pos)
-        if end == -1:
-            break
-        out.append((f"comd_{chunk_idx:02d}_{n:03d}", chunk[pos:end + 1]))
-        n += 1
-        pos = (end + 1 + 3) & ~3
-        while pos < len(chunk) and chunk[pos:pos + 4] == b"\x00\x00\x00\x00":
-            pos += 4
-    return out
+    for index, _, block in extract.chunks(exe_bytes, extract.COMD, comd_bytes):
+        if index == chunk_idx:
+            strings = extract.dialogue(extract.COMD, index, block)
+            return [(f"comd_{index:02d}_{n:03d}", block[pos:pos + size])
+                    for n, (pos, _, _, size) in enumerate(strings)]
+    raise ValueError(f"unknown COMD chunk {chunk_idx}")
 
 
 def main(argv=None) -> int:
@@ -76,15 +60,14 @@ def main(argv=None) -> int:
             rows.append((f"ram_{addr:08X}", f"@{addr:08X}"))
 
     if a.comd:
-        exe_bytes = (DISC_DIR / "SLPS_014.26").read_bytes()
-        comd_bytes = (DISC_DIR / "COMD.BIN").read_bytes()
+        files = extract.originals()
         if ":" in a.comd:
             ch_s, rng = a.comd.split(":", 1)
             lo_s, hi_s = rng.split("-", 1) if "-" in rng else (rng, rng)
             lo, hi = int(lo_s), int(hi_s)
         else:
             ch_s, lo, hi = a.comd, 0, 9999
-        strs = parse_comd_strings(comd_bytes, exe_bytes, int(ch_s))
+        strs = parse_comd_strings(files[extract.COMD], files[extract.EXE], int(ch_s))
         for sid, raw in strs[lo:hi + 1]:
             rows.append((sid, raw.hex()))
 

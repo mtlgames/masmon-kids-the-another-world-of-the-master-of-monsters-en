@@ -1,0 +1,2006 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_1004B4",
+   "offset": 1049780,
+   "ptr": [],
+   "jp": "％）{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004BC",
+   "offset": 1049788,
+   "ptr": [],
+   "jp": "★{end}",
+   "en": "",
+   "max": 3,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004C0",
+   "offset": 1049792,
+   "ptr": [],
+   "jp": "Ｘ：{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004C8",
+   "offset": 1049800,
+   "ptr": [],
+   "jp": "Ｚ：{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004D0",
+   "offset": 1049808,
+   "ptr": [],
+   "jp": "Ｈ：{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004D8",
+   "offset": 1049816,
+   "ptr": [],
+   "jp": "Ｆ：{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004E0",
+   "offset": 1049824,
+   "ptr": [
+    873736
+   ],
+   "jp": "地上{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004E8",
+   "offset": 1049832,
+   "ptr": [
+    873740
+   ],
+   "jp": "霊的{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004F0",
+   "offset": 1049840,
+   "ptr": [
+    873744
+   ],
+   "jp": "忍者{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1004F8",
+   "offset": 1049848,
+   "ptr": [
+    873748
+   ],
+   "jp": "水中{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100500",
+   "offset": 1049856,
+   "ptr": [
+    873752
+   ],
+   "jp": "低空{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100508",
+   "offset": 1049864,
+   "ptr": [
+    873756
+   ],
+   "jp": "高空{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100510",
+   "offset": 1049872,
+   "ptr": [],
+   "jp": "日{end}",
+   "en": "",
+   "max": 3,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100514",
+   "offset": 1049876,
+   "ptr": [],
+   "jp": "体{end}",
+   "en": "",
+   "max": 3,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100518",
+   "offset": 1049880,
+   "ptr": [],
+   "jp": "Ｅｍ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100520",
+   "offset": 1049888,
+   "ptr": [
+    874196
+   ],
+   "jp": "魔導師{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100528",
+   "offset": 1049896,
+   "ptr": [
+    874200
+   ],
+   "jp": "妖術師{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100530",
+   "offset": 1049904,
+   "ptr": [
+    874204
+   ],
+   "jp": "代議士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100538",
+   "offset": 1049912,
+   "ptr": [
+    874216
+   ],
+   "jp": "ＳＰ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100540",
+   "offset": 1049920,
+   "ptr": [
+    874220
+   ],
+   "jp": "遊び人{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100548",
+   "offset": 1049928,
+   "ptr": [
+    874224
+   ],
+   "jp": "魔戦士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100550",
+   "offset": 1049936,
+   "ptr": [
+    874228
+   ],
+   "jp": "警　官{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100558",
+   "offset": 1049944,
+   "ptr": [
+    874240
+   ],
+   "jp": "司　祭{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100560",
+   "offset": 1049952,
+   "ptr": [
+    874252
+   ],
+   "jp": "竜騎士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100568",
+   "offset": 1049960,
+   "ptr": [
+    874264
+   ],
+   "jp": "姉さん{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100570",
+   "offset": 1049968,
+   "ptr": [
+    874268
+   ],
+   "jp": "竜戦士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100578",
+   "offset": 1049976,
+   "ptr": [
+    874276
+   ],
+   "jp": "暴走族{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100580",
+   "offset": 1049984,
+   "ptr": [
+    874292
+   ],
+   "jp": "呪術師{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100588",
+   "offset": 1049992,
+   "ptr": [
+    874304
+   ],
+   "jp": "米　屋{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100590",
+   "offset": 1050000,
+   "ptr": [
+    874312
+   ],
+   "jp": "賢　者{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100598",
+   "offset": 1050008,
+   "ptr": [
+    874316
+   ],
+   "jp": "魔剣士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005A0",
+   "offset": 1050016,
+   "ptr": [
+    874340
+   ],
+   "jp": "聖騎士{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005A8",
+   "offset": 1050024,
+   "ptr": [
+    874344
+   ],
+   "jp": "地蔵{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005B0",
+   "offset": 1050032,
+   "ptr": [],
+   "jp": "ど　く{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005B8",
+   "offset": 1050040,
+   "ptr": [],
+   "jp": "盲　目{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005C0",
+   "offset": 1050048,
+   "ptr": [],
+   "jp": "石　化{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005C8",
+   "offset": 1050056,
+   "ptr": [],
+   "jp": "気　絶{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005D0",
+   "offset": 1050064,
+   "ptr": [],
+   "jp": "恐　慌{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005D8",
+   "offset": 1050072,
+   "ptr": [],
+   "jp": "不　安{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005E0",
+   "offset": 1050080,
+   "ptr": [],
+   "jp": "ま　ひ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005E8",
+   "offset": 1050088,
+   "ptr": [],
+   "jp": "混　乱{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005F0",
+   "offset": 1050096,
+   "ptr": [],
+   "jp": "睡　眠{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1005F8",
+   "offset": 1050104,
+   "ptr": [],
+   "jp": "ねむり{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100600",
+   "offset": 1050112,
+   "ptr": [],
+   "jp": "しびれ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100608",
+   "offset": 1050120,
+   "ptr": [],
+   "jp": "　　　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "exe_100610",
+   "offset": 1050128,
+   "ptr": [
+    874356,
+    874360
+   ],
+   "jp": "　床　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100618",
+   "offset": 1050136,
+   "ptr": [
+    874364
+   ],
+   "jp": "障害物{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100620",
+   "offset": 1050144,
+   "ptr": [
+    874368
+   ],
+   "jp": "石　像{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100628",
+   "offset": 1050152,
+   "ptr": [
+    874372
+   ],
+   "jp": "魔法陣{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100630",
+   "offset": 1050160,
+   "ptr": [
+    874376
+   ],
+   "jp": "荒れ地{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100638",
+   "offset": 1050168,
+   "ptr": [
+    874380
+   ],
+   "jp": "　岩　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100640",
+   "offset": 1050176,
+   "ptr": [
+    874384
+   ],
+   "jp": "　木　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100648",
+   "offset": 1050184,
+   "ptr": [
+    874388
+   ],
+   "jp": "草　地{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100650",
+   "offset": 1050192,
+   "ptr": [
+    874392
+   ],
+   "jp": "遺　跡{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100658",
+   "offset": 1050200,
+   "ptr": [
+    874396
+   ],
+   "jp": "感圧機{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100660",
+   "offset": 1050208,
+   "ptr": [
+    874400
+   ],
+   "jp": "鉄　柵{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100668",
+   "offset": 1050216,
+   "ptr": [
+    874404
+   ],
+   "jp": "　塔　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100670",
+   "offset": 1050224,
+   "ptr": [
+    874408
+   ],
+   "jp": "　道　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100678",
+   "offset": 1050232,
+   "ptr": [
+    874412
+   ],
+   "jp": "岩　場{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100680",
+   "offset": 1050240,
+   "ptr": [
+    874416
+   ],
+   "jp": "　川　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100688",
+   "offset": 1050248,
+   "ptr": [
+    874420
+   ],
+   "jp": "　橋　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100690",
+   "offset": 1050256,
+   "ptr": [
+    874424
+   ],
+   "jp": "　海　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100698",
+   "offset": 1050264,
+   "ptr": [
+    874428
+   ],
+   "jp": "デッキ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006A0",
+   "offset": 1050272,
+   "ptr": [
+    874432
+   ],
+   "jp": "　船　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006A8",
+   "offset": 1050280,
+   "ptr": [
+    874436
+   ],
+   "jp": "積み荷{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006B0",
+   "offset": 1050288,
+   "ptr": [
+    874440
+   ],
+   "jp": "屋　根{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006B8",
+   "offset": 1050296,
+   "ptr": [
+    874444
+   ],
+   "jp": "渡し板{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006C0",
+   "offset": 1050304,
+   "ptr": [
+    874448
+   ],
+   "jp": "建　物{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006C8",
+   "offset": 1050312,
+   "ptr": [
+    874452
+   ],
+   "jp": "石　畳{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006D0",
+   "offset": 1050320,
+   "ptr": [
+    874456
+   ],
+   "jp": "砂　地{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006D8",
+   "offset": 1050328,
+   "ptr": [
+    874460
+   ],
+   "jp": "台　座{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006E0",
+   "offset": 1050336,
+   "ptr": [
+    874464
+   ],
+   "jp": "城　壁{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006E8",
+   "offset": 1050344,
+   "ptr": [
+    874468
+   ],
+   "jp": "鉄　槌{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006F0",
+   "offset": 1050352,
+   "ptr": [
+    874472
+   ],
+   "jp": "校　庭{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1006F8",
+   "offset": 1050360,
+   "ptr": [
+    874476
+   ],
+   "jp": "屋　上{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100700",
+   "offset": 1050368,
+   "ptr": [
+    874480
+   ],
+   "jp": "地　蔵{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100708",
+   "offset": 1050376,
+   "ptr": [
+    874484
+   ],
+   "jp": "本　堂{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100710",
+   "offset": 1050384,
+   "ptr": [
+    874488
+   ],
+   "jp": "手すり{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100718",
+   "offset": 1050392,
+   "ptr": [
+    874492
+   ],
+   "jp": "境　内{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100720",
+   "offset": 1050400,
+   "ptr": [
+    874496
+   ],
+   "jp": "朝礼台{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100728",
+   "offset": 1050408,
+   "ptr": [
+    874500
+   ],
+   "jp": "銅　像{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100730",
+   "offset": 1050416,
+   "ptr": [
+    874504
+   ],
+   "jp": "花　壇{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100738",
+   "offset": 1050424,
+   "ptr": [
+    874508
+   ],
+   "jp": "ゴール{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100740",
+   "offset": 1050432,
+   "ptr": [
+    874512
+   ],
+   "jp": "道　路{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100748",
+   "offset": 1050440,
+   "ptr": [
+    874516
+   ],
+   "jp": "歩　道{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100750",
+   "offset": 1050448,
+   "ptr": [
+    874520
+   ],
+   "jp": "噴　水{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100758",
+   "offset": 1050456,
+   "ptr": [
+    874524
+   ],
+   "jp": "タイル{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100760",
+   "offset": 1050464,
+   "ptr": [
+    874528
+   ],
+   "jp": "イ　ス{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100768",
+   "offset": 1050472,
+   "ptr": [
+    874532
+   ],
+   "jp": "　机　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100770",
+   "offset": 1050480,
+   "ptr": [
+    874536
+   ],
+   "jp": "　机　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100778",
+   "offset": 1050488,
+   "ptr": [
+    874540
+   ],
+   "jp": "ケース{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100780",
+   "offset": 1050496,
+   "ptr": [
+    874544
+   ],
+   "jp": "鞍　馬{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100788",
+   "offset": 1050504,
+   "ptr": [
+    874548
+   ],
+   "jp": "踏み台{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100790",
+   "offset": 1050512,
+   "ptr": [
+    874552
+   ],
+   "jp": "マット{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100798",
+   "offset": 1050520,
+   "ptr": [
+    874556
+   ],
+   "jp": "平均台{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007A0",
+   "offset": 1050528,
+   "ptr": [
+    874560
+   ],
+   "jp": "飛び箱{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007A8",
+   "offset": 1050536,
+   "ptr": [
+    874564
+   ],
+   "jp": "はしご{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007B0",
+   "offset": 1050544,
+   "ptr": [
+    874568
+   ],
+   "jp": "演　壇{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007B8",
+   "offset": 1050552,
+   "ptr": [
+    874572
+   ],
+   "jp": "座　席{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007C0",
+   "offset": 1050560,
+   "ptr": [
+    874576
+   ],
+   "jp": "足　場{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007C8",
+   "offset": 1050568,
+   "ptr": [
+    874580
+   ],
+   "jp": "鋼　材{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007D0",
+   "offset": 1050576,
+   "ptr": [
+    874584
+   ],
+   "jp": "　穴　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007D8",
+   "offset": 1050584,
+   "ptr": [
+    874588
+   ],
+   "jp": "赤　土{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007E0",
+   "offset": 1050592,
+   "ptr": [
+    874592
+   ],
+   "jp": "重　機{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007E8",
+   "offset": 1050600,
+   "ptr": [
+    874596
+   ],
+   "jp": "　台　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007F0",
+   "offset": 1050608,
+   "ptr": [
+    874600
+   ],
+   "jp": "大　岩{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1007F8",
+   "offset": 1050616,
+   "ptr": [
+    874604
+   ],
+   "jp": "バス停{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100800",
+   "offset": 1050624,
+   "ptr": [
+    874608
+   ],
+   "jp": "植込み{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100808",
+   "offset": 1050632,
+   "ptr": [
+    874612
+   ],
+   "jp": "ガード{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100810",
+   "offset": 1050640,
+   "ptr": [
+    874616
+   ],
+   "jp": "地　面{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100818",
+   "offset": 1050648,
+   "ptr": [
+    874620
+   ],
+   "jp": "　壁　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100820",
+   "offset": 1050656,
+   "ptr": [
+    874624
+   ],
+   "jp": "　芝　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100828",
+   "offset": 1050664,
+   "ptr": [
+    874628
+   ],
+   "jp": "街　灯{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100830",
+   "offset": 1050672,
+   "ptr": [
+    874632
+   ],
+   "jp": "車止め{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100838",
+   "offset": 1050680,
+   "ptr": [
+    874636
+   ],
+   "jp": "　門　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100840",
+   "offset": 1050688,
+   "ptr": [
+    874640
+   ],
+   "jp": "警備室{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100848",
+   "offset": 1050696,
+   "ptr": [
+    874644
+   ],
+   "jp": "防犯窓{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100850",
+   "offset": 1050704,
+   "ptr": [
+    874648
+   ],
+   "jp": "線　路{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100858",
+   "offset": 1050712,
+   "ptr": [
+    874652
+   ],
+   "jp": "地下鉄{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100860",
+   "offset": 1050720,
+   "ptr": [
+    874656
+   ],
+   "jp": "信　号{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100868",
+   "offset": 1050728,
+   "ptr": [
+    874660
+   ],
+   "jp": "列車止{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100870",
+   "offset": 1050736,
+   "ptr": [
+    874664
+   ],
+   "jp": "通　路{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100878",
+   "offset": 1050744,
+   "ptr": [
+    874668
+   ],
+   "jp": "　車　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100880",
+   "offset": 1050752,
+   "ptr": [
+    874672
+   ],
+   "jp": "もやい{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100888",
+   "offset": 1050760,
+   "ptr": [
+    874676
+   ],
+   "jp": "官　邸{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100890",
+   "offset": 1050768,
+   "ptr": [
+    874680
+   ],
+   "jp": "岩　肌{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100898",
+   "offset": 1050776,
+   "ptr": [
+    874684
+   ],
+   "jp": "貨　物{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008A0",
+   "offset": 1050784,
+   "ptr": [
+    874688
+   ],
+   "jp": "倉　庫{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008A8",
+   "offset": 1050792,
+   "ptr": [
+    874692
+   ],
+   "jp": "看　板{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008B0",
+   "offset": 1050800,
+   "ptr": [
+    874696
+   ],
+   "jp": "遺　跡{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008B8",
+   "offset": 1050808,
+   "ptr": [
+    874700
+   ],
+   "jp": "　台　{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008C0",
+   "offset": 1050816,
+   "ptr": [
+    874704
+   ],
+   "jp": "埠　頭{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008C8",
+   "offset": 1050824,
+   "ptr": [
+    874708
+   ],
+   "jp": "石　垣{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008D4",
+   "offset": 1050836,
+   "ptr": [],
+   "jp": "決定{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008DC",
+   "offset": 1050844,
+   "ptr": [],
+   "jp": "★★★{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008E4",
+   "offset": 1050852,
+   "ptr": [],
+   "jp": "宝珠{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008EC",
+   "offset": 1050860,
+   "ptr": [],
+   "jp": "章{end}",
+   "en": "",
+   "max": 3,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008F0",
+   "offset": 1050864,
+   "ptr": [],
+   "jp": "前編{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_1008F8",
+   "offset": 1050872,
+   "ptr": [],
+   "jp": "後編{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100900",
+   "offset": 1050880,
+   "ptr": [],
+   "jp": "陸上{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100908",
+   "offset": 1050888,
+   "ptr": [],
+   "jp": "霊的{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100910",
+   "offset": 1050896,
+   "ptr": [],
+   "jp": "忍者{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100918",
+   "offset": 1050904,
+   "ptr": [],
+   "jp": "水中{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100920",
+   "offset": 1050912,
+   "ptr": [],
+   "jp": "低空{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100928",
+   "offset": 1050920,
+   "ptr": [],
+   "jp": "高空{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100930",
+   "offset": 1050928,
+   "ptr": [],
+   "jp": "あり{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100938",
+   "offset": 1050936,
+   "ptr": [],
+   "jp": "なし{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100940",
+   "offset": 1050944,
+   "ptr": [],
+   "jp": "ＭＰ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_uistrs",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

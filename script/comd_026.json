@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 26,
+ "start": 59392,
+ "entries": [
+  {
+   "id": "comd_00E804",
+   "offset": 59396,
+   "ptr": [
+    59892
+   ],
+   "jp": "{portrait:01}な、なによ、{nl}あまり見ないでよ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E828",
+   "offset": 59432,
+   "ptr": [
+    59896
+   ],
+   "jp": "{portrait:06}カイリ似合うじゃん。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E840",
+   "offset": 59456,
+   "ptr": [
+    59900
+   ],
+   "jp": "{portrait:04}・・・うん・・・。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E858",
+   "offset": 59480,
+   "ptr": [
+    59904
+   ],
+   "jp": "{portrait:01}・・・ところで、有子、{nl}誰が怪しいの？{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E884",
+   "offset": 59524,
+   "ptr": [
+    59908
+   ],
+   "jp": "{portrait:09}・・・、有子、{nl}その子お友達？{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E8A8",
+   "offset": 59560,
+   "ptr": [
+    59912
+   ],
+   "jp": "{portrait:07}・・・あの子よ、{nl}マサミって言うんだけど、{nl}最近なんだか変なの。{page}あの子がお化けと居るのを{nl}見たとか、うわさあるし。{end}",
+   "en": "",
+   "max": 115,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E91C",
+   "offset": 59676,
+   "ptr": [
+    59916
+   ],
+   "jp": "{portrait:02}・・・こんにちわ、{nl}マサミさん。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E940",
+   "offset": 59712,
+   "ptr": [
+    59920
+   ],
+   "jp": "{portrait:0A}あなた、誰？{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E950",
+   "offset": 59728,
+   "ptr": [
+    59924
+   ],
+   "jp": "{portrait:03}私、カイリ、{nl}有子の友達なんだけど・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E980",
+   "offset": 59776,
+   "ptr": [
+    59928
+   ],
+   "jp": "{portrait:0B}カイリ！{nl}・・・カイリ？！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E9A0",
+   "offset": 59808,
+   "ptr": [
+    59932
+   ],
+   "jp": "{portrait:08}どうしたの？　マサミ？{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E9BC",
+   "offset": 59836,
+   "ptr": [
+    59936
+   ],
+   "jp": "{portrait:0C}カイリ、殺せ。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00E9D0",
+   "offset": 59856,
+   "ptr": [
+    59940
+   ],
+   "jp": "{portrait:0C}クヒヒヒヒッ、{nl}カイリ、殺せ！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

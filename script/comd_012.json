@@ -1,0 +1,385 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 12,
+ "start": 26624,
+ "entries": [
+  {
+   "id": "comd_006804",
+   "offset": 26628,
+   "ptr": [
+    28312
+   ],
+   "jp": "{portrait:00}賢者様！{nl}アルガー様！{end}",
+   "en": "",
+   "max": 24,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006820",
+   "offset": 26656,
+   "ptr": [
+    28316
+   ],
+   "jp": "{portrait:05}誰もいニャいのか？{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006838",
+   "offset": 26680,
+   "ptr": [
+    28320
+   ],
+   "jp": "{portrait:06}さぁ・・・、{nl}いや、誰か出てきた！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006860",
+   "offset": 26720,
+   "ptr": [
+    28324
+   ],
+   "jp": "{portrait:00}デューン！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006870",
+   "offset": 26736,
+   "ptr": [
+    28328
+   ],
+   "jp": "{portrait:0D}カイリ殿、{nl}お久しぶりです！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006890",
+   "offset": 26768,
+   "ptr": [
+    28332
+   ],
+   "jp": "{portrait:00}デューン、{nl}アルガー様を呼んで{nl}いただける？{end}",
+   "en": "",
+   "max": 45,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0068C0",
+   "offset": 26816,
+   "ptr": [
+    28336
+   ],
+   "jp": "{portrait:0E}そちらの方は？{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0068D4",
+   "offset": 26836,
+   "ptr": [
+    28340
+   ],
+   "jp": "{portrait:00}伝説の聖騎士達よ。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0068EC",
+   "offset": 26860,
+   "ptr": [
+    28344
+   ],
+   "jp": "{portrait:0F}聖騎士殿！！{nl}・・・カイリ殿・・・、{nl}・・・実はアルガー様は、{page}お亡くなりに{nl}なったのです・・・。{end}",
+   "en": "",
+   "max": 97,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006950",
+   "offset": 26960,
+   "ptr": [
+    28348
+   ],
+   "jp": "{portrait:02}！{end}",
+   "en": "",
+   "max": 5,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006958",
+   "offset": 26968,
+   "ptr": [
+    28352
+   ],
+   "jp": "{portrait:03}我々が石像化しても、{nl}それは見通せなかったニャ。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00698C",
+   "offset": 27020,
+   "ptr": [
+    28356
+   ],
+   "jp": "{portrait:09}石像化している間は、{nl}世の中のほとんどの{nl}出来事を、見通せる筈{nl}なのですが・・・。{end}",
+   "en": "",
+   "max": 82,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0069E0",
+   "offset": 27104,
+   "ptr": [
+    28360
+   ],
+   "jp": "{portrait:0F}そのはずです、{nl}アルガー様は、自分が死んだ{nl}ことをレイマーに知られれば、{nl}賢者に伝わる秘術も、{page}奪われる事を見通して{nl}おりました。{nl}そして、聖騎士を率いる者{nl}がここを訪れるまで、{page}自分の死を伏せるように{nl}私に言い置いて・・・、{nl}自分が死ぬ直前に石像化の{nl}秘術を使ったのです。{end}",
+   "en": "",
+   "max": 266,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006AEC",
+   "offset": 27372,
+   "ptr": [
+    28364
+   ],
+   "jp": "{portrait:0C}なるほど・・・、{nl}石像化した者が、{nl}ゆいいつ見通せないのは、{nl}石像化した者だからな。{end}",
+   "en": "",
+   "max": 84,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006B44",
+   "offset": 27460,
+   "ptr": [
+    28368
+   ],
+   "jp": "{portrait:07}でも、石像化なら{nl}”誓約の石”の力で{nl}解凍できるのでは！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006B80",
+   "offset": 27520,
+   "ptr": [
+    28372
+   ],
+   "jp": "{portrait:0F}・・・それは{nl}・・・無駄です、{nl}アルガー様は死を目前にして{nl}石像化なされたので・・・。{end}",
+   "en": "",
+   "max": 86,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006BD8",
+   "offset": 27608,
+   "ptr": [
+    28376
+   ],
+   "jp": "{portrait:0C}解凍すれば、即、{nl}死を迎えるわけだ・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006C08",
+   "offset": 27656,
+   "ptr": [
+    28380
+   ],
+   "jp": "{portrait:02}デューン！{nl}あなたは賢者としての{nl}秘術を継いだの？{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006C3C",
+   "offset": 27708,
+   "ptr": [
+    28384
+   ],
+   "jp": "{portrait:0D}未熟ながら、{nl}アルガー様の命により{nl}継がせていただきました。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006C7C",
+   "offset": 27772,
+   "ptr": [
+    28388
+   ],
+   "jp": "{portrait:01}それなら、{nl}私たちに力を貸して！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006CA0",
+   "offset": 27808,
+   "ptr": [
+    28392
+   ],
+   "jp": "{portrait:10}それはできません。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006CB8",
+   "offset": 27832,
+   "ptr": [
+    28396
+   ],
+   "jp": "{portrait:01}なんで！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006CC4",
+   "offset": 27844,
+   "ptr": [
+    28400
+   ],
+   "jp": "{portrait:10}・・・これも、{nl}アルガー様の遺志なのです。{page}確かに、我々はレイマーに{nl}ロッタイトを追放されたも{nl}同然ですが、{page}賢者が政治に関与すべきでは{nl}ないというのは、{nl}アルガー様も同意見でした。{end}",
+   "en": "",
+   "max": 178,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006D78",
+   "offset": 28024,
+   "ptr": [
+    28404
+   ],
+   "jp": "{portrait:01}でも！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006D84",
+   "offset": 28036,
+   "ptr": [
+    28408
+   ],
+   "jp": "{portrait:0D}待ってください、{nl}アルガー様はこうも{nl}おっしゃってました。{page}『もし、聖騎士を率いる者が{nl}訪れたら、賢者の秘術を{nl}使って力を試せ、{page}その力を認めることが出来た{nl}暁には、我が遺志を{nl}伝えよ。』と。」{end}",
+   "en": "",
+   "max": 189,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006E44",
+   "offset": 28228,
+   "ptr": [
+    28412
+   ],
+   "jp": "{portrait:10}聖騎士殿、{nl}これはカイリ殿の試練です、{nl}手出し無用でお願いします。{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_006E88",
+   "offset": 28296,
+   "ptr": [
+    28416
+   ],
+   "jp": "{portrait:01}デューン！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 29,
+ "start": 65536,
+ "entries": [
+  {
+   "id": "comd_010004",
+   "offset": 65540,
+   "ptr": [
+    66084
+   ],
+   "jp": "{portrait:00}相変わらず、{nl}逃げ足だけは速い奴！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01002C",
+   "offset": 65580,
+   "ptr": [
+    66088
+   ],
+   "jp": "{portrait:11}カイリ、取りあえず、{nl}聖騎士を探してみた方が{nl}よくはないか？{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01006C",
+   "offset": 65644,
+   "ptr": [
+    66092
+   ],
+   "jp": "{portrait:01}探すって言っても・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010088",
+   "offset": 65672,
+   "ptr": [
+    66096
+   ],
+   "jp": "{portrait:04}大丈夫さ、{nl}そうそうたくさんの石像の{nl}ある世界でもないから。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0100C8",
+   "offset": 65736,
+   "ptr": [
+    66100
+   ],
+   "jp": "{portrait:06}そんなことないよ、{nl}地蔵とか、観音とか、{nl}うちもお寺だからたくさん{nl}あるよ。{end}",
+   "en": "",
+   "max": 76,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010118",
+   "offset": 65816,
+   "ptr": [
+    66104
+   ],
+   "jp": "{portrait:00}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010124",
+   "offset": 65828,
+   "ptr": [
+    66108
+   ],
+   "jp": "{portrait:13}い、いや、さ、{nl}巨大な猫の石像なんて、{nl}ないじゃん、普通。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010160",
+   "offset": 65888,
+   "ptr": [
+    66112
+   ],
+   "jp": "{portrait:06}あるよ、それもうちに。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01017C",
+   "offset": 65916,
+   "ptr": [
+    66116
+   ],
+   "jp": "{portrait:14}・・・！{nl}あるーっ！？{nl}どこどこ！{end}",
+   "en": "",
+   "max": 35,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0101A0",
+   "offset": 65952,
+   "ptr": [
+    66120
+   ],
+   "jp": "{portrait:07}さっきのうちの境内に。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0101BC",
+   "offset": 65980,
+   "ptr": [
+    66124
+   ],
+   "jp": "{portrait:15}俺たちついてそう！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0101D4",
+   "offset": 66004,
+   "ptr": [
+    66128
+   ],
+   "jp": "{portrait:0E}あなた達、仲が良いの？{nl}悪いの？{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0101F8",
+   "offset": 66040,
+   "ptr": [
+    66132
+   ],
+   "jp": "{portrait:01}・・・、{nl}さ、有子、{nl}早く戻りましょう！{end}",
+   "en": "",
+   "max": 41,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

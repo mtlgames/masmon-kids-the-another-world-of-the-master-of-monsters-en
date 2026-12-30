@@ -1,0 +1,105 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 292,
+ "start": 4739072,
+ "entries": [
+  {
+   "id": "chr_485004",
+   "offset": 4739076,
+   "ptr": [
+    4739260
+   ],
+   "jp": "{portrait:04}{knight}、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_485020",
+   "offset": 4739104,
+   "ptr": [
+    4739264
+   ],
+   "jp": "{portrait:05}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "battle_quote",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_485048",
+   "offset": 4739144,
+   "ptr": [
+    4739268
+   ],
+   "jp": "{portrait:06}{knight}、{nl}ごめん、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_48506C",
+   "offset": 4739180,
+   "ptr": [
+    4739272
+   ],
+   "jp": "{portrait:07}歳には勝てんわい、{nl}すまんのぅ。{end}",
+   "en": "",
+   "max": 34,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_485090",
+   "offset": 4739216,
+   "ptr": [
+    4739276
+   ],
+   "jp": "{portrait:08}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4850DC",
+   "offset": 4739292,
+   "ptr": [
+    4739332
+   ],
+   "jp": "{portrait:04}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4850EC",
+   "offset": 4739308,
+   "ptr": [
+    4739336
+   ],
+   "jp": "{portrait:05}クッ！！{nl}無念っ！！{end}",
+   "en": "",
+   "max": 22,
+   "box": "battle_quote",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

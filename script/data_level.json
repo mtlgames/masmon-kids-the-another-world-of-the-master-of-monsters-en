@@ -1,0 +1,18 @@
+{
+ "file": "SLPS_014.26",
+ "stride": 13,
+ "entries": [
+  {
+   "id": "exe_0EC590",
+   "offset": 968080,
+   "ptr": [],
+   "jp": "{tab}ＬＶ．{half}００{nl}",
+   "en": "",
+   "max": 13,
+   "box": "data_level",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

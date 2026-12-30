@@ -1,0 +1,29 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0017A0",
+   "offset": 6048,
+   "ptr": [],
+   "jp": "　　　どの呪文書を捨てますか？{end}",
+   "en": "",
+   "max": 31,
+   "box": "rdata_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0017C0",
+   "offset": 6080,
+   "ptr": [],
+   "jp": "　よろしいですか？　はい　いいえ{end}",
+   "en": "",
+   "max": 33,
+   "box": "rdata_discard",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

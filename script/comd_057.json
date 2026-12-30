@@ -1,0 +1,371 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 57,
+ "start": 137216,
+ "entries": [
+  {
+   "id": "comd_021804",
+   "offset": 137220,
+   "ptr": [
+    138184
+   ],
+   "jp": "{portrait:12}クッ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021810",
+   "offset": 137232,
+   "ptr": [
+    138188
+   ],
+   "jp": "{portrait:02}ベル！　大丈夫？！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021828",
+   "offset": 137256,
+   "ptr": [
+    138192
+   ],
+   "jp": "{portrait:08}気が済んだニャか！？{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021840",
+   "offset": 137280,
+   "ptr": [
+    138196
+   ],
+   "jp": "{portrait:12}・・・レイマーは、鉄槌を{nl}起動させる気だよ・・・。{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021878",
+   "offset": 137336,
+   "ptr": [
+    138200
+   ],
+   "jp": "{portrait:02}ベル・・・。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021888",
+   "offset": 137352,
+   "ptr": [
+    138204
+   ],
+   "jp": "{portrait:12}どうやら、エクリプスが{nl}魔道鍵となって、鉄槌の封印{nl}を破るつもりでいるらしいよ{nl}・・・！！{end}",
+   "en": "",
+   "max": 90,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0218E4",
+   "offset": 137444,
+   "ptr": [
+    138208
+   ],
+   "jp": "{portrait:0F}・・・さってっと。{nl}・・・わたしもさぁ、この世{nl}界にいるの疲れちゃったから、{nl}さっさと帰ろうよ。{end}",
+   "en": "",
+   "max": 96,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021948",
+   "offset": 137544,
+   "ptr": [
+    138212
+   ],
+   "jp": "{portrait:03}・・・うん！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021958",
+   "offset": 137560,
+   "ptr": [
+    138216
+   ],
+   "jp": "{portrait:14}何だかんだ言っても、{nl}仲間になるんじゃんか！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021988",
+   "offset": 137608,
+   "ptr": [
+    138220
+   ],
+   "jp": "{portrait:13}やかましー！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021998",
+   "offset": 137624,
+   "ptr": [
+    138224
+   ],
+   "jp": "{portrait:08}ニャハハハハ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0219AC",
+   "offset": 137644,
+   "ptr": [
+    138228
+   ],
+   "jp": "{portrait:04}くすっ・・・。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0219C0",
+   "offset": 137664,
+   "ptr": [
+    138232
+   ],
+   "jp": "{portrait:00}それじゃ、早くリーマーを{nl}解凍しましょう！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0219F0",
+   "offset": 137712,
+   "ptr": [
+    138236
+   ],
+   "jp": "{portrait:15}{color14}アル{nl}エイデ{nl}ネ{nl}リーマー・ダグ！{page}{color15}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021A50",
+   "offset": 137808,
+   "ptr": [
+    138240
+   ],
+   "jp": "{portrait:0D}・・・・・・・・・{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021A68",
+   "offset": 137832,
+   "ptr": [
+    138244
+   ],
+   "jp": "{portrait:0C}・・・なんだ、{nl}この人だかりは・・・？！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021A94",
+   "offset": 137876,
+   "ptr": [
+    138248
+   ],
+   "jp": "{portrait:05}くすっ！・・・、{nl}きゃははは、おかしーの！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021AC4",
+   "offset": 137924,
+   "ptr": [
+    138252
+   ],
+   "jp": "{portrait:09}みんな、驚いていますね。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021AE0",
+   "offset": 137952,
+   "ptr": [
+    138256
+   ],
+   "jp": "{portrait:0D}どうなっているんだ？！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021AFC",
+   "offset": 137980,
+   "ptr": [
+    138260
+   ],
+   "jp": "{portrait:06}これから敵の本拠地に乗り込{nl}むニャ！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021B24",
+   "offset": 138020,
+   "ptr": [
+    138264
+   ],
+   "jp": "{portrait:0E}・・・そ、そうか・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021B40",
+   "offset": 138048,
+   "ptr": [
+    138268
+   ],
+   "jp": "{portrait:0D}・・・しかし、{nl}・・・増えたなぁ・・・。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021B6C",
+   "offset": 138092,
+   "ptr": [
+    138272
+   ],
+   "jp": "{portrait:09}後で説明しますよ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021B84",
+   "offset": 138116,
+   "ptr": [
+    138276
+   ],
+   "jp": "{portrait:16}・・・頼む。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021B94",
+   "offset": 138132,
+   "ptr": [
+    138280
+   ],
+   "jp": "{portrait:04}さぁ、{nl}みんなで帰りましょう！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021BB8",
+   "offset": 138168,
+   "ptr": [
+    138284
+   ],
+   "jp": "{portrait:08}行くニャ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

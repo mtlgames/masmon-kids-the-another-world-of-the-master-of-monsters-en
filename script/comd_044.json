@@ -1,0 +1,357 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 44,
+ "start": 104448,
+ "entries": [
+  {
+   "id": "comd_019804",
+   "offset": 104452,
+   "ptr": [
+    105632
+   ],
+   "jp": "{portrait:01}有子！　アグネラ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01981C",
+   "offset": 104476,
+   "ptr": [
+    105636
+   ],
+   "jp": "{portrait:05}痛っー！{nl}・・・俺は大丈夫だ、{nl}有子は？！{end}",
+   "en": "",
+   "max": 43,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019848",
+   "offset": 104520,
+   "ptr": [
+    105640
+   ],
+   "jp": "{portrait:01}有子っ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019854",
+   "offset": 104532,
+   "ptr": [
+    105644
+   ],
+   "jp": "{portrait:08}うっ・・・！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019864",
+   "offset": 104548,
+   "ptr": [
+    105648
+   ],
+   "jp": "{portrait:14}ひどい怪我ですわ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01987C",
+   "offset": 104572,
+   "ptr": [
+    105652
+   ],
+   "jp": "{portrait:01}アグネラ、有子をモーリンの{nl}所まで連れていって！{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0198B0",
+   "offset": 104624,
+   "ptr": [
+    105656
+   ],
+   "jp": "{portrait:04}いや・・・、俺よりボルトの{nl}方が適任だろう。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0198E0",
+   "offset": 104672,
+   "ptr": [
+    105660
+   ],
+   "jp": "{portrait:01}・・・。{nl}わかったわ、ボルト、{nl}お願いできる？！{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019914",
+   "offset": 104724,
+   "ptr": [
+    105664
+   ],
+   "jp": "{portrait:10}ニャッ！{nl}まかしときニャ！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019934",
+   "offset": 104756,
+   "ptr": [
+    105668
+   ],
+   "jp": "{portrait:00}ここは・・・？{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019948",
+   "offset": 104776,
+   "ptr": [
+    105672
+   ],
+   "jp": "{portrait:13}何？！{nl}カイリ、何かいるわ！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019968",
+   "offset": 104808,
+   "ptr": [
+    105676
+   ],
+   "jp": "{portrait:01}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019974",
+   "offset": 104820,
+   "ptr": [
+    105680
+   ],
+   "jp": "{portrait:0C}グヘヘッ、やかましいと{nl}思ったら、お前らか！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0199A8",
+   "offset": 104872,
+   "ptr": [
+    105684
+   ],
+   "jp": "{portrait:03}バーサ！　エグシーヌ！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0199C4",
+   "offset": 104900,
+   "ptr": [
+    105688
+   ],
+   "jp": "{portrait:09}ククククッ！{nl}ひさしぶりなのねー。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0199EC",
+   "offset": 104940,
+   "ptr": [
+    105692
+   ],
+   "jp": "{portrait:0F}おっ！{nl}こいつらを捕まえたのか？{nl}さすがエンケル様の一番弟{nl}子だな、アグネラ！{end}",
+   "en": "",
+   "max": 78,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019A3C",
+   "offset": 105020,
+   "ptr": [
+    105696
+   ],
+   "jp": "{portrait:07}俺は今はカイリと行動して{nl}いるんだ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019A64",
+   "offset": 105060,
+   "ptr": [
+    105700
+   ],
+   "jp": "{portrait:09}裏切ったのねーっ、{nl}ククククッ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019A88",
+   "offset": 105096,
+   "ptr": [
+    105704
+   ],
+   "jp": "{portrait:0C}魔戦士の風上にもおけん奴{nl}だったからなコイツは！！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019AC0",
+   "offset": 105152,
+   "ptr": [
+    105708
+   ],
+   "jp": "{portrait:07}お前こそ、まだ、{nl}レイマー達についているのか？{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019AF4",
+   "offset": 105204,
+   "ptr": [
+    105712
+   ],
+   "jp": "{portrait:0C}俺たちは、この世界ではど{nl}うも歓迎されんらしくてな！{page}レイマーに言わせると、目立つ{nl}から、隠れていろとさ！！{end}",
+   "en": "",
+   "max": 108,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019B64",
+   "offset": 105316,
+   "ptr": [
+    105716
+   ],
+   "jp": "{portrait:06}レイマーにとって、お前らは{nl}用がないわけだ。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019B94",
+   "offset": 105364,
+   "ptr": [
+    105720
+   ],
+   "jp": "{portrait:0D}うるさい！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019BA4",
+   "offset": 105380,
+   "ptr": [
+    105724
+   ],
+   "jp": "{portrait:06}それに、その服はなんだ？！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_019BC4",
+   "offset": 105412,
+   "ptr": [
+    105728
+   ],
+   "jp": "{portrait:0C}外をうろつくのに都合がよ{nl}くてな、特にこの服はなぁ、{nl}クヘヘヘヘッ！{page}それに、魔力は、昔より増{nl}しているんだ、取りあえず、{nl}借りを返させてもらうぜ！！{page}そして、お前らを手土産に、{nl}第一線に返り咲いてやる！！{nl}グヘヘヘヘッ！{end}",
+   "en": "",
+   "max": 217,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 60,
+ "start": 145408,
+ "entries": [
+  {
+   "id": "comd_023804",
+   "offset": 145412,
+   "ptr": [
+    145952
+   ],
+   "jp": "{portrait:0D}そうだ、エクリプス。このま{nl}ま一定の魔力を注入すれば、{nl}暴走などしないで、鉄槌の力{nl}は起動出来るはずだ。{end}",
+   "en": "",
+   "max": 104,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023870",
+   "offset": 145520,
+   "ptr": [
+    145956
+   ],
+   "jp": "{portrait:08}あと、少しです・・・、{nl}レイマー様。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023898",
+   "offset": 145560,
+   "ptr": [
+    145960
+   ],
+   "jp": "{portrait:0E}おぉ！　ついにやったぞ！{nl}このまま{color14}魔力{color15}を臨界点まで{nl}かけ続けるのだ。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0238E0",
+   "offset": 145632,
+   "ptr": [
+    145964
+   ],
+   "jp": "{portrait:08}ハイ！　レイマー様。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0238F8",
+   "offset": 145656,
+   "ptr": [
+    145968
+   ],
+   "jp": "{portrait:00}レイマー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023908",
+   "offset": 145672,
+   "ptr": [
+    145972
+   ],
+   "jp": "{portrait:07}カイリ様！　鉄槌が・・・！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023928",
+   "offset": 145704,
+   "ptr": [
+    145976
+   ],
+   "jp": "{portrait:05}起動するニャ！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02393C",
+   "offset": 145724,
+   "ptr": [
+    145980
+   ],
+   "jp": "{portrait:0D}エクリプス・・・！{nl}あと少しだ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023960",
+   "offset": 145760,
+   "ptr": [
+    145984
+   ],
+   "jp": "{portrait:04}ヤバイぞ！　カイリ、鉄槌の{nl}起動はすぐだ！！{nl}はやく、あのフィールドの中{nl}に入り込むんだ！！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0239C0",
+   "offset": 145856,
+   "ptr": [
+    145988
+   ],
+   "jp": "{portrait:01}みんな！　遅れないで！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0239DC",
+   "offset": 145884,
+   "ptr": [
+    145992
+   ],
+   "jp": "{portrait:06}奴等にはかまうな！{nl}あのフィールドに急ぐんだ！！{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023A10",
+   "offset": 145936,
+   "ptr": [
+    145996
+   ],
+   "jp": "{portrait:0C}いくよっ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

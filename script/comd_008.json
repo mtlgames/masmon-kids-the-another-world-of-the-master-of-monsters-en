@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 8,
+ "start": 18432,
+ "entries": [
+  {
+   "id": "comd_004804",
+   "offset": 18436,
+   "ptr": [
+    19264
+   ],
+   "jp": "{portrait:05}あーぁ、{nl}なんか陰気なところね・・・。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004830",
+   "offset": 18480,
+   "ptr": [
+    19268
+   ],
+   "jp": "{portrait:05}わざわざ召集かけておいて、{nl}このベル様をこんな場所に{nl}出撃させるなんて、{page}エンケルの奴、{nl}何様のつもりなのかしら、{nl}もー。{end}",
+   "en": "",
+   "max": 120,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0048AC",
+   "offset": 18604,
+   "ptr": [
+    19272
+   ],
+   "jp": "{portrait:05}こんな場所は、イーズルにでも{nl}任せればいいのよ、分相応って{nl}もんがあるでしょう、{nl}ったく。{end}",
+   "en": "",
+   "max": 90,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004908",
+   "offset": 18696,
+   "ptr": [
+    19276
+   ],
+   "jp": "{portrait:05}・・・だるいわ、{nl}適当にやって帰ろう。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004934",
+   "offset": 18740,
+   "ptr": [
+    19280
+   ],
+   "jp": "{portrait:0E}リーマーは、このあたりに{nl}いる筈ですが・・・。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004968",
+   "offset": 18792,
+   "ptr": [
+    19284
+   ],
+   "jp": "{portrait:0B}誰かいるニャ。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00497C",
+   "offset": 18812,
+   "ptr": [
+    19288
+   ],
+   "jp": "{portrait:01}・・・あれは、{nl}ガルードの秘蔵っ子、{nl}ベルだわ。{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0049B0",
+   "offset": 18864,
+   "ptr": [
+    19292
+   ],
+   "jp": "{portrait:0F}また、待ち伏せか！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0049C8",
+   "offset": 18888,
+   "ptr": [
+    19296
+   ],
+   "jp": "{portrait:06}待ち伏せですって？{nl}なかなか生意気な口利くわね、{nl}ボーヤ。{page}私だってこんな陰気な場所に{nl}来たくてきているわけじゃ無{nl}いの。{end}",
+   "en": "",
+   "max": 120,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004A44",
+   "offset": 19012,
+   "ptr": [
+    19300
+   ],
+   "jp": "{portrait:01}それなら、ここを通して、{nl}ベル。{nl}私たちはあなた個人に敵意が{nl}あるわけではないのよ。{end}",
+   "en": "",
+   "max": 84,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004A9C",
+   "offset": 19100,
+   "ptr": [
+    19304
+   ],
+   "jp": "{portrait:07}・・・ちょっとぐらい{nl}かわいいからって、{nl}図に乗るんじゃないわよ！{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004AE0",
+   "offset": 19168,
+   "ptr": [
+    19308
+   ],
+   "jp": "{portrait:0C}へそ曲がりだニャァ・・・。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004B00",
+   "offset": 19200,
+   "ptr": [
+    19312
+   ],
+   "jp": "{portrait:09}うるさいネコね！{nl}頭に来たわ、通りたいなら{nl}力ずくでどうぞ！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

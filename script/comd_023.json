@@ -1,0 +1,301 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 23,
+ "start": 51200,
+ "entries": [
+  {
+   "id": "comd_00C804",
+   "offset": 51204,
+   "ptr": [
+    51960
+   ],
+   "jp": "{portrait:06}行くぞ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C810",
+   "offset": 51216,
+   "ptr": [
+    51964
+   ],
+   "jp": "{portrait:09}オウッ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C81C",
+   "offset": 51228,
+   "ptr": [
+    51968
+   ],
+   "jp": "{portrait:05}ハイ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C828",
+   "offset": 51240,
+   "ptr": [
+    51972
+   ],
+   "jp": "{portrait:01}ＯＫだニャ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C838",
+   "offset": 51256,
+   "ptr": [
+    51976
+   ],
+   "jp": "{portrait:06}神よわれら誓いの聖騎士に{nl}御印を！{nl}そして、災悪を封滅する力{nl}を与えよ！{end}",
+   "en": "",
+   "max": 72,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C884",
+   "offset": 51332,
+   "ptr": [
+    51980
+   ],
+   "jp": "{portrait:11}くっ！{nl}鉄槌の力を直接封印しよう{nl}と言うのか？！{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C8B8",
+   "offset": 51384,
+   "ptr": [
+    51984
+   ],
+   "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（苦界にひしめく亡者の指し{nl}示す闇より来る、）{end}",
+   "en": "",
+   "max": 106,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C924",
+   "offset": 51492,
+   "ptr": [
+    51988
+   ],
+   "jp": "{portrait:06}邪悪なる魔力を聖騎士の{nl}名の下に、汝の業を持っ{nl}て封滅せん！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C964",
+   "offset": 51556,
+   "ptr": [
+    51992
+   ],
+   "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（魔の爪よ、{nl}汝に触れる者をたたれ！）{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C9C8",
+   "offset": 51656,
+   "ptr": [
+    51996
+   ],
+   "jp": "{portrait:08}やったか！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C9D8",
+   "offset": 51672,
+   "ptr": [
+    52000
+   ],
+   "jp": "{portrait:11}ウォーーーッ！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C9EC",
+   "offset": 51692,
+   "ptr": [
+    52004
+   ],
+   "jp": "{portrait:0E}ガルード様{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C9FC",
+   "offset": 51708,
+   "ptr": [
+    52008
+   ],
+   "jp": "{portrait:13}ガルード！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CA0C",
+   "offset": 51724,
+   "ptr": [
+    52012
+   ],
+   "jp": "{portrait:11}グワッ！{nl}・・・暴・・・暴走か？！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CA34",
+   "offset": 51764,
+   "ptr": [
+    52016
+   ],
+   "jp": "{portrait:11}グォーッ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CA44",
+   "offset": 51780,
+   "ptr": [
+    52020
+   ],
+   "jp": "{portrait:0C}これはいったい！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CA5C",
+   "offset": 51804,
+   "ptr": [
+    52024
+   ],
+   "jp": "{portrait:0D}ウワァーッ！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CA70",
+   "offset": 51824,
+   "ptr": [
+    52028
+   ],
+   "jp": "{portrait:0B}カイリ様、{nl}ガランの鉄槌の暴走です！！{nl}早く撤退を・・・、{page}！！{nl}・・・キャーァ！！{end}",
+   "en": "",
+   "max": 83,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CAC4",
+   "offset": 51908,
+   "ptr": [
+    52032
+   ],
+   "jp": "{portrait:00}モーリン！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CAD4",
+   "offset": 51924,
+   "ptr": [
+    52036
+   ],
+   "jp": "{portrait:07}しくじったか！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00CAE8",
+   "offset": 51944,
+   "ptr": [
+    52040
+   ],
+   "jp": "{portrait:03}フギャーッ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

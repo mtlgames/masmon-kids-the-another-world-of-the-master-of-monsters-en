@@ -1,0 +1,35 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 306,
+ "start": 4921344,
+ "entries": [
+  {
+   "id": "chr_4B1804",
+   "offset": 4921348,
+   "ptr": [
+    4921392
+   ],
+   "jp": "{portrait:02}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4B1838",
+   "offset": 4921400,
+   "ptr": [
+    4921424
+   ],
+   "jp": "{portrait:01}クッ！！{nl}無念っ！！{end}",
+   "en": "",
+   "max": 22,
+   "box": "battle_quote",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

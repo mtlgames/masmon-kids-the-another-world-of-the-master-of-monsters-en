@@ -1,0 +1,287 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 52,
+ "start": 124928,
+ "entries": [
+  {
+   "id": "comd_01E804",
+   "offset": 124932,
+   "ptr": [
+    126548
+   ],
+   "jp": "{portrait:00}見て！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E810",
+   "offset": 124944,
+   "ptr": [
+    126552
+   ],
+   "jp": "{portrait:07}あれが？！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E820",
+   "offset": 124960,
+   "ptr": [
+    126556
+   ],
+   "jp": "{portrait:09}ガランの鉄槌だ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E834",
+   "offset": 124980,
+   "ptr": [
+    126560
+   ],
+   "jp": "{portrait:04}おわっ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E840",
+   "offset": 124992,
+   "ptr": [
+    126564
+   ],
+   "jp": "{portrait:00}イーズル！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E850",
+   "offset": 125008,
+   "ptr": [
+    126568
+   ],
+   "jp": "{portrait:0D}よくもここをかぎ付けてきた{nl}ものよ・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E880",
+   "offset": 125056,
+   "ptr": [
+    126572
+   ],
+   "jp": "{portrait:00}鉄槌を渡してもらうわ！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E89C",
+   "offset": 125084,
+   "ptr": [
+    126576
+   ],
+   "jp": "{portrait:0D}ほほーっ、勇ましいのう、{nl}さすが騎士団長。しかしな、{nl}おぬしらが鉄槌を手に入れて{nl}どうするつもりじゃ？{end}",
+   "en": "",
+   "max": 102,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E904",
+   "offset": 125188,
+   "ptr": [
+    126580
+   ],
+   "jp": "{portrait:00}・・・！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E910",
+   "offset": 125200,
+   "ptr": [
+    126584
+   ],
+   "jp": "{portrait:0C}この{color14}せわしない世界{color15}も住んで{nl}みれば、捨てたものじゃぁな{nl}い・・・。{page}騎士団長よ、そう思わんか？{nl}ロッタイトでは{color14}魔力{color15}はただの{nl}{color14}力{color15}に成り果てた、{nl}・・・まぁ、いい。{page}ワシがレイマーなどの政治屋{nl}にこの鉄槌を易々と渡すと思{nl}うか？{page}無限の魔力を生み出す{color14}魔道器{color15}{nl}だぞ、ヒャッハッハッ！！{nl}この国の{color14}科学{color15}とやらを集めに{nl}集めても、この鉄槌を揺るが{page}すこともできんよ。{end}",
+   "en": "",
+   "max": 353,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EA74",
+   "offset": 125556,
+   "ptr": [
+    126588
+   ],
+   "jp": "{portrait:00}何を言いたいの？！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EA8C",
+   "offset": 125580,
+   "ptr": [
+    126592
+   ],
+   "jp": "{portrait:0D}簡単なことじゃよ。{nl}騎士団長よ、・・・ワシと組{nl}まぬか？！{page}ワシにはガルードと双へきを{nl}成す魔道の知識がある、そし{nl}ておまえらの行動力があれば{page}レイマーなど恐れるに足りん{nl}！！{page}それどころか、この世界を征{nl}服する事さえ可能なのだ！！{end}",
+   "en": "",
+   "max": 226,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EB70",
+   "offset": 125808,
+   "ptr": [
+    126596
+   ],
+   "jp": "{portrait:08}そんなの私はイヤよ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EB8C",
+   "offset": 125836,
+   "ptr": [
+    126600
+   ],
+   "jp": "{portrait:02}そんな事絶対させないわ！！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EBAC",
+   "offset": 125868,
+   "ptr": [
+    126604
+   ],
+   "jp": "{portrait:0E}勇ましいな騎士団長・・・。{page}たとえお前らがこの鉄槌を手{nl}に入れたとしても、お前達の{nl}魔道の知識で、いったい何が{nl}出来るのだ？！{page}ガルード亡き後、魔道を極め{nl}たのはワシしかおるまいよ。{end}",
+   "en": "",
+   "max": 179,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EC60",
+   "offset": 126048,
+   "ptr": [
+    126608
+   ],
+   "jp": "{portrait:05}・・・だからどうしたってん{nl}だ！？　イーズル！{nl}俺達がこの世界に転移したのが{nl}鉄槌が{color14}魔力{color15}の過負荷で{page}{color14}オーバーロード{color15}したことが{nl}原因なら、もう一度、同じ事{nl}をすればいいだけだろうに！！{nl}それとも、ガルードを超えられ{page}なかったお前に、ガルード以上{nl}の事が出来るとでも言うのか？{nl}！{end}",
+   "en": "",
+   "max": 273,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01ED74",
+   "offset": 126324,
+   "ptr": [
+    126612
+   ],
+   "jp": "{portrait:0F}・・・クッ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01ED84",
+   "offset": 126340,
+   "ptr": [
+    126616
+   ],
+   "jp": "{portrait:06}我々が集まれば出来ない事で{nl}はないことが、想像できぬ、{nl}お前ではないだろう！？{end}",
+   "en": "",
+   "max": 79,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EDD4",
+   "offset": 126420,
+   "ptr": [
+    126620
+   ],
+   "jp": "{portrait:01}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01EDE0",
+   "offset": 126432,
+   "ptr": [
+    126624
+   ],
+   "jp": "{portrait:0F}チィッ！！魔戦士ふぜいが調{nl}子に乗りおって！！{page}こうなったら、意地でも鉄槌{nl}は渡さん！！{nl}ここで屍となるがいい！！{end}",
+   "en": "",
+   "max": 113,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

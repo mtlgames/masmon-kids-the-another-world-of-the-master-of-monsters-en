@@ -1,0 +1,161 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 58,
+ "start": 141312,
+ "entries": [
+  {
+   "id": "comd_022804",
+   "offset": 141316,
+   "ptr": [
+    141868
+   ],
+   "jp": "{portrait:08}遅かったな。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022814",
+   "offset": 141332,
+   "ptr": [
+    141872
+   ],
+   "jp": "{portrait:01}エンケル！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022824",
+   "offset": 141348,
+   "ptr": [
+    141876
+   ],
+   "jp": "{portrait:08}残念だったな、{nl}もう鉄槌は起動するぞ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022850",
+   "offset": 141392,
+   "ptr": [
+    141880
+   ],
+   "jp": "{portrait:05}あなたもこんな所にいたら、{nl}帰れませんわよ！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022880",
+   "offset": 141440,
+   "ptr": [
+    141884
+   ],
+   "jp": "{portrait:08}フッ{nl}帰れぬとわかっていたら、{nl}こんな所まで出向きはせんよ。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0228C0",
+   "offset": 141504,
+   "ptr": [
+    141888
+   ],
+   "jp": "{portrait:04}・・・ということは、{nl}鉄槌が起動するまでまだ、{nl}時間がかかるということだな。{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022910",
+   "offset": 141584,
+   "ptr": [
+    141892
+   ],
+   "jp": "{portrait:02}それで、エンケルは時間稼ぎ{nl}をしているわけか！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022944",
+   "offset": 141636,
+   "ptr": [
+    141896
+   ],
+   "jp": "{portrait:03}図星じゃねぇのか！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02295C",
+   "offset": 141660,
+   "ptr": [
+    141900
+   ],
+   "jp": "{portrait:09}・・・！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022968",
+   "offset": 141672,
+   "ptr": [
+    141904
+   ],
+   "jp": "{portrait:0D}これこそ、馬鹿丸出しだニャ。{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_022988",
+   "offset": 141704,
+   "ptr": [
+    141908
+   ],
+   "jp": "{portrait:09}こざかしいな・・・！！{nl}まぁ、どうでもいい。{nl}どちらにしろオマエらには、{nl}勝利の目はないのだからな。{page}フッ、この魔戦師団長の力、{nl}オマエらに思い出させてやろ{nl}う！！{end}",
+   "en": "",
+   "max": 161,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

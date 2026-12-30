@@ -57,8 +57,8 @@ Single MODE2/2352 track, 18 files total. All 12 `.BIN` archives are exact multip
   - `armips` `.open` base (RAM address of file offset `0`): **`0x800DF800`**.
   - Entry point `PC0`: `0x801806D0`; global pointer **`$gp = 0x801DF890`** (`0x801E0000 - 0x770`, set at `0x80180750`).
   - Sections inside `SLPS_014.26`:
-    - `0x800E0000..0x800E75FF` (file `0x000800..0x007DFF`): `.rdata` (jump tables, UI strings, unit summary cards, `CHR.BIN` pointer tables, `MONPAT.BIN`/`MISTAI.BIN` sector tables).
-    - `0x800E7600..0x801A7DF0` (file `0x007E00..0x0C85F0`): `.text` (main MIPS R3000A code + Psy-Q SDK libs).
+    - `0x800E0000..0x800E69E3` (file `0x000800..0x0071E3`): `.rdata` (jump tables, UI strings, unit summary cards, `CHR.BIN` pointer tables, `MONPAT.BIN`/`MISTAI.BIN` sector tables).
+    - `0x800E69E4..0x801A7DF0` (file `0x0071E4..0x0C85F0`): `.text` (main MIPS R3000A code + Psy-Q SDK libs). The first function prologue follows the SDK's "bad hankaku code" message.
     - `0x801A7DF0..0x801E04E3` (file `0x0C85F0..0x100CE3`): `.data` (file tables, sector tables, 1bpp Japanese font bitmaps, monster/spell/event string tables, `COMD.BIN` pointer tables).
     - `0x801E04E8..0x801FB298`: `.bss` (zeroed at startup `0x801806D0..0x801806EC`).
 - **Low RAM (`0x80010000..0x800DFFFF`, 832 KB) — verified via `0x800E005C..0x800E006F` and loaders:**

@@ -1,0 +1,245 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 56,
+ "start": 135168,
+ "entries": [
+  {
+   "id": "comd_021004",
+   "offset": 135172,
+   "ptr": [
+    135908
+   ],
+   "jp": "{portrait:09}カイリ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021010",
+   "offset": 135184,
+   "ptr": [
+    135912
+   ],
+   "jp": "{portrait:00}どれ？{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02101C",
+   "offset": 135196,
+   "ptr": [
+    135916
+   ],
+   "jp": "{portrait:07}これだニャ。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02102C",
+   "offset": 135212,
+   "ptr": [
+    135920
+   ],
+   "jp": "{portrait:0A}これは間違いなくリーマー{nl}だな・・・。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021058",
+   "offset": 135256,
+   "ptr": [
+    135924
+   ],
+   "jp": "{portrait:04}ボルト、バール、アンナ、{nl}ありがとう、{nl}よく見つけてくれたわ！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021098",
+   "offset": 135320,
+   "ptr": [
+    135928
+   ],
+   "jp": "{portrait:00}早速、解凍しましょう。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0210B4",
+   "offset": 135348,
+   "ptr": [
+    135932
+   ],
+   "jp": "{portrait:11}待ちなよ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0210C4",
+   "offset": 135364,
+   "ptr": [
+    135936
+   ],
+   "jp": "{portrait:01}ベル！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0210D0",
+   "offset": 135376,
+   "ptr": [
+    135940
+   ],
+   "jp": "{portrait:06}仲間になるニャか？！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0210E8",
+   "offset": 135400,
+   "ptr": [
+    135944
+   ],
+   "jp": "{portrait:10}・・・私は私なりに答えを{nl}出したのよ。{nl}私は・・・、お前たちと決着{nl}をつけるわ！！{end}",
+   "en": "",
+   "max": 82,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02113C",
+   "offset": 135484,
+   "ptr": [
+    135948
+   ],
+   "jp": "{portrait:01}なんで！？そんな必要が、{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021158",
+   "offset": 135512,
+   "ptr": [
+    135952
+   ],
+   "jp": "{portrait:13}あるんだよっ！{nl}むかつく女だね。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02117C",
+   "offset": 135548,
+   "ptr": [
+    135956
+   ],
+   "jp": "{portrait:0B}レイマーと切れているなら、{nl}俺達と一緒に戦えばいいじゃ{nl}ねぇか？！{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0211C0",
+   "offset": 135616,
+   "ptr": [
+    135960
+   ],
+   "jp": "{portrait:10}馬鹿だねぇ！{nl}レイマーはレイマー、{nl}お前たちはお前たち、だよ。{page}私は別に大義名分で戦ってい{nl}るわけじゃぁないの！{end}",
+   "en": "",
+   "max": 111,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021230",
+   "offset": 135728,
+   "ptr": [
+    135964
+   ],
+   "jp": "{portrait:01}私たちと戦ってどうするつも{nl}りなの？！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02125C",
+   "offset": 135772,
+   "ptr": [
+    135968
+   ],
+   "jp": "{portrait:07}自分の心の中で決着をつけた{nl}いんだニャ・・・。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_021290",
+   "offset": 135824,
+   "ptr": [
+    135972
+   ],
+   "jp": "{portrait:13}・・・。{nl}う・る・さ・い・ね！{nl}駄ネコ！！{page}ベル様は自由なんだよ！{nl}さぁ、行くよ！！{end}",
+   "en": "",
+   "max": 83,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

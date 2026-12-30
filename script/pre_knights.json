@@ -1,0 +1,114 @@
+{
+ "file": "PRE.BIN",
+ "stride": 12,
+ "entries": [
+  {
+   "id": "pre_014BF4",
+   "offset": 84980,
+   "ptr": [],
+   "jp": "　カイリ　　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C00",
+   "offset": 84992,
+   "ptr": [],
+   "jp": "　アグネラ　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C0C",
+   "offset": 85004,
+   "ptr": [],
+   "jp": "　アンナ　　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C18",
+   "offset": 85016,
+   "ptr": [],
+   "jp": "　モーリン　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C24",
+   "offset": 85028,
+   "ptr": [],
+   "jp": "　バーサ　　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C30",
+   "offset": 85040,
+   "ptr": [],
+   "jp": "　エグシーヌ",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C3C",
+   "offset": 85052,
+   "ptr": [],
+   "jp": "　　ミラ　　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C48",
+   "offset": 85064,
+   "ptr": [],
+   "jp": "　　ベル　　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C54",
+   "offset": 85076,
+   "ptr": [],
+   "jp": "　デューン　",
+   "en": "",
+   "max": 12,
+   "box": "pre_knights",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

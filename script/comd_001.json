@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 1,
+ "start": 4096,
+ "entries": [
+  {
+   "id": "comd_001004",
+   "offset": 4100,
+   "ptr": [
+    4664
+   ],
+   "jp": "{portrait:06}カイリ、モーリン、{nl}無事だったか！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00102C",
+   "offset": 4140,
+   "ptr": [
+    4668
+   ],
+   "jp": "{portrait:00}はい、陛下。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00103C",
+   "offset": 4156,
+   "ptr": [
+    4672
+   ],
+   "jp": "{portrait:03}さぁ、カイリ様、今のうちに！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00105C",
+   "offset": 4188,
+   "ptr": [
+    4676
+   ],
+   "jp": "{portrait:02}{color14}アル{nl}エイデ{nl}ネ{nl}ボルト・カネーフ！{color15}{page}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
+   "en": "",
+   "max": 94,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0010BC",
+   "offset": 4284,
+   "ptr": [
+    4680
+   ],
+   "jp": "{portrait:0E}ウニャー{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0010C8",
+   "offset": 4296,
+   "ptr": [
+    4684
+   ],
+   "jp": "{portrait:06}{color14}聖騎士ボルト{color15}殿、{nl}この騎士団長カイリとともに、{nl}残りの聖騎士解凍を{nl}お願いしますぞ！{end}",
+   "en": "",
+   "max": 86,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_001120",
+   "offset": 4384,
+   "ptr": [
+    4688
+   ],
+   "jp": "{portrait:0D}陛下、カイリ殿、{nl}事情はわかっておりますニャ、{nl}このボルトめに{nl}お任せください。{end}",
+   "en": "",
+   "max": 80,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_001174",
+   "offset": 4468,
+   "ptr": [
+    4692
+   ],
+   "jp": "{portrait:06}カイリ、頼んだぞ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00118C",
+   "offset": 4492,
+   "ptr": [
+    4696
+   ],
+   "jp": "{portrait:01}モーリン、お前たち、{nl}陛下と姫様の事を頼んだわよ！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0011C4",
+   "offset": 4548,
+   "ptr": [
+    4700
+   ],
+   "jp": "{portrait:05}わかりました、カイリ様。{nl}お気をつけて！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0011F0",
+   "offset": 4592,
+   "ptr": [
+    4704
+   ],
+   "jp": "{portrait:08}ハッ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0011FC",
+   "offset": 4604,
+   "ptr": [
+    4708
+   ],
+   "jp": "{portrait:08}命に代えても！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_001210",
+   "offset": 4624,
+   "ptr": [
+    4712
+   ],
+   "jp": "{portrait:0D}それではカイリ殿、{nl}急ぎましょう。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

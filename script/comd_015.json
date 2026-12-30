@@ -1,0 +1,231 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 15,
+ "start": 34816,
+ "entries": [
+  {
+   "id": "comd_008804",
+   "offset": 34820,
+   "ptr": [
+    35524
+   ],
+   "jp": "{portrait:02}{color14}アル{nl}エイデ{nl}ネ{nl}クランク・シャフト！、{page}{color15}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008868",
+   "offset": 34920,
+   "ptr": [
+    35528
+   ],
+   "jp": "{portrait:13}ブー！{nl}ペッペッペッ！{end}",
+   "en": "",
+   "max": 24,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008884",
+   "offset": 34948,
+   "ptr": [
+    35532
+   ],
+   "jp": "{portrait:05}ニャはははは！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008898",
+   "offset": 34968,
+   "ptr": [
+    35536
+   ],
+   "jp": "{portrait:14}おまえら、{nl}起こしてくれても{nl}いいじゃねーか！{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0088C8",
+   "offset": 35016,
+   "ptr": [
+    35540
+   ],
+   "jp": "{portrait:0A}久しぶりだな、{nl}クランク。{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0088E8",
+   "offset": 35048,
+   "ptr": [
+    35544
+   ],
+   "jp": "{portrait:12}おう、リーマー、{nl}元気そうだな。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00890C",
+   "offset": 35084,
+   "ptr": [
+    35548
+   ],
+   "jp": "{portrait:09}バラバラにされなくて、{nl}よかったですね。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008938",
+   "offset": 35128,
+   "ptr": [
+    35552
+   ],
+   "jp": "{portrait:12}お前らが、{nl}早く来てくれないかと、{nl}ヒヤヒヤもんだったぜ。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008974",
+   "offset": 35188,
+   "ptr": [
+    35556
+   ],
+   "jp": "{portrait:0A}こちらはご存知だろう。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008990",
+   "offset": 35216,
+   "ptr": [
+    35560
+   ],
+   "jp": "{portrait:10}あぁ、{nl}魔法騎士団長さんだな。{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0089B4",
+   "offset": 35252,
+   "ptr": [
+    35564
+   ],
+   "jp": "{portrait:00}私のことはカイリと{nl}呼んでください。{nl}これで聖騎士が{nl}全員そろったわね。{end}",
+   "en": "",
+   "max": 72,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008A00",
+   "offset": 35328,
+   "ptr": [
+    35568
+   ],
+   "jp": "{portrait:11}喜んではいられないぜ、{nl}カイリ。{nl}解凍される直前に{nl}イーズルが、{page}軍を率いて北進するのが{nl}見えたぜ。{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008A64",
+   "offset": 35428,
+   "ptr": [
+    35572
+   ],
+   "jp": "{portrait:01}それでは、城に！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008A78",
+   "offset": 35448,
+   "ptr": [
+    35576
+   ],
+   "jp": "{portrait:0B}その可能性は大だな。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008A90",
+   "offset": 35472,
+   "ptr": [
+    35580
+   ],
+   "jp": "{portrait:06}それじゃ、{nl}早く戻らニャ！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008AB0",
+   "offset": 35504,
+   "ptr": [
+    35584
+   ],
+   "jp": "{portrait:08}行きましょう！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

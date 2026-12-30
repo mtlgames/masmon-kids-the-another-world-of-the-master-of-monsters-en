@@ -1,0 +1,133 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 311,
+ "start": 5015552,
+ "entries": [
+  {
+   "id": "chr_4C8804",
+   "offset": 5015556,
+   "ptr": [
+    5015872
+   ],
+   "jp": "{portrait:06}{knight}、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8820",
+   "offset": 5015584,
+   "ptr": [
+    5015876
+   ],
+   "jp": "{portrait:07}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8848",
+   "offset": 5015624,
+   "ptr": [
+    5015880
+   ],
+   "jp": "{portrait:08}{knight}、{nl}ごめん、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "battle_quote",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C886C",
+   "offset": 5015660,
+   "ptr": [
+    5015884
+   ],
+   "jp": "{portrait:09}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8898",
+   "offset": 5015704,
+   "ptr": [
+    5015888
+   ],
+   "jp": "{portrait:0A}いや～ん、{nl}撤退させていただきますわ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C88C4",
+   "offset": 5015748,
+   "ptr": [
+    5015892
+   ],
+   "jp": "{portrait:0B}うわーっ！！{nl}カイリ！・・・聖騎士として、{nl}力になれずに・・・！！{end}",
+   "en": "",
+   "max": 67,
+   "box": "battle_quote",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8908",
+   "offset": 5015816,
+   "ptr": [
+    5015908
+   ],
+   "jp": "{portrait:06}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8918",
+   "offset": 5015832,
+   "ptr": [
+    5015912
+   ],
+   "jp": "{portrait:07}クッ！！{nl}無念っ！！{end}",
+   "en": "",
+   "max": 22,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4C8930",
+   "offset": 5015856,
+   "ptr": [
+    5015916
+   ],
+   "jp": "{portrait:0A}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

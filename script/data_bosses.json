@@ -1,0 +1,313 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0EFE2C",
+   "offset": 982572,
+   "ptr": [
+    982848
+   ],
+   "jp": "ガルード{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE38",
+   "offset": 982584,
+   "ptr": [
+    982856
+   ],
+   "jp": "レイマー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE44",
+   "offset": 982596,
+   "ptr": [
+    982864
+   ],
+   "jp": "エクリプス{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE50",
+   "offset": 982608,
+   "ptr": [
+    982872
+   ],
+   "jp": "エンケル{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE5C",
+   "offset": 982620,
+   "ptr": [
+    982880
+   ],
+   "jp": "ラガマリン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE68",
+   "offset": 982632,
+   "ptr": [
+    982904
+   ],
+   "jp": "モーリン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE74",
+   "offset": 982644,
+   "ptr": [
+    982920
+   ],
+   "jp": "マサトミ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE80",
+   "offset": 982656,
+   "ptr": [
+    982928
+   ],
+   "jp": "シャダム{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE8C",
+   "offset": 982668,
+   "ptr": [
+    982936
+   ],
+   "jp": "フリース{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFE98",
+   "offset": 982680,
+   "ptr": [
+    982944
+   ],
+   "jp": "エスカルドゥ{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEA8",
+   "offset": 982696,
+   "ptr": [
+    982976
+   ],
+   "jp": "イーズル{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEB4",
+   "offset": 982708,
+   "ptr": [
+    982992
+   ],
+   "jp": "ストレイガ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEC0",
+   "offset": 982720,
+   "ptr": [
+    983000
+   ],
+   "jp": "アグネラ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFECC",
+   "offset": 982732,
+   "ptr": [
+    983008
+   ],
+   "jp": "クアトロモンスター{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEE0",
+   "offset": 982752,
+   "ptr": [
+    983016
+   ],
+   "jp": "クアトロ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEEC",
+   "offset": 982764,
+   "ptr": [
+    983024
+   ],
+   "jp": "エグシーヌ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFEF8",
+   "offset": 982776,
+   "ptr": [
+    983032
+   ],
+   "jp": "デューン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFF04",
+   "offset": 982788,
+   "ptr": [
+    983064
+   ],
+   "jp": "相条寺有子{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFF10",
+   "offset": 982800,
+   "ptr": [
+    983072
+   ],
+   "jp": "相条寺衆法{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFF1C",
+   "offset": 982812,
+   "ptr": [
+    983096
+   ],
+   "jp": "クランク{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFF28",
+   "offset": 982824,
+   "ptr": [
+    983104
+   ],
+   "jp": "リーマー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0EFF34",
+   "offset": 982836,
+   "ptr": [
+    983048
+   ],
+   "jp": "ドラゴン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_bosses",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

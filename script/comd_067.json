@@ -1,0 +1,77 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 67,
+ "start": 165888,
+ "entries": [
+  {
+   "id": "comd_028804",
+   "offset": 165892,
+   "ptr": [
+    166060
+   ],
+   "jp": "{portrait:03}・・・終わったな。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02881C",
+   "offset": 165916,
+   "ptr": [
+    166064
+   ],
+   "jp": "{portrait:09}これからですよ・・・{nl}カイリ殿。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028840",
+   "offset": 165952,
+   "ptr": [
+    166068
+   ],
+   "jp": "{portrait:00}そうね、我々の力で、{nl}この国を再興しなければ。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028874",
+   "offset": 166004,
+   "ptr": [
+    166072
+   ],
+   "jp": "{portrait:03}そうだな。{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028884",
+   "offset": 166020,
+   "ptr": [
+    166076
+   ],
+   "jp": "{portrait:07}さぁ、{nl}みんなの元に戻りましょう！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

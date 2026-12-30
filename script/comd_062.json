@@ -1,0 +1,1169 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 62,
+ "start": 149504,
+ "entries": [
+  {
+   "id": "comd_024804",
+   "offset": 149508,
+   "ptr": [
+    153284
+   ],
+   "jp": "{portrait:03}・・・ここは？！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024818",
+   "offset": 149528,
+   "ptr": [
+    153288
+   ],
+   "jp": "{portrait:2D}・・・転移したのか？！{nl}エクリプス・・・！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_2D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024848",
+   "offset": 149576,
+   "ptr": [
+    153292
+   ],
+   "jp": "{portrait:01}レイマー！{nl}もう戦いは無益だわ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024870",
+   "offset": 149616,
+   "ptr": [
+    153296
+   ],
+   "jp": "{portrait:2D}エクリプス・・・{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_2D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024884",
+   "offset": 149636,
+   "ptr": [
+    153300
+   ],
+   "jp": "{portrait:02}エクリプスは・・・{nl}もういないわ！！{nl}もう、全ては終わったのよ！！{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0248C8",
+   "offset": 149704,
+   "ptr": [
+    153304
+   ],
+   "jp": "{portrait:06}エクリプスは、自分を犠牲に{nl}したのさ！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0248F4",
+   "offset": 149748,
+   "ptr": [
+    153308
+   ],
+   "jp": "{portrait:2D}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_2D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024900",
+   "offset": 149760,
+   "ptr": [
+    153312
+   ],
+   "jp": "{portrait:02}・・・エクリプスは、自分を{nl}犠牲にしたのよ！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024930",
+   "offset": 149808,
+   "ptr": [
+    153316
+   ],
+   "jp": "{portrait:2D}・・・{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_2D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02493C",
+   "offset": 149820,
+   "ptr": [
+    153320
+   ],
+   "jp": "{portrait:16}鉄槌を起動させるためニャか？{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02495C",
+   "offset": 149852,
+   "ptr": [
+    153324
+   ],
+   "jp": "{portrait:17}鉄槌を起動させるために！？{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02497C",
+   "offset": 149884,
+   "ptr": [
+    153328
+   ],
+   "jp": "{portrait:1E}鉄槌を起動させるためにか？{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02499C",
+   "offset": 149916,
+   "ptr": [
+    153332
+   ],
+   "jp": "{portrait:23}鉄槌を起動させるために？{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_23",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0249B8",
+   "offset": 149944,
+   "ptr": [
+    153336
+   ],
+   "jp": "{portrait:1F}鉄槌を起動させるためにですの{nl}？{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0249DC",
+   "offset": 149980,
+   "ptr": [
+    153340
+   ],
+   "jp": "{portrait:26}鉄槌を起動させるために？{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_26",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0249F8",
+   "offset": 150008,
+   "ptr": [
+    153344
+   ],
+   "jp": "{portrait:10}鉄槌を起動させるためギャか？{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024A18",
+   "offset": 150040,
+   "ptr": [
+    153348
+   ],
+   "jp": "{portrait:0D}鉄槌を起動させるためにー？{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024A38",
+   "offset": 150072,
+   "ptr": [
+    153352
+   ],
+   "jp": "{portrait:2B}…そんな！{nl}鉄槌を起動させるために？！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_2B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024A64",
+   "offset": 150116,
+   "ptr": [
+    153356
+   ],
+   "jp": "{portrait:1A}まさか、鉄槌を起動させるた{nl}めにか！？{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024A90",
+   "offset": 150160,
+   "ptr": [
+    153360
+   ],
+   "jp": "{portrait:06}そうだ。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024A9C",
+   "offset": 150172,
+   "ptr": [
+    153364
+   ],
+   "jp": "{portrait:01}そうよ・・・。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024AB0",
+   "offset": 150192,
+   "ptr": [
+    153368
+   ],
+   "jp": "{portrait:30}違う！　何も終わったわけで{nl}はない！！　この私が生き残{nl}っているからな！！{page}この{color14}魔道器{color15}さえあれば、{nl}まだまだ第２のガルードも作{nl}れる。{page}{color14}魔力{color15}に魅入られたバカ者ども{nl}そそのかしてなっ！！{end}",
+   "en": "",
+   "max": 184,
+   "box": "dialogue",
+   "speaker": "portrait_30",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024B6C",
+   "offset": 150380,
+   "ptr": [
+    153372
+   ],
+   "jp": "{portrait:01}レイマー・・・{nl}あなたは、狂っている！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024B98",
+   "offset": 150424,
+   "ptr": [
+    153376
+   ],
+   "jp": "{portrait:2E}狂っているだと？！{nl}政治を司る者は、権力を夢見{nl}るものなのだよ。{page}権力は利益を生み、その利益{nl}に群がる者を使い、我が権力{nl}を強固なものとする、これこ{nl}そが道理だ！！{end}",
+   "en": "",
+   "max": 161,
+   "box": "dialogue",
+   "speaker": "portrait_2E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024C3C",
+   "offset": 150588,
+   "ptr": [
+    153380
+   ],
+   "jp": "{portrait:2A}あんたは、王にはなれないよ！{nl}そんな器じゃないね！！{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_2A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024C74",
+   "offset": 150644,
+   "ptr": [
+    153384
+   ],
+   "jp": "{portrait:06}お前は王にはなれないさ。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024C90",
+   "offset": 150672,
+   "ptr": [
+    153388
+   ],
+   "jp": "{portrait:01}あなたは王にはなれないわ。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024CB0",
+   "offset": 150704,
+   "ptr": [
+    153392
+   ],
+   "jp": "{portrait:31}なって見せるさ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_31",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024CC8",
+   "offset": 150728,
+   "ptr": [
+    153396
+   ],
+   "jp": "{portrait:0A}あんたなんか、無理に決まっ{nl}てるじゃない！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024CF8",
+   "offset": 150776,
+   "ptr": [
+    153400
+   ],
+   "jp": "{portrait:2C}無理無理！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_2C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024D08",
+   "offset": 150792,
+   "ptr": [
+    153404
+   ],
+   "jp": "{portrait:24}無理よ！　あんたなんか！！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_24",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024D28",
+   "offset": 150824,
+   "ptr": [
+    153408
+   ],
+   "jp": "{portrait:01}あなたには無理だわ！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024D40",
+   "offset": 150848,
+   "ptr": [
+    153412
+   ],
+   "jp": "{portrait:2B}・・・なんで、{nl}あんたがいるの？！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_2B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024D68",
+   "offset": 150888,
+   "ptr": [
+    153416
+   ],
+   "jp": "{portrait:27}カイリ様、有子が！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_27",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024D80",
+   "offset": 150912,
+   "ptr": [
+    153420
+   ],
+   "jp": "{portrait:20}有子？！{nl}・・・なんか変ですわ？{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_20",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024DA4",
+   "offset": 150948,
+   "ptr": [
+    153424
+   ],
+   "jp": "{portrait:23}・・・なんで、{nl}有子がいるの？！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_23",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024DC8",
+   "offset": 150984,
+   "ptr": [
+    153428
+   ],
+   "jp": "{portrait:0E}カイリ、{nl}・・・有子がいるんけどー。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024DF0",
+   "offset": 151024,
+   "ptr": [
+    153432
+   ],
+   "jp": "{portrait:10}グヘッ！？{nl}なんで有子がいるんだ？！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024E18",
+   "offset": 151064,
+   "ptr": [
+    153436
+   ],
+   "jp": "{portrait:0B}あれ？！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024E24",
+   "offset": 151076,
+   "ptr": [
+    153440
+   ],
+   "jp": "{portrait:04}・・・・！　有子？！{nl}・・・しまった！！{nl}あなたが来ちゃだめなのよー{nl}！！{end}",
+   "en": "",
+   "max": 74,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024E70",
+   "offset": 151152,
+   "ptr": [
+    153444
+   ],
+   "jp": "{portrait:0C}そんな気もしたんだけど{nl}・・・、つい・・・。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024EA0",
+   "offset": 151200,
+   "ptr": [
+    153448
+   ],
+   "jp": "{portrait:15}カイリ！{nl}鉄槌のフィールドは、{nl}まだ生きているニャ！{end}",
+   "en": "",
+   "max": 53,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024ED8",
+   "offset": 151256,
+   "ptr": [
+    153452
+   ],
+   "jp": "{portrait:17}カイリ！{nl}鉄槌のフィールドが、{nl}まだ生きてます！{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024F0C",
+   "offset": 151308,
+   "ptr": [
+    153456
+   ],
+   "jp": "{portrait:1E}カイリ！{nl}鉄槌のフィールドは、{nl}まだ生きている！{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024F40",
+   "offset": 151360,
+   "ptr": [
+    153460
+   ],
+   "jp": "{portrait:1A}カイリ！{nl}あれを見ろ！{nl}鉄槌のフィールドが！！{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024F70",
+   "offset": 151408,
+   "ptr": [
+    153464
+   ],
+   "jp": "{portrait:01}・・・まだ帰れるわ！！{nl}有子！　鉄槌に向かって、{nl}急いで戻るのよ！！{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024FB8",
+   "offset": 151480,
+   "ptr": [
+    153468
+   ],
+   "jp": "{portrait:01}クランク・・・、{nl}あなたは戻りなさい！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024FE4",
+   "offset": 151524,
+   "ptr": [
+    153472
+   ],
+   "jp": "{portrait:1C}・・・！{nl}しかし・・・、{nl}俺は・・・。{end}",
+   "en": "",
+   "max": 39,
+   "box": "dialogue",
+   "speaker": "portrait_1C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02500C",
+   "offset": 151564,
+   "ptr": [
+    153476
+   ],
+   "jp": "{portrait:01}違うのクランク、{nl}これがあなたの聖騎士として{nl}の任務よ！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025048",
+   "offset": 151624,
+   "ptr": [
+    153480
+   ],
+   "jp": "{portrait:01}違うのクランク、{nl}これがあなたの聖騎士として{nl}の任務よ！{page}聖騎士として、あの世界の{nl}平和を見届けて！！{nl}そして、有子に伝えて、{nl}ありがとうって！！{end}",
+   "en": "",
+   "max": 143,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0250D8",
+   "offset": 151768,
+   "ptr": [
+    153484
+   ],
+   "jp": "{portrait:1A}・・・わかった・・・、{nl}カイリ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0250FC",
+   "offset": 151804,
+   "ptr": [
+    153488
+   ],
+   "jp": "{portrait:1D}頼んだぞ、クランク！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025114",
+   "offset": 151828,
+   "ptr": [
+    153492
+   ],
+   "jp": "{portrait:1D}頼んだぞ、クランク！{nl}ボルトによろしく言ってくれ！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02514C",
+   "offset": 151884,
+   "ptr": [
+    153496
+   ],
+   "jp": "{portrait:1D}頼んだぞ、クランク！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025164",
+   "offset": 151908,
+   "ptr": [
+    153500
+   ],
+   "jp": "{portrait:1D}頼んだぞ、クランク！{nl}みんなによろしく言ってくれ！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02519C",
+   "offset": 151964,
+   "ptr": [
+    153504
+   ],
+   "jp": "{portrait:18}クランク、お元気で！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0251B4",
+   "offset": 151988,
+   "ptr": [
+    153508
+   ],
+   "jp": "{portrait:18}クランク、お元気で！{nl}ボルトによろしく！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0251E0",
+   "offset": 152032,
+   "ptr": [
+    153512
+   ],
+   "jp": "{portrait:18}クランク、お元気で！{nl}リーマーによろしく！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025210",
+   "offset": 152080,
+   "ptr": [
+    153516
+   ],
+   "jp": "{portrait:18}クランク、お元気で！{nl}みんなによろしく！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02523C",
+   "offset": 152124,
+   "ptr": [
+    153520
+   ],
+   "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025260",
+   "offset": 152160,
+   "ptr": [
+    153524
+   ],
+   "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{nl}バールによろしくニャ！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02529C",
+   "offset": 152220,
+   "ptr": [
+    153528
+   ],
+   "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0252C0",
+   "offset": 152256,
+   "ptr": [
+    153532
+   ],
+   "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{nl}みんなによろしくニャ！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0252FC",
+   "offset": 152316,
+   "ptr": [
+    153536
+   ],
+   "jp": "{portrait:1B}わかった！！{nl}じゃあな、みんな！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025324",
+   "offset": 152356,
+   "ptr": [
+    153540
+   ],
+   "jp": "{portrait:1B}わかった！！{nl}元気でな、リーマー！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02534C",
+   "offset": 152396,
+   "ptr": [
+    153544
+   ],
+   "jp": "{portrait:1B}わかった！！{nl}元気でな、バール！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025370",
+   "offset": 152432,
+   "ptr": [
+    153548
+   ],
+   "jp": "{portrait:1B}わかった！！{nl}元気でな、ボルト！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025394",
+   "offset": 152468,
+   "ptr": [
+    153552
+   ],
+   "jp": "{portrait:09}カイリ、{nl}私たち、また会えるわね！！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0253BC",
+   "offset": 152508,
+   "ptr": [
+    153556
+   ],
+   "jp": "{portrait:19}いくぞ、有子！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0253D0",
+   "offset": 152528,
+   "ptr": [
+    153560
+   ],
+   "jp": "{portrait:09}オッケー！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0253E0",
+   "offset": 152544,
+   "ptr": [
+    153564
+   ],
+   "jp": "{portrait:2F}そうはさせるかっ！！{nl}鉄槌は、わたしの物だっ！！{page}ω◎Ц□Ю●Д★Я△δ{nl}古えの闇の聖霊よ、{nl}魔力を我が身に纏わせよ！！{end}",
+   "en": "",
+   "max": 119,
+   "box": "dialogue",
+   "speaker": "portrait_2F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025458",
+   "offset": 152664,
+   "ptr": [
+    153568
+   ],
+   "jp": "{portrait:31}フッハッハッハッ、{nl}どうだ私の鉄槌の魔力は！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_31",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02548C",
+   "offset": 152716,
+   "ptr": [
+    153572
+   ],
+   "jp": "{portrait:01}邪魔はさせないわ！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0254A4",
+   "offset": 152740,
+   "ptr": [
+    153576
+   ],
+   "jp": "{portrait:01}邪魔はさせないわ！！{nl}みんな、クランクを援護する{nl}のよ！！{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0254E0",
+   "offset": 152800,
+   "ptr": [
+    153580
+   ],
+   "jp": "{portrait:01}邪魔はさせないわ！！{nl}リーマー！　クランクを援護{nl}するのよ！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025520",
+   "offset": 152864,
+   "ptr": [
+    153584
+   ],
+   "jp": "{portrait:01}邪魔はさせないわ！！{nl}バール！　クランクを援護{nl}するのよ！！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025560",
+   "offset": 152928,
+   "ptr": [
+    153588
+   ],
+   "jp": "{portrait:01}邪魔はさせないわ！！{nl}ボルト！　クランクを援護{nl}するのよ！！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0255A0",
+   "offset": 152992,
+   "ptr": [
+    153592
+   ],
+   "jp": "{portrait:30}クッ！鉄槌の力が！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_30",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0255B8",
+   "offset": 153016,
+   "ptr": [
+    153596
+   ],
+   "jp": "{portrait:02}閉じていくわ・・・。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0255D0",
+   "offset": 153040,
+   "ptr": [
+    153600
+   ],
+   "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
+   "en": "",
+   "max": 76,
+   "box": "dialogue",
+   "speaker": "portrait_32",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025620",
+   "offset": 153120,
+   "ptr": [
+    153604
+   ],
+   "jp": "{portrait:30}クッ！！{nl}鉄槌の力が閉じたかッ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_30",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_025648",
+   "offset": 153160,
+   "ptr": [
+    153608
+   ],
+   "jp": "{portrait:01}何？！{nl}結晶？！{end}",
+   "en": "",
+   "max": 18,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02565C",
+   "offset": 153180,
+   "ptr": [
+    153612
+   ],
+   "jp": "{portrait:31}ガルードの使ったにえか？！{nl}クックック、丁度いい！{nl}{color14}にえとされし魔の魂よ、{nl}我と血の盟約を交さん！！{color15}{end}",
+   "en": "",
+   "max": 102,
+   "box": "dialogue",
+   "speaker": "portrait_31",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

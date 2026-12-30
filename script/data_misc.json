@@ -1,0 +1,635 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_100B7C",
+   "offset": 1051516,
+   "ptr": [
+    982888
+   ],
+   "jp": "バーサ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100B84",
+   "offset": 1051524,
+   "ptr": [
+    982896
+   ],
+   "jp": "ガリ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100B8C",
+   "offset": 1051532,
+   "ptr": [
+    982912
+   ],
+   "jp": "マサミ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100B94",
+   "offset": 1051540,
+   "ptr": [
+    982952
+   ],
+   "jp": "キール{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100B9C",
+   "offset": 1051548,
+   "ptr": [
+    982960
+   ],
+   "jp": "アンナ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BA4",
+   "offset": 1051556,
+   "ptr": [
+    982968
+   ],
+   "jp": "ミラ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BAC",
+   "offset": 1051564,
+   "ptr": [
+    982984
+   ],
+   "jp": "タケル{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BB4",
+   "offset": 1051572,
+   "ptr": [
+    983040
+   ],
+   "jp": "ベル{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BBC",
+   "offset": 1051580,
+   "ptr": [
+    983056
+   ],
+   "jp": "カイリ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BC4",
+   "offset": 1051588,
+   "ptr": [
+    983080
+   ],
+   "jp": "ボルト{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BCC",
+   "offset": 1051596,
+   "ptr": [
+    983088
+   ],
+   "jp": "バール{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BD4",
+   "offset": 1051604,
+   "ptr": [
+    988416
+   ],
+   "jp": "ゾンビ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BDC",
+   "offset": 1051612,
+   "ptr": [
+    988464
+   ],
+   "jp": "マンタ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BE4",
+   "offset": 1051620,
+   "ptr": [
+    988488
+   ],
+   "jp": "シーフ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BEC",
+   "offset": 1051628,
+   "ptr": [
+    988536
+   ],
+   "jp": "ロック{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BF4",
+   "offset": 1051636,
+   "ptr": [
+    988560
+   ],
+   "jp": "レイス{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100BFC",
+   "offset": 1051644,
+   "ptr": [
+    988584
+   ],
+   "jp": "オーク{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C04",
+   "offset": 1051652,
+   "ptr": [
+    988968
+   ],
+   "jp": "マミー{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C0C",
+   "offset": 1051660,
+   "ptr": [
+    989832
+   ],
+   "jp": "メイジ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C14",
+   "offset": 1051668,
+   "ptr": [
+    989904
+   ],
+   "jp": "ジン{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C1C",
+   "offset": 1051676,
+   "ptr": [
+    989928
+   ],
+   "jp": "シルフ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C24",
+   "offset": 1051684,
+   "ptr": [
+    990024
+   ],
+   "jp": "エルフ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C2C",
+   "offset": 1051692,
+   "ptr": [
+    990048
+   ],
+   "jp": "ナイト{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C34",
+   "offset": 1051700,
+   "ptr": [
+    990168
+   ],
+   "jp": "モンク{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C3C",
+   "offset": 1051708,
+   "ptr": [
+    990192
+   ],
+   "jp": "ナーガ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C44",
+   "offset": 1051716,
+   "ptr": [
+    990408
+   ],
+   "jp": "ロード{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C4C",
+   "offset": 1051724,
+   "ptr": [
+    990696
+   ],
+   "jp": "ルスカ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C54",
+   "offset": 1051732,
+   "ptr": [
+    990816
+   ],
+   "jp": "キリン{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C5C",
+   "offset": 1051740,
+   "ptr": [
+    991080
+   ],
+   "jp": "ヤシャ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C64",
+   "offset": 1051748,
+   "ptr": [
+    991248
+   ],
+   "jp": "ヒドラ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C6C",
+   "offset": 1051756,
+   "ptr": [
+    991320
+   ],
+   "jp": "キメラ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C74",
+   "offset": 1051764,
+   "ptr": [
+    991512
+   ],
+   "jp": "鬼火{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C7C",
+   "offset": 1051772,
+   "ptr": [
+    991632
+   ],
+   "jp": "シユウ{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C84",
+   "offset": 1051780,
+   "ptr": [
+    991656
+   ],
+   "jp": "ヌエ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C8C",
+   "offset": 1051788,
+   "ptr": [
+    991824
+   ],
+   "jp": "ラミア{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C94",
+   "offset": 1051796,
+   "ptr": [
+    991848
+   ],
+   "jp": "王様{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100C9C",
+   "offset": 1051804,
+   "ptr": [
+    991872
+   ],
+   "jp": "姫様{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CA4",
+   "offset": 1051812,
+   "ptr": [
+    991896
+   ],
+   "jp": "兵隊{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CAC",
+   "offset": 1051820,
+   "ptr": [
+    1005860
+   ],
+   "jp": "火炎車{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CB4",
+   "offset": 1051828,
+   "ptr": [
+    1006088
+   ],
+   "jp": "フレア{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CBC",
+   "offset": 1051836,
+   "ptr": [
+    1006280
+   ],
+   "jp": "ノバ{end}",
+   "en": "",
+   "max": 5,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CC4",
+   "offset": 1051844,
+   "ptr": [
+    1006952
+   ],
+   "jp": "炎の書{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CCC",
+   "offset": 1051852,
+   "ptr": [
+    1006968
+   ],
+   "jp": "炎の書{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CD4",
+   "offset": 1051860,
+   "ptr": [
+    1008440
+   ],
+   "jp": "愛の書{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_100CDC",
+   "offset": 1051868,
+   "ptr": [
+    1008456
+   ],
+   "jp": "愛の書{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_misc",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

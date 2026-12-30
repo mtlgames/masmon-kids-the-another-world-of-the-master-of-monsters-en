@@ -1,0 +1,245 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 35,
+ "start": 81920,
+ "entries": [
+  {
+   "id": "comd_014004",
+   "offset": 81924,
+   "ptr": [
+    82768
+   ],
+   "jp": "{portrait:02}大丈夫？　モーリン。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01401C",
+   "offset": 81948,
+   "ptr": [
+    82772
+   ],
+   "jp": "{portrait:10}カイリ様！{nl}・・・私は？！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01403C",
+   "offset": 81980,
+   "ptr": [
+    82776
+   ],
+   "jp": "{portrait:09}ガリの奴に操られていたの{nl}ですわ！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014064",
+   "offset": 82020,
+   "ptr": [
+    82780
+   ],
+   "jp": "{portrait:0A}・・・コホン、{nl}私たちの様に・・・。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01408C",
+   "offset": 82060,
+   "ptr": [
+    82784
+   ],
+   "jp": "{portrait:11}そうだったの・・・。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0140A4",
+   "offset": 82084,
+   "ptr": [
+    82788
+   ],
+   "jp": "{portrait:00}気にすることはないわ、{nl}こうやって無事だったんだ{nl}から。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0140E0",
+   "offset": 82144,
+   "ptr": [
+    82792
+   ],
+   "jp": "{portrait:06}しかし、相変わらず逃げ足{nl}が速いニャ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01410C",
+   "offset": 82188,
+   "ptr": [
+    82796
+   ],
+   "jp": "{portrait:03}あぁ、自分では何もしないで、{nl}いけすかない野郎だぜ。{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014144",
+   "offset": 82244,
+   "ptr": [
+    82800
+   ],
+   "jp": "{portrait:00}モーリン、{nl}ガリはレイマーたちのこと{nl}何か言っていた？{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01417C",
+   "offset": 82300,
+   "ptr": [
+    82804
+   ],
+   "jp": "{portrait:10}いえ、私は病院で看護婦を{nl}していたら、ガリが現れて{nl}・・・。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0141BC",
+   "offset": 82364,
+   "ptr": [
+    82808
+   ],
+   "jp": "{portrait:03}それで？{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0141C8",
+   "offset": 82376,
+   "ptr": [
+    82812
+   ],
+   "jp": "{portrait:12}たしか、鉄槌がどうとか・{nl}・・。・・・ガリを見てい{nl}たら、急に意識がなくなって、{page}・・・これ以上は、{nl}思い出せない・・・。{end}",
+   "en": "",
+   "max": 121,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014244",
+   "offset": 82500,
+   "ptr": [
+    82816
+   ],
+   "jp": "{portrait:01}レイマーが鉄槌を持ってい{nl}る可能性は大きいわね・・・。{end}",
+   "en": "",
+   "max": 56,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_014280",
+   "offset": 82560,
+   "ptr": [
+    82820
+   ],
+   "jp": "{portrait:05}レイマーはここに来るニャ{nl}か？{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0142A4",
+   "offset": 82596,
+   "ptr": [
+    82824
+   ],
+   "jp": "{portrait:0B}噂は聞きましたわ。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0142BC",
+   "offset": 82620,
+   "ptr": [
+    82828
+   ],
+   "jp": "{portrait:04}取りあえず、この洗脳集会{nl}をブチ壊すか！？{page}レイマーがいたら、ふん捕{nl}まえて、鉄槌のありかを吐{nl}かしたらいい。{end}",
+   "en": "",
+   "max": 109,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01432C",
+   "offset": 82732,
+   "ptr": [
+    82832
+   ],
+   "jp": "{portrait:01}・・・そうね、{nl}突入しましょう！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

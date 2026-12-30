@@ -1,0 +1,133 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 21,
+ "start": 47104,
+ "entries": [
+  {
+   "id": "comd_00B804",
+   "offset": 47108,
+   "ptr": [
+    47552
+   ],
+   "jp": "{portrait:00}遅かったの？！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B818",
+   "offset": 47128,
+   "ptr": [
+    47556
+   ],
+   "jp": "{portrait:06}こうなったら、我々聖騎士の{nl}力で直接鉄槌に封印を施す{nl}しかないな・・・。{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B864",
+   "offset": 47204,
+   "ptr": [
+    47560
+   ],
+   "jp": "{portrait:07}無尽蔵に魔力を生み出す、{nl}{color14}魔道器ガランの鉄槌{color15}に{nl}効力があるかはわから{nl}ねぇけどな。{end}",
+   "en": "",
+   "max": 84,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B8BC",
+   "offset": 47292,
+   "ptr": [
+    47564
+   ],
+   "jp": "{portrait:04}イチかバチですね。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B8D4",
+   "offset": 47316,
+   "ptr": [
+    47568
+   ],
+   "jp": "{portrait:08}まぁ、運わるく魔力の{nl}フィードバックを受けても、{nl}灰になるだけよ。{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B918",
+   "offset": 47384,
+   "ptr": [
+    47572
+   ],
+   "jp": "{portrait:03}心配するニャ、カイリ。{nl}まかせておくニャ。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B948",
+   "offset": 47432,
+   "ptr": [
+    47576
+   ],
+   "jp": "{portrait:01}みんな・・・。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B95C",
+   "offset": 47452,
+   "ptr": [
+    47580
+   ],
+   "jp": "{portrait:05}行こう！　カイリ。{nl}我々はそのために聖騎士に{nl}なったのだ、{nl}覚悟は出来ている。{end}",
+   "en": "",
+   "max": 78,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B9AC",
+   "offset": 47532,
+   "ptr": [
+    47584
+   ],
+   "jp": "{portrait:00}・・・お願い！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

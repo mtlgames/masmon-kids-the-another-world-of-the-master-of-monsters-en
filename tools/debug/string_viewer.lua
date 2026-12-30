@@ -53,10 +53,15 @@ local function load_string(spec)
   if spec:sub(1, 1) == "@" then
     local addr = tonumber(spec:sub(2), 16)
     local p = addr
-    for _ = 1, 2048 do
+    while p < addr + 2048 do
       local b = peek(p); p = p + 1
       if b == 0x02 or b == 0x1F or b == 0x00 then break end
       raw[#raw + 1] = b
+      -- Argument bytes (including portrait 02) are not terminators.
+      local argc = b == 0x1B and 2 or (b == 0x16 or b == 0x1A) and 1 or 0
+      for _ = 1, argc do
+        raw[#raw + 1] = peek(p); p = p + 1
+      end
     end
   else
     for hex in spec:gmatch("%x%x") do

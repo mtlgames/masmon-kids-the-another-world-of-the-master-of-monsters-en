@@ -1,0 +1,49 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 233,
+ "start": 4112384,
+ "entries": [
+  {
+   "id": "chr_3EC004",
+   "offset": 4112388,
+   "ptr": [
+    4112464
+   ],
+   "jp": "{portrait:06}カイリ、{nl}撤退するニャー！{nl}すまんニャ！！{end}",
+   "en": "",
+   "max": 43,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_3EC030",
+   "offset": 4112432,
+   "ptr": [
+    4112468
+   ],
+   "jp": "{portrait:07}カイリ、{nl}無念だが撤退する！{end}",
+   "en": "",
+   "max": 30,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_3EC058",
+   "offset": 4112472,
+   "ptr": [
+    4112488
+   ],
+   "jp": "{portrait:05}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

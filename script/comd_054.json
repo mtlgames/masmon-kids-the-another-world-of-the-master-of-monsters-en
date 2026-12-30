@@ -1,0 +1,105 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 54,
+ "start": 131072,
+ "entries": [
+  {
+   "id": "comd_020004",
+   "offset": 131076,
+   "ptr": [
+    131456
+   ],
+   "jp": "{portrait:01}ここは、いっきに{nl}エレベーターまで{nl}逃げ込むしかないわね！！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020044",
+   "offset": 131140,
+   "ptr": [
+    131460
+   ],
+   "jp": "{portrait:0A}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020054",
+   "offset": 131156,
+   "ptr": [
+    131464
+   ],
+   "jp": "{portrait:11}みんな、離れないで！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020070",
+   "offset": 131184,
+   "ptr": [
+    131468
+   ],
+   "jp": "{portrait:07}こりゃヤバイぜ！{nl}床が落ちる前に脱出だ！！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0200A0",
+   "offset": 131232,
+   "ptr": [
+    131472
+   ],
+   "jp": "{portrait:0B}カイリ！　奴は俺達と心中を{nl}決め込むつもりだ！{nl}さっさとエレベーターに乗り{nl}込んじまおう！！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020100",
+   "offset": 131328,
+   "ptr": [
+    131476
+   ],
+   "jp": "{portrait:10}・・・姐さん、{nl}このエスカルドゥ、必ずカタキ{nl}を討って見せます！！{page}シャダムよ、俺の死に様を見{nl}ててくれ・・・。{end}",
+   "en": "",
+   "max": 111,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020170",
+   "offset": 131440,
+   "ptr": [
+    131480
+   ],
+   "jp": "{portrait:04}くるわ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

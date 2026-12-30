@@ -1,0 +1,217 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 45,
+ "start": 108544,
+ "entries": [
+  {
+   "id": "comd_01A804",
+   "offset": 108548,
+   "ptr": [
+    109200
+   ],
+   "jp": "{portrait:0E}コイツを殺るなら{nl}俺から殺れッ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A828",
+   "offset": 108584,
+   "ptr": [
+    109204
+   ],
+   "jp": "{portrait:0B}！{end}",
+   "en": "",
+   "max": 5,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A830",
+   "offset": 108592,
+   "ptr": [
+    109208
+   ],
+   "jp": "{portrait:0A}やめてー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A840",
+   "offset": 108608,
+   "ptr": [
+    109212
+   ],
+   "jp": "{portrait:0F}！{end}",
+   "en": "",
+   "max": 5,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A848",
+   "offset": 108616,
+   "ptr": [
+    109216
+   ],
+   "jp": "{portrait:00}殺しはしないわ。{nl}もう、よしましょう。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A874",
+   "offset": 108660,
+   "ptr": [
+    109220
+   ],
+   "jp": "{portrait:11}そう、我々の目的は、レイマー{nl}から鉄槌の在処を聞き出して、{nl}元の世界に戻れるようにする{nl}こと。{end}",
+   "en": "",
+   "max": 94,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A8D4",
+   "offset": 108756,
+   "ptr": [
+    109224
+   ],
+   "jp": "{portrait:0B}もどれるのー？！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A8E8",
+   "offset": 108776,
+   "ptr": [
+    109228
+   ],
+   "jp": "{portrait:00}そのために力を合わせなけれ{nl}ばならないのよ！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A918",
+   "offset": 108824,
+   "ptr": [
+    109232
+   ],
+   "jp": "{portrait:0D}・・・わかった、{nl}俺とエグシーヌも連れてかえ{nl}ってくれ！そう約束してくれ{nl}るなら、俺たちも力を貸す！！{end}",
+   "en": "",
+   "max": 102,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A980",
+   "offset": 108928,
+   "ptr": [
+    109236
+   ],
+   "jp": "{portrait:02}わかったわ！{nl}約束する！{end}",
+   "en": "",
+   "max": 26,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A99C",
+   "offset": 108956,
+   "ptr": [
+    109240
+   ],
+   "jp": "{portrait:15}あっ！{nl}・・・ミラ！？{nl}・・・わかった、港ね、{nl}すぐ行くから待ってて！！{end}",
+   "en": "",
+   "max": 72,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01A9E8",
+   "offset": 109032,
+   "ptr": [
+    109244
+   ],
+   "jp": "{portrait:01}ミラね！{nl}誰が見つかったの？！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01AA0C",
+   "offset": 109068,
+   "ptr": [
+    109248
+   ],
+   "jp": "{portrait:12}わからない、{nl}急いで港に来てって！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01AA34",
+   "offset": 109108,
+   "ptr": [
+    109252
+   ],
+   "jp": "{portrait:0F}グェヘ！{nl}港なら、こっちが近いぞ！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01AA5C",
+   "offset": 109148,
+   "ptr": [
+    109256
+   ],
+   "jp": "{portrait:02}ありがとう、バーサ！{nl}みんな、急ぎましょう！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

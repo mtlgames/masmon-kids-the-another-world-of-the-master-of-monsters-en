@@ -1,0 +1,47 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0D7A84",
+   "offset": 883332,
+   "ptr": [
+    883408
+   ],
+   "jp": "{plain}{portrait:FF}{nl}宝珠を手に入れた{end}",
+   "en": "",
+   "max": 21,
+   "box": "data_treasure",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D7A9C",
+   "offset": 883356,
+   "ptr": [
+    883412
+   ],
+   "jp": "{plain}{portrait:FF}{nl}呪文書を手に入れた{end}",
+   "en": "",
+   "max": 23,
+   "box": "data_treasure",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D7AB4",
+   "offset": 883380,
+   "ptr": [
+    883416
+   ],
+   "jp": "{plain}{portrait:FF}{nl}モンスターを発見した{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_treasure",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

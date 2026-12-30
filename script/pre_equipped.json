@@ -1,0 +1,18 @@
+{
+ "file": "PRE.BIN",
+ "stride": 18,
+ "entries": [
+  {
+   "id": "pre_012DC0",
+   "offset": 77248,
+   "ptr": [],
+   "jp": "が装備しています。",
+   "en": "",
+   "max": 18,
+   "box": "pre_equipped",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

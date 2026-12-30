@@ -1,0 +1,203 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 30,
+ "start": 67584,
+ "entries": [
+  {
+   "id": "comd_010804",
+   "offset": 67588,
+   "ptr": [
+    68336
+   ],
+   "jp": "{portrait:0E}とうさん！？{nl}どうしたの？{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010824",
+   "offset": 67620,
+   "ptr": [
+    68340
+   ],
+   "jp": "{portrait:18}おお、有子か！{nl}この米屋の奴がうちの地蔵{nl}を盗もうとしたんじゃ、{nl}罰当たりがっ！{end}",
+   "en": "",
+   "max": 80,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010878",
+   "offset": 67704,
+   "ptr": [
+    68344
+   ],
+   "jp": "{portrait:1B}ガッ！{nl}痛ってーーーっ！{end}",
+   "en": "",
+   "max": 26,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010894",
+   "offset": 67732,
+   "ptr": [
+    68348
+   ],
+   "jp": "{portrait:0B}お前、クアトロ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0108A8",
+   "offset": 67752,
+   "ptr": [
+    68352
+   ],
+   "jp": "{portrait:1C}お前は、アグネラ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_1C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0108C0",
+   "offset": 67776,
+   "ptr": [
+    68356
+   ],
+   "jp": "{portrait:02}あっ・・・！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0108D4",
+   "offset": 67796,
+   "ptr": [
+    68360
+   ],
+   "jp": "{portrait:1D}元近衛兵団ともあろう者が、{nl}そんな格好して恥を知り給え！{end}",
+   "en": "",
+   "max": 58,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010910",
+   "offset": 67856,
+   "ptr": [
+    68364
+   ],
+   "jp": "{portrait:0A}米屋のお前に言われたかぁ{nl}ねえ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010938",
+   "offset": 67896,
+   "ptr": [
+    68368
+   ],
+   "jp": "{portrait:1A}これは、人を欺く仮の姿な{nl}のだよ、アグネラ君。{page}自慢ではないが、私はこの{nl}世界に来て、魔力が増強し{nl}たのだ。{page}まぁ、これは私のもって生{nl}まれた才能の賜物だと思う{nl}が。{end}",
+   "en": "",
+   "max": 162,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0109DC",
+   "offset": 68060,
+   "ptr": [
+    68372
+   ],
+   "jp": "{portrait:20}やっぱり、ボルトだわっ！！{nl}よかったー、ボルトー！{nl}今、解凍してあげるからね！{end}",
+   "en": "",
+   "max": 79,
+   "box": "dialogue",
+   "speaker": "portrait_20",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010A2C",
+   "offset": 68140,
+   "ptr": [
+    68376
+   ],
+   "jp": "{portrait:1E}おぃ！{nl}人の話はちゃんと聞け！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010A50",
+   "offset": 68176,
+   "ptr": [
+    68380
+   ],
+   "jp": "{portrait:1D}お前らには、借りがある。{nl}・・・今、ここで返させて{nl}もらう。{page}そう・・・復讐だ、{nl}天が与えた復讐の機会だ！！{end}",
+   "en": "",
+   "max": 107,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010ABC",
+   "offset": 68284,
+   "ptr": [
+    68384
+   ],
+   "jp": "{portrait:18}盗人、猛々しいとは{nl}この事じゃな。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_010AE4",
+   "offset": 68324,
+   "ptr": [
+    68388
+   ],
+   "jp": "{portrait:1F}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_1F",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

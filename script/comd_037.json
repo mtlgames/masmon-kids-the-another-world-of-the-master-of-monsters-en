@@ -1,0 +1,343 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 37,
+ "start": 86016,
+ "entries": [
+  {
+   "id": "comd_015004",
+   "offset": 86020,
+   "ptr": [
+    87380
+   ],
+   "jp": "{portrait:04}なんとか洗脳講演会を阻止{nl}することは出来たな。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015038",
+   "offset": 86072,
+   "ptr": [
+    87384
+   ],
+   "jp": "{portrait:01}そうね。{nl}しかし・・・、レイマーに{nl}たどり着くには大変そうね。{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015078",
+   "offset": 86136,
+   "ptr": [
+    87388
+   ],
+   "jp": "{portrait:07}なんといっても、{nl}総理大臣だからね。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0150A0",
+   "offset": 86176,
+   "ptr": [
+    87392
+   ],
+   "jp": "{portrait:0C}そんなにエライのかニャ？{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0150BC",
+   "offset": 86204,
+   "ptr": [
+    87396
+   ],
+   "jp": "{portrait:0E}この国で一番偉いんじゃか{nl}らな。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0150E0",
+   "offset": 86240,
+   "ptr": [
+    87400
+   ],
+   "jp": "{portrait:0B}警備も厳しいだろうニャ。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0150FC",
+   "offset": 86268,
+   "ptr": [
+    87404
+   ],
+   "jp": "{portrait:06}でも、なんで人々を洗脳す{nl}るつもりだったんだろう？{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015134",
+   "offset": 86324,
+   "ptr": [
+    87408
+   ],
+   "jp": "{portrait:01}もしかすると、洗脳して、{nl}有子の学校の生徒のように、{nl}魔力を持てる人間を探して{nl}いたのかもしれないわね。{end}",
+   "en": "",
+   "max": 104,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0151A0",
+   "offset": 86432,
+   "ptr": [
+    87412
+   ],
+   "jp": "{portrait:0C}ガルードはどうしたんニャ？！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0151C0",
+   "offset": 86464,
+   "ptr": [
+    87416
+   ],
+   "jp": "{portrait:05}・・・魔力のフィードバックに{nl}あって灰にでもなったか・・・。{nl}この世界で魔力を使っていない{nl}と言うことは、{page}もしかすると、魔力を失ってい{nl}るのかもしれないな・・・。{end}",
+   "en": "",
+   "max": 162,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015264",
+   "offset": 86628,
+   "ptr": [
+    87420
+   ],
+   "jp": "{portrait:00}そうね、今はレイマーから{nl}鉄槌の在処を聞き出すしか、{nl}我々に残された道はなさそ{nl}うね・・・。{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0152C4",
+   "offset": 86724,
+   "ptr": [
+    87424
+   ],
+   "jp": "{portrait:0E}しかし、まぁ、勝ったんじゃ{nl}からエエじゃろう。{nl}取りあえず、祝杯でも{nl}どうじゃ？{end}",
+   "en": "",
+   "max": 80,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015318",
+   "offset": 86808,
+   "ptr": [
+    87428
+   ],
+   "jp": "{portrait:0A}とうさん！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015328",
+   "offset": 86824,
+   "ptr": [
+    87432
+   ],
+   "jp": "{portrait:05}いいねぇー！　祝杯！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015340",
+   "offset": 86848,
+   "ptr": [
+    87436
+   ],
+   "jp": "{portrait:0D}賛成だニャ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015350",
+   "offset": 86864,
+   "ptr": [
+    87440
+   ],
+   "jp": "{portrait:0E}よしよし、ワシの行き付けの{nl}店でも行こうかの！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015384",
+   "offset": 86916,
+   "ptr": [
+    87444
+   ],
+   "jp": "{portrait:09}・・・とうさん・・・。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0153A0",
+   "offset": 86944,
+   "ptr": [
+    87448
+   ],
+   "jp": "{portrait:02}・・・。　まぁ、緊張の連{nl}続だもの、少しは大目に見{nl}てあげましょう・・・。{page}心配なのはラガマリンを追っ{nl}ているミラね・・・。{end}",
+   "en": "",
+   "max": 123,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01541C",
+   "offset": 87068,
+   "ptr": [
+    87452
+   ],
+   "jp": "{portrait:10}大丈夫ですわ。{nl}私とミラとは魔星の力で交{nl}信できるのですわ。{page}きっと、聖騎士が見つかった{nl}ら連絡が来ると思いますわ。{end}",
+   "en": "",
+   "max": 115,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015490",
+   "offset": 87184,
+   "ptr": [
+    87456
+   ],
+   "jp": "{portrait:12}この世界にも、一つだけでも{nl}魔星があったのが救いですね。{end}",
+   "en": "",
+   "max": 58,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0154CC",
+   "offset": 87244,
+   "ptr": [
+    87460
+   ],
+   "jp": "{portrait:08}それじゃ、わたしたちは？{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0154E8",
+   "offset": 87272,
+   "ptr": [
+    87464
+   ],
+   "jp": "{portrait:10}それでは、パフェでも食べに{nl}行きましょう！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015518",
+   "offset": 87320,
+   "ptr": [
+    87468
+   ],
+   "jp": "{portrait:03}ぱ？・・・ぱふぇ？！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015530",
+   "offset": 87344,
+   "ptr": [
+    87472
+   ],
+   "jp": "{plain}{portrait:10}とても甘くて美味しいので{nl}すわ。{end}",
+   "en": "",
+   "max": 35,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

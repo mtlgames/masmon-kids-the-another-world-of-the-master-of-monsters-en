@@ -1,0 +1,707 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 42,
+ "start": 96256,
+ "entries": [
+  {
+   "id": "comd_017804",
+   "offset": 96260,
+   "ptr": [
+    98972
+   ],
+   "jp": "{plain}{portrait:12}はぁーっ・・・、{nl}あの小娘に関わってから、{nl}ロクな事がないわ。{end}",
+   "en": "",
+   "max": 64,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017848",
+   "offset": 96328,
+   "ptr": [
+    98976
+   ],
+   "jp": "{plain}{portrait:12}・・・こんな世界に{nl}迷い込むし、店もクビになる{nl}し、・・・疫病神ね。{end}",
+   "en": "",
+   "max": 70,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017890",
+   "offset": 96400,
+   "ptr": [
+    98980
+   ],
+   "jp": "{plain}{portrait:13}・・・はぁーっ。{end}",
+   "en": "",
+   "max": 20,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0178A8",
+   "offset": 96424,
+   "ptr": [
+    98984
+   ],
+   "jp": "{plain}{portrait:14}・・・あの駄ネコも問題ね、{nl}忌々しい。{end}",
+   "en": "",
+   "max": 41,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0178D4",
+   "offset": 96468,
+   "ptr": [
+    98988
+   ],
+   "jp": "{portrait:0A}フギャー！{nl}誰が駄ネコだニャ！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0178F8",
+   "offset": 96504,
+   "ptr": [
+    98992
+   ],
+   "jp": "{plain}{portrait:15}キャァァァァッ！{end}",
+   "en": "",
+   "max": 20,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017910",
+   "offset": 96528,
+   "ptr": [
+    98996
+   ],
+   "jp": "{portrait:07}よぅ！{nl}ベル、元気ないだニャ！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017934",
+   "offset": 96564,
+   "ptr": [
+    99000
+   ],
+   "jp": "{portrait:14}アイタタタタッ！{nl}コンノォ、駄ネコ！！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017960",
+   "offset": 96608,
+   "ptr": [
+    99004
+   ],
+   "jp": "{portrait:07}そんなにおこるニャ。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017978",
+   "offset": 96632,
+   "ptr": [
+    99008
+   ],
+   "jp": "{portrait:14}怒って当然よっ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017990",
+   "offset": 96656,
+   "ptr": [
+    99012
+   ],
+   "jp": "{portrait:08}なにしてるニャ？{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0179A4",
+   "offset": 96676,
+   "ptr": [
+    99016
+   ],
+   "jp": "{portrait:14}こうしているのも元はといえ{nl}ば、お前たちが店で暴れたか{nl}らじゃないのさっ！！{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0179F4",
+   "offset": 96756,
+   "ptr": [
+    99020
+   ],
+   "jp": "{portrait:07}あれは、ベルが暴れだしたのが{nl}きっかけだニャ。{nl}おまえ酒癖わるいニャ。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A3C",
+   "offset": 96828,
+   "ptr": [
+    99024
+   ],
+   "jp": "{portrait:12}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A48",
+   "offset": 96840,
+   "ptr": [
+    99028
+   ],
+   "jp": "{plain}{portrait:06}ベル。{end}",
+   "en": "",
+   "max": 10,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A54",
+   "offset": 96852,
+   "ptr": [
+    99032
+   ],
+   "jp": "{plain}{portrait:10}・・・ん？{end}",
+   "en": "",
+   "max": 14,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A64",
+   "offset": 96868,
+   "ptr": [
+    99036
+   ],
+   "jp": "{plain}{portrait:06}仲間にならニャいか？{end}",
+   "en": "",
+   "max": 24,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A80",
+   "offset": 96896,
+   "ptr": [
+    99040
+   ],
+   "jp": "{plain}{portrait:11}・・・んー。{end}",
+   "en": "",
+   "max": 16,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017A94",
+   "offset": 96916,
+   "ptr": [
+    99044
+   ],
+   "jp": "{plain}{portrait:06}一緒にレイマーと戦って、{nl}元の世界にもどるニャ。{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017AC8",
+   "offset": 96968,
+   "ptr": [
+    99048
+   ],
+   "jp": "{plain}{portrait:11}・・・・・・やめとくわ。{nl}・・・だめなのよ、どうも{nl}・・・仲間って奴は・・・。{page}わたし・・・わがままだしね。{nl}わたしがガルードの配下にい{nl}たのも、ガルードが私を自由{nl}にさせてくれたから。{page}エンケルやレイマーは、規律{nl}だとか命令だとかうるさいじ{nl}ゃん。{page}ガルードも本当は私と同じな{nl}のよ、何かと理想とか同士と{nl}かって、他人の力を使うだけ{nl}使っといて、美味しいところ{page}盗っていく様な、悪徳執政官{nl}なんか信じてはいなかったと{nl}思うわ。{end}",
+   "en": "",
+   "max": 416,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017C6C",
+   "offset": 97388,
+   "ptr": [
+    99052
+   ],
+   "jp": "{plain}{portrait:06}おいらにも昔は仲間がたくさ{nl}んいたニャ。でも、鎖国の禁{nl}を犯して疫病の薬を持ってき{nl}た仲間を、仲間は迎え入れる{page}事が出来ず、そしてみんない{nl}なくなってしまったニャ。{end}",
+   "en": "",
+   "max": 163,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017D10",
+   "offset": 97552,
+   "ptr": [
+    99056
+   ],
+   "jp": "{plain}{portrait:11}・・・。{end}",
+   "en": "",
+   "max": 12,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017D20",
+   "offset": 97568,
+   "ptr": [
+    99060
+   ],
+   "jp": "{plain}{portrait:06}・・・。{end}",
+   "en": "",
+   "max": 12,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017D30",
+   "offset": 97584,
+   "ptr": [
+    99064
+   ],
+   "jp": "{plain}{portrait:11}でも、かったるいからねー。{nl}わたしは、自由に生きたいん{nl}だ。{end}",
+   "en": "",
+   "max": 62,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017D70",
+   "offset": 97648,
+   "ptr": [
+    99068
+   ],
+   "jp": "{portrait:0F}・・・ひとりでやってみるよ。{nl}それに、あんた達とは白黒つ{nl}けなきゃ、このベル様の気持{nl}ちもおさまらないし、ね。{end}",
+   "en": "",
+   "max": 110,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017DE0",
+   "offset": 97760,
+   "ptr": [
+    99072
+   ],
+   "jp": "{portrait:07}ニャ。{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017DEC",
+   "offset": 97772,
+   "ptr": [
+    99076
+   ],
+   "jp": "{portrait:0F}そうそう、鉄槌はレイマーが{nl}持ってるわけではないみたい{nl}ね。レイマーに献金している{nl}会社にあるみたいよ。{page}じゃーねー、ネコちゃん。{end}",
+   "en": "",
+   "max": 129,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017E70",
+   "offset": 97904,
+   "ptr": [
+    99080
+   ],
+   "jp": "{portrait:08}・・・またニャ、ベル。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017E8C",
+   "offset": 97932,
+   "ptr": [
+    99084
+   ],
+   "jp": "{portrait:00}ボルト、いきなりいなくなっ{nl}て、何しているの？{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017EC0",
+   "offset": 97984,
+   "ptr": [
+    99088
+   ],
+   "jp": "{portrait:07}ベルがいたニャ。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017ED4",
+   "offset": 98004,
+   "ptr": [
+    99092
+   ],
+   "jp": "{portrait:02}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017EE0",
+   "offset": 98016,
+   "ptr": [
+    99096
+   ],
+   "jp": "{portrait:06}レイマーが献金を受けている{nl}会社って知ってるニャか？{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017F18",
+   "offset": 98072,
+   "ptr": [
+    99100
+   ],
+   "jp": "{portrait:0D}なんか、それ聞いたことある{nl}な。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017F3C",
+   "offset": 98108,
+   "ptr": [
+    99104
+   ],
+   "jp": "{portrait:03}知ってる、ニュースでやって{nl}いたもん！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017F68",
+   "offset": 98152,
+   "ptr": [
+    99108
+   ],
+   "jp": "{portrait:04}わたし、場所しってるよー。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017F88",
+   "offset": 98184,
+   "ptr": [
+    99112
+   ],
+   "jp": "{portrait:05}あぁ、イーズルのいる所だ{nl}ギャ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017FAC",
+   "offset": 98220,
+   "ptr": [
+    99116
+   ],
+   "jp": "{portrait:07}鉄槌はそこにあるってベルが{nl}教えてくれたニャ。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017FE0",
+   "offset": 98272,
+   "ptr": [
+    99120
+   ],
+   "jp": "{portrait:01}！{nl}なんで・・・？！{end}",
+   "en": "",
+   "max": 22,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017FF8",
+   "offset": 98296,
+   "ptr": [
+    99124
+   ],
+   "jp": "{portrait:02}ワナじゃないだろうなぁ。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_018014",
+   "offset": 98324,
+   "ptr": [
+    99128
+   ],
+   "jp": "{portrait:07}大丈夫だニャ、あいつはそん{nl}なに悪い奴じゃないニャ。{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01804C",
+   "offset": 98380,
+   "ptr": [
+    99132
+   ],
+   "jp": "{portrait:00}鉄槌さえ手に入れれば、{nl}元の世界に戻れるかも{nl}しれないわ。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_018088",
+   "offset": 98440,
+   "ptr": [
+    99136
+   ],
+   "jp": "{portrait:16}でも、俺達だけでは、鉄槌は{nl}制御できないだろう・・・。{end}",
+   "en": "",
+   "max": 56,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0180C4",
+   "offset": 98500,
+   "ptr": [
+    99140
+   ],
+   "jp": "{portrait:01}でも、鉄槌がなければ、{nl}レイマーたちも困るでしょう。{nl}そうすれば、レイマー達と話{nl}し合う機会も生まれるわ！{end}",
+   "en": "",
+   "max": 106,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_018130",
+   "offset": 98608,
+   "ptr": [
+    99144
+   ],
+   "jp": "{portrait:01}ボルト、{page}{emotion:0001}バール、手分けして{nl}リーマーを探してくれる？{nl}石像化している事は確かだか{nl}ら。{end}",
+   "en": "",
+   "max": 90,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01818C",
+   "offset": 98700,
+   "ptr": [
+    99148
+   ],
+   "jp": "{portrait:0B}そうだな、制御できなくても、{nl}聖騎士がそろえば、最悪、{nl}封印は出来るな。{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0181D8",
+   "offset": 98776,
+   "ptr": [
+    99152
+   ],
+   "jp": "{portrait:08}わかったニャ。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0181EC",
+   "offset": 98796,
+   "ptr": [
+    99156
+   ],
+   "jp": "{portrait:00}アンナも一緒に行ってもらえ{nl}る？見つけたらミラと連絡と{nl}ってちょうだい。{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_018238",
+   "offset": 98872,
+   "ptr": [
+    99160
+   ],
+   "jp": "{portrait:0E}おまかせですわ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01824C",
+   "offset": 98892,
+   "ptr": [
+    99164
+   ],
+   "jp": "{portrait:0C}それじゃ、行きましょう！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_018268",
+   "offset": 98920,
+   "ptr": [
+    99168
+   ],
+   "jp": "{portrait:01}私たちは・・・、{nl}鉄槌を奪還しに行きましょう。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

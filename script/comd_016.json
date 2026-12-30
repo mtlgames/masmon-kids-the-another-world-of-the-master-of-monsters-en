@@ -1,0 +1,175 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 16,
+ "start": 36864,
+ "entries": [
+  {
+   "id": "comd_009004",
+   "offset": 36868,
+   "ptr": [
+    37344
+   ],
+   "jp": "{portrait:05}クヒヒヒヒ！{nl}撤退したと思ったでしょうな。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009034",
+   "offset": 36916,
+   "ptr": [
+    37348
+   ],
+   "jp": "{portrait:03}貴様！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009040",
+   "offset": 36928,
+   "ptr": [
+    37352
+   ],
+   "jp": "{portrait:05}慌てているところを見ると、{nl}イーズル様のロッタイト城{nl}攻略でも見物なさるつもり{nl}かな？{end}",
+   "en": "",
+   "max": 86,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009098",
+   "offset": 37016,
+   "ptr": [
+    37356
+   ],
+   "jp": "{portrait:04}やはり、城攻めかっ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0090B4",
+   "offset": 37044,
+   "ptr": [
+    37360
+   ],
+   "jp": "{portrait:02}邪魔をする気ニャ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0090CC",
+   "offset": 37068,
+   "ptr": [
+    37364
+   ],
+   "jp": "{portrait:05}今度は、こっちの{color14}人形{color15}{nl}で相手をしてやろう、{nl}クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00910C",
+   "offset": 37132,
+   "ptr": [
+    37368
+   ],
+   "jp": "{portrait:00}アンナ・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009120",
+   "offset": 37152,
+   "ptr": [
+    37372
+   ],
+   "jp": "{portrait:01}誰だニャ？{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009130",
+   "offset": 37168,
+   "ptr": [
+    37376
+   ],
+   "jp": "{portrait:00}さっきと同じ、{nl}ロッタイトの魔星のみこよ！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_009160",
+   "offset": 37216,
+   "ptr": [
+    37380
+   ],
+   "jp": "{portrait:05}それでは、ロッタイトが{nl}落ちるまで、ゆっくりと{nl}していくがいい。{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0091A4",
+   "offset": 37284,
+   "ptr": [
+    37384
+   ],
+   "jp": "{portrait:04}足止めという訳か！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0091BC",
+   "offset": 37308,
+   "ptr": [
+    37388
+   ],
+   "jp": "{portrait:00}仕方がないわ、{nl}戦いましょう！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

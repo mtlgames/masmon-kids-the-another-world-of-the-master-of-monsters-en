@@ -1,0 +1,301 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 34,
+ "start": 77824,
+ "entries": [
+  {
+   "id": "comd_013004",
+   "offset": 77828,
+   "ptr": [
+    78640
+   ],
+   "jp": "{portrait:10}カイリ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013010",
+   "offset": 77840,
+   "ptr": [
+    78644
+   ],
+   "jp": "{portrait:00}モーリン！{nl}あなたも巻き込まれたのね！{nl}よかった無事で。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01304C",
+   "offset": 77900,
+   "ptr": [
+    78648
+   ],
+   "jp": "{portrait:13}よくここまでたどり着いた{nl}わね・・・、{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013078",
+   "offset": 77944,
+   "ptr": [
+    78652
+   ],
+   "jp": "{portrait:01}ラガマリン！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013088",
+   "offset": 77960,
+   "ptr": [
+    78656
+   ],
+   "jp": "{portrait:14}と、言いたいところですけど、{nl}よくよく見れば裏切り者の集{nl}団なのね。{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0130D0",
+   "offset": 78032,
+   "ptr": [
+    78660
+   ],
+   "jp": "{portrait:03}何をっ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0130DC",
+   "offset": 78044,
+   "ptr": [
+    78664
+   ],
+   "jp": "{portrait:05}先に裏切ったのはおまえら{nl}だニャ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013104",
+   "offset": 78084,
+   "ptr": [
+    78668
+   ],
+   "jp": "{portrait:14}好きに吠えるがいいわ。{nl}聖騎士はその、汚らしいケ{nl}モノだけ？！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013144",
+   "offset": 78148,
+   "ptr": [
+    78672
+   ],
+   "jp": "{portrait:08}ニャにおぅーっ！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01315C",
+   "offset": 78172,
+   "ptr": [
+    78676
+   ],
+   "jp": "{portrait:14}それなら私は先回りして、{nl}聖騎士から片づける事に{nl}するわ。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013198",
+   "offset": 78232,
+   "ptr": [
+    78680
+   ],
+   "jp": "{portrait:15}ガリ、ここは頼んだわ。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0131B4",
+   "offset": 78260,
+   "ptr": [
+    78684
+   ],
+   "jp": "{portrait:0D}わがままな娘さんですね、{nl}クヒヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0131E4",
+   "offset": 78308,
+   "ptr": [
+    78688
+   ],
+   "jp": "{portrait:07}また出たニャ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0131F8",
+   "offset": 78328,
+   "ptr": [
+    78692
+   ],
+   "jp": "{portrait:01}ミラ、お願い！{nl}ラガマリンを追って！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013220",
+   "offset": 78368,
+   "ptr": [
+    78696
+   ],
+   "jp": "{portrait:0C}わかった！{nl}まかせて！！{end}",
+   "en": "",
+   "max": 26,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01323C",
+   "offset": 78396,
+   "ptr": [
+    78700
+   ],
+   "jp": "{portrait:0D}さて、と、人形がいなくては{nl}話になりませんね。{nl}モーリン、そこで召喚しな{nl}さい！{end}",
+   "en": "",
+   "max": 80,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013290",
+   "offset": 78480,
+   "ptr": [
+    78704
+   ],
+   "jp": "{portrait:0F}ハイ、・・・ガリ様。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0132A8",
+   "offset": 78504,
+   "ptr": [
+    78708
+   ],
+   "jp": "{portrait:01}モーリン！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0132B8",
+   "offset": 78520,
+   "ptr": [
+    78712
+   ],
+   "jp": "{portrait:03}ヤバイ、みんな下がれ！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0132D4",
+   "offset": 78548,
+   "ptr": [
+    78716
+   ],
+   "jp": "{portrait:0D}それでは、私は失礼しますよ、{nl}クヒヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_013308",
+   "offset": 78600,
+   "ptr": [
+    78720
+   ],
+   "jp": "{portrait:0F}カイリ、コロス、{nl}ミンナ、コロス。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

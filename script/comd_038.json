@@ -1,0 +1,357 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 38,
+ "start": 88064,
+ "entries": [
+  {
+   "id": "comd_015804",
+   "offset": 88068,
+   "ptr": [
+    89056
+   ],
+   "jp": "{portrait:12}こじんまりしとるが、{nl}いい店じゃぞ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01582C",
+   "offset": 88108,
+   "ptr": [
+    89060
+   ],
+   "jp": "{portrait:15}いらっしゃーい！{nl}あら、お和尚さんじゃない{nl}の？{nl}ひさしぶりねぇー！{end}",
+   "en": "",
+   "max": 68,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015874",
+   "offset": 88180,
+   "ptr": [
+    89064
+   ],
+   "jp": "{portrait:12}今日は、祝い酒だ、{nl}好きなもの飲ませてやって{nl}くだされ。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0158B0",
+   "offset": 88240,
+   "ptr": [
+    89068
+   ],
+   "jp": "{portrait:15}あーら、お祝いなの、{nl}私もいただいていい？{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0158E0",
+   "offset": 88288,
+   "ptr": [
+    89072
+   ],
+   "jp": "{portrait:12}もちろんじゃよ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0158F4",
+   "offset": 88308,
+   "ptr": [
+    89076
+   ],
+   "jp": "{portrait:08}グァハハハハハッ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01590C",
+   "offset": 88332,
+   "ptr": [
+    89080
+   ],
+   "jp": "{portrait:0F}ギャハハハ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01591C",
+   "offset": 88348,
+   "ptr": [
+    89084
+   ],
+   "jp": "{portrait:0E}ニャハァァァーーーーッ！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015938",
+   "offset": 88376,
+   "ptr": [
+    89088
+   ],
+   "jp": "{portrait:13}ええぞ！　ええぞ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015950",
+   "offset": 88400,
+   "ptr": [
+    89092
+   ],
+   "jp": "{portrait:16}うーっ！{nl}少し飲みすぎたわ。{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015970",
+   "offset": 88432,
+   "ptr": [
+    89096
+   ],
+   "jp": "{portrait:13}ママもいい飲みっぷりじゃ{nl}ったのう。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015998",
+   "offset": 88472,
+   "ptr": [
+    89100
+   ],
+   "jp": "{portrait:17}あたりまえらないの、{nl}ヒック！{nl}勧められたら、勧められた{nl}以上に飲む！{page}これがベル様の飲みかたな{nl}のよん、ヒック！！{end}",
+   "en": "",
+   "max": 114,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A0C",
+   "offset": 88588,
+   "ptr": [
+    89104
+   ],
+   "jp": "{portrait:09}ベル様！？{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A1C",
+   "offset": 88604,
+   "ptr": [
+    89108
+   ],
+   "jp": "{portrait:10}ニャに？！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A2C",
+   "offset": 88620,
+   "ptr": [
+    89112
+   ],
+   "jp": "{portrait:09}べ・べ・べ・べル！！{nl}なんれ、お前がいるんらぁ？！{end}",
+   "en": "",
+   "max": 52,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A64",
+   "offset": 88676,
+   "ptr": [
+    89116
+   ],
+   "jp": "{portrait:18}！！　おまえらち？！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A7C",
+   "offset": 88700,
+   "ptr": [
+    89120
+   ],
+   "jp": "{portrait:10}お前も来ていたニャ？！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015A98",
+   "offset": 88728,
+   "ptr": [
+    89124
+   ],
+   "jp": "{portrait:1B}こっこっこっ、{nl}ここれあったが、{nl}百年目らよ！{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015AC8",
+   "offset": 88776,
+   "ptr": [
+    89128
+   ],
+   "jp": "{portrait:13}なんじゃ、おまえらもすみ{nl}におけないのう、ママと知{nl}り合いだったのか？{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015B10",
+   "offset": 88848,
+   "ptr": [
+    89132
+   ],
+   "jp": "{portrait:1B}やかましい！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015B24",
+   "offset": 88868,
+   "ptr": [
+    89136
+   ],
+   "jp": "{portrait:1B}お前らのおかげれ、{nl}こんな所で働くはめにらっ{nl}たんらからっ！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015B64",
+   "offset": 88932,
+   "ptr": [
+    89140
+   ],
+   "jp": "{portrait:10}自業自得だニャ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015B78",
+   "offset": 88952,
+   "ptr": [
+    89144
+   ],
+   "jp": "{portrait:1B}こうらったら、みんらまと{nl}めて、ギッタンギッタンに{nl}してくれるっ！{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015BBC",
+   "offset": 89020,
+   "ptr": [
+    89148
+   ],
+   "jp": "{portrait:0A}返り討ちよ！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_015BD0",
+   "offset": 89040,
+   "ptr": [
+    89152
+   ],
+   "jp": "{portrait:11}ニャーッ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

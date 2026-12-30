@@ -1,0 +1,217 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 14,
+ "start": 32768,
+ "entries": [
+  {
+   "id": "comd_008004",
+   "offset": 32772,
+   "ptr": [
+    33520
+   ],
+   "jp": "{portrait:0D}おそかったですな、{nl}カイリ殿。{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008028",
+   "offset": 32808,
+   "ptr": [
+    33524
+   ],
+   "jp": "{portrait:01}ガリ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008034",
+   "offset": 32820,
+   "ptr": [
+    33528
+   ],
+   "jp": "{portrait:0D}最後の聖騎士像は{nl}我が手に落ちました。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008060",
+   "offset": 32864,
+   "ptr": [
+    33532
+   ],
+   "jp": "{portrait:0D}貴方が我が軍門に下るなら、{nl}聖騎士像を無傷で返さない{nl}でもないのですが。{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0080AC",
+   "offset": 32940,
+   "ptr": [
+    33536
+   ],
+   "jp": "{portrait:06}カイリ、{nl}あれを見るニャ！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0080CC",
+   "offset": 32972,
+   "ptr": [
+    33540
+   ],
+   "jp": "{portrait:08}クランク！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0080DC",
+   "offset": 32988,
+   "ptr": [
+    33544
+   ],
+   "jp": "{portrait:01}あれは、ミラ？！{nl}魔星のみこがなんで！？{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008108",
+   "offset": 33032,
+   "ptr": [
+    33548
+   ],
+   "jp": "{portrait:0D}お忘れですかな？{nl}私の得意とする操身の術を。{nl}クヒヒヒッ！{page}カイリ殿さえこちらにつけば、{nl}この無益な争いもここで{nl}終わるでしょう。{page}真・魔法世界にロッタイトは{nl}生まれ変わるのです。{nl}そうそう、聖騎士殿には{nl}ここで石像化してもらい、{page}真・魔法世界の行く末を{nl}永遠に守護していただき{nl}ましょう。{nl}クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 296,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008234",
+   "offset": 33332,
+   "ptr": [
+    33552
+   ],
+   "jp": "{portrait:0B}どうする、カイリ。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00824C",
+   "offset": 33356,
+   "ptr": [
+    33556
+   ],
+   "jp": "{portrait:01}・・・、{nl}投降しても意味はないわ、{nl}・・・戦いましょう。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_008288",
+   "offset": 33416,
+   "ptr": [
+    33560
+   ],
+   "jp": "{portrait:0B}・・・速攻だな。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00829C",
+   "offset": 33436,
+   "ptr": [
+    33564
+   ],
+   "jp": "{portrait:0D}投降する相談ですかな？{nl}クヒヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0082C8",
+   "offset": 33480,
+   "ptr": [
+    33568
+   ],
+   "jp": "{portrait:01}行くわよ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0082D8",
+   "offset": 33496,
+   "ptr": [
+    33572
+   ],
+   "jp": "{portrait:08}ハイ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0082E4",
+   "offset": 33508,
+   "ptr": [
+    33576
+   ],
+   "jp": "{portrait:04}ニャア！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

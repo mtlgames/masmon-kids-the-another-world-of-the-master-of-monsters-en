@@ -1,0 +1,609 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 49,
+ "start": 116736,
+ "entries": [
+  {
+   "id": "comd_01C804",
+   "offset": 116740,
+   "ptr": [
+    118764
+   ],
+   "jp": "{portrait:14}ミラ！{nl}良かったですわ無事で。{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C828",
+   "offset": 116776,
+   "ptr": [
+    118768
+   ],
+   "jp": "{portrait:17}アンナ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C834",
+   "offset": 116788,
+   "ptr": [
+    118772
+   ],
+   "jp": "{portrait:04}ミラ、ありがとう！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C84C",
+   "offset": 116812,
+   "ptr": [
+    118776
+   ],
+   "jp": "{portrait:0D}クランク！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C85C",
+   "offset": 116828,
+   "ptr": [
+    118780
+   ],
+   "jp": "{portrait:10}バール、{emotion:0722}・・・カイリ、{nl}久しぶりだな・・・。{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C890",
+   "offset": 116880,
+   "ptr": [
+    118784
+   ],
+   "jp": "{portrait:07}久しぶりって・・・？！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C8AC",
+   "offset": 116908,
+   "ptr": [
+    118788
+   ],
+   "jp": "{portrait:11}俺は・・・この世界に来て、{nl}もう５年になるのさ。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C8E0",
+   "offset": 116960,
+   "ptr": [
+    118792
+   ],
+   "jp": "{portrait:0C}５年も・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C8F4",
+   "offset": 116980,
+   "ptr": [
+    118796
+   ],
+   "jp": "{portrait:09}おっ！{nl}クランクだニャ！{end}",
+   "en": "",
+   "max": 26,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C910",
+   "offset": 117008,
+   "ptr": [
+    118800
+   ],
+   "jp": "{portrait:10}ボルト！{nl}元気そうだな！{end}",
+   "en": "",
+   "max": 26,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C92C",
+   "offset": 117036,
+   "ptr": [
+    118804
+   ],
+   "jp": "{portrait:0A}おうっ！　カイリ、{nl}有子は大丈夫だニャ！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C958",
+   "offset": 117080,
+   "ptr": [
+    118808
+   ],
+   "jp": "{portrait:18}怪我は私が治しておいたわ。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C978",
+   "offset": 117112,
+   "ptr": [
+    118812
+   ],
+   "jp": "{portrait:04}ありがとう、モーリン。{nl}有子のお父さんは？{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C9A8",
+   "offset": 117160,
+   "ptr": [
+    118816
+   ],
+   "jp": "{portrait:08}父には、家に帰ってもらいま{nl}した！あの、不良坊主・・・、{nl}娘ながらあきれてしまうわ・{nl}・・。{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CA08",
+   "offset": 117256,
+   "ptr": [
+    118820
+   ],
+   "jp": "{portrait:0A}ニャハハハ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CA18",
+   "offset": 117272,
+   "ptr": [
+    118824
+   ],
+   "jp": "{portrait:00}これで残りの聖騎士は{nl}リーマーだけね。宝珠がある{nl}から、石像化しているわ。{page}クランク、何かうわさ聞かな{nl}かった？{end}",
+   "en": "",
+   "max": 111,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CA88",
+   "offset": 117384,
+   "ptr": [
+    118828
+   ],
+   "jp": "{portrait:11}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CA94",
+   "offset": 117396,
+   "ptr": [
+    118832
+   ],
+   "jp": "{portrait:02}クランク？！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CAA4",
+   "offset": 117412,
+   "ptr": [
+    118836
+   ],
+   "jp": "{portrait:11}カイリ、話があるんだ・・・。{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CAC4",
+   "offset": 117444,
+   "ptr": [
+    118840
+   ],
+   "jp": "{portrait:0E}カイリ、実はな・・・・・・{nl}俺、・・・・・・{nl}結婚してしまったんだ・・・。{end}",
+   "en": "",
+   "max": 75,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CB10",
+   "offset": 117520,
+   "ptr": [
+    118844
+   ],
+   "jp": "{portrait:07}・・・えぇーーーーーっ！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CB2C",
+   "offset": 117548,
+   "ptr": [
+    118848
+   ],
+   "jp": "{portrait:0B}どうしたニャ？！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CB40",
+   "offset": 117568,
+   "ptr": [
+    118852
+   ],
+   "jp": "{portrait:06}な、な、な、何でもないわ！！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CB60",
+   "offset": 117600,
+   "ptr": [
+    118856
+   ],
+   "jp": "{portrait:05}・・・だ、だ、誰とっ！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CB7C",
+   "offset": 117628,
+   "ptr": [
+    118860
+   ],
+   "jp": "{portrait:0E}この世界の人だ・・・、{nl}娘も一人いるんだ・・・。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CBB0",
+   "offset": 117680,
+   "ptr": [
+    118864
+   ],
+   "jp": "{portrait:01}・・・娘！・・・。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CBC8",
+   "offset": 117704,
+   "ptr": [
+    118868
+   ],
+   "jp": "{portrait:0E}・・・カイリ心配するな！{nl}俺は聖騎士だ、お前に従って{nl}戦うのが俺の宿命だ。{end}",
+   "en": "",
+   "max": 75,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CC14",
+   "offset": 117780,
+   "ptr": [
+    118872
+   ],
+   "jp": "{portrait:02}でも、奥さんには・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CC30",
+   "offset": 117808,
+   "ptr": [
+    118876
+   ],
+   "jp": "{portrait:11}話したさ、・・・。{nl}でも信じてはいないだろうな{nl}・・・。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CC6C",
+   "offset": 117868,
+   "ptr": [
+    118880
+   ],
+   "jp": "{portrait:01}・・・娘さん、いくつなの？{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CC8C",
+   "offset": 117900,
+   "ptr": [
+    118884
+   ],
+   "jp": "{portrait:0E}今年で３歳だ。・・・もう、{nl}皆に会うことも無いかもしれ{nl}ないと思ってな。{page}名前は、カイリからもらって{nl}海里（かいり）というんだ。{end}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CD0C",
+   "offset": 118028,
+   "ptr": [
+    118888
+   ],
+   "jp": "{portrait:00}・・・海里・・・。{page}{emotion:0001}・・・ダメだわ、{nl}・・・クランク。{page}いくら聖騎士でも、あなた{nl}をこの戦いに巻き込めない{nl}・・・。{end}",
+   "en": "",
+   "max": 117,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CD84",
+   "offset": 118148,
+   "ptr": [
+    118892
+   ],
+   "jp": "{portrait:0F}カイリ！よく聞いてくれ、{nl}俺もこの世界に来たときは{nl}悩んださ。しかしな、これも{nl}俺の宿命だと思ったんだ。{page}聖騎士として戦うのも宿命なら{nl}、この世界で石像化しなかった{nl}のも、俺に与えられた宿命、{page}嫁さんと、カイリを待つ宿命{nl}なんだ。{end}",
+   "en": "",
+   "max": 225,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CE68",
+   "offset": 118376,
+   "ptr": [
+    118896
+   ],
+   "jp": "{portrait:02}・・・クランク。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CE7C",
+   "offset": 118396,
+   "ptr": [
+    118900
+   ],
+   "jp": "{portrait:0F}一緒に戦わせてくれ。{nl}そして、元の世界に戻れたら、{nl}それも俺の宿命さ。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CEC4",
+   "offset": 118468,
+   "ptr": [
+    118904
+   ],
+   "jp": "{portrait:02}でも、・・・あなたは{nl}それでいいの？！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CEF0",
+   "offset": 118512,
+   "ptr": [
+    118908
+   ],
+   "jp": "{portrait:0F}・・・カイリ、俺は妻も子も{nl}愛している。元の世界も、{nl}この世界も愛しているんだ。{end}",
+   "en": "",
+   "max": 81,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CF44",
+   "offset": 118596,
+   "ptr": [
+    118912
+   ],
+   "jp": "{portrait:02}・・・クランク・・・{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CF5C",
+   "offset": 118620,
+   "ptr": [
+    118916
+   ],
+   "jp": "{portrait:01}・・・わかったわ・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CF78",
+   "offset": 118648,
+   "ptr": [
+    118920
+   ],
+   "jp": "{portrait:12}さぁ、行こう、カイリ。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CF94",
+   "offset": 118676,
+   "ptr": [
+    118924
+   ],
+   "jp": "{portrait:0B}何の話かニャ？{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CFA8",
+   "offset": 118696,
+   "ptr": [
+    118928
+   ],
+   "jp": "{portrait:03}何でもないのよ、ボルト。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01CFC4",
+   "offset": 118724,
+   "ptr": [
+    118932
+   ],
+   "jp": "{portrait:09}しかし、なんだかやたら{nl}増えたニャ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,4205 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0F4528",
+   "offset": 1000744,
+   "ptr": [
+    1005296
+   ],
+   "jp": "フレイムアロー{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4538",
+   "offset": 1000760,
+   "ptr": [
+    1005308
+   ],
+   "jp": "サンダーシャワー{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F454C",
+   "offset": 1000780,
+   "ptr": [
+    1005320
+   ],
+   "jp": "ライトニング{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F455C",
+   "offset": 1000796,
+   "ptr": [
+    1005332
+   ],
+   "jp": "デスライトニング{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4570",
+   "offset": 1000816,
+   "ptr": [
+    1005344
+   ],
+   "jp": "サンダーアロー{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4580",
+   "offset": 1000832,
+   "ptr": [
+    1005356
+   ],
+   "jp": "サンダーカノン{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4590",
+   "offset": 1000848,
+   "ptr": [
+    1005368
+   ],
+   "jp": "ポイゾニックバブル{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45A4",
+   "offset": 1000868,
+   "ptr": [
+    1005380
+   ],
+   "jp": "アイススピア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45B4",
+   "offset": 1000884,
+   "ptr": [
+    1005392
+   ],
+   "jp": "アイスニードル{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45C4",
+   "offset": 1000900,
+   "ptr": [
+    1005404
+   ],
+   "jp": "アイスヴァルカン{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45D8",
+   "offset": 1000920,
+   "ptr": [
+    1005416
+   ],
+   "jp": "アブソリュート０{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45EC",
+   "offset": 1000940,
+   "ptr": [
+    1005428
+   ],
+   "jp": "ウッドスピア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F45FC",
+   "offset": 1000956,
+   "ptr": [
+    1005440
+   ],
+   "jp": "ソニックソード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F460C",
+   "offset": 1000972,
+   "ptr": [
+    1005452
+   ],
+   "jp": "ファイア{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4618",
+   "offset": 1000984,
+   "ptr": [
+    1005464
+   ],
+   "jp": "デスファイア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4628",
+   "offset": 1001000,
+   "ptr": [
+    1005476
+   ],
+   "jp": "スタンウェッブ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4638",
+   "offset": 1001016,
+   "ptr": [
+    1005488
+   ],
+   "jp": "コールド{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4644",
+   "offset": 1001028,
+   "ptr": [
+    1005500
+   ],
+   "jp": "マイナス２７５{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4654",
+   "offset": 1001044,
+   "ptr": [
+    1005512
+   ],
+   "jp": "アイスブラスト{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4664",
+   "offset": 1001060,
+   "ptr": [
+    1005524
+   ],
+   "jp": "フリーズロア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4674",
+   "offset": 1001076,
+   "ptr": [
+    1005536
+   ],
+   "jp": "フリーズ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4680",
+   "offset": 1001088,
+   "ptr": [
+    1005548
+   ],
+   "jp": "フリーズヘル{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4690",
+   "offset": 1001104,
+   "ptr": [
+    1005560
+   ],
+   "jp": "カマイタチ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F469C",
+   "offset": 1001116,
+   "ptr": [
+    1005572
+   ],
+   "jp": "ダークマダー{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46AC",
+   "offset": 1001132,
+   "ptr": [
+    1005584
+   ],
+   "jp": "ブリンク{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46B8",
+   "offset": 1001144,
+   "ptr": [
+    1005596
+   ],
+   "jp": "女神の吐息{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46C4",
+   "offset": 1001156,
+   "ptr": [
+    1005608
+   ],
+   "jp": "チャーム{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46D0",
+   "offset": 1001168,
+   "ptr": [
+    1005620
+   ],
+   "jp": "チャームシード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46E0",
+   "offset": 1001184,
+   "ptr": [
+    1005632
+   ],
+   "jp": "フィットンチッド{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F46F4",
+   "offset": 1001204,
+   "ptr": [
+    1005644
+   ],
+   "jp": "スリープシード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4704",
+   "offset": 1001220,
+   "ptr": [
+    1005656
+   ],
+   "jp": "パラライズシード{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4718",
+   "offset": 1001240,
+   "ptr": [
+    1005668
+   ],
+   "jp": "ストーンフラワー{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F472C",
+   "offset": 1001260,
+   "ptr": [
+    1005680
+   ],
+   "jp": "ヒーリング{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4738",
+   "offset": 1001272,
+   "ptr": [
+    1005692
+   ],
+   "jp": "ホーリーキュア{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4748",
+   "offset": 1001288,
+   "ptr": [
+    1005704
+   ],
+   "jp": "トゥルーラブ{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4758",
+   "offset": 1001304,
+   "ptr": [
+    1005716
+   ],
+   "jp": "ホーリーシールド{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F476C",
+   "offset": 1001324,
+   "ptr": [
+    1005728
+   ],
+   "jp": "ヘルズシールド{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F477C",
+   "offset": 1001340,
+   "ptr": [
+    1005740
+   ],
+   "jp": "ホーリーベール{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F478C",
+   "offset": 1001356,
+   "ptr": [
+    1005752
+   ],
+   "jp": "ダークベール{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F479C",
+   "offset": 1001372,
+   "ptr": [
+    1005764
+   ],
+   "jp": "ホーリーライツ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47AC",
+   "offset": 1001388,
+   "ptr": [
+    1005776
+   ],
+   "jp": "ホーリークルセイダ{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47C0",
+   "offset": 1001408,
+   "ptr": [
+    1005788
+   ],
+   "jp": "神の裁き{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47CC",
+   "offset": 1001420,
+   "ptr": [
+    1005800
+   ],
+   "jp": "ヒートショック{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47DC",
+   "offset": 1001436,
+   "ptr": [
+    1005812
+   ],
+   "jp": "モエサカルゴウカ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47F0",
+   "offset": 1001456,
+   "ptr": [
+    1005824
+   ],
+   "jp": "地獄の火炎{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F47FC",
+   "offset": 1001468,
+   "ptr": [
+    1005836
+   ],
+   "jp": "デスインパクト{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F480C",
+   "offset": 1001484,
+   "ptr": [
+    1005848
+   ],
+   "jp": "ヘルズフレイム{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F481C",
+   "offset": 1001500,
+   "ptr": [
+    1005872
+   ],
+   "jp": "アイスストーム{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F482C",
+   "offset": 1001516,
+   "ptr": [
+    1005884
+   ],
+   "jp": "デスブリザード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F483C",
+   "offset": 1001532,
+   "ptr": [
+    1005896
+   ],
+   "jp": "テラブリザード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F484C",
+   "offset": 1001548,
+   "ptr": [
+    1005908
+   ],
+   "jp": "サイクロン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4858",
+   "offset": 1001560,
+   "ptr": [
+    1005920
+   ],
+   "jp": "トルネード{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4864",
+   "offset": 1001572,
+   "ptr": [
+    1005932
+   ],
+   "jp": "デスウェーブ{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4874",
+   "offset": 1001588,
+   "ptr": [
+    1005944
+   ],
+   "jp": "サイレン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4880",
+   "offset": 1001600,
+   "ptr": [
+    1005956
+   ],
+   "jp": "エクスクライム{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4890",
+   "offset": 1001616,
+   "ptr": [
+    1005968
+   ],
+   "jp": "ヘブンズゲート{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48A0",
+   "offset": 1001632,
+   "ptr": [
+    1005980
+   ],
+   "jp": "ショッククライ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48B0",
+   "offset": 1001648,
+   "ptr": [
+    1005992
+   ],
+   "jp": "フォレストペイン{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48C4",
+   "offset": 1001668,
+   "ptr": [
+    1006004
+   ],
+   "jp": "シーペイン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48D0",
+   "offset": 1001680,
+   "ptr": [
+    1006016
+   ],
+   "jp": "アースペイン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48E0",
+   "offset": 1001696,
+   "ptr": [
+    1006028
+   ],
+   "jp": "ヒートブラスト{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F48F0",
+   "offset": 1001712,
+   "ptr": [
+    1006040
+   ],
+   "jp": "ファイアボール{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4900",
+   "offset": 1001728,
+   "ptr": [
+    1006052
+   ],
+   "jp": "フレイムウイング{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4914",
+   "offset": 1001748,
+   "ptr": [
+    1006064
+   ],
+   "jp": "ファイアストーム{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4928",
+   "offset": 1001768,
+   "ptr": [
+    1006076
+   ],
+   "jp": "プラズマボール{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4938",
+   "offset": 1001784,
+   "ptr": [
+    1006100
+   ],
+   "jp": "メガフレア{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4944",
+   "offset": 1001796,
+   "ptr": [
+    1006112
+   ],
+   "jp": "女神の涙{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4950",
+   "offset": 1001808,
+   "ptr": [
+    1006124
+   ],
+   "jp": "ギガライトニング{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4964",
+   "offset": 1001828,
+   "ptr": [
+    1006136
+   ],
+   "jp": "サンダーウェーブ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4978",
+   "offset": 1001848,
+   "ptr": [
+    1006148
+   ],
+   "jp": "エナジードライブ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F498C",
+   "offset": 1001868,
+   "ptr": [
+    1006160
+   ],
+   "jp": "ストーンシャワ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F499C",
+   "offset": 1001884,
+   "ptr": [
+    1006172
+   ],
+   "jp": "アースシェイク{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F49AC",
+   "offset": 1001900,
+   "ptr": [
+    1006184
+   ],
+   "jp": "アースクエイク{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F49BC",
+   "offset": 1001916,
+   "ptr": [
+    1006196
+   ],
+   "jp": "マグマフレイム{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F49CC",
+   "offset": 1001932,
+   "ptr": [
+    1006208
+   ],
+   "jp": "ファイアウォール{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F49E0",
+   "offset": 1001952,
+   "ptr": [
+    1006220
+   ],
+   "jp": "メルトダウン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F49F0",
+   "offset": 1001968,
+   "ptr": [
+    1006232
+   ],
+   "jp": "グラヴィトン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A00",
+   "offset": 1001984,
+   "ptr": [
+    1006244
+   ],
+   "jp": "デスインフェルノ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A14",
+   "offset": 1002004,
+   "ptr": [
+    1006256
+   ],
+   "jp": "ダークディメジョン{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A28",
+   "offset": 1002024,
+   "ptr": [
+    1006268
+   ],
+   "jp": "フレイムシャワー{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A3C",
+   "offset": 1002044,
+   "ptr": [
+    1006292
+   ],
+   "jp": "ダウンバースト{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A4C",
+   "offset": 1002060,
+   "ptr": [
+    1006304
+   ],
+   "jp": "マグニチュード９{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A60",
+   "offset": 1002080,
+   "ptr": [
+    1006316
+   ],
+   "jp": "セインツハンド{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A70",
+   "offset": 1002096,
+   "ptr": [
+    1006328
+   ],
+   "jp": "ミューズタッチ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A80",
+   "offset": 1002112,
+   "ptr": [
+    1006340
+   ],
+   "jp": "ヘブンリーライツ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4A94",
+   "offset": 1002132,
+   "ptr": [
+    1006352
+   ],
+   "jp": "移動魔法{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AA0",
+   "offset": 1002144,
+   "ptr": [
+    1006364
+   ],
+   "jp": "インスタントＳ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AB0",
+   "offset": 1002160,
+   "ptr": [
+    1006376
+   ],
+   "jp": "死の炎の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4ABC",
+   "offset": 1002172,
+   "ptr": [
+    1006392
+   ],
+   "jp": "死の炎の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AC8",
+   "offset": 1002184,
+   "ptr": [
+    1006408
+   ],
+   "jp": "死の炎の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AD4",
+   "offset": 1002196,
+   "ptr": [
+    1006424
+   ],
+   "jp": "死の波の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AE0",
+   "offset": 1002208,
+   "ptr": [
+    1006440
+   ],
+   "jp": "死の波の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AEC",
+   "offset": 1002220,
+   "ptr": [
+    1006456
+   ],
+   "jp": "死の波の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4AF8",
+   "offset": 1002232,
+   "ptr": [
+    1006472
+   ],
+   "jp": "暗黒の霧の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B08",
+   "offset": 1002248,
+   "ptr": [
+    1006488
+   ],
+   "jp": "暗黒の霧の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B18",
+   "offset": 1002264,
+   "ptr": [
+    1006504
+   ],
+   "jp": "暗黒の霧の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B28",
+   "offset": 1002280,
+   "ptr": [
+    1006520
+   ],
+   "jp": "悪魔の唾液の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B38",
+   "offset": 1002296,
+   "ptr": [
+    1006536
+   ],
+   "jp": "悪魔の唾液の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B48",
+   "offset": 1002312,
+   "ptr": [
+    1006552
+   ],
+   "jp": "悪魔の唾液の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B58",
+   "offset": 1002328,
+   "ptr": [
+    1006568
+   ],
+   "jp": "暗黒の誘惑の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B68",
+   "offset": 1002344,
+   "ptr": [
+    1006584
+   ],
+   "jp": "暗黒の誘惑の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B78",
+   "offset": 1002360,
+   "ptr": [
+    1006600
+   ],
+   "jp": "暗黒の誘惑の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B88",
+   "offset": 1002376,
+   "ptr": [
+    1006616
+   ],
+   "jp": "死の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4B98",
+   "offset": 1002392,
+   "ptr": [
+    1006632
+   ],
+   "jp": "死の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BA8",
+   "offset": 1002408,
+   "ptr": [
+    1006648
+   ],
+   "jp": "死の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BB8",
+   "offset": 1002424,
+   "ptr": [
+    1006664
+   ],
+   "jp": "狂気の叫びの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BC8",
+   "offset": 1002440,
+   "ptr": [
+    1006680
+   ],
+   "jp": "狂気の叫びの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BD8",
+   "offset": 1002456,
+   "ptr": [
+    1006696
+   ],
+   "jp": "狂気の叫びの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BE8",
+   "offset": 1002472,
+   "ptr": [
+    1006712
+   ],
+   "jp": "地獄の火炎の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4BF8",
+   "offset": 1002488,
+   "ptr": [
+    1006728
+   ],
+   "jp": "地獄の火炎の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C08",
+   "offset": 1002504,
+   "ptr": [
+    1006744
+   ],
+   "jp": "地獄の火炎の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C18",
+   "offset": 1002520,
+   "ptr": [
+    1006760
+   ],
+   "jp": "地獄の雷の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C28",
+   "offset": 1002536,
+   "ptr": [
+    1006776
+   ],
+   "jp": "地獄の雷の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C38",
+   "offset": 1002552,
+   "ptr": [
+    1006792
+   ],
+   "jp": "魔界の歪みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C48",
+   "offset": 1002568,
+   "ptr": [
+    1006808
+   ],
+   "jp": "魔界の歪みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C58",
+   "offset": 1002584,
+   "ptr": [
+    1006824
+   ],
+   "jp": "魔界の歪みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C68",
+   "offset": 1002600,
+   "ptr": [
+    1006840
+   ],
+   "jp": "地獄の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C74",
+   "offset": 1002612,
+   "ptr": [
+    1006856
+   ],
+   "jp": "地獄の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C80",
+   "offset": 1002624,
+   "ptr": [
+    1006872
+   ],
+   "jp": "地獄の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C8C",
+   "offset": 1002636,
+   "ptr": [
+    1006888
+   ],
+   "jp": "暗黒の盾の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4C9C",
+   "offset": 1002652,
+   "ptr": [
+    1006904
+   ],
+   "jp": "暗黒の盾の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CAC",
+   "offset": 1002668,
+   "ptr": [
+    1006920
+   ],
+   "jp": "暗黒の衣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CBC",
+   "offset": 1002684,
+   "ptr": [
+    1006936
+   ],
+   "jp": "暗黒の衣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CCC",
+   "offset": 1002700,
+   "ptr": [
+    1006984
+   ],
+   "jp": "爆炎の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CD8",
+   "offset": 1002712,
+   "ptr": [
+    1007000
+   ],
+   "jp": "爆炎の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CE4",
+   "offset": 1002724,
+   "ptr": [
+    1007016
+   ],
+   "jp": "火球の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CF0",
+   "offset": 1002736,
+   "ptr": [
+    1007032
+   ],
+   "jp": "火球の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4CFC",
+   "offset": 1002748,
+   "ptr": [
+    1007048
+   ],
+   "jp": "火竜の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D0C",
+   "offset": 1002764,
+   "ptr": [
+    1007064
+   ],
+   "jp": "火竜の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D1C",
+   "offset": 1002780,
+   "ptr": [
+    1007080
+   ],
+   "jp": "炎の翼の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D28",
+   "offset": 1002792,
+   "ptr": [
+    1007096
+   ],
+   "jp": "炎の翼の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D34",
+   "offset": 1002804,
+   "ptr": [
+    1007112
+   ],
+   "jp": "炎の壁の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D40",
+   "offset": 1002816,
+   "ptr": [
+    1007128
+   ],
+   "jp": "炎の壁の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D4C",
+   "offset": 1002828,
+   "ptr": [
+    1007144
+   ],
+   "jp": "炎の矢の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D58",
+   "offset": 1002840,
+   "ptr": [
+    1007160
+   ],
+   "jp": "炎の矢の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D64",
+   "offset": 1002852,
+   "ptr": [
+    1007176
+   ],
+   "jp": "炎の嵐の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D70",
+   "offset": 1002864,
+   "ptr": [
+    1007192
+   ],
+   "jp": "炎の嵐の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D7C",
+   "offset": 1002876,
+   "ptr": [
+    1007208
+   ],
+   "jp": "劫火の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D88",
+   "offset": 1002888,
+   "ptr": [
+    1007224
+   ],
+   "jp": "劫火の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4D94",
+   "offset": 1002900,
+   "ptr": [
+    1007240
+   ],
+   "jp": "火炎車の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DA0",
+   "offset": 1002912,
+   "ptr": [
+    1007256
+   ],
+   "jp": "火炎車の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DAC",
+   "offset": 1002924,
+   "ptr": [
+    1007272
+   ],
+   "jp": "高熱火球の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DBC",
+   "offset": 1002940,
+   "ptr": [
+    1007288
+   ],
+   "jp": "高熱火球の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DCC",
+   "offset": 1002956,
+   "ptr": [
+    1007304
+   ],
+   "jp": "高熱照射の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DDC",
+   "offset": 1002972,
+   "ptr": [
+    1007320
+   ],
+   "jp": "高熱照射の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DEC",
+   "offset": 1002988,
+   "ptr": [
+    1007336
+   ],
+   "jp": "天地崩壊の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4DFC",
+   "offset": 1003004,
+   "ptr": [
+    1007352
+   ],
+   "jp": "天地崩壊の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E0C",
+   "offset": 1003020,
+   "ptr": [
+    1007368
+   ],
+   "jp": "灼熱地獄の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E1C",
+   "offset": 1003036,
+   "ptr": [
+    1007384
+   ],
+   "jp": "灼熱地獄の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E2C",
+   "offset": 1003052,
+   "ptr": [
+    1007400
+   ],
+   "jp": "魔星開放の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E3C",
+   "offset": 1003068,
+   "ptr": [
+    1007416
+   ],
+   "jp": "魔星開放の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E4C",
+   "offset": 1003084,
+   "ptr": [
+    1007432
+   ],
+   "jp": "魔星の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E5C",
+   "offset": 1003100,
+   "ptr": [
+    1007448
+   ],
+   "jp": "魔星の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E6C",
+   "offset": 1003116,
+   "ptr": [
+    1007464
+   ],
+   "jp": "冷気の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E78",
+   "offset": 1003128,
+   "ptr": [
+    1007480
+   ],
+   "jp": "冷気の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E84",
+   "offset": 1003140,
+   "ptr": [
+    1007496
+   ],
+   "jp": "氷槍の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E90",
+   "offset": 1003152,
+   "ptr": [
+    1007512
+   ],
+   "jp": "氷槍の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4E9C",
+   "offset": 1003164,
+   "ptr": [
+    1007528
+   ],
+   "jp": "氷槍の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4EA8",
+   "offset": 1003176,
+   "ptr": [
+    1007544
+   ],
+   "jp": "氷結の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4EB4",
+   "offset": 1003188,
+   "ptr": [
+    1007560
+   ],
+   "jp": "氷結の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4EC0",
+   "offset": 1003200,
+   "ptr": [
+    1007576
+   ],
+   "jp": "氷結の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4ECC",
+   "offset": 1003212,
+   "ptr": [
+    1007592
+   ],
+   "jp": "氷の嵐の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4ED8",
+   "offset": 1003224,
+   "ptr": [
+    1007608
+   ],
+   "jp": "氷の嵐の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4EE4",
+   "offset": 1003236,
+   "ptr": [
+    1007624
+   ],
+   "jp": "氷の竜巻の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4EF4",
+   "offset": 1003252,
+   "ptr": [
+    1007640
+   ],
+   "jp": "氷の竜巻の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F04",
+   "offset": 1003268,
+   "ptr": [
+    1007656
+   ],
+   "jp": "氷の竜巻の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F14",
+   "offset": 1003284,
+   "ptr": [
+    1007672
+   ],
+   "jp": "氷竜の牙の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F24",
+   "offset": 1003300,
+   "ptr": [
+    1007688
+   ],
+   "jp": "氷竜の牙の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F34",
+   "offset": 1003316,
+   "ptr": [
+    1007704
+   ],
+   "jp": "氷竜の牙の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F44",
+   "offset": 1003332,
+   "ptr": [
+    1007720
+   ],
+   "jp": "氷の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F54",
+   "offset": 1003348,
+   "ptr": [
+    1007736
+   ],
+   "jp": "氷の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F64",
+   "offset": 1003364,
+   "ptr": [
+    1007752
+   ],
+   "jp": "氷の衝撃の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F74",
+   "offset": 1003380,
+   "ptr": [
+    1007768
+   ],
+   "jp": "死の吹雪の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F84",
+   "offset": 1003396,
+   "ptr": [
+    1007784
+   ],
+   "jp": "死の吹雪の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4F94",
+   "offset": 1003412,
+   "ptr": [
+    1007800
+   ],
+   "jp": "死の吹雪の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FA4",
+   "offset": 1003428,
+   "ptr": [
+    1007816
+   ],
+   "jp": "氷の弾丸の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FB4",
+   "offset": 1003444,
+   "ptr": [
+    1007832
+   ],
+   "jp": "氷の弾丸の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FC4",
+   "offset": 1003460,
+   "ptr": [
+    1007848
+   ],
+   "jp": "氷の弾丸の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FD4",
+   "offset": 1003476,
+   "ptr": [
+    1007864
+   ],
+   "jp": "絶対零度の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FE4",
+   "offset": 1003492,
+   "ptr": [
+    1007880
+   ],
+   "jp": "絶対零度の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F4FF4",
+   "offset": 1003508,
+   "ptr": [
+    1007896
+   ],
+   "jp": "絶対零度の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5004",
+   "offset": 1003524,
+   "ptr": [
+    1007912
+   ],
+   "jp": "瞬間凍結の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5014",
+   "offset": 1003540,
+   "ptr": [
+    1007928
+   ],
+   "jp": "瞬間凍結の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5024",
+   "offset": 1003556,
+   "ptr": [
+    1007944
+   ],
+   "jp": "瞬間凍結の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5034",
+   "offset": 1003572,
+   "ptr": [
+    1007960
+   ],
+   "jp": "女神の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5044",
+   "offset": 1003588,
+   "ptr": [
+    1007976
+   ],
+   "jp": "女神の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5054",
+   "offset": 1003604,
+   "ptr": [
+    1007992
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5060",
+   "offset": 1003616,
+   "ptr": [
+    1008008
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F506C",
+   "offset": 1003628,
+   "ptr": [
+    1008024
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5078",
+   "offset": 1003640,
+   "ptr": [
+    1008040
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5084",
+   "offset": 1003652,
+   "ptr": [
+    1008056
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5090",
+   "offset": 1003664,
+   "ptr": [
+    1008072
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F509C",
+   "offset": 1003676,
+   "ptr": [
+    1008088
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50A8",
+   "offset": 1003688,
+   "ptr": [
+    1008104
+   ],
+   "jp": "回復の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50B4",
+   "offset": 1003700,
+   "ptr": [
+    1008120
+   ],
+   "jp": "聖なる光の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50C4",
+   "offset": 1003716,
+   "ptr": [
+    1008136
+   ],
+   "jp": "聖なる光の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50D4",
+   "offset": 1003732,
+   "ptr": [
+    1008152
+   ],
+   "jp": "聖なる癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50E4",
+   "offset": 1003748,
+   "ptr": [
+    1008168
+   ],
+   "jp": "聖なる癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F50F4",
+   "offset": 1003764,
+   "ptr": [
+    1008184
+   ],
+   "jp": "聖なる癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5104",
+   "offset": 1003780,
+   "ptr": [
+    1008200
+   ],
+   "jp": "聖なる盾の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5114",
+   "offset": 1003796,
+   "ptr": [
+    1008216
+   ],
+   "jp": "聖なる盾の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5124",
+   "offset": 1003812,
+   "ptr": [
+    1008232
+   ],
+   "jp": "聖なる盾の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5134",
+   "offset": 1003828,
+   "ptr": [
+    1008248
+   ],
+   "jp": "聖なる衣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5144",
+   "offset": 1003844,
+   "ptr": [
+    1008264
+   ],
+   "jp": "聖なる衣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5154",
+   "offset": 1003860,
+   "ptr": [
+    1008280
+   ],
+   "jp": "聖なる衣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5164",
+   "offset": 1003876,
+   "ptr": [
+    1008296
+   ],
+   "jp": "聖十字軍の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5174",
+   "offset": 1003892,
+   "ptr": [
+    1008312
+   ],
+   "jp": "聖十字軍の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5184",
+   "offset": 1003908,
+   "ptr": [
+    1008328
+   ],
+   "jp": "魅惑の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5190",
+   "offset": 1003920,
+   "ptr": [
+    1008344
+   ],
+   "jp": "奪心の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F519C",
+   "offset": 1003932,
+   "ptr": [
+    1008360
+   ],
+   "jp": "混乱の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51A8",
+   "offset": 1003944,
+   "ptr": [
+    1008376
+   ],
+   "jp": "神の裁きの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51B8",
+   "offset": 1003960,
+   "ptr": [
+    1008392
+   ],
+   "jp": "神の裁きの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51C8",
+   "offset": 1003976,
+   "ptr": [
+    1008408
+   ],
+   "jp": "天国の門の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51D8",
+   "offset": 1003992,
+   "ptr": [
+    1008424
+   ],
+   "jp": "天国の門の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51E8",
+   "offset": 1004008,
+   "ptr": [
+    1008472
+   ],
+   "jp": "女神の涙の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F51F8",
+   "offset": 1004024,
+   "ptr": [
+    1008488
+   ],
+   "jp": "女神の涙の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5208",
+   "offset": 1004040,
+   "ptr": [
+    1008504
+   ],
+   "jp": "神軍降臨の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5218",
+   "offset": 1004056,
+   "ptr": [
+    1008520
+   ],
+   "jp": "神軍降臨の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5228",
+   "offset": 1004072,
+   "ptr": [
+    1008536
+   ],
+   "jp": "聖者の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5238",
+   "offset": 1004088,
+   "ptr": [
+    1008552
+   ],
+   "jp": "聖者の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5248",
+   "offset": 1004104,
+   "ptr": [
+    1008568
+   ],
+   "jp": "聖者の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5258",
+   "offset": 1004120,
+   "ptr": [
+    1008584
+   ],
+   "jp": "女神の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5268",
+   "offset": 1004136,
+   "ptr": [
+    1008600
+   ],
+   "jp": "女神の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5278",
+   "offset": 1004152,
+   "ptr": [
+    1008616
+   ],
+   "jp": "女神の癒しの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5288",
+   "offset": 1004168,
+   "ptr": [
+    1008632
+   ],
+   "jp": "祝福の光の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5298",
+   "offset": 1004184,
+   "ptr": [
+    1008648
+   ],
+   "jp": "祝福の光の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52A8",
+   "offset": 1004200,
+   "ptr": [
+    1008664
+   ],
+   "jp": "祝福の光の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52B8",
+   "offset": 1004216,
+   "ptr": [
+    1008680
+   ],
+   "jp": "電撃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52C4",
+   "offset": 1004228,
+   "ptr": [
+    1008696
+   ],
+   "jp": "電撃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52D0",
+   "offset": 1004240,
+   "ptr": [
+    1008712
+   ],
+   "jp": "風刃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52DC",
+   "offset": 1004252,
+   "ptr": [
+    1008728
+   ],
+   "jp": "風刃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52E8",
+   "offset": 1004264,
+   "ptr": [
+    1008744
+   ],
+   "jp": "雷撃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F52F4",
+   "offset": 1004276,
+   "ptr": [
+    1008760
+   ],
+   "jp": "雷撃の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5300",
+   "offset": 1004288,
+   "ptr": [
+    1008776
+   ],
+   "jp": "竜巻の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F530C",
+   "offset": 1004300,
+   "ptr": [
+    1008792
+   ],
+   "jp": "竜巻の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5318",
+   "offset": 1004312,
+   "ptr": [
+    1008808
+   ],
+   "jp": "千の落雷の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5328",
+   "offset": 1004328,
+   "ptr": [
+    1008824
+   ],
+   "jp": "千の落雷の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5338",
+   "offset": 1004344,
+   "ptr": [
+    1008840
+   ],
+   "jp": "マヒの網の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5348",
+   "offset": 1004360,
+   "ptr": [
+    1008856
+   ],
+   "jp": "マヒの網の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5358",
+   "offset": 1004376,
+   "ptr": [
+    1008872
+   ],
+   "jp": "放電の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5364",
+   "offset": 1004388,
+   "ptr": [
+    1008888
+   ],
+   "jp": "放電の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5370",
+   "offset": 1004400,
+   "ptr": [
+    1008904
+   ],
+   "jp": "放電の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F537C",
+   "offset": 1004412,
+   "ptr": [
+    1008920
+   ],
+   "jp": "雷神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F538C",
+   "offset": 1004428,
+   "ptr": [
+    1008936
+   ],
+   "jp": "雷神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F539C",
+   "offset": 1004444,
+   "ptr": [
+    1008952
+   ],
+   "jp": "雷神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53AC",
+   "offset": 1004460,
+   "ptr": [
+    1008968
+   ],
+   "jp": "飛竜の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53BC",
+   "offset": 1004476,
+   "ptr": [
+    1008984
+   ],
+   "jp": "飛竜の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53CC",
+   "offset": 1004492,
+   "ptr": [
+    1009000
+   ],
+   "jp": "飛竜の吐息の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53DC",
+   "offset": 1004508,
+   "ptr": [
+    1009016
+   ],
+   "jp": "衝撃の剣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53EC",
+   "offset": 1004524,
+   "ptr": [
+    1009032
+   ],
+   "jp": "衝撃の剣の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F53FC",
+   "offset": 1004540,
+   "ptr": [
+    1009048
+   ],
+   "jp": "いかづちの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F540C",
+   "offset": 1004556,
+   "ptr": [
+    1009064
+   ],
+   "jp": "いかづちの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F541C",
+   "offset": 1004572,
+   "ptr": [
+    1009080
+   ],
+   "jp": "いかづちの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F542C",
+   "offset": 1004588,
+   "ptr": [
+    1009096
+   ],
+   "jp": "古代呪文{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5438",
+   "offset": 1004600,
+   "ptr": [
+    1009112
+   ],
+   "jp": "古代呪文{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5444",
+   "offset": 1004612,
+   "ptr": [
+    1009128
+   ],
+   "jp": "古代呪文{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5450",
+   "offset": 1004624,
+   "ptr": [
+    1009144
+   ],
+   "jp": "風神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5460",
+   "offset": 1004640,
+   "ptr": [
+    1009160
+   ],
+   "jp": "風神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5470",
+   "offset": 1004656,
+   "ptr": [
+    1009176
+   ],
+   "jp": "風神の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5480",
+   "offset": 1004672,
+   "ptr": [
+    1009192
+   ],
+   "jp": "瞬間移動の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5490",
+   "offset": 1004688,
+   "ptr": [
+    1009208
+   ],
+   "jp": "瞬間移動の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54A0",
+   "offset": 1004704,
+   "ptr": [
+    1009224
+   ],
+   "jp": "瞬間移動の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54B0",
+   "offset": 1004720,
+   "ptr": [
+    1009240
+   ],
+   "jp": "木の槍の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54BC",
+   "offset": 1004732,
+   "ptr": [
+    1009256
+   ],
+   "jp": "木の槍の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54C8",
+   "offset": 1004744,
+   "ptr": [
+    1009272
+   ],
+   "jp": "回復の香気の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54D8",
+   "offset": 1004760,
+   "ptr": [
+    1009288
+   ],
+   "jp": "回復の香気の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54E8",
+   "offset": 1004776,
+   "ptr": [
+    1009304
+   ],
+   "jp": "回復の香気の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F54F8",
+   "offset": 1004792,
+   "ptr": [
+    1009320
+   ],
+   "jp": "回復の香気の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5508",
+   "offset": 1004808,
+   "ptr": [
+    1009336
+   ],
+   "jp": "木々の痛みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5518",
+   "offset": 1004824,
+   "ptr": [
+    1009352
+   ],
+   "jp": "木々の痛みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5528",
+   "offset": 1004840,
+   "ptr": [
+    1009368
+   ],
+   "jp": "眠りの種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5538",
+   "offset": 1004856,
+   "ptr": [
+    1009384
+   ],
+   "jp": "眠りの種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5548",
+   "offset": 1004872,
+   "ptr": [
+    1009400
+   ],
+   "jp": "海の痛みの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5558",
+   "offset": 1004888,
+   "ptr": [
+    1009416
+   ],
+   "jp": "海の痛みの書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5568",
+   "offset": 1004904,
+   "ptr": [
+    1009432
+   ],
+   "jp": "マヒの種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5578",
+   "offset": 1004920,
+   "ptr": [
+    1009448
+   ],
+   "jp": "マヒの種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5588",
+   "offset": 1004936,
+   "ptr": [
+    1009464
+   ],
+   "jp": "地震の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5594",
+   "offset": 1004948,
+   "ptr": [
+    1009480
+   ],
+   "jp": "地震の書{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55A0",
+   "offset": 1004960,
+   "ptr": [
+    1009496
+   ],
+   "jp": "盲目の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55B0",
+   "offset": 1004976,
+   "ptr": [
+    1009512
+   ],
+   "jp": "盲目の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55C0",
+   "offset": 1004992,
+   "ptr": [
+    1009528
+   ],
+   "jp": "岩石の弾丸の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55D0",
+   "offset": 1005008,
+   "ptr": [
+    1009544
+   ],
+   "jp": "岩石の弾丸の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55E0",
+   "offset": 1005024,
+   "ptr": [
+    1009560
+   ],
+   "jp": "魅惑の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F55F0",
+   "offset": 1005040,
+   "ptr": [
+    1009576
+   ],
+   "jp": "魅惑の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5600",
+   "offset": 1005056,
+   "ptr": [
+    1009592
+   ],
+   "jp": "大地震の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F560C",
+   "offset": 1005068,
+   "ptr": [
+    1009608
+   ],
+   "jp": "大地震の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5618",
+   "offset": 1005080,
+   "ptr": [
+    1009624
+   ],
+   "jp": "石化の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5628",
+   "offset": 1005096,
+   "ptr": [
+    1009640
+   ],
+   "jp": "石化の種子の書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5638",
+   "offset": 1005112,
+   "ptr": [
+    1009656
+   ],
+   "jp": "大地の痛みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5648",
+   "offset": 1005128,
+   "ptr": [
+    1009672
+   ],
+   "jp": "大地の痛みの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5658",
+   "offset": 1005144,
+   "ptr": [
+    1009688
+   ],
+   "jp": "溶岩流の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5664",
+   "offset": 1005156,
+   "ptr": [
+    1009704
+   ],
+   "jp": "溶岩流の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5670",
+   "offset": 1005168,
+   "ptr": [
+    1009720
+   ],
+   "jp": "重力集中の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5680",
+   "offset": 1005184,
+   "ptr": [
+    1009736
+   ],
+   "jp": "重力集中の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F5690",
+   "offset": 1005200,
+   "ptr": [
+    1009752
+   ],
+   "jp": "重力集中の書{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F56A0",
+   "offset": 1005216,
+   "ptr": [
+    1009768
+   ],
+   "jp": "大地の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F56B0",
+   "offset": 1005232,
+   "ptr": [
+    1009784
+   ],
+   "jp": "大地の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F56C0",
+   "offset": 1005248,
+   "ptr": [
+    1009800
+   ],
+   "jp": "大地の怒りの書{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F56D0",
+   "offset": 1005264,
+   "ptr": [
+    1009816
+   ],
+   "jp": "魔法陣作成法の書{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F56E4",
+   "offset": 1005284,
+   "ptr": [
+    1009832
+   ],
+   "jp": "氷の嵐の書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_spells",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

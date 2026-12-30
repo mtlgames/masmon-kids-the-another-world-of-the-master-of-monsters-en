@@ -1,0 +1,17 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_00399C",
+   "offset": 14748,
+   "ptr": [],
+   "jp": "１２３４５６７８９{end}",
+   "en": "",
+   "max": 19,
+   "box": "rdata_digits",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

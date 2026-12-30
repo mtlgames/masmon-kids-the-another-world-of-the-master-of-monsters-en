@@ -1,0 +1,371 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 65,
+ "start": 161792,
+ "entries": [
+  {
+   "id": "comd_027804",
+   "offset": 161796,
+   "ptr": [
+    162808
+   ],
+   "jp": "{portrait:02}・・・終わったの・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027820",
+   "offset": 161824,
+   "ptr": [
+    162812
+   ],
+   "jp": "{portrait:1D}あぁ・・・。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027830",
+   "offset": 161840,
+   "ptr": [
+    162816
+   ],
+   "jp": "{portrait:18}戻って来たんですね。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027848",
+   "offset": 161864,
+   "ptr": [
+    162820
+   ],
+   "jp": "{portrait:13}あぁ、レイマーも倒したニャ。{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027868",
+   "offset": 161896,
+   "ptr": [
+    162824
+   ],
+   "jp": "{portrait:29}・・・カイリ様。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_29",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02787C",
+   "offset": 161916,
+   "ptr": [
+    162828
+   ],
+   "jp": "{portrait:2C}やっぱ、こっちの世界の方が{nl}いいわね。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_2C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0278A8",
+   "offset": 161960,
+   "ptr": [
+    162832
+   ],
+   "jp": "{portrait:25}アンナ！　魔星が！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_25",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0278C0",
+   "offset": 161984,
+   "ptr": [
+    162836
+   ],
+   "jp": "{portrait:21}ちゃんと、ふたつありますわ！！{end}",
+   "en": "",
+   "max": 33,
+   "box": "dialogue",
+   "speaker": "portrait_21",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0278E4",
+   "offset": 162020,
+   "ptr": [
+    162840
+   ],
+   "jp": "{portrait:23}アンナ・・・、{nl}魔星はふたつあるのに・・・。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_23",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027914",
+   "offset": 162068,
+   "ptr": [
+    162844
+   ],
+   "jp": "{portrait:22}ミラ・・・、{nl}魔星はふたつありますのに・・・。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_22",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027948",
+   "offset": 162120,
+   "ptr": [
+    162848
+   ],
+   "jp": "{portrait:11}エグシーヌ、{nl}帰ってきたんだ、グワッ！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027974",
+   "offset": 162164,
+   "ptr": [
+    162852
+   ],
+   "jp": "{portrait:0F}クックックッ、{nl}帰ってきたねー。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027998",
+   "offset": 162200,
+   "ptr": [
+    162856
+   ],
+   "jp": "{portrait:12}あいつ・・・、{nl}帰ってこれなかった・・・{nl}グワッ！{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0279CC",
+   "offset": 162252,
+   "ptr": [
+    162860
+   ],
+   "jp": "{portrait:0D}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0279D8",
+   "offset": 162264,
+   "ptr": [
+    162864
+   ],
+   "jp": "{portrait:06}まぁ、{nl}こんなモノじゃろう・・・。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027A00",
+   "offset": 162304,
+   "ptr": [
+    162868
+   ],
+   "jp": "{portrait:03}？！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027A08",
+   "offset": 162312,
+   "ptr": [
+    162872
+   ],
+   "jp": "{portrait:08}あの裏切り者共を始末してく{nl}れた上に、鉄槌まで持って帰{nl}ってくれるとは、{page}貴様には礼をせねばならんな{nl}ぁ、騎士団長・・・。{end}",
+   "en": "",
+   "max": 121,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027A84",
+   "offset": 162436,
+   "ptr": [
+    162876
+   ],
+   "jp": "{portrait:03}・・・アグネラ・・・？！{nl}・・・・いや！{nl}ガルード？！{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027ABC",
+   "offset": 162492,
+   "ptr": [
+    162880
+   ],
+   "jp": "{portrait:2A}こいつ、{nl}・・・ガルード！！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_2A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027ADC",
+   "offset": 162524,
+   "ptr": [
+    162884
+   ],
+   "jp": "{portrait:1E}まさか・・・！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_1E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027AF0",
+   "offset": 162544,
+   "ptr": [
+    162888
+   ],
+   "jp": "{portrait:02}・・・そんな！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027B04",
+   "offset": 162564,
+   "ptr": [
+    162892
+   ],
+   "jp": "{portrait:33}今ごろ気づきおったか？{nl}まぁよい、先ずは鉄槌を再び{nl}起動させてからじゃな、{nl}ハッハッハッハッハ！！{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_33",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027B68",
+   "offset": 162664,
+   "ptr": [
+    162896
+   ],
+   "jp": "{portrait:01}これからが大変ね・・・。{nl}我々の力で、この国を復興さ{nl}せなければ。{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027BAC",
+   "offset": 162732,
+   "ptr": [
+    162900
+   ],
+   "jp": "{portrait:00}みんな、いきましょう！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027BC8",
+   "offset": 162760,
+   "ptr": [
+    162904
+   ],
+   "jp": "{portrait:14}ニャッ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_027BD4",
+   "offset": 162772,
+   "ptr": [
+    162908
+   ],
+   "jp": "{portrait:02}みんな・・・、{nl}私がんばるから！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

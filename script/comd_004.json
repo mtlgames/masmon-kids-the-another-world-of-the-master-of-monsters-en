@@ -1,0 +1,217 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 4,
+ "start": 10240,
+ "entries": [
+  {
+   "id": "comd_002804",
+   "offset": 10244,
+   "ptr": [
+    10976
+   ],
+   "jp": "{portrait:07}あそこだニャー。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002818",
+   "offset": 10264,
+   "ptr": [
+    10980
+   ],
+   "jp": "{portrait:00}どこ？{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002824",
+   "offset": 10276,
+   "ptr": [
+    10984
+   ],
+   "jp": "{portrait:05}待っていたぞ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002838",
+   "offset": 10296,
+   "ptr": [
+    10988
+   ],
+   "jp": "{portrait:0B}また何か出てきたニャ！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002854",
+   "offset": 10324,
+   "ptr": [
+    10992
+   ],
+   "jp": "{portrait:01}アグネラ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002864",
+   "offset": 10340,
+   "ptr": [
+    10996
+   ],
+   "jp": "{portrait:04}カイリ！{nl}聖騎士解凍は{nl}あきらめるんだな！{end}",
+   "en": "",
+   "max": 43,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002890",
+   "offset": 10384,
+   "ptr": [
+    11000
+   ],
+   "jp": "{portrait:02}・・・アグネラ、{nl}魔法近衛兵団長のあなただけは、{nl}ロッタイトを裏切らないと{nl}思っていたのに！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0028F0",
+   "offset": 10480,
+   "ptr": [
+    11004
+   ],
+   "jp": "{portrait:0A}裏切り者ニャのか？！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002908",
+   "offset": 10504,
+   "ptr": [
+    11008
+   ],
+   "jp": "{portrait:06}ウルサイ、ネコごときに{nl}{color14}裏切り者{color15}呼ばわり{nl}されたくないわ！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002948",
+   "offset": 10568,
+   "ptr": [
+    11012
+   ],
+   "jp": "{portrait:01}でも、あなたは{nl}ガルードについて{nl}反逆に力を貸しているのよ！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002988",
+   "offset": 10632,
+   "ptr": [
+    11016
+   ],
+   "jp": "{portrait:04}違う、{nl}オレは魔法都市ロッタイトの{nl}未来の姿を求めているだけだ！{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0029CC",
+   "offset": 10700,
+   "ptr": [
+    11020
+   ],
+   "jp": "{portrait:01}何故、{nl}ロッタイトは呪文を共存のため{nl}に役立ててきたわ！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002A08",
+   "offset": 10760,
+   "ptr": [
+    11024
+   ],
+   "jp": "{portrait:04}しかし、ガルードは{nl}新たな魔法力を与えてくれた！{nl}呪文審議会が見つけ出した、{nl}希望の力をだ！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002A68",
+   "offset": 10856,
+   "ptr": [
+    11028
+   ],
+   "jp": "{portrait:01}でも、力だけの呪文は{nl}必要ないわ！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002A90",
+   "offset": 10896,
+   "ptr": [
+    11032
+   ],
+   "jp": "{portrait:04}もういい、カイリ、{nl}この力が正義なのか悪なのか、{nl}自分の目で確かめるといい！{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

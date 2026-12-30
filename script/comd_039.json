@@ -1,0 +1,329 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 39,
+ "start": 90112,
+ "entries": [
+  {
+   "id": "comd_016004",
+   "offset": 90116,
+   "ptr": [
+    90956
+   ],
+   "jp": "{portrait:03}！！{nl}どうしたの？{end}",
+   "en": "",
+   "max": 20,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01601C",
+   "offset": 90140,
+   "ptr": [
+    90960
+   ],
+   "jp": "{portrait:1A}私、帰る・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016030",
+   "offset": 90160,
+   "ptr": [
+    90964
+   ],
+   "jp": "{portrait:01}ベル！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01603C",
+   "offset": 90172,
+   "ptr": [
+    90968
+   ],
+   "jp": "{portrait:07}ひでー目にあったぜ・・・。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01605C",
+   "offset": 90204,
+   "ptr": [
+    90972
+   ],
+   "jp": "{portrait:0F}あの女、本当に正体わから{nl}ないニャ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016084",
+   "offset": 90244,
+   "ptr": [
+    90976
+   ],
+   "jp": "{portrait:0B}！！{nl}とうさん？！　大丈夫？{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0160A4",
+   "offset": 90276,
+   "ptr": [
+    90980
+   ],
+   "jp": "{portrait:13}わしはだめだ・・・。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0160BC",
+   "offset": 90300,
+   "ptr": [
+    90984
+   ],
+   "jp": "{portrait:0D}・・・どうせ、{nl}自業自得でしょうけど・・・。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0160EC",
+   "offset": 90348,
+   "ptr": [
+    90988
+   ],
+   "jp": "{portrait:14}私が見ましょう。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016100",
+   "offset": 90368,
+   "ptr": [
+    90992
+   ],
+   "jp": "{portrait:13}有子、わしの事は心配するな、{nl}カイリさんを助けてあげる{nl}がよい・・・。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016148",
+   "offset": 90440,
+   "ptr": [
+    90996
+   ],
+   "jp": "{portrait:0C}とうさん。{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016158",
+   "offset": 90456,
+   "ptr": [
+    91000
+   ],
+   "jp": "{portrait:13}わしの事はこの看護婦さん{nl}に任せて、皆、先を急ぐが{nl}よい。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016194",
+   "offset": 90516,
+   "ptr": [
+    91004
+   ],
+   "jp": "{portrait:0D}・・・とうさん！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0161A8",
+   "offset": 90536,
+   "ptr": [
+    91008
+   ],
+   "jp": "{portrait:02}・・・それじゃ、モーリン、{nl}有子のお父さんを頼むわ！{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0161E0",
+   "offset": 90592,
+   "ptr": [
+    91012
+   ],
+   "jp": "{portrait:14}わかりました。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0161F4",
+   "offset": 90612,
+   "ptr": [
+    91016
+   ],
+   "jp": "{portrait:02}ボルト、行くわよ、{nl}大丈夫？{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016214",
+   "offset": 90644,
+   "ptr": [
+    91020
+   ],
+   "jp": "{portrait:0F}ぜんぜん、大丈夫だニャ。{nl}コシュカット族は酒には{nl}滅法強いんだニャ！{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01625C",
+   "offset": 90716,
+   "ptr": [
+    91024
+   ],
+   "jp": "{portrait:04}・・・あなたは大丈夫なの？{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01627C",
+   "offset": 90748,
+   "ptr": [
+    91028
+   ],
+   "jp": "{portrait:07}ぜ・ん・ぜ・ん、{nl}らいじょうぶ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0162A4",
+   "offset": 90788,
+   "ptr": [
+    91032
+   ],
+   "jp": "{portrait:05}・・・。{nl}忠誠も、酒と女にはもろそ{nl}うね・・・。{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0162D8",
+   "offset": 90840,
+   "ptr": [
+    91036
+   ],
+   "jp": "{portrait:08}おぅ？！{nl}カイリ、やきもち焼いてん{nl}ろか？！{end}",
+   "en": "",
+   "max": 45,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016308",
+   "offset": 90888,
+   "ptr": [
+    91040
+   ],
+   "jp": "{portrait:06}・・・！{nl}こ・ん・な・馬・鹿！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01632C",
+   "offset": 90924,
+   "ptr": [
+    91044
+   ],
+   "jp": "{portrait:01}置いといて、行きましょう！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

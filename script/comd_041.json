@@ -1,0 +1,161 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 41,
+ "start": 94208,
+ "entries": [
+  {
+   "id": "comd_017004",
+   "offset": 94212,
+   "ptr": [
+    94548
+   ],
+   "jp": "{portrait:0C}エスカルドゥ！{nl}ここは、いったんお引き！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017030",
+   "offset": 94256,
+   "ptr": [
+    94552
+   ],
+   "jp": "{portrait:0B}し、しかし・・・姐さん！{nl}俺はっ！！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017058",
+   "offset": 94296,
+   "ptr": [
+    94556
+   ],
+   "jp": "{portrait:0E}エスカルドゥ！{nl}姐さんの言う通りにしないか！{nl}ここは俺と姐さんに任せなっ{nl}！！{end}",
+   "en": "",
+   "max": 78,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170A8",
+   "offset": 94376,
+   "ptr": [
+    94560
+   ],
+   "jp": "{portrait:03}きゃー！　やめて！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170C0",
+   "offset": 94400,
+   "ptr": [
+    94564
+   ],
+   "jp": "{portrait:00}有子！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170CC",
+   "offset": 94412,
+   "ptr": [
+    94568
+   ],
+   "jp": "{portrait:01}ぐわッ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170D8",
+   "offset": 94424,
+   "ptr": [
+    94572
+   ],
+   "jp": "{portrait:03}きゃー！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170E4",
+   "offset": 94436,
+   "ptr": [
+    94576
+   ],
+   "jp": "{portrait:FF}{pitch:00}うわーーーっ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0170F8",
+   "offset": 94456,
+   "ptr": [
+    94580
+   ],
+   "jp": "{portrait:FF}{pitch:02}キャーーーッ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01710C",
+   "offset": 94476,
+   "ptr": [
+    94584
+   ],
+   "jp": "{portrait:00}有子！　アグネラ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_017124",
+   "offset": 94500,
+   "ptr": [
+    94588
+   ],
+   "jp": "{portrait:0C}・・・久しぶりだね、{nl}今度は逃がさないよ！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

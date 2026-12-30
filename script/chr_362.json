@@ -1,0 +1,301 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 362,
+ "start": 5844992,
+ "entries": [
+  {
+   "id": "chr_593004",
+   "offset": 5844996,
+   "ptr": [
+    5845648
+   ],
+   "jp": "{portrait:02}{knight}、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593020",
+   "offset": 5845024,
+   "ptr": [
+    5845652
+   ],
+   "jp": "{portrait:03}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "battle_quote",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593048",
+   "offset": 5845064,
+   "ptr": [
+    5845656
+   ],
+   "jp": "{portrait:0B}{knight}、{nl}後は任せたギャ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593064",
+   "offset": 5845092,
+   "ptr": [
+    5845660
+   ],
+   "jp": "{portrait:0A}クックック！{nl}{knight}、{nl}わたしは下がるよー！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593090",
+   "offset": 5845136,
+   "ptr": [
+    5845664
+   ],
+   "jp": "{portrait:06}{knight}、{nl}ゴメン、わたし撤退するわ！！{end}",
+   "en": "",
+   "max": 35,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5930B4",
+   "offset": 5845172,
+   "ptr": [
+    5845668
+   ],
+   "jp": "{portrait:0C}{knight}、{nl}俺は撤退するぜ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5930D0",
+   "offset": 5845200,
+   "ptr": [
+    5845672
+   ],
+   "jp": "{portrait:08}{knight}、{nl}わたし撤退します！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "battle_quote",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5930EC",
+   "offset": 5845228,
+   "ptr": [
+    5845676
+   ],
+   "jp": "{portrait:04}{knight}、{nl}ごめん、撤退するわ！！{end}",
+   "en": "",
+   "max": 29,
+   "box": "battle_quote",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_59310C",
+   "offset": 5845260,
+   "ptr": [
+    5845680
+   ],
+   "jp": "{portrait:05}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593138",
+   "offset": 5845304,
+   "ptr": [
+    5845684
+   ],
+   "jp": "{portrait:07}いや～ん、{nl}撤退させていただきますわ！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593164",
+   "offset": 5845348,
+   "ptr": [
+    5845688
+   ],
+   "jp": "{portrait:09}{knight}、{nl}無念だが撤退する！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593180",
+   "offset": 5845376,
+   "ptr": [
+    5845692
+   ],
+   "jp": "{portrait:0D}{knight}、{nl}わたしは撤退するよ！！{nl}あとは任せたからねっ！！{end}",
+   "en": "",
+   "max": 54,
+   "box": "battle_quote",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5931B8",
+   "offset": 5845432,
+   "ptr": [
+    5845696
+   ],
+   "jp": "{portrait:0E}{knight}、{nl}撤退するっ！！{nl}気を付けろ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "battle_quote",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5931E0",
+   "offset": 5845472,
+   "ptr": [
+    5845728
+   ],
+   "jp": "{portrait:02}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5931F0",
+   "offset": 5845488,
+   "ptr": [
+    5845732
+   ],
+   "jp": "{portrait:03}クッ！！{nl}無念っ！！{end}",
+   "en": "",
+   "max": 22,
+   "box": "battle_quote",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593208",
+   "offset": 5845512,
+   "ptr": [
+    5845736
+   ],
+   "jp": "{portrait:0B}グワッ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "battle_quote",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593218",
+   "offset": 5845528,
+   "ptr": [
+    5845740
+   ],
+   "jp": "{portrait:0A}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593228",
+   "offset": 5845544,
+   "ptr": [
+    5845744
+   ],
+   "jp": "{portrait:06}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593238",
+   "offset": 5845560,
+   "ptr": [
+    5845748
+   ],
+   "jp": "{portrait:08}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593248",
+   "offset": 5845576,
+   "ptr": [
+    5845752
+   ],
+   "jp": "{portrait:07}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_593258",
+   "offset": 5845592,
+   "ptr": [
+    5845756
+   ],
+   "jp": "{portrait:0D}クッ！！{nl}このベル様がこんな所で{nl}やられるなんて！！{end}",
+   "en": "",
+   "max": 53,
+   "box": "battle_quote",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

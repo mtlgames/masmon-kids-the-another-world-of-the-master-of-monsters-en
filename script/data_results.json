@@ -1,0 +1,409 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0D54FC",
+   "offset": 873724,
+   "ptr": [],
+   "jp": "（　％）{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5520",
+   "offset": 873760,
+   "ptr": [],
+   "jp": "コンプリート日数{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5534",
+   "offset": 873780,
+   "ptr": [],
+   "jp": "撃破モンスター数{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5548",
+   "offset": 873800,
+   "ptr": [],
+   "jp": "送還モンスター数{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D555C",
+   "offset": 873820,
+   "ptr": [],
+   "jp": "Ｃｏｍｐｌｅｔｅ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5570",
+   "offset": 873840,
+   "ptr": [],
+   "jp": "トレジャー　ボーナス{end}",
+   "en": "",
+   "max": 21,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5588",
+   "offset": 873864,
+   "ptr": [],
+   "jp": "Ｔｏｔａｌ　Ｂｏｎｕｓ{end}",
+   "en": "",
+   "max": 23,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55A0",
+   "offset": 873888,
+   "ptr": [
+    874208
+   ],
+   "jp": "代議士秘書{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55AC",
+   "offset": 873900,
+   "ptr": [
+    874212
+   ],
+   "jp": "妖魔将軍{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55B8",
+   "offset": 873912,
+   "ptr": [
+    874232
+   ],
+   "jp": "人形使い{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55C4",
+   "offset": 873924,
+   "ptr": [
+    874236
+   ],
+   "jp": "高校教師{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55D0",
+   "offset": 873936,
+   "ptr": [
+    874244
+   ],
+   "jp": "保健室の先生{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55E0",
+   "offset": 873952,
+   "ptr": [
+    874332
+   ],
+   "jp": "女子高生{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55EC",
+   "offset": 873964,
+   "ptr": [
+    874248
+   ],
+   "jp": "サラリーマン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D55FC",
+   "offset": 873980,
+   "ptr": [
+    874256
+   ],
+   "jp": "組の幹部{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5608",
+   "offset": 873992,
+   "ptr": [
+    874260
+   ],
+   "jp": "竜騎士団首長{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5618",
+   "offset": 874008,
+   "ptr": [
+    874272
+   ],
+   "jp": "ヒットマン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5624",
+   "offset": 874020,
+   "ptr": [
+    874280
+   ],
+   "jp": "魔星使い{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5630",
+   "offset": 874032,
+   "ptr": [
+    874284
+   ],
+   "jp": "ファミレスの店員{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5644",
+   "offset": 874052,
+   "ptr": [
+    874288
+   ],
+   "jp": "不良少年{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5650",
+   "offset": 874064,
+   "ptr": [
+    874296
+   ],
+   "jp": "ラーメン屋{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D565C",
+   "offset": 874076,
+   "ptr": [
+    874300
+   ],
+   "jp": "超魔戦士{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5668",
+   "offset": 874088,
+   "ptr": [
+    874308
+   ],
+   "jp": "妖魔使い{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5674",
+   "offset": 874100,
+   "ptr": [
+    874320
+   ],
+   "jp": "ホステス{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D5680",
+   "offset": 874112,
+   "ptr": [
+    874324
+   ],
+   "jp": "超魔剣士{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D568C",
+   "offset": 874124,
+   "ptr": [
+    874328
+   ],
+   "jp": "聖騎士団リーダー{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D56A0",
+   "offset": 874144,
+   "ptr": [
+    874336
+   ],
+   "jp": "相乗寺の和尚{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D56B0",
+   "offset": 874160,
+   "ptr": [
+    874348
+   ],
+   "jp": "港湾作業者{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D56BC",
+   "offset": 874172,
+   "ptr": [
+    874352
+   ],
+   "jp": "モハイ像{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0D56C8",
+   "offset": 874184,
+   "ptr": [],
+   "jp": "ドラゴン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_results",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,1742 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0F0A4C",
+   "offset": 985676,
+   "ptr": [
+    988296
+   ],
+   "jp": "グレムリン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A58",
+   "offset": 985688,
+   "ptr": [
+    988320
+   ],
+   "jp": "マジシャン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A64",
+   "offset": 985700,
+   "ptr": [
+    988344
+   ],
+   "jp": "ゴースト{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A70",
+   "offset": 985712,
+   "ptr": [
+    988368
+   ],
+   "jp": "シャーマン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A7C",
+   "offset": 985724,
+   "ptr": [
+    988392
+   ],
+   "jp": "スケルトン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A88",
+   "offset": 985736,
+   "ptr": [
+    988440
+   ],
+   "jp": "バーバリアン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0A98",
+   "offset": 985752,
+   "ptr": [
+    988512
+   ],
+   "jp": "バンシー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0AA4",
+   "offset": 985764,
+   "ptr": [
+    988608
+   ],
+   "jp": "ガーゴイル{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0AB0",
+   "offset": 985776,
+   "ptr": [
+    988632
+   ],
+   "jp": "シャドウ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0ABC",
+   "offset": 985788,
+   "ptr": [
+    988656
+   ],
+   "jp": "リザードマン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0ACC",
+   "offset": 985804,
+   "ptr": [
+    988680
+   ],
+   "jp": "バーサーカー{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0ADC",
+   "offset": 985820,
+   "ptr": [
+    988704
+   ],
+   "jp": "ハーピー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0AE8",
+   "offset": 985832,
+   "ptr": [
+    988728
+   ],
+   "jp": "ヘルハウンド{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0AF8",
+   "offset": 985848,
+   "ptr": [
+    988752
+   ],
+   "jp": "ファイアーバード{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B0C",
+   "offset": 985868,
+   "ptr": [
+    988776
+   ],
+   "jp": "サンダーバード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B1C",
+   "offset": 985884,
+   "ptr": [
+    988800
+   ],
+   "jp": "ワーウルフ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B28",
+   "offset": 985896,
+   "ptr": [
+    988824
+   ],
+   "jp": "サラマンダー{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B38",
+   "offset": 985912,
+   "ptr": [
+    988848
+   ],
+   "jp": "サーペント{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B44",
+   "offset": 985924,
+   "ptr": [
+    988872
+   ],
+   "jp": "バージェスト{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B54",
+   "offset": 985940,
+   "ptr": [
+    988896
+   ],
+   "jp": "ファントム{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B60",
+   "offset": 985952,
+   "ptr": [
+    988920
+   ],
+   "jp": "コカトリス{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B6C",
+   "offset": 985964,
+   "ptr": [
+    988944
+   ],
+   "jp": "オクトパス{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B78",
+   "offset": 985976,
+   "ptr": [
+    988992
+   ],
+   "jp": "デーモン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B84",
+   "offset": 985988,
+   "ptr": [
+    989016
+   ],
+   "jp": "ヴァンパイア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0B94",
+   "offset": 986004,
+   "ptr": [
+    989040
+   ],
+   "jp": "ニンジャ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BA0",
+   "offset": 986016,
+   "ptr": [
+    989064
+   ],
+   "jp": "スライム{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BAC",
+   "offset": 986028,
+   "ptr": [
+    989088
+   ],
+   "jp": "アシュラ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BB8",
+   "offset": 986040,
+   "ptr": [
+    989112
+   ],
+   "jp": "サッキュバス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BC8",
+   "offset": 986056,
+   "ptr": [
+    989136
+   ],
+   "jp": "テンタクルス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BD8",
+   "offset": 986072,
+   "ptr": [
+    989160
+   ],
+   "jp": "デスナイト{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BE4",
+   "offset": 986084,
+   "ptr": [
+    989184,
+    991920
+   ],
+   "jp": "ファイアドラゴン{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0BF8",
+   "offset": 986104,
+   "ptr": [
+    989208
+   ],
+   "jp": "ウィザード{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C04",
+   "offset": 986116,
+   "ptr": [
+    989232
+   ],
+   "jp": "スペクター{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C10",
+   "offset": 986128,
+   "ptr": [
+    989256
+   ],
+   "jp": "ダークエルフ{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C20",
+   "offset": 986144,
+   "ptr": [
+    989280
+   ],
+   "jp": "ケルベロス{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C2C",
+   "offset": 986156,
+   "ptr": [
+    989304
+   ],
+   "jp": "ダークレイス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C3C",
+   "offset": 986172,
+   "ptr": [
+    989328
+   ],
+   "jp": "レッサーデーモン{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C50",
+   "offset": 986192,
+   "ptr": [
+    989352
+   ],
+   "jp": "ソーサラー{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C5C",
+   "offset": 986204,
+   "ptr": [
+    989376
+   ],
+   "jp": "フェニックス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C6C",
+   "offset": 986220,
+   "ptr": [
+    989400
+   ],
+   "jp": "デストロイヤー{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C7C",
+   "offset": 986236,
+   "ptr": [
+    989424
+   ],
+   "jp": "クラーケン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C88",
+   "offset": 986248,
+   "ptr": [
+    989448
+   ],
+   "jp": "デスドラゴン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0C98",
+   "offset": 986264,
+   "ptr": [
+    989472
+   ],
+   "jp": "グレートデーモン{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CAC",
+   "offset": 986284,
+   "ptr": [
+    989496
+   ],
+   "jp": "ハイウィザード{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CBC",
+   "offset": 986300,
+   "ptr": [
+    989520
+   ],
+   "jp": "デスダークエルフ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CD0",
+   "offset": 986320,
+   "ptr": [
+    989544
+   ],
+   "jp": "リッチー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CDC",
+   "offset": 986332,
+   "ptr": [
+    989568
+   ],
+   "jp": "ティアマット{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CEC",
+   "offset": 986348,
+   "ptr": [
+    989592
+   ],
+   "jp": "ルシフェル{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0CF8",
+   "offset": 986360,
+   "ptr": [
+    989616
+   ],
+   "jp": "シスター{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D04",
+   "offset": 986372,
+   "ptr": [
+    989640
+   ],
+   "jp": "ユニコーン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D10",
+   "offset": 986384,
+   "ptr": [
+    989664
+   ],
+   "jp": "アマゾネス{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D1C",
+   "offset": 986396,
+   "ptr": [
+    989688
+   ],
+   "jp": "マーメイド{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D28",
+   "offset": 986408,
+   "ptr": [
+    989712
+   ],
+   "jp": "フェアリー{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D34",
+   "offset": 986420,
+   "ptr": [
+    989736
+   ],
+   "jp": "ピクシー{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D40",
+   "offset": 986432,
+   "ptr": [
+    989760
+   ],
+   "jp": "ウィッチ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D4C",
+   "offset": 986444,
+   "ptr": [
+    989784
+   ],
+   "jp": "ペガサス{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D58",
+   "offset": 986456,
+   "ptr": [
+    989808
+   ],
+   "jp": "メガロドン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D64",
+   "offset": 986468,
+   "ptr": [
+    989856
+   ],
+   "jp": "プリースト{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D70",
+   "offset": 986480,
+   "ptr": [
+    989880
+   ],
+   "jp": "エンジェル{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D7C",
+   "offset": 986492,
+   "ptr": [
+    989952
+   ],
+   "jp": "プリーステス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D8C",
+   "offset": 986508,
+   "ptr": [
+    989976
+   ],
+   "jp": "ソルジャー{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0D98",
+   "offset": 986520,
+   "ptr": [
+    990000
+   ],
+   "jp": "ファイター{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DA4",
+   "offset": 986532,
+   "ptr": [
+    990072
+   ],
+   "jp": "ネレイド{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DB0",
+   "offset": 986544,
+   "ptr": [
+    990096
+   ],
+   "jp": "シルファー{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DBC",
+   "offset": 986556,
+   "ptr": [
+    990120
+   ],
+   "jp": "ハイエルフ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DC8",
+   "offset": 986568,
+   "ptr": [
+    990144
+   ],
+   "jp": "ドラゴネア{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DD4",
+   "offset": 986580,
+   "ptr": [
+    990216
+   ],
+   "jp": "グリフォン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DE0",
+   "offset": 986592,
+   "ptr": [
+    990240
+   ],
+   "jp": "スプライト{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DEC",
+   "offset": 986604,
+   "ptr": [
+    990264
+   ],
+   "jp": "レディナイト{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0DFC",
+   "offset": 986620,
+   "ptr": [
+    990288
+   ],
+   "jp": "ゴーレム{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E08",
+   "offset": 986632,
+   "ptr": [
+    990312
+   ],
+   "jp": "ケルビム{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E14",
+   "offset": 986644,
+   "ptr": [
+    990336
+   ],
+   "jp": "ミスティック{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E24",
+   "offset": 986660,
+   "ptr": [
+    990360
+   ],
+   "jp": "エンジェルナイト{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E38",
+   "offset": 986680,
+   "ptr": [
+    990384
+   ],
+   "jp": "セイレーン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E44",
+   "offset": 986692,
+   "ptr": [
+    990432
+   ],
+   "jp": "ソードマン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E50",
+   "offset": 986704,
+   "ptr": [
+    990456
+   ],
+   "jp": "クレリック{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E5C",
+   "offset": 986716,
+   "ptr": [
+    990480
+   ],
+   "jp": "パラディン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E68",
+   "offset": 986728,
+   "ptr": [
+    990504
+   ],
+   "jp": "セラフィム{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E74",
+   "offset": 986740,
+   "ptr": [
+    990528
+   ],
+   "jp": "イーフリート{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E84",
+   "offset": 986756,
+   "ptr": [
+    990552
+   ],
+   "jp": "リンドブルム{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0E94",
+   "offset": 986772,
+   "ptr": [
+    990576
+   ],
+   "jp": "ヤマタノオロチ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0EA4",
+   "offset": 986788,
+   "ptr": [
+    990600
+   ],
+   "jp": "エルフロード{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0EB4",
+   "offset": 986804,
+   "ptr": [
+    990624
+   ],
+   "jp": "ドラゴンスレイ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0EC4",
+   "offset": 986820,
+   "ptr": [
+    990648
+   ],
+   "jp": "ワルキューレ{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0ED4",
+   "offset": 986836,
+   "ptr": [
+    990672
+   ],
+   "jp": "サムライ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0EE0",
+   "offset": 986848,
+   "ptr": [
+    990720
+   ],
+   "jp": "アークエンジェル{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0EF4",
+   "offset": 986868,
+   "ptr": [
+    990744
+   ],
+   "jp": "ドラゴンナイト{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F04",
+   "offset": 986884,
+   "ptr": [
+    990768
+   ],
+   "jp": "フレイア{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F10",
+   "offset": 986896,
+   "ptr": [
+    990792
+   ],
+   "jp": "マスターエルフ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F20",
+   "offset": 986912,
+   "ptr": [
+    990840
+   ],
+   "jp": "エニシェント{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F30",
+   "offset": 986928,
+   "ptr": [
+    990864
+   ],
+   "jp": "ビショップ{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F3C",
+   "offset": 986940,
+   "ptr": [
+    990888
+   ],
+   "jp": "ミカエル{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F48",
+   "offset": 986952,
+   "ptr": [
+    990912
+   ],
+   "jp": "ティエンロン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F58",
+   "offset": 986968,
+   "ptr": [
+    990936
+   ],
+   "jp": "コボルト{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F64",
+   "offset": 986980,
+   "ptr": [
+    990960
+   ],
+   "jp": "ゴブリン{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F70",
+   "offset": 986992,
+   "ptr": [
+    990984
+   ],
+   "jp": "トロール{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F7C",
+   "offset": 987004,
+   "ptr": [
+    991008
+   ],
+   "jp": "ペリュトン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F88",
+   "offset": 987016,
+   "ptr": [
+    991032
+   ],
+   "jp": "ワイアーム{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0F94",
+   "offset": 987028,
+   "ptr": [
+    991056
+   ],
+   "jp": "ミノタウロス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FA4",
+   "offset": 987044,
+   "ptr": [
+    991104
+   ],
+   "jp": "バスタークラブ{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FB4",
+   "offset": 987060,
+   "ptr": [
+    991128
+   ],
+   "jp": "ワイバーン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FC0",
+   "offset": 987072,
+   "ptr": [
+    991152
+   ],
+   "jp": "ジャイアント{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FD0",
+   "offset": 987088,
+   "ptr": [
+    991176
+   ],
+   "jp": "サイクロプス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FE0",
+   "offset": 987104,
+   "ptr": [
+    991200
+   ],
+   "jp": "シードラゴン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F0FF0",
+   "offset": 987120,
+   "ptr": [
+    991224
+   ],
+   "jp": "フロストギガース{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1004",
+   "offset": 987140,
+   "ptr": [
+    991272
+   ],
+   "jp": "マンティコア{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1014",
+   "offset": 987156,
+   "ptr": [
+    991296
+   ],
+   "jp": "ピポグリフォン{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1024",
+   "offset": 987172,
+   "ptr": [
+    991344
+   ],
+   "jp": "アイスコロサス{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1034",
+   "offset": 987188,
+   "ptr": [
+    991368
+   ],
+   "jp": "コロサス{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1040",
+   "offset": 987200,
+   "ptr": [
+    991392
+   ],
+   "jp": "リバイアサン{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1050",
+   "offset": 987216,
+   "ptr": [
+    991416
+   ],
+   "jp": "バハムート{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F105C",
+   "offset": 987228,
+   "ptr": [
+    991440
+   ],
+   "jp": "スフィンクス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F106C",
+   "offset": 987244,
+   "ptr": [
+    991464
+   ],
+   "jp": "キングドラゴン{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F107C",
+   "offset": 987260,
+   "ptr": [
+    991488
+   ],
+   "jp": "からす天狗{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1088",
+   "offset": 987272,
+   "ptr": [
+    991536
+   ],
+   "jp": "油すまし{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1094",
+   "offset": 987284,
+   "ptr": [
+    991560
+   ],
+   "jp": "アスタロト{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10A0",
+   "offset": 987296,
+   "ptr": [
+    991584
+   ],
+   "jp": "ウィルオウィスプ{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10B4",
+   "offset": 987316,
+   "ptr": [
+    991608
+   ],
+   "jp": "ガルーダ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10C0",
+   "offset": 987328,
+   "ptr": [
+    991680
+   ],
+   "jp": "バシリスク{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10CC",
+   "offset": 987340,
+   "ptr": [
+    991704
+   ],
+   "jp": "ハヌマーン{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10D8",
+   "offset": 987352,
+   "ptr": [
+    991728
+   ],
+   "jp": "バフォメット{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10E8",
+   "offset": 987368,
+   "ptr": [
+    991752
+   ],
+   "jp": "バルログ{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F10F4",
+   "offset": 987380,
+   "ptr": [
+    991776
+   ],
+   "jp": "フォカロル{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F1100",
+   "offset": 987392,
+   "ptr": [
+    991800
+   ],
+   "jp": "ポリュペモス{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_monsters",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

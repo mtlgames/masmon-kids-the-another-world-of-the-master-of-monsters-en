@@ -1,0 +1,133 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 48,
+ "start": 114688,
+ "entries": [
+  {
+   "id": "comd_01C004",
+   "offset": 114692,
+   "ptr": [
+    115140
+   ],
+   "jp": "{portrait:19}アマいわね！{nl}魔星の召喚能力など{nl}この程度なの？！{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C038",
+   "offset": 114744,
+   "ptr": [
+    115144
+   ],
+   "jp": "{portrait:1C}クッ！{nl}魔星がもう一つあれば！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_1C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C05C",
+   "offset": 114780,
+   "ptr": [
+    115148
+   ],
+   "jp": "{portrait:13}ミラ、俺はいい！{nl}逃げろ！！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C07C",
+   "offset": 114812,
+   "ptr": [
+    115152
+   ],
+   "jp": "{portrait:1D}そうはいかないわ！{nl}私はカイリ様と約束したんだ{nl}から！！{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_1D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C0B8",
+   "offset": 114872,
+   "ptr": [
+    115156
+   ],
+   "jp": "{portrait:19}フフッ、美しいわね。{nl}かばい合う姿って。{page}そういうの、嫌いだけどね。{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C100",
+   "offset": 114944,
+   "ptr": [
+    115160
+   ],
+   "jp": "{portrait:1B}そろそろ、お遊びは終わりに{nl}しましょう。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_1B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C12C",
+   "offset": 114988,
+   "ptr": [
+    115164
+   ],
+   "jp": "{portrait:15}ミラ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C138",
+   "offset": 115000,
+   "ptr": [
+    115168
+   ],
+   "jp": "{portrait:01}クランク！　ミラ！{nl}無事？！{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01C158",
+   "offset": 115032,
+   "ptr": [
+    115172
+   ],
+   "jp": "{portrait:1A}よく追いついてきたわね、{nl}感心しちゃうわ・・・。{nl}まぁいいわ、みんなまとめて{nl}始末すればいいだけだもの。{end}",
+   "en": "",
+   "max": 104,
+   "box": "dialogue",
+   "speaker": "portrait_1A",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

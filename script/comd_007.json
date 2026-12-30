@@ -1,0 +1,161 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 7,
+ "start": 16384,
+ "entries": [
+  {
+   "id": "comd_004004",
+   "offset": 16388,
+   "ptr": [
+    16992
+   ],
+   "jp": "{portrait:02}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004010",
+   "offset": 16400,
+   "ptr": [
+    16996
+   ],
+   "jp": "{portrait:03}相手も、必死だニャ。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004028",
+   "offset": 16424,
+   "ptr": [
+    17000
+   ],
+   "jp": "{portrait:0C}カイリ殿・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00403C",
+   "offset": 16444,
+   "ptr": [
+    17004
+   ],
+   "jp": "{portrait:02}・・・あの魔道師ガルードと、{nl}執政官レイマーの起こした{nl}{color14}改革{color15}が、ここまでひどい{nl}内戦になるとは・・・。{end}",
+   "en": "",
+   "max": 104,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0040A8",
+   "offset": 16552,
+   "ptr": [
+    17008
+   ],
+   "jp": "{portrait:0C}私にも、あの平和だった{nl}ロッタイトが内戦だなんて、{nl}いまだに信じられない{nl}気持ちです・・・。{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004108",
+   "offset": 16648,
+   "ptr": [
+    17012
+   ],
+   "jp": "{portrait:02}彼らの言う{color14}真・魔法世界{nl}{color15}など、魔力の{color14}氾濫{color15}に{nl}過ぎぬというのに。{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00414C",
+   "offset": 16716,
+   "ptr": [
+    17016
+   ],
+   "jp": "{portrait:03}そんなのは、{nl}力だけの世界だニャ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004174",
+   "offset": 16756,
+   "ptr": [
+    17020
+   ],
+   "jp": "{portrait:09}世界は波打ち変動します、{nl}人は揺らぎそのものです。{nl}あなたの見つめている世界に、{nl}私たちは{color14}光{color15}を感じます。{end}",
+   "en": "",
+   "max": 106,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0041E0",
+   "offset": 16864,
+   "ptr": [
+    17024
+   ],
+   "jp": "{portrait:05}そうだニャ、カイリ、{nl}元気出すニャ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004208",
+   "offset": 16904,
+   "ptr": [
+    17028
+   ],
+   "jp": "{portrait:00}ありがとう・・・。{nl}バール、ボルト。{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_004230",
+   "offset": 16944,
+   "ptr": [
+    17032
+   ],
+   "jp": "{portrait:0D}さぁ、仲間が待っています、{nl}行きましょう！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

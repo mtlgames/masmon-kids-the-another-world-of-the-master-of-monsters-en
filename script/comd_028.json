@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 28,
+ "start": 63488,
+ "entries": [
+  {
+   "id": "comd_00F804",
+   "offset": 63492,
+   "ptr": [
+    64300
+   ],
+   "jp": "{portrait:00}やはりお前だったのね！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F820",
+   "offset": 63520,
+   "ptr": [
+    64304
+   ],
+   "jp": "{portrait:07}先生！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F82C",
+   "offset": 63532,
+   "ptr": [
+    64308
+   ],
+   "jp": "{portrait:09}先生？！{nl}コイツが？{end}",
+   "en": "",
+   "max": 22,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F844",
+   "offset": 63556,
+   "ptr": [
+    64312
+   ],
+   "jp": "{portrait:0D}そう、生徒に慕われている{color14}{nl}我利先生{color15}とは、{nl}私のことです。{nl}クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 74,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F890",
+   "offset": 63632,
+   "ptr": [
+    64316
+   ],
+   "jp": "{portrait:0B}すごくいやな奴なんだよ、{nl}あいつ！{nl}{emotion:0109}誰も慕ってなんかいるもんか！{nl}ベーッ！{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F8E0",
+   "offset": 63712,
+   "ptr": [
+    64320
+   ],
+   "jp": "{portrait:00}マサミの様に、そうやって{nl}生徒を{color14}人形{color15}にしているのね！{end}",
+   "en": "",
+   "max": 56,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F91C",
+   "offset": 63772,
+   "ptr": [
+    64324
+   ],
+   "jp": "{portrait:0D}この国の将来を背負う若者に、{nl}誰が一番エライのか、教えて{nl}おく必要がありましてね、{nl}クヒヒヒッ！{page}それでは、私の一番の教え子に{nl}登場してもらいましょう。{end}",
+   "en": "",
+   "max": 150,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F9B4",
+   "offset": 63924,
+   "ptr": [
+    64328
+   ],
+   "jp": "{portrait:08}あいつ、気をつけて、{nl}すごい不良なんだ・・・。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F9E8",
+   "offset": 63976,
+   "ptr": [
+    64332
+   ],
+   "jp": "{portrait:0A}不良？　不良でも近衛兵団長{nl}には勝てないだろ。{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00FA1C",
+   "offset": 64028,
+   "ptr": [
+    64336
+   ],
+   "jp": "{portrait:0C}何言ってんのよ、{nl}ラーメン屋のくせに！{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00FA48",
+   "offset": 64072,
+   "ptr": [
+    64340
+   ],
+   "jp": "{portrait:0D}そこのラーメン屋、何処かで{nl}見たと思えばアグネラではな{nl}いですか？{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00FA8C",
+   "offset": 64140,
+   "ptr": [
+    64344
+   ],
+   "jp": "{portrait:0F}そうだよ！{nl}気が付けよ！！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00FAAC",
+   "offset": 64172,
+   "ptr": [
+    64348
+   ],
+   "jp": "{portrait:0D}ロッタイトを裏切った男が、{nl}また裏切りですか。{nl}まぁ、いいでしょう。{page}タケル！{nl}お前の魔力で奴等を葬りなさ{nl}い、クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 124,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

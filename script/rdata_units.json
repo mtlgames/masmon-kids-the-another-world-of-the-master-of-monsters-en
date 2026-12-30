@@ -1,0 +1,786 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0055A4",
+   "offset": 21924,
+   "ptr": [
+    968072,
+    968076
+   ],
+   "jp": "リーマー　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0055CC",
+   "offset": 21964,
+   "ptr": [
+    968068
+   ],
+   "jp": "クランク　　{tab}港湾作業者　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0055F4",
+   "offset": 22004,
+   "ptr": [
+    968064
+   ],
+   "jp": "クランク　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00561C",
+   "offset": 22044,
+   "ptr": [
+    968060
+   ],
+   "jp": "バール　　　{tab}作業員　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005644",
+   "offset": 22084,
+   "ptr": [
+    968056
+   ],
+   "jp": "バール　　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00566C",
+   "offset": 22124,
+   "ptr": [
+    968052
+   ],
+   "jp": "ボルト　　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005694",
+   "offset": 22164,
+   "ptr": [
+    968048
+   ],
+   "jp": "ボルト　　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0056BC",
+   "offset": 22204,
+   "ptr": [
+    968040,
+    968044
+   ],
+   "jp": "相条寺衆法　{tab}和尚　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0056E4",
+   "offset": 22244,
+   "ptr": [
+    968032,
+    968036
+   ],
+   "jp": "相条寺有子　{tab}女子高生　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00570C",
+   "offset": 22284,
+   "ptr": [
+    968024,
+    968028
+   ],
+   "jp": "カイリ　　　{tab}騎士団長　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005734",
+   "offset": 22324,
+   "ptr": [
+    968016,
+    968020
+   ],
+   "jp": "ベル　　　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00575C",
+   "offset": 22364,
+   "ptr": [
+    968012
+   ],
+   "jp": "ベル　　　　{tab}ホステス　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005784",
+   "offset": 22404,
+   "ptr": [
+    968008
+   ],
+   "jp": "ベル　　　　{tab}魔剣士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0057AC",
+   "offset": 22444,
+   "ptr": [
+    968000,
+    968004
+   ],
+   "jp": "デューン　　{tab}賢者　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0057D4",
+   "offset": 22484,
+   "ptr": [
+    967996
+   ],
+   "jp": "エグシーヌ　{tab}妖怪使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0057FC",
+   "offset": 22524,
+   "ptr": [
+    967992
+   ],
+   "jp": "エグシーヌ　{tab}妖魔使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005824",
+   "offset": 22564,
+   "ptr": [
+    967988
+   ],
+   "jp": "クアトロ　　{tab}米屋　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00584C",
+   "offset": 22604,
+   "ptr": [
+    967984
+   ],
+   "jp": "クアトロ　　{tab}魔剣士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005874",
+   "offset": 22644,
+   "ptr": [
+    967976,
+    967980
+   ],
+   "jp": "アグネラ　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00589C",
+   "offset": 22684,
+   "ptr": [
+    967972
+   ],
+   "jp": "アグネラ　　{tab}ラーメン屋　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0058C4",
+   "offset": 22724,
+   "ptr": [
+    967968
+   ],
+   "jp": "アグネラ　　{tab}魔戦士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0058EC",
+   "offset": 22764,
+   "ptr": [
+    967960,
+    967964
+   ],
+   "jp": "ストレイガ　{tab}呪術士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005914",
+   "offset": 22804,
+   "ptr": [
+    967952,
+    967956
+   ],
+   "jp": "タケル{color4}　　{tab}不良少年　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 37,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00593C",
+   "offset": 22844,
+   "ptr": [
+    967948
+   ],
+   "jp": "イーズル　　{tab}会社会長　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005964",
+   "offset": 22884,
+   "ptr": [
+    967944
+   ],
+   "jp": "イーズル　　{tab}呪術士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_00598C",
+   "offset": 22924,
+   "ptr": [
+    967940
+   ],
+   "jp": "ミラ　　　　{tab}ウエイトレス{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0059B4",
+   "offset": 22964,
+   "ptr": [
+    967936
+   ],
+   "jp": "ミラ　　　　{tab}魔星使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0059DC",
+   "offset": 23004,
+   "ptr": [
+    967932
+   ],
+   "jp": "アンナ　　　{tab}ウエイトレス{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005A04",
+   "offset": 23044,
+   "ptr": [
+    967928
+   ],
+   "jp": "アンナ　　　{tab}魔星使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005A2C",
+   "offset": 23084,
+   "ptr": [
+    967924
+   ],
+   "jp": "キール　　　{tab}暴走族　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005A54",
+   "offset": 23124,
+   "ptr": [
+    967920
+   ],
+   "jp": "キール　　　{tab}魔獣使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005A7C",
+   "offset": 23164,
+   "ptr": [
+    967916
+   ],
+   "jp": "エスカルドゥ{tab}ヒットマン　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005AA4",
+   "offset": 23204,
+   "ptr": [
+    967912
+   ],
+   "jp": "エスカルドゥ{tab}竜騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005ACC",
+   "offset": 23244,
+   "ptr": [
+    967908
+   ],
+   "jp": "フリース　　{tab}姐さん　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005AF4",
+   "offset": 23284,
+   "ptr": [
+    967904
+   ],
+   "jp": "フリース　　{tab}竜騎士団長　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005B1C",
+   "offset": 23324,
+   "ptr": [
+    967900
+   ],
+   "jp": "シャダム　　{tab}組の幹部　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005B44",
+   "offset": 23364,
+   "ptr": [
+    967896
+   ],
+   "jp": "シャダム　　{tab}竜騎士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005B6C",
+   "offset": 23404,
+   "ptr": [
+    967888,
+    967892
+   ],
+   "jp": "マサトミ　　{tab}サラリーマン{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005B94",
+   "offset": 23444,
+   "ptr": [
+    967880,
+    967884
+   ],
+   "jp": "マサミ　　　{tab}女子高生　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005BBC",
+   "offset": 23484,
+   "ptr": [
+    967876
+   ],
+   "jp": "モーリン　　{tab}看護婦　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005BE4",
+   "offset": 23524,
+   "ptr": [
+    967872
+   ],
+   "jp": "モーリン　　{tab}司祭　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005C0C",
+   "offset": 23564,
+   "ptr": [
+    967868
+   ],
+   "jp": "ガリ　　　　{tab}高校教師　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005C34",
+   "offset": 23604,
+   "ptr": [
+    967864
+   ],
+   "jp": "ガリ　　　　{tab}人形使い　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005C5C",
+   "offset": 23644,
+   "ptr": [
+    967860
+   ],
+   "jp": "バーサ　　　{tab}警察官　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005C84",
+   "offset": 23684,
+   "ptr": [
+    967856
+   ],
+   "jp": "バーサ　　　{tab}魔戦士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005CAC",
+   "offset": 23724,
+   "ptr": [
+    967852
+   ],
+   "jp": "ラガマリン　{tab}遊び人　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005CD4",
+   "offset": 23764,
+   "ptr": [
+    967848
+   ],
+   "jp": "ラガマリン　{tab}魔道師　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005CFC",
+   "offset": 23804,
+   "ptr": [
+    967844
+   ],
+   "jp": "エンケル　　{tab}ＳＰ　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005D24",
+   "offset": 23844,
+   "ptr": [
+    967840
+   ],
+   "jp": "エンケル　　{tab}妖魔将軍　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005D4C",
+   "offset": 23884,
+   "ptr": [
+    967836
+   ],
+   "jp": "エクリプ　　{tab}代議士秘書　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005D74",
+   "offset": 23924,
+   "ptr": [
+    967832
+   ],
+   "jp": "エクリプ　　{tab}魔女　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005D9C",
+   "offset": 23964,
+   "ptr": [
+    967828
+   ],
+   "jp": "レイマー　　{tab}首相　　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005DC4",
+   "offset": 24004,
+   "ptr": [
+    967824
+   ],
+   "jp": "レイマー　　{tab}妖術士　　　{tab}　Ｃ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005DEC",
+   "offset": 24044,
+   "ptr": [
+    967820
+   ],
+   "jp": "ガルード　　{tab}魔道師　　　{tab}　Ｎ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_005E14",
+   "offset": 24084,
+   "ptr": [
+    967816
+   ],
+   "jp": "ガルード　　{tab}魔道師　　　{tab}　Ｌ　{tab}　１{end}",
+   "en": "",
+   "max": 38,
+   "box": "rdata_units",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

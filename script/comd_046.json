@@ -1,0 +1,343 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 46,
+ "start": 110592,
+ "entries": [
+  {
+   "id": "comd_01B004",
+   "offset": 110596,
+   "ptr": [
+    111896
+   ],
+   "jp": "{portrait:08}ここを抜けると、{nl}すぐ港に出るぞ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B02C",
+   "offset": 110636,
+   "ptr": [
+    111900
+   ],
+   "jp": "{portrait:00}これは何なの？{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B040",
+   "offset": 110656,
+   "ptr": [
+    111904
+   ],
+   "jp": "{portrait:11}多分、工事中の地下鉄の駅だ{nl}と思いますわ。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B070",
+   "offset": 110704,
+   "ptr": [
+    111908
+   ],
+   "jp": "{portrait:0C}ふーん・・・、{nl}大きな地下道だな。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B098",
+   "offset": 110744,
+   "ptr": [
+    111912
+   ],
+   "jp": "{portrait:09}グワッ！　何だぁ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B0B0",
+   "offset": 110768,
+   "ptr": [
+    111916
+   ],
+   "jp": "{portrait:0D}とうとう見つけたぞ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B0CC",
+   "offset": 110796,
+   "ptr": [
+    111920
+   ],
+   "jp": "{portrait:03}クアトロ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B0DC",
+   "offset": 110812,
+   "ptr": [
+    111924
+   ],
+   "jp": "{portrait:08}クアトロ！　もう争っている{nl}場合じゃないぞ！{page}カイリたちは、おれたちが{nl}元の世界に戻ることも、{nl}約束してくれたんだ！{nl}グワッ！{end}",
+   "en": "",
+   "max": 124,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B15C",
+   "offset": 110940,
+   "ptr": [
+    111928
+   ],
+   "jp": "{portrait:0E}そんなことなど{nl}どうでもいい！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B180",
+   "offset": 110976,
+   "ptr": [
+    111932
+   ],
+   "jp": "{portrait:01}クアトロ、聞いて！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B198",
+   "offset": 111000,
+   "ptr": [
+    111936
+   ],
+   "jp": "{portrait:0D}そんな戯言を聞く気はないな！{nl}ロッタイトでは魔力の資質が{nl}無いと言われた私だったが、{nl}この世界で、神は信じられな{page}い魔力を与えてくださった！！{nl}このまま行けば、レイマー、{nl}いや、ガルードさえも超えら{nl}れる！！{end}",
+   "en": "",
+   "max": 204,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B268",
+   "offset": 111208,
+   "ptr": [
+    111940
+   ],
+   "jp": "{portrait:0B}馬鹿な！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B274",
+   "offset": 111220,
+   "ptr": [
+    111944
+   ],
+   "jp": "{portrait:0D}その馬鹿なことが出来るのは、{nl}このクアトロ様だけなんだよ！{nl}！この力、ストレイガが与えて{nl}くれたのかも知れんな、{page}私のために！！{end}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B2F4",
+   "offset": 111348,
+   "ptr": [
+    111948
+   ],
+   "jp": "{portrait:02}ストレイガの事は、私たちも{nl}残念に思っているわ！{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B328",
+   "offset": 111400,
+   "ptr": [
+    111952
+   ],
+   "jp": "{portrait:04}クアトロ！　俺たちに復讐し{nl}ても、何もならんぞ！！{nl}レイマーから鉄槌を奪還しな{nl}ければ！！{end}",
+   "en": "",
+   "max": 90,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B384",
+   "offset": 111492,
+   "ptr": [
+    111956
+   ],
+   "jp": "{portrait:0D}復讐？！　それもいい。{nl}お前らを倒した後、レイマー{nl}共を殺って鉄槌を奪還してや{nl}る！！{page}そして、この世界に我が力を{nl}持って君臨するのだ！！{end}",
+   "en": "",
+   "max": 136,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B410",
+   "offset": 111632,
+   "ptr": [
+    111960
+   ],
+   "jp": "{portrait:0A}・・・狂っている！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B428",
+   "offset": 111656,
+   "ptr": [
+    111964
+   ],
+   "jp": "{portrait:0D}全ての出来事は必然なのだよ！{nl}この暗い穴が、そのままお前{nl}らの墓穴となるのだよ！{end}",
+   "en": "",
+   "max": 81,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B47C",
+   "offset": 111740,
+   "ptr": [
+    111968
+   ],
+   "jp": "{portrait:0F}ウァァァッ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B48C",
+   "offset": 111756,
+   "ptr": [
+    111972
+   ],
+   "jp": "{portrait:04}クアトロッ！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B4A0",
+   "offset": 111776,
+   "ptr": [
+    111976
+   ],
+   "jp": "{portrait:0B}だめだ、魔力が強すぎて、{nl}制御できていない！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B4D4",
+   "offset": 111828,
+   "ptr": [
+    111980
+   ],
+   "jp": "{portrait:12}・・・恐いですわ・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B4F0",
+   "offset": 111856,
+   "ptr": [
+    111984
+   ],
+   "jp": "{portrait:06}クアトローッ！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01B504",
+   "offset": 111876,
+   "ptr": [
+    111988
+   ],
+   "jp": "{portrait:10}グゴゴゴゴッ！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

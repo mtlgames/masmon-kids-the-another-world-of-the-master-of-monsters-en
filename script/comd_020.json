@@ -1,0 +1,245 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 20,
+ "start": 45056,
+ "entries": [
+  {
+   "id": "comd_00B004",
+   "offset": 45060,
+   "ptr": [
+    45900
+   ],
+   "jp": "{portrait:0B}ギィ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B010",
+   "offset": 45072,
+   "ptr": [
+    45904
+   ],
+   "jp": "{portrait:0A}来たか。{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B01C",
+   "offset": 45084,
+   "ptr": [
+    45908
+   ],
+   "jp": "{portrait:09}魔法騎士団長・・・、{nl}久しぶりだな！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B044",
+   "offset": 45124,
+   "ptr": [
+    45912
+   ],
+   "jp": "{portrait:00}エンケル！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B054",
+   "offset": 45140,
+   "ptr": [
+    45916
+   ],
+   "jp": "{portrait:09}包囲網を破り、聖騎士を{nl}解凍してくるとは、{nl}どうやらお前を侮りすぎて{nl}いた様だ。{end}",
+   "en": "",
+   "max": 80,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B0A8",
+   "offset": 45224,
+   "ptr": [
+    45920
+   ],
+   "jp": "{portrait:00}あなた達の企ても{nl}これまでだわ。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B0CC",
+   "offset": 45260,
+   "ptr": [
+    45924
+   ],
+   "jp": "{portrait:09}聖騎士の力をもって、{nl}ガルード様の邪魔だてを{nl}するつもりだろうが、{nl}そうはさせん！{end}",
+   "en": "",
+   "max": 82,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B120",
+   "offset": 45344,
+   "ptr": [
+    45928
+   ],
+   "jp": "{portrait:00}必ず阻止して見せるわ！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B13C",
+   "offset": 45372,
+   "ptr": [
+    45932
+   ],
+   "jp": "{portrait:0A}・・・その頑迷さ、{nl}父親にそっくりだ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B168",
+   "offset": 45416,
+   "ptr": [
+    45936
+   ],
+   "jp": "{portrait:00}・・・父を、{nl}騎士団長ホルツを{nl}謀殺したのは、{nl}あなたたちではないの！{end}",
+   "en": "",
+   "max": 70,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B1B0",
+   "offset": 45488,
+   "ptr": [
+    45940
+   ],
+   "jp": "{portrait:09}フッ！{nl}勝手に想像すればいい・・・。{nl}我々に必要なのは、崇高なる{nl}理想世界だけだ、{page}ガルード様とレイマー{nl}様のな。{end}",
+   "en": "",
+   "max": 112,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B224",
+   "offset": 45604,
+   "ptr": [
+    45944
+   ],
+   "jp": "{portrait:00}そんなまやかしの世界！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B240",
+   "offset": 45632,
+   "ptr": [
+    45948
+   ],
+   "jp": "{portrait:02}願い下げだニャ。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B254",
+   "offset": 45652,
+   "ptr": [
+    45952
+   ],
+   "jp": "{portrait:09}なんとでもわめくがいい。{nl}ガルード様が鉄槌の力を{nl}解放するまで、{page}私がお前の相手を{nl}してやろう。{end}",
+   "en": "",
+   "max": 95,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B2B4",
+   "offset": 45748,
+   "ptr": [
+    45956
+   ],
+   "jp": "{portrait:00}そうはさせないわ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B2CC",
+   "offset": 45772,
+   "ptr": [
+    45960
+   ],
+   "jp": "{portrait:09}強がっていられるのも{nl}今のうちだけだ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00B2F8",
+   "offset": 45816,
+   "ptr": [
+    45964
+   ],
+   "jp": "{portrait:0A}私の手にかかるか、{nl}レイマー様の魔法で{nl}焼き殺されるか、{nl}時間の問題だな、{page}フッ！{end}",
+   "en": "",
+   "max": 81,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

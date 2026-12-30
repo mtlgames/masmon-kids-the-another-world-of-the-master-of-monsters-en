@@ -1,0 +1,49 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 43,
+ "start": 102400,
+ "entries": [
+  {
+   "id": "comd_019004",
+   "offset": 102404,
+   "ptr": [
+    102496
+   ],
+   "jp": "{portrait:06}カイリ！　ボルト！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01901C",
+   "offset": 102428,
+   "ptr": [
+    102500
+   ],
+   "jp": "{portrait:00}それより、有子とアグネラが！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01903C",
+   "offset": 102460,
+   "ptr": [
+    102504
+   ],
+   "jp": "{portrait:05}こっちから降りられそうだ{nl}ニャ！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 55,
+ "start": 133120,
+ "entries": [
+  {
+   "id": "comd_020804",
+   "offset": 133124,
+   "ptr": [
+    133780
+   ],
+   "jp": "{portrait:01}アグネラ・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020818",
+   "offset": 133144,
+   "ptr": [
+    133784
+   ],
+   "jp": "{portrait:05}なんだ？{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020824",
+   "offset": 133156,
+   "ptr": [
+    133788
+   ],
+   "jp": "{portrait:01}なんで鉄槌がオーバーロード{nl}したことを知っているの？{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02085C",
+   "offset": 133212,
+   "ptr": [
+    133792
+   ],
+   "jp": "{portrait:05}・・・そりゃ、{nl}・・・俺はあの時ガルードの{nl}近くにいたからな。{page}魔戦士とはいえ、魔力に関す{nl}る知識はあるさ・・・。{end}",
+   "en": "",
+   "max": 113,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0208D0",
+   "offset": 133328,
+   "ptr": [
+    133796
+   ],
+   "jp": "{portrait:02}・・・そう。{nl}なんか・・・。{end}",
+   "en": "",
+   "max": 30,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0208F0",
+   "offset": 133360,
+   "ptr": [
+    133800
+   ],
+   "jp": "{portrait:06}・・・なんだよ。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020904",
+   "offset": 133380,
+   "ptr": [
+    133804
+   ],
+   "jp": "{portrait:00}ううん、何でもないわ・・・。{nl}・・・こうなったら、レイマー{nl}のところに乗り込むしかないわ{nl}ね。{end}",
+   "en": "",
+   "max": 94,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020964",
+   "offset": 133476,
+   "ptr": [
+    133808
+   ],
+   "jp": "{portrait:05}そうだな。{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020974",
+   "offset": 133492,
+   "ptr": [
+    133812
+   ],
+   "jp": "{portrait:0E}あっ！　アンナ？！{nl}聖騎士像がみっかった？！{nl}・・・そう！　わかった、{nl}カイリに伝えるわ！！{end}",
+   "en": "",
+   "max": 92,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0209D4",
+   "offset": 133588,
+   "ptr": [
+    133816
+   ],
+   "jp": "{portrait:0C}リーマーが見つかったのか？！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0209F4",
+   "offset": 133620,
+   "ptr": [
+    133820
+   ],
+   "jp": "{portrait:03}何処なの？！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020A04",
+   "offset": 133636,
+   "ptr": [
+    133824
+   ],
+   "jp": "{portrait:0F}渋谷だって。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020A14",
+   "offset": 133652,
+   "ptr": [
+    133828
+   ],
+   "jp": "{portrait:08}渋谷って言っても広いわよ。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020A34",
+   "offset": 133684,
+   "ptr": [
+    133832
+   ],
+   "jp": "{portrait:0D}モハイ像って、言ってた。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020A50",
+   "offset": 133712,
+   "ptr": [
+    133836
+   ],
+   "jp": "{portrait:00}有子、案内してくれる？{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_020A6C",
+   "offset": 133740,
+   "ptr": [
+    133840
+   ],
+   "jp": "{portrait:09}うん、それじゃ、{nl}みんな行くわよ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 22,
+ "start": 49152,
+ "entries": [
+  {
+   "id": "comd_00C004",
+   "offset": 49156,
+   "ptr": [
+    50372
+   ],
+   "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（我声音で我を認知し{nl}我を受け入れよ！）{end}",
+   "en": "",
+   "max": 100,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C06C",
+   "offset": 49260,
+   "ptr": [
+    50376
+   ],
+   "jp": "{portrait:10}・・・いいぞ・・・！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C084",
+   "offset": 49284,
+   "ptr": [
+    50380
+   ],
+   "jp": "{portrait:0F}皆のもの聞くがよい、{nl}鉄槌は今、我の元でその力の{nl}鍵を開きつつある！{page}にえに捧じた１２体のモンス{nl}ターの魔力と、我が極めたる{nl}魔道の英知により、{page}古代の魔道器に封じられた{nl}無限の魔力を今こそ解き放つ{nl}時が来たのだ！！{page}そして、真の魔法王国たる{nl}秩序を我々の手で築き上げる{nl}のだ！！{end}",
+   "en": "",
+   "max": 272,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C198",
+   "offset": 49560,
+   "ptr": [
+    50384
+   ],
+   "jp": "{plain}{portrait:00}そんなのまやかしだわ！！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C1B8",
+   "offset": 49592,
+   "ptr": [
+    50388
+   ],
+   "jp": "{portrait:12}ン？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C1C4",
+   "offset": 49604,
+   "ptr": [
+    50392
+   ],
+   "jp": "{portrait:00}人はいまでも十分に魔法の{nl}恩恵を受け、共存している{nl}わ！！{page}過剰な魔力など、{nl}争いの元になるだけよ！！{end}",
+   "en": "",
+   "max": 101,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C22C",
+   "offset": 49708,
+   "ptr": [
+    50396
+   ],
+   "jp": "{portrait:0F}ホルツの娘か・・・？{nl}我々が魔力と共存しているだ{nl}と？{page}人間は進化するものだ、{nl}進化に応じた文化、能力、{nl}技術を手に入れるのが{nl}必然ではないのか？！{end}",
+   "en": "",
+   "max": 145,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C2C0",
+   "offset": 49856,
+   "ptr": [
+    50400
+   ],
+   "jp": "{portrait:00}そのために安定した世界を、{nl}力で改革する必要まである{nl}の？！{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C300",
+   "offset": 49920,
+   "ptr": [
+    50404
+   ],
+   "jp": "{portrait:0F}力は求められているのだ。{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C31C",
+   "offset": 49948,
+   "ptr": [
+    50408
+   ],
+   "jp": "{portrait:00}無理強いしているだけだわ！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C33C",
+   "offset": 49980,
+   "ptr": [
+    50412
+   ],
+   "jp": "{portrait:0F}私に賛同する者を見れば{nl}明らかだ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C364",
+   "offset": 50020,
+   "ptr": [
+    50416
+   ],
+   "jp": "{portrait:00}理想に酔っているだけだわ、{nl}一部の人間の為だけの理想{nl}世界など、人々は誰も受け{nl}入れてくれないわ！{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C3C8",
+   "offset": 50120,
+   "ptr": [
+    50420
+   ],
+   "jp": "{portrait:0F}愚かな・・・{nl}何とでもほざくがいい、{nl}もう幕は上がったのだ。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C408",
+   "offset": 50184,
+   "ptr": [
+    50424
+   ],
+   "jp": "{portrait:00}ボルト、バール、{nl}リーマー、クランク！{nl}私が召喚して敵を引き付け{nl}ます、{page}その間に・・・、{nl}鉄槌を封印して！{end}",
+   "en": "",
+   "max": 106,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C474",
+   "offset": 50292,
+   "ptr": [
+    50428
+   ],
+   "jp": "{portrait:09}まかせとけ！　カイリ！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C490",
+   "offset": 50320,
+   "ptr": [
+    50432
+   ],
+   "jp": "{portrait:05}死力を尽くします！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C4A8",
+   "offset": 50344,
+   "ptr": [
+    50436
+   ],
+   "jp": "{portrait:04}ニャーッ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00C4B8",
+   "offset": 50360,
+   "ptr": [
+    50440
+   ],
+   "jp": "{portrait:06}行くぞ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

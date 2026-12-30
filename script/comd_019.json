@@ -1,0 +1,287 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 19,
+ "start": 43008,
+ "entries": [
+  {
+   "id": "comd_00A804",
+   "offset": 43012,
+   "ptr": [
+    43812
+   ],
+   "jp": "{portrait:05}カイリ、すまん、{nl}イーズルに鉄槌を奪われた！{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A834",
+   "offset": 43060,
+   "ptr": [
+    43816
+   ],
+   "jp": "{portrait:00}陛下と姫様が無事だった{nl}だけでも、上出来だわ・・・。{end}",
+   "en": "",
+   "max": 54,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A86C",
+   "offset": 43116,
+   "ptr": [
+    43820
+   ],
+   "jp": "{portrait:0A}間に合わなかったか・・・。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A88C",
+   "offset": 43148,
+   "ptr": [
+    43824
+   ],
+   "jp": "{portrait:00}これからは・・・、{nl}もう守勢に回る必要も{nl}ないわね。{end}",
+   "en": "",
+   "max": 53,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A8C4",
+   "offset": 43204,
+   "ptr": [
+    43828
+   ],
+   "jp": "{portrait:07}討って出る、か！？{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A8DC",
+   "offset": 43228,
+   "ptr": [
+    43832
+   ],
+   "jp": "{portrait:00}ガルードが鉄槌の力を{nl}解放する前に、聖騎士の力で{nl}封印するしかないわ。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A924",
+   "offset": 43300,
+   "ptr": [
+    43836
+   ],
+   "jp": "{portrait:05}・・・{nl}それしかないだろう・・・。{page}{emotion:030D}陛下、ガルードの情報は？{end}",
+   "en": "",
+   "max": 64,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A968",
+   "offset": 43368,
+   "ptr": [
+    43840
+   ],
+   "jp": "{portrait:09}この城が攻められる直前の{nl}情報では、イデュエルの{nl}山に集結していると聞いたが。{end}",
+   "en": "",
+   "max": 79,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A9B8",
+   "offset": 43448,
+   "ptr": [
+    43844
+   ],
+   "jp": "{portrait:04}イデュエルか。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A9CC",
+   "offset": 43468,
+   "ptr": [
+    43848
+   ],
+   "jp": "{portrait:03}行くニャ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A9DC",
+   "offset": 43484,
+   "ptr": [
+    43852
+   ],
+   "jp": "{portrait:00}陛下、姫様、それでは。{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00A9F8",
+   "offset": 43512,
+   "ptr": [
+    43856
+   ],
+   "jp": "{portrait:09}騎士団長、{nl}すまぬ・・・。{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AA18",
+   "offset": 43544,
+   "ptr": [
+    43860
+   ],
+   "jp": "{portrait:0E}聖騎士の皆さん、{nl}どうかお願いします。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AA44",
+   "offset": 43588,
+   "ptr": [
+    43864
+   ],
+   "jp": "{portrait:04}はい！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AA50",
+   "offset": 43600,
+   "ptr": [
+    43868
+   ],
+   "jp": "{portrait:0F}カイリ、くれぐれも{nl}命は大切にしてください。{nl}私も父上も覚悟は出来て{nl}います・・・。{end}",
+   "en": "",
+   "max": 84,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AAA8",
+   "offset": 43688,
+   "ptr": [
+    43872
+   ],
+   "jp": "{portrait:01}姫様・・・。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AAB8",
+   "offset": 43704,
+   "ptr": [
+    43876
+   ],
+   "jp": "{portrait:0F}・・・必ず、{nl}必ず帰ってきてください。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AAE4",
+   "offset": 43748,
+   "ptr": [
+    43880
+   ],
+   "jp": "{portrait:03}わかっているニャ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AAFC",
+   "offset": 43772,
+   "ptr": [
+    43884
+   ],
+   "jp": "{portrait:08}姫様、誰に言ったんだ？{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00AB18",
+   "offset": 43800,
+   "ptr": [
+    43888
+   ],
+   "jp": "{portrait:06}さぁ？{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

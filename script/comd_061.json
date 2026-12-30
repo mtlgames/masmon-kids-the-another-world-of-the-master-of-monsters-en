@@ -1,0 +1,189 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 61,
+ "start": 147456,
+ "entries": [
+  {
+   "id": "comd_024004",
+   "offset": 147460,
+   "ptr": [
+    147812
+   ],
+   "jp": "{portrait:09}！！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02400C",
+   "offset": 147468,
+   "ptr": [
+    147816
+   ],
+   "jp": "{portrait:0F}何故だ！？{nl}何故起動しないっ！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024030",
+   "offset": 147504,
+   "ptr": [
+    147820
+   ],
+   "jp": "{portrait:03}レイマー！　無駄だ！{nl}絶対的な{color14}魔力{color15}不足だ！！{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024064",
+   "offset": 147556,
+   "ptr": [
+    147824
+   ],
+   "jp": "{portrait:02}？！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02406C",
+   "offset": 147564,
+   "ptr": [
+    147828
+   ],
+   "jp": "{portrait:10}クッ！！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024078",
+   "offset": 147576,
+   "ptr": [
+    147832
+   ],
+   "jp": "{portrait:0A}・・・レイマー様。{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024090",
+   "offset": 147600,
+   "ptr": [
+    147836
+   ],
+   "jp": "{portrait:0A}レイマー様・・・！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0240A8",
+   "offset": 147624,
+   "ptr": [
+    147840
+   ],
+   "jp": "{portrait:0F}エクリプス！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0240BC",
+   "offset": 147644,
+   "ptr": [
+    147844
+   ],
+   "jp": "{portrait:00}！！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0240C4",
+   "offset": 147652,
+   "ptr": [
+    147848
+   ],
+   "jp": "{portrait:03}エクリプス！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0240D8",
+   "offset": 147672,
+   "ptr": [
+    147852
+   ],
+   "jp": "{portrait:00}鉄槌が！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0240E8",
+   "offset": 147688,
+   "ptr": [
+    147856
+   ],
+   "jp": "{portrait:0E}き、ついに起動したぞっ！！{nl}エクリプス！！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_024118",
+   "offset": 147736,
+   "ptr": [
+    147860
+   ],
+   "jp": "{portrait:0B}レ、レイマー・・・様・・・{nl}ご、御武運を・・・{nl}・・・キャァァァァッ！！{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

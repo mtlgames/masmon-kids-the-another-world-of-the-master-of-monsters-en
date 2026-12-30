@@ -1,0 +1,49 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 27,
+ "start": 61440,
+ "entries": [
+  {
+   "id": "comd_00F004",
+   "offset": 61444,
+   "ptr": [
+    61576
+   ],
+   "jp": "{plain}{portrait:0D}クヒヒヒヒッ！{nl}やっときましたね、{nl}カイリ殿。{page}体育館で歓迎式典でも{nl}開くとしましょう。{end}",
+   "en": "",
+   "max": 88,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F060",
+   "offset": 61536,
+   "ptr": [
+    61580
+   ],
+   "jp": "{portrait:00}その声は、ガリ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00F074",
+   "offset": 61556,
+   "ptr": [
+    61584
+   ],
+   "jp": "{portrait:05}行ってみよう！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "file": "PRE.BIN",
+ "entries": [
+  {
+   "id": "pre_014BBC",
+   "offset": 84924,
+   "ptr": [],
+   "jp": "呪文書{nl}ショップ{nl}セーブ{nl}ロード{nl}コンフィグ{nl}ミッション{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_menu",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C64",
+   "offset": 85092,
+   "ptr": [],
+   "jp": "装備{nl}調べる{nl}捨てる{end}",
+   "en": "",
+   "max": 19,
+   "box": "pre_menu",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_014C78",
+   "offset": 85112,
+   "ptr": [],
+   "jp": "装備{nl}はずす{end}",
+   "en": "",
+   "max": 12,
+   "box": "pre_menu",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

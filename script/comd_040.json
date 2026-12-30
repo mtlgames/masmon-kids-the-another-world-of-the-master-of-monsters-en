@@ -1,0 +1,287 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 40,
+ "start": 92160,
+ "entries": [
+  {
+   "id": "comd_016804",
+   "offset": 92164,
+   "ptr": [
+    93088
+   ],
+   "jp": "{portrait:07}・・・！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016810",
+   "offset": 92176,
+   "ptr": [
+    93092
+   ],
+   "jp": "{portrait:09}・・・運が悪かったな・・・。{nl}こんな所で、出くわすとはな。{end}",
+   "en": "",
+   "max": 60,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016850",
+   "offset": 92240,
+   "ptr": [
+    93096
+   ],
+   "jp": "{portrait:07}クッ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01685C",
+   "offset": 92252,
+   "ptr": [
+    93100
+   ],
+   "jp": "{portrait:0A}・・・安心しろ、{nl}すぐに仲間も貴様の元に送{nl}ってやる。{end}",
+   "en": "",
+   "max": 55,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016894",
+   "offset": 92308,
+   "ptr": [
+    93104
+   ],
+   "jp": "{portrait:07}私も聖騎士の端くれだ、{nl}おまえ如きに簡単にやられ{nl}ると思うな！！{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0168D8",
+   "offset": 92376,
+   "ptr": [
+    93108
+   ],
+   "jp": "{portrait:0A}フッ！{nl}・・・坊主、いい度胸だ。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0168FC",
+   "offset": 92412,
+   "ptr": [
+    93112
+   ],
+   "jp": "{portrait:07}聖騎士バールだ！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016910",
+   "offset": 92432,
+   "ptr": [
+    93116
+   ],
+   "jp": "{portrait:0A}フッ・・・その度胸には敬{nl}意を払う必要があるな。{nl}俺の名はエスルカルドゥ、貴様{nl}とはグエナで会っているな。{page}こいつが、我が友{color14}ギル{color15}だ。{end}",
+   "en": "",
+   "max": 133,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016998",
+   "offset": 92568,
+   "ptr": [
+    93120
+   ],
+   "jp": "{plain}{portrait:FF}{pitch:00}本当だって、ドラゴンが飛{nl}んでいたんだって！{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0169CC",
+   "offset": 92620,
+   "ptr": [
+    93124
+   ],
+   "jp": "{plain}{portrait:FF}{pitch:06}まだ、酔っ払っていたんじゃ{nl}ニャいのか？{end}",
+   "en": "",
+   "max": 45,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0169FC",
+   "offset": 92668,
+   "ptr": [
+    93128
+   ],
+   "jp": "{plain}{portrait:FF}{pitch:02}今ひとつ信用できないわ・{nl}・・。{end}",
+   "en": "",
+   "max": 37,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016A24",
+   "offset": 92708,
+   "ptr": [
+    93132
+   ],
+   "jp": "{plain}{portrait:FF}{pitch:00}頼むよ、信じてくれよ、{nl}カイリ！{end}",
+   "en": "",
+   "max": 37,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016A4C",
+   "offset": 92748,
+   "ptr": [
+    93136
+   ],
+   "jp": "{portrait:08}カイリ！？　ボルト！？{nl}そこにいるのか？！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016A7C",
+   "offset": 92796,
+   "ptr": [
+    93140
+   ],
+   "jp": "{plain}{portrait:FF}{pitch:06}バールの声だニャ！{end}",
+   "en": "",
+   "max": 24,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016A98",
+   "offset": 92824,
+   "ptr": [
+    93144
+   ],
+   "jp": "{portrait:00}バール！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016AA8",
+   "offset": 92840,
+   "ptr": [
+    93148
+   ],
+   "jp": "{portrait:02}だろっ！{nl}俺の言った通りだろ！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016ACC",
+   "offset": 92876,
+   "ptr": [
+    93152
+   ],
+   "jp": "{portrait:04}バール、{nl}大丈夫かニャ？！{end}",
+   "en": "",
+   "max": 28,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016AEC",
+   "offset": 92908,
+   "ptr": [
+    93156
+   ],
+   "jp": "{portrait:0A}・・・バール、{nl}運が残っていて良かったな。{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016B1C",
+   "offset": 92956,
+   "ptr": [
+    93160
+   ],
+   "jp": "{portrait:06}あぁ、・・・運がなくなっ{nl}たのは、お前かもしれないな、{nl}エスカルドゥ！{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_016B64",
+   "offset": 93028,
+   "ptr": [
+    93164
+   ],
+   "jp": "{portrait:09}フッ！・・・それなら、{nl}俺が竜騎士の誇りを賭けるま{nl}でよ。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

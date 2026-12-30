@@ -1,0 +1,77 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 3,
+ "start": 8192,
+ "entries": [
+  {
+   "id": "comd_002004",
+   "offset": 8196,
+   "ptr": [
+    8344
+   ],
+   "jp": "{portrait:06}なんだにゃ？　今の奴？{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002020",
+   "offset": 8224,
+   "ptr": [
+    8348
+   ],
+   "jp": "{portrait:02}・・・{nl}一応、エンケルの部下よ。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002044",
+   "offset": 8260,
+   "ptr": [
+    8352
+   ],
+   "jp": "{portrait:06}総動員だニャ。{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_002058",
+   "offset": 8280,
+   "ptr": [
+    8356
+   ],
+   "jp": "{portrait:02}・・・{nl}そういう意味では、そうね、{nl}急ぎましょう。{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00208C",
+   "offset": 8332,
+   "ptr": [
+    8360
+   ],
+   "jp": "{portrait:04}ニャ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

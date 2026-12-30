@@ -1,0 +1,1328 @@
+{
+ "file": "PRE.BIN",
+ "entries": [
+  {
+   "id": "pre_00001C",
+   "offset": 28,
+   "ptr": [
+    78156
+   ],
+   "jp": "自分の周囲１個所に、{nl}サモンサークルを書き起こせる。{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000054",
+   "offset": 84,
+   "ptr": [
+    78144,
+    78148,
+    78152
+   ],
+   "jp": "巨大な地震を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 56,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000090",
+   "offset": 144,
+   "ptr": [
+    78132,
+    78136,
+    78140
+   ],
+   "jp": "重力異常を起こし、{nl}敵１体に瀕死のダメージを与える{end}",
+   "en": "",
+   "max": 50,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0000C4",
+   "offset": 196,
+   "ptr": [
+    78124,
+    78128
+   ],
+   "jp": "地震とマグマで、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 48,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0000F8",
+   "offset": 248,
+   "ptr": [
+    78116,
+    78120
+   ],
+   "jp": "大地の悲しみを集中させ、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000130",
+   "offset": 304,
+   "ptr": [
+    78108,
+    78112
+   ],
+   "jp": "木々の香気で、{nl}敵に大ダメージを与え、{nl}石化させる{end}",
+   "en": "",
+   "max": 49,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000164",
+   "offset": 356,
+   "ptr": [
+    78100,
+    78104
+   ],
+   "jp": "大きな地震を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 56,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0001A0",
+   "offset": 416,
+   "ptr": [
+    78092,
+    78096
+   ],
+   "jp": "木々の香気で、{nl}敵１体に大ダメージを与え、{nl}混乱に陥れる{end}",
+   "en": "",
+   "max": 55,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0001D8",
+   "offset": 472,
+   "ptr": [
+    78084,
+    78088
+   ],
+   "jp": "岩石を降らせて、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000208",
+   "offset": 520,
+   "ptr": [
+    78076,
+    78080
+   ],
+   "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}視界を奪う{end}",
+   "en": "",
+   "max": 51,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00023C",
+   "offset": 572,
+   "ptr": [
+    78068,
+    78072
+   ],
+   "jp": "地震を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 48,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000270",
+   "offset": 624,
+   "ptr": [
+    78060,
+    78064
+   ],
+   "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}マヒに陥らせる{end}",
+   "en": "",
+   "max": 55,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0002A8",
+   "offset": 680,
+   "ptr": [
+    78052,
+    78056
+   ],
+   "jp": "海の悲しみを集中させ、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 48,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0002DC",
+   "offset": 732,
+   "ptr": [
+    78044,
+    78048
+   ],
+   "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}眠りに陥らせる{end}",
+   "en": "",
+   "max": 55,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000314",
+   "offset": 788,
+   "ptr": [
+    78036,
+    78040
+   ],
+   "jp": "森の悲しみを集中させ、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 48,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000348",
+   "offset": 840,
+   "ptr": [
+    78020,
+    78024,
+    78028,
+    78032
+   ],
+   "jp": "木々の香気で、{nl}味方１体を回復させる{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000370",
+   "offset": 880,
+   "ptr": [
+    78012,
+    78016
+   ],
+   "jp": "木の槍で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000398",
+   "offset": 920,
+   "ptr": [
+    78000,
+    78004,
+    78008
+   ],
+   "jp": "仲間１体を、{nl}瞬間移動させる{end}",
+   "en": "",
+   "max": 28,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0003B8",
+   "offset": 952,
+   "ptr": [
+    77988,
+    77992,
+    77996
+   ],
+   "jp": "巨大な竜巻で、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0003E8",
+   "offset": 1000,
+   "ptr": [
+    77976,
+    77980,
+    77984
+   ],
+   "jp": "高熱の電光で、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000414",
+   "offset": 1044,
+   "ptr": [
+    77964,
+    77968,
+    77972
+   ],
+   "jp": "電撃の嵐を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 54,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00044C",
+   "offset": 1100,
+   "ptr": [
+    77956,
+    77960
+   ],
+   "jp": "風神の剣を召喚し、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00047C",
+   "offset": 1148,
+   "ptr": [
+    77944,
+    77948,
+    77952
+   ],
+   "jp": "竜巻を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 50,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0004B0",
+   "offset": 1200,
+   "ptr": [
+    77932,
+    77936,
+    77940
+   ],
+   "jp": "巨大な落雷で、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0004E0",
+   "offset": 1248,
+   "ptr": [
+    77920,
+    77924,
+    77928
+   ],
+   "jp": "巨大な電撃で、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00050C",
+   "offset": 1292,
+   "ptr": [
+    77912,
+    77916
+   ],
+   "jp": "電撃のショックで、{nl}敵１体に大ダメージを与え、{nl}マヒに陥らせる{end}",
+   "en": "",
+   "max": 61,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00054C",
+   "offset": 1356,
+   "ptr": [
+    77904,
+    77908
+   ],
+   "jp": "落雷の雨で、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000578",
+   "offset": 1400,
+   "ptr": [
+    77896,
+    77900
+   ],
+   "jp": "小さな竜巻を引き起こし、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0005B0",
+   "offset": 1456,
+   "ptr": [
+    77888,
+    77892
+   ],
+   "jp": "落雷で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 34,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0005D4",
+   "offset": 1492,
+   "ptr": [
+    77880,
+    77884
+   ],
+   "jp": "突風の刃で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 38,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0005FC",
+   "offset": 1532,
+   "ptr": [
+    77872,
+    77876
+   ],
+   "jp": "電撃で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 34,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000620",
+   "offset": 1568,
+   "ptr": [
+    77860,
+    77864,
+    77868
+   ],
+   "jp": "聖なる力で、{nl}味方１体を非常に大きく回復させる{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000650",
+   "offset": 1616,
+   "ptr": [
+    77836,
+    77840,
+    77844
+   ],
+   "jp": "聖なる力で、{nl}複数の味方を回復させる{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000678",
+   "offset": 1656,
+   "ptr": [
+    77828,
+    77832
+   ],
+   "jp": "聖なる力で、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0006A8",
+   "offset": 1704,
+   "ptr": [
+    77812,
+    77816,
+    77848,
+    77852,
+    77856
+   ],
+   "jp": "聖なる力で、{nl}味方１体を大きく回復させる{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0006D4",
+   "offset": 1748,
+   "ptr": [
+    77796,
+    77800
+   ],
+   "jp": "聖なる力で、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000700",
+   "offset": 1792,
+   "ptr": [
+    77784,
+    77788,
+    77792
+   ],
+   "jp": "聖なる力で、{nl}敵１体にダメージを与え、{nl}混乱に陥らせる{end}",
+   "en": "",
+   "max": 53,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000738",
+   "offset": 1848,
+   "ptr": [
+    77776,
+    77780,
+    77804,
+    77808,
+    77820,
+    77824
+   ],
+   "jp": "聖なる力で、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000764",
+   "offset": 1892,
+   "ptr": [
+    77764,
+    77768,
+    77772
+   ],
+   "jp": "聖なる力で、{nl}魔法攻撃のダメージを軽減させる{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000794",
+   "offset": 1940,
+   "ptr": [
+    77752,
+    77756,
+    77760
+   ],
+   "jp": "聖なる力で、{nl}直接攻撃のダメージを軽減させる{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0007C4",
+   "offset": 1988,
+   "ptr": [
+    77740,
+    77744,
+    77748
+   ],
+   "jp": "聖なる癒しで、{nl}味方１体の状態を回復させる{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0007F0",
+   "offset": 2032,
+   "ptr": [
+    77732,
+    77736
+   ],
+   "jp": "聖なる光で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 38,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000818",
+   "offset": 2072,
+   "ptr": [
+    77700,
+    77704,
+    77708,
+    77712,
+    77716,
+    77720,
+    77724,
+    77728
+   ],
+   "jp": "聖なる回復の力で、{nl}味方１体を少し回復させる{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000848",
+   "offset": 2120,
+   "ptr": [
+    77692,
+    77696
+   ],
+   "jp": "聖なる力で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 38,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000870",
+   "offset": 2160,
+   "ptr": [
+    77680,
+    77684,
+    77688
+   ],
+   "jp": "絶対０度の冷気で、{nl}複数の敵に瀕死のダメージを与える{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0008A8",
+   "offset": 2216,
+   "ptr": [
+    77668,
+    77672,
+    77676
+   ],
+   "jp": "瞬時に敵を凍らせ、{nl}瀕死のダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0008D4",
+   "offset": 2260,
+   "ptr": [
+    77656,
+    77660,
+    77664
+   ],
+   "jp": "氷の弾丸で、{nl}敵１体に瀕死のダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000904",
+   "offset": 2308,
+   "ptr": [
+    77644,
+    77648,
+    77652
+   ],
+   "jp": "氷の竜巻を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 52,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00093C",
+   "offset": 2364,
+   "ptr": [
+    77632,
+    77636,
+    77640
+   ],
+   "jp": "敵を氷漬けにし、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00096C",
+   "offset": 2412,
+   "ptr": [
+    77620,
+    77624,
+    77628
+   ],
+   "jp": "氷の槍で、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 38,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000994",
+   "offset": 2452,
+   "ptr": [
+    77608,
+    77612,
+    77616
+   ],
+   "jp": "氷の渦で、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 38,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0009BC",
+   "offset": 2492,
+   "ptr": [
+    77600,
+    77604,
+    78160
+   ],
+   "jp": "冷気で凍らせ、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_0009EC",
+   "offset": 2540,
+   "ptr": [
+    77588,
+    77592,
+    77596
+   ],
+   "jp": "冷気で凍らせ、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000A18",
+   "offset": 2584,
+   "ptr": [
+    77576,
+    77580,
+    77584
+   ],
+   "jp": "氷の槍で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000A40",
+   "offset": 2624,
+   "ptr": [
+    77568,
+    77572
+   ],
+   "jp": "冷気で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 34,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000A64",
+   "offset": 2660,
+   "ptr": [
+    77560,
+    77564
+   ],
+   "jp": "魔星の炎を降り注がせ、{nl}広範囲の敵に瀕死のダメージを与える{end}",
+   "en": "",
+   "max": 58,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000AA0",
+   "offset": 2720,
+   "ptr": [
+    77552,
+    77556
+   ],
+   "jp": "反粒子の対消滅反応で、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 54,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000AD8",
+   "offset": 2776,
+   "ptr": [
+    77544,
+    77548
+   ],
+   "jp": "超高熱の爆発を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 58,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000B14",
+   "offset": 2836,
+   "ptr": [
+    77536,
+    77540
+   ],
+   "jp": "灼熱のマグマを呼び起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 58,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000B50",
+   "offset": 2896,
+   "ptr": [
+    77528,
+    77532
+   ],
+   "jp": "核融合反応を起こさせ、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 54,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000B88",
+   "offset": 2952,
+   "ptr": [
+    77520,
+    77524
+   ],
+   "jp": "高熱の火球で、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000BB4",
+   "offset": 2996,
+   "ptr": [
+    77512,
+    77516
+   ],
+   "jp": "炎の竜巻を起こし、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 50,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000BE8",
+   "offset": 3048,
+   "ptr": [
+    77504,
+    77508
+   ],
+   "jp": "大きな爆発を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 54,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000C20",
+   "offset": 3104,
+   "ptr": [
+    77496,
+    77500
+   ],
+   "jp": "炎の嵐を起こし、{nl}複数の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000C50",
+   "offset": 3152,
+   "ptr": [
+    77488,
+    77492
+   ],
+   "jp": "炎の矢で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000C78",
+   "offset": 3192,
+   "ptr": [
+    77480,
+    77484
+   ],
+   "jp": "炎の壁を作り出し、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000CA8",
+   "offset": 3240,
+   "ptr": [
+    77472,
+    77476
+   ],
+   "jp": "炎の渦を巻き起こし、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 48,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000CDC",
+   "offset": 3292,
+   "ptr": [
+    77464,
+    77468
+   ],
+   "jp": "爆発の高熱で、{nl}敵１体にダメージを与え、{nl}マヒに陥らせる{end}",
+   "en": "",
+   "max": 55,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000D14",
+   "offset": 3348,
+   "ptr": [
+    77456,
+    77460
+   ],
+   "jp": "火の玉で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000D3C",
+   "offset": 3388,
+   "ptr": [
+    77448,
+    77452
+   ],
+   "jp": "爆発を引き起こし、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 44,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000D6C",
+   "offset": 3436,
+   "ptr": [
+    77440,
+    77444
+   ],
+   "jp": "火柱を起こし、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000D98",
+   "offset": 3480,
+   "ptr": [
+    77432,
+    77436
+   ],
+   "jp": "暗黒の力で、{nl}魔法攻撃のダメージを軽減する{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000DC4",
+   "offset": 3524,
+   "ptr": [
+    77424,
+    77428
+   ],
+   "jp": "暗黒の力で、{nl}直接攻撃のダメージを軽減する{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000DF0",
+   "offset": 3568,
+   "ptr": [
+    77412,
+    77416,
+    77420
+   ],
+   "jp": "魔界のエネルギーを流出させ、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 60,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000E30",
+   "offset": 3632,
+   "ptr": [
+    77400,
+    77404,
+    77408
+   ],
+   "jp": "魔界の門の圧力で、{nl}広範囲の敵に大ダメージを与える{end}",
+   "en": "",
+   "max": 50,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000E64",
+   "offset": 3684,
+   "ptr": [
+    77392,
+    77396
+   ],
+   "jp": "地獄の雷で、{nl}敵１体に大ダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000E90",
+   "offset": 3728,
+   "ptr": [
+    77380,
+    77384,
+    77388
+   ],
+   "jp": "地獄の炎で、{nl}広範囲の敵を焼き尽くす{end}",
+   "en": "",
+   "max": 36,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000EB8",
+   "offset": 3768,
+   "ptr": [
+    77368,
+    77372,
+    77376
+   ],
+   "jp": "狂気の叫びで、{nl}敵１体ににダメージを与え、{nl}マヒに陥らせる{end}",
+   "en": "",
+   "max": 57,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000EF4",
+   "offset": 3828,
+   "ptr": [
+    77356,
+    77360,
+    77364
+   ],
+   "jp": "死の爆炎で、{nl}複数の敵にダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000F20",
+   "offset": 3872,
+   "ptr": [
+    77344,
+    77348,
+    77352
+   ],
+   "jp": "暗黒面の誘惑で、{nl}敵１体ににダメージを与え、{nl}恐慌に陥らせる{end}",
+   "en": "",
+   "max": 59,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000F5C",
+   "offset": 3932,
+   "ptr": [
+    77332,
+    77336,
+    77340
+   ],
+   "jp": "強烈な毒素で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 40,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000F88",
+   "offset": 3976,
+   "ptr": [
+    77320,
+    77324,
+    77328
+   ],
+   "jp": "暗黒物質を生成し、{nl}敵１体にダメージを与え、{nl}視界を奪う{end}",
+   "en": "",
+   "max": 55,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000FC0",
+   "offset": 4032,
+   "ptr": [
+    77308,
+    77312,
+    77316
+   ],
+   "jp": "暗黒の衝撃波で、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 42,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_000FEC",
+   "offset": 4076,
+   "ptr": [
+    77296,
+    77300,
+    77304
+   ],
+   "jp": "死の炎を引き起こし、{nl}敵１体にダメージを与える{end}",
+   "en": "",
+   "max": 46,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_00101C",
+   "offset": 4124,
+   "ptr": [
+    77292
+   ],
+   "jp": "　{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_descriptions",
+   "speaker": "",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

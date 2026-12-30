@@ -1,0 +1,35 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 221,
+ "start": 4032512,
+ "entries": [
+  {
+   "id": "chr_3D8804",
+   "offset": 4032516,
+   "ptr": [
+    4032616
+   ],
+   "jp": "{portrait:02}カイリ様、{nl}お役に立てなくてすみません！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_3D8830",
+   "offset": 4032560,
+   "ptr": [
+    4032620
+   ],
+   "jp": "{portrait:01}きゃーっ！！{nl}こんなところで{nl}やられちゃうなんて！！{end}",
+   "en": "",
+   "max": 53,
+   "box": "battle_quote",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

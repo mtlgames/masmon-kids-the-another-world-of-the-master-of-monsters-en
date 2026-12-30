@@ -1,0 +1,371 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 31,
+ "start": 69632,
+ "entries": [
+  {
+   "id": "comd_011004",
+   "offset": 69636,
+   "ptr": [
+    70908
+   ],
+   "jp": "{portrait:14}ウニャー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_14",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011014",
+   "offset": 69652,
+   "ptr": [
+    70912
+   ],
+   "jp": "{portrait:15}カイリ！{nl}見つけてもらえないかと{nl}思ったニャ。{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_15",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011044",
+   "offset": 69700,
+   "ptr": [
+    70916
+   ],
+   "jp": "{portrait:0F}ネ、ネ、ネ、ネ、ネ、ネコが{nl}しゃべってる・・・。{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011078",
+   "offset": 69752,
+   "ptr": [
+    70920
+   ],
+   "jp": "{portrait:19}・・・、道理で盗人が欲し{nl}がる訳じゃな・・・、{nl}ありがたやありがたや・・・。{end}",
+   "en": "",
+   "max": 77,
+   "box": "dialogue",
+   "speaker": "portrait_19",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0110C8",
+   "offset": 69832,
+   "ptr": [
+    70924
+   ],
+   "jp": "{portrait:13}お前が有子だな、{nl}仲良くしてくれニャ。{end}",
+   "en": "",
+   "max": 40,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0110F4",
+   "offset": 69876,
+   "ptr": [
+    70928
+   ],
+   "jp": "{portrait:0E}・・・う、うん。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011108",
+   "offset": 69896,
+   "ptr": [
+    70932
+   ],
+   "jp": "{portrait:13}ところでカイリ、{nl}大きな建物でレイマーが人{nl}を集めてるニャ。{end}",
+   "en": "",
+   "max": 61,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011148",
+   "offset": 69960,
+   "ptr": [
+    70936
+   ],
+   "jp": "{portrait:01}石像化で、見えたの？{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011160",
+   "offset": 69984,
+   "ptr": [
+    70940
+   ],
+   "jp": "{portrait:13}そうだニャ。{nl}人がたくさんいる、{nl}キラキラ光る城みたいな家{nl}だニャ。{end}",
+   "en": "",
+   "max": 68,
+   "box": "dialogue",
+   "speaker": "portrait_13",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0111A8",
+   "offset": 70056,
+   "ptr": [
+    70944
+   ],
+   "jp": "{portrait:10}うーん、多分、{nl}公会堂の事じゃないかな？{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_10",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0111D4",
+   "offset": 70100,
+   "ptr": [
+    70948
+   ],
+   "jp": "{portrait:18}うむ、このあたりで人が{nl}たくさん集まるのは、{nl}駅前近辺と公会堂じゃな。{end}",
+   "en": "",
+   "max": 71,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01121C",
+   "offset": 70172,
+   "ptr": [
+    70952
+   ],
+   "jp": "{portrait:07}多分、レイマーは人を集めて、{nl}ガリにでも操らせるんじゃな{nl}いか？{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011260",
+   "offset": 70240,
+   "ptr": [
+    70956
+   ],
+   "jp": "{portrait:16}それはありえるニャ。{nl}お前も人形じゃニャいのか？{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011294",
+   "offset": 70292,
+   "ptr": [
+    70960
+   ],
+   "jp": "{portrait:0C}なっ、何いってんだよ、{nl}俺はカイリに忠誠を誓った{nl}んだ。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0112D0",
+   "offset": 70352,
+   "ptr": [
+    70964
+   ],
+   "jp": "{portrait:16}本当かニャ？{nl}嘘だったらこの場で{nl}叩き斬るニャ。{end}",
+   "en": "",
+   "max": 49,
+   "box": "dialogue",
+   "speaker": "portrait_16",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011304",
+   "offset": 70404,
+   "ptr": [
+    70968
+   ],
+   "jp": "{portrait:0C}カイリーッ、{nl}何とかいってやってくれよ。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011330",
+   "offset": 70448,
+   "ptr": [
+    70972
+   ],
+   "jp": "{portrait:04}そうね、・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011344",
+   "offset": 70468,
+   "ptr": [
+    70976
+   ],
+   "jp": "{portrait:0B}考え込むなよ！{nl}学校で一緒に戦ったじゃな{nl}いかぁ、頼むよ、{nl}カイリ様。{end}",
+   "en": "",
+   "max": 70,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01138C",
+   "offset": 70540,
+   "ptr": [
+    70980
+   ],
+   "jp": "{portrait:11}女の敵だし。{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_11",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01139C",
+   "offset": 70556,
+   "ptr": [
+    70984
+   ],
+   "jp": "{portrait:17}斬った方がよさそうだニャ。{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_17",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0113BC",
+   "offset": 70588,
+   "ptr": [
+    70988
+   ],
+   "jp": "{portrait:05}少なくとも、{nl}今は大丈夫そうね。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0113E0",
+   "offset": 70624,
+   "ptr": [
+    70992
+   ],
+   "jp": "{portrait:00}それよりも、公会堂って所{nl}に偵察に行った方がよさそ{nl}うね。{end}",
+   "en": "",
+   "max": 59,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01141C",
+   "offset": 70684,
+   "ptr": [
+    70996
+   ],
+   "jp": "{portrait:09}フーっ・・・。{nl}よし！　行こう！{nl}行って、この身の潔白を{nl}証明して見せる！{end}",
+   "en": "",
+   "max": 74,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_011468",
+   "offset": 70760,
+   "ptr": [
+    71000
+   ],
+   "jp": "{portrait:18}では、ワシが案内して{nl}進ぜよう。{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_18",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01148C",
+   "offset": 70796,
+   "ptr": [
+    71004
+   ],
+   "jp": "{portrait:12}とうさん・・・。{nl}ごめんね、カイリ、{nl}好奇心旺盛なのよ・・・。{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_12",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0114CC",
+   "offset": 70860,
+   "ptr": [
+    71008
+   ],
+   "jp": "{portrait:00}仲間が増えて心強いわ、{nl}さぁ、行きましょう。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

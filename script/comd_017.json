@@ -1,0 +1,21 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 17,
+ "start": 38912,
+ "entries": [
+  {
+   "id": "comd_009804",
+   "offset": 38916,
+   "ptr": [
+    38948
+   ],
+   "jp": "{portrait:00}さぁ！　城に急ぎましょう！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "file": "SLPS_014.26",
+ "stride": 11,
+ "entries": [
+  {
+   "id": "exe_003D80",
+   "offset": 15744,
+   "ptr": [],
+   "jp": "　　　　　{nul}",
+   "en": "",
+   "max": 11,
+   "box": "rdata_blanks",
+   "speaker": "",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

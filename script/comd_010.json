@@ -1,0 +1,147 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 10,
+ "start": 22528,
+ "entries": [
+  {
+   "id": "comd_005804",
+   "offset": 22532,
+   "ptr": [
+    23184
+   ],
+   "jp": "{portrait:0F}姐さん、奴等がきました！{nl}男２人、女１人、それと{nl}見たこともない巨大な猫一匹。{end}",
+   "en": "",
+   "max": 79,
+   "box": "dialogue",
+   "speaker": "portrait_0F",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005854",
+   "offset": 22612,
+   "ptr": [
+    23188
+   ],
+   "jp": "{portrait:0C}・・・エンケルの言ってた{nl}通りだ、間違いないね。{nl}ドラゴンを戦闘配置！！{nl}エスカルドゥは側面から支援！{end}",
+   "en": "",
+   "max": 102,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0058BC",
+   "offset": 22716,
+   "ptr": [
+    23192
+   ],
+   "jp": "{portrait:05}敵だニャ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0058CC",
+   "offset": 22732,
+   "ptr": [
+    23196
+   ],
+   "jp": "{portrait:07}ドラゴン部隊か！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0058E0",
+   "offset": 22752,
+   "ptr": [
+    23200
+   ],
+   "jp": "{portrait:01}フリース！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0058F0",
+   "offset": 22768,
+   "ptr": [
+    23204
+   ],
+   "jp": "{portrait:0C}魔法騎士団長、{nl}もう観念をおし！{nl}伝説の聖騎士だかなんだか{nl}知らないけど、{page}ロッタイト最強の傭兵、{nl}竜騎士部隊が相手になるよ！{end}",
+   "en": "",
+   "max": 124,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005970",
+   "offset": 22896,
+   "ptr": [
+    23208
+   ],
+   "jp": "{portrait:01}傭兵のあなたたちが{nl}ガルードに与する必要など{nl}ないじゃないの！{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0059B0",
+   "offset": 22960,
+   "ptr": [
+    23212
+   ],
+   "jp": "{portrait:0D}フッ！{nl}{color14}傭兵{color15}だからこそ、{nl}{color14}戦い{color15}のある国が、{nl}必要なんじゃないの！{page}野郎共！{nl}ぬかるんじゃないよ！{end}",
+   "en": "",
+   "max": 98,
+   "box": "dialogue",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005A14",
+   "offset": 23060,
+   "ptr": [
+    23216
+   ],
+   "jp": "{portrait:0A}・・・ドラゴン相手に、{nl}この手勢では分が悪すぎる！{nl}カイリ、ここはあの船に乗り{nl}込んでこの場を脱出しよう！{end}",
+   "en": "",
+   "max": 106,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_005A80",
+   "offset": 23168,
+   "ptr": [
+    23220
+   ],
+   "jp": "{portrait:01}わかったわ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

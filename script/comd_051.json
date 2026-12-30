@@ -1,0 +1,77 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 51,
+ "start": 122880,
+ "entries": [
+  {
+   "id": "comd_01E004",
+   "offset": 122884,
+   "ptr": [
+    123100
+   ],
+   "jp": "{portrait:01}今回は、さすがに逃げ切れな{nl}かったようだな。{end}",
+   "en": "",
+   "max": 46,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E034",
+   "offset": 122932,
+   "ptr": [
+    123104
+   ],
+   "jp": "{portrait:00}・・・そうね。{nl}ガリは最後に何を言おうとし{nl}たのかしら・・・。{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E074",
+   "offset": 122996,
+   "ptr": [
+    123108
+   ],
+   "jp": "{portrait:02}・・・、{nl}ただの戯れ言だろ？！{end}",
+   "en": "",
+   "max": 32,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E098",
+   "offset": 123032,
+   "ptr": [
+    123112
+   ],
+   "jp": "{portrait:06}わからん。{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01E0A8",
+   "offset": 123048,
+   "ptr": [
+    123116
+   ],
+   "jp": "{portrait:00}いいわ、先ずは鉄槌を奪還し{nl}てから考えましょう！{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

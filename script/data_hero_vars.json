@@ -1,0 +1,131 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0ED078",
+   "offset": 970872,
+   "ptr": [
+    970960
+   ],
+   "jp": "カイリ{return}",
+   "en": "",
+   "max": 7,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED080",
+   "offset": 970880,
+   "ptr": [
+    970964
+   ],
+   "jp": "アグネラ{return}",
+   "en": "",
+   "max": 9,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED08C",
+   "offset": 970892,
+   "ptr": [
+    970968
+   ],
+   "jp": "バーサ{return}",
+   "en": "",
+   "max": 7,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED094",
+   "offset": 970900,
+   "ptr": [
+    970972
+   ],
+   "jp": "エグシーヌ{return}",
+   "en": "",
+   "max": 11,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED0A0",
+   "offset": 970912,
+   "ptr": [
+    970976
+   ],
+   "jp": "ミラ{return}",
+   "en": "",
+   "max": 5,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED0A8",
+   "offset": 970920,
+   "ptr": [
+    970980
+   ],
+   "jp": "アンナ{return}",
+   "en": "",
+   "max": 7,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED0B0",
+   "offset": 970928,
+   "ptr": [
+    970984
+   ],
+   "jp": "モーリン{return}",
+   "en": "",
+   "max": 9,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED0BC",
+   "offset": 970940,
+   "ptr": [
+    970988
+   ],
+   "jp": "ベル{return}",
+   "en": "",
+   "max": 5,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0ED0C4",
+   "offset": 970948,
+   "ptr": [
+    970992
+   ],
+   "jp": "デューン{return}",
+   "en": "",
+   "max": 9,
+   "box": "data_hero_vars",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

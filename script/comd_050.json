@@ -1,0 +1,231 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 50,
+ "start": 120832,
+ "entries": [
+  {
+   "id": "comd_01D804",
+   "offset": 120836,
+   "ptr": [
+    121904
+   ],
+   "jp": "{portrait:04}クククッ、ここよー。{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D81C",
+   "offset": 120860,
+   "ptr": [
+    121908
+   ],
+   "jp": "{portrait:05}最上階が空中庭園とかになっ{nl}ているグワッ！{end}",
+   "en": "",
+   "max": 44,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D84C",
+   "offset": 120908,
+   "ptr": [
+    121912
+   ],
+   "jp": "{portrait:08}クヒヒヒヒッ！{nl}まさかここをかぎ付けてくる{nl}とは思いませんでしたよ。{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D894",
+   "offset": 120980,
+   "ptr": [
+    121916
+   ],
+   "jp": "{portrait:00}ガリ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D8A0",
+   "offset": 120992,
+   "ptr": [
+    121920
+   ],
+   "jp": "{portrait:03}またオマエか！{nl}どうせ逃げるなら今のうちに{nl}しろ！{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D8D4",
+   "offset": 121044,
+   "ptr": [
+    121924
+   ],
+   "jp": "{portrait:08}クヒヒヒヒッ！{nl}逃げる？！　冗談がお上手で{nl}・・・。{end}",
+   "en": "",
+   "max": 53,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D90C",
+   "offset": 121100,
+   "ptr": [
+    121928
+   ],
+   "jp": "{portrait:00}？！{end}",
+   "en": "",
+   "max": 7,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D914",
+   "offset": 121108,
+   "ptr": [
+    121932
+   ],
+   "jp": "{portrait:03}誰だ？{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D920",
+   "offset": 121120,
+   "ptr": [
+    121936
+   ],
+   "jp": "{portrait:08}この者達も、魔力を持ったこ{nl}ちらの世界の人間です。そう{nl}そう、こちらの世界では、心{nl}に{color14}影{color15}を持った人間ほど、{page}魔力が強いようでしてね、{nl}クヒヒヒッ！{end}",
+   "en": "",
+   "max": 146,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D9B4",
+   "offset": 121268,
+   "ptr": [
+    121940
+   ],
+   "jp": "{portrait:00}彼らを解放しなさい！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01D9D0",
+   "offset": 121296,
+   "ptr": [
+    121944
+   ],
+   "jp": "{portrait:08}クヒヒヒヒッ！{nl}ハイそうですか、とはいかな{nl}いですな、カイリ殿。彼らは、{nl}召喚こそ出来ませんが、マサ{page}ミやタケルの様に半人前では{nl}ないので、死にもの狂いで私{nl}のために働いてくれますよ、{nl}クヒヒヒヒッ！{page}はたして、あなた方はこちら{nl}の人間を殺せますかな？{end}",
+   "en": "",
+   "max": 246,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01DAC8",
+   "offset": 121544,
+   "ptr": [
+    121948
+   ],
+   "jp": "{portrait:07}汚い奴だ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01DAD8",
+   "offset": 121560,
+   "ptr": [
+    121952
+   ],
+   "jp": "{portrait:08}何をおっしゃいますか？{nl}私ほどきれいずきの人間は{nl}いませんよ。{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01DB18",
+   "offset": 121624,
+   "ptr": [
+    121956
+   ],
+   "jp": "{portrait:03}自分の手を汚さないからな！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01DB38",
+   "offset": 121656,
+   "ptr": [
+    121960
+   ],
+   "jp": "{portrait:08}わかっていただけましたか？{nl}それが私の身上ですからね、{nl}クヒヒヒヒッ！{page}まぁ、今回だけは私の恐ろし{nl}さと偉大さを、あなた達にも{nl}お教えしますよ。{nl}クヒヒヒヒッ！{end}",
+   "en": "",
+   "max": 157,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_01DBD8",
+   "offset": 121816,
+   "ptr": [
+    121964
+   ],
+   "jp": "{portrait:00}みんな、気をつけて彼らには{nl}手を出さないで！{nl}ガリを倒せば、みんな正気に{nl}戻るわ！！{end}",
+   "en": "",
+   "max": 84,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

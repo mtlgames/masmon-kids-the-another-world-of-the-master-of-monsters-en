@@ -1,0 +1,77 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 265,
+ "start": 4476928,
+ "entries": [
+  {
+   "id": "chr_445004",
+   "offset": 4476932,
+   "ptr": [
+    4477080
+   ],
+   "jp": "{portrait:03}カイリ、{nl}撤退するニャー！{nl}すまんニャ！！{end}",
+   "en": "",
+   "max": 43,
+   "box": "battle_quote",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_445030",
+   "offset": 4476976,
+   "ptr": [
+    4477084
+   ],
+   "jp": "{portrait:04}カイリ、{nl}無念だが撤退する！{end}",
+   "en": "",
+   "max": 30,
+   "box": "battle_quote",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_445050",
+   "offset": 4477008,
+   "ptr": [
+    4477088
+   ],
+   "jp": "{portrait:05}カイリ、{nl}撤退する！！{nl}気をつけろ！！{end}",
+   "en": "",
+   "max": 39,
+   "box": "battle_quote",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_445078",
+   "offset": 4477048,
+   "ptr": [
+    4477092
+   ],
+   "jp": "{portrait:06}カイリ、{nl}俺は撤退するぜ！！{end}",
+   "en": "",
+   "max": 30,
+   "box": "battle_quote",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_4450B0",
+   "offset": 4477104,
+   "ptr": [
+    4477120
+   ],
+   "jp": "{portrait:02}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

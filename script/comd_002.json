@@ -1,0 +1,105 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 2,
+ "start": 6144,
+ "entries": [
+  {
+   "id": "comd_001804",
+   "offset": 6148,
+   "ptr": [
+    6480
+   ],
+   "jp": "{portrait:00}ボルト、{nl}本当にこの方角でいいの？{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00182C",
+   "offset": 6188,
+   "ptr": [
+    6484
+   ],
+   "jp": "{portrait:03}任せてください、カイリ殿、{nl}バ－ルは王墓メドゥクを{nl}守っているはずだニャ。{end}",
+   "en": "",
+   "max": 75,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_001878",
+   "offset": 6264,
+   "ptr": [
+    6488
+   ],
+   "jp": "{portrait:08}ギェーッヘッェヘッヘーッ！{nl}とうとう見っけたぞ！{end}",
+   "en": "",
+   "max": 50,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0018AC",
+   "offset": 6316,
+   "ptr": [
+    6492
+   ],
+   "jp": "{portrait:06}なんだニャー、貴様は！{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0018C8",
+   "offset": 6344,
+   "ptr": [
+    6496
+   ],
+   "jp": "{portrait:01}気をつけて、{nl}エンケルの追っ手だわ！{end}",
+   "en": "",
+   "max": 38,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0018F0",
+   "offset": 6384,
+   "ptr": [
+    6500
+   ],
+   "jp": "{portrait:05}ニャるほど！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_001900",
+   "offset": 6400,
+   "ptr": [
+    6504
+   ],
+   "jp": "{portrait:07}グフフ！{nl}エンケル様の一番弟子、{nl}この魔戦士バーサ様が{nl}お命頂戴仕るぅーっ！{end}",
+   "en": "",
+   "max": 76,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

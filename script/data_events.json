@@ -1,0 +1,1489 @@
+{
+ "file": "SLPS_014.26",
+ "entries": [
+  {
+   "id": "exe_0F68B8",
+   "offset": 1009848,
+   "ptr": [
+    1010448
+   ],
+   "jp": "{portrait:02}・・・{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F68C4",
+   "offset": 1009860,
+   "ptr": [
+    1010452
+   ],
+   "jp": "{portrait:02}相手も、必死だニャ。{end}",
+   "en": "",
+   "max": 23,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F68DC",
+   "offset": 1009884,
+   "ptr": [
+    1010456
+   ],
+   "jp": "{portrait:02}カイリ殿・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F68F0",
+   "offset": 1009904,
+   "ptr": [
+    1010460
+   ],
+   "jp": "{portrait:02}・・・あの魔道師ガルードと、{nl}将軍エンケルの起こした{nl}{color14}改革{color15}が、ここまでひどい{nl}内戦になるとは・・・。{end}",
+   "en": "",
+   "max": 102,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6958",
+   "offset": 1010008,
+   "ptr": [
+    1010464
+   ],
+   "jp": "{portrait:02}私にも、あの平和だった{nl}ロッタイトが内戦だなんて、{nl}いまだに信じられない{nl}気持ちです・・・。{end}",
+   "en": "",
+   "max": 92,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F69B8",
+   "offset": 1010104,
+   "ptr": [
+    1010468
+   ],
+   "jp": "{portrait:02}彼らの言う{color14}真・魔法世界{nl}{color15}など、魔力の{color14}氾濫{color15}に{nl}過ぎぬというのに。{end}",
+   "en": "",
+   "max": 67,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F69FC",
+   "offset": 1010172,
+   "ptr": [
+    1010472
+   ],
+   "jp": "{portrait:02}そんなのは、{nl}力だけの世界だニャ。{end}",
+   "en": "",
+   "max": 36,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6A24",
+   "offset": 1010212,
+   "ptr": [
+    1010476
+   ],
+   "jp": "{portrait:02}世界は波打ち変動します、{nl}人は揺らぎそのものです。{nl}あなたの見つめている世界に、{nl}私たちは{color14}光{color15}を感じます。{end}",
+   "en": "",
+   "max": 106,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6A90",
+   "offset": 1010320,
+   "ptr": [
+    1010480
+   ],
+   "jp": "{portrait:02}そうだニャ、カイリ、{nl}元気出すニャ。{end}",
+   "en": "",
+   "max": 38,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6AB8",
+   "offset": 1010360,
+   "ptr": [
+    1010484
+   ],
+   "jp": "{portrait:02}ありがとう・・・。{nl}バール、ボルト。{end}",
+   "en": "",
+   "max": 38,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6AE0",
+   "offset": 1010400,
+   "ptr": [
+    1010488
+   ],
+   "jp": "{portrait:02}さぁ、仲間が待っています、{nl}行きましょう！{end}",
+   "en": "",
+   "max": 44,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B3C",
+   "offset": 1010492,
+   "ptr": [
+    1014052
+   ],
+   "jp": "{portrait:01}んぎゃ～～～{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B4C",
+   "offset": 1010508,
+   "ptr": [
+    1014056
+   ],
+   "jp": "{portrait:01}おさき～～～っす{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B60",
+   "offset": 1010528,
+   "ptr": [
+    1014060
+   ],
+   "jp": "{portrait:01}ロッパー！{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B70",
+   "offset": 1010544,
+   "ptr": [
+    1014064
+   ],
+   "jp": "{portrait:01}猿も木から棒立ち{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B84",
+   "offset": 1010564,
+   "ptr": [
+    1014068
+   ],
+   "jp": "{portrait:01}犬も歩けば棒立ち{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6B98",
+   "offset": 1010584,
+   "ptr": [
+    1014072
+   ],
+   "jp": "{portrait:00}クククッ、{nl}聖騎士を解凍しても{nl}この世の中は{nl}変わりはしないわー。{end}",
+   "en": "",
+   "max": 66,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6BDC",
+   "offset": 1010652,
+   "ptr": [
+    1014076
+   ],
+   "jp": "{portrait:00}じゃあまたねー。{page}クククッ{end}",
+   "en": "",
+   "max": 28,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6BFC",
+   "offset": 1010684,
+   "ptr": [
+    1014080
+   ],
+   "jp": "{portrait:00}クククッ、{nl}なかなかがんばるんだー。{page}エンケル様に{nl}報告しておこーっと。{end}",
+   "en": "",
+   "max": 72,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6C48",
+   "offset": 1010760,
+   "ptr": [
+    1014084
+   ],
+   "jp": "{portrait:00}クッ！{nl}ここはひとまず退却だ！{end}",
+   "en": "",
+   "max": 32,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6C6C",
+   "offset": 1010796,
+   "ptr": [
+    1014088
+   ],
+   "jp": "{portrait:00}なぜこの”魔力”が{nl}破られるのだ！？{page}カイリ、次は負けんぞ！！{end}",
+   "en": "",
+   "max": 63,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6CAC",
+   "offset": 1010860,
+   "ptr": [
+    1014092
+   ],
+   "jp": "{portrait:03}逃げたニャ！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6CBC",
+   "offset": 1010876,
+   "ptr": [
+    1014096
+   ],
+   "jp": "{portrait:00}・・・クアトロ様・・・{nl}スミマ・・セ・・・ン。{end}",
+   "en": "",
+   "max": 48,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6CF0",
+   "offset": 1010928,
+   "ptr": [
+    1014100
+   ],
+   "jp": "{portrait:03}クッ！　ストレイガ！{page}・・・仇は、私が必ず討って{nl}やるからな！{end}",
+   "en": "",
+   "max": 63,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6D30",
+   "offset": 1010992,
+   "ptr": [
+    1014104
+   ],
+   "jp": "{portrait:02}ストレイガ！{nl}すまん、私は退くぞ！{page}お前たちの命、{nl}次は無い物と思え！{end}",
+   "en": "",
+   "max": 70,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6D78",
+   "offset": 1011064,
+   "ptr": [
+    1014108
+   ],
+   "jp": "{portrait:01}クアトロ様、ご安心を！{page}このストレイガが、{nl}刺し違えてでもお前らを倒す！{end}",
+   "en": "",
+   "max": 73,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6DC4",
+   "offset": 1011140,
+   "ptr": [
+    1014112
+   ],
+   "jp": "{portrait:04}ストレイガ！{nl}無理はするな・・・{end}",
+   "en": "",
+   "max": 34,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6DE8",
+   "offset": 1011176,
+   "ptr": [
+    1014116
+   ],
+   "jp": "{portrait:00}・・・魔法騎士団を{nl}仕切っていたのはダテじゃ{nl}なさそうね。{page}今回は見逃してあげるわ！{end}",
+   "en": "",
+   "max": 84,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6E40",
+   "offset": 1011264,
+   "ptr": [
+    1014120
+   ],
+   "jp": "{portrait:01}クッ！　ぬかったか！{nl}ここは退却だ！！{end}",
+   "en": "",
+   "max": 40,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6E6C",
+   "offset": 1011308,
+   "ptr": [
+    1014124
+   ],
+   "jp": "{portrait:02}カイリ殿、お見事です！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6E88",
+   "offset": 1011336,
+   "ptr": [
+    1014128
+   ],
+   "jp": "{portrait:01}ぬかったか！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6E98",
+   "offset": 1011352,
+   "ptr": [
+    1014132
+   ],
+   "jp": "{portrait:02}待て！！{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6EA4",
+   "offset": 1011364,
+   "ptr": [
+    1014136
+   ],
+   "jp": "{portrait:03}あとは、人形使いの{nl}ガリが始末をつけるだろう。{page}我々はエンケルの直衛に{nl}向かう！{end}",
+   "en": "",
+   "max": 80,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6EF8",
+   "offset": 1011448,
+   "ptr": [
+    1014140
+   ],
+   "jp": "{portrait:05}ピィーッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6F08",
+   "offset": 1011464,
+   "ptr": [
+    1014144
+   ],
+   "jp": "{portrait:02}カイリ殿、お見事です！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6F24",
+   "offset": 1011492,
+   "ptr": [
+    1014148
+   ],
+   "jp": "{portrait:00}グアーッ{nl}ミラ、退くぞー！{end}",
+   "en": "",
+   "max": 28,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6F44",
+   "offset": 1011524,
+   "ptr": [
+    1014152
+   ],
+   "jp": "{portrait:00}キャーッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6F54",
+   "offset": 1011540,
+   "ptr": [
+    1014156
+   ],
+   "jp": "{plain}{portrait:FF}クヒヒヒヒヒッ！{nl}また会いましょう。{end}",
+   "en": "",
+   "max": 39,
+   "box": "data_events",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6F7C",
+   "offset": 1011580,
+   "ptr": [
+    1014160
+   ],
+   "jp": "{plain}{portrait:FF}もうこれくらいで{nl}許してあげましょう。{end}",
+   "en": "",
+   "max": 41,
+   "box": "data_events",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6FA8",
+   "offset": 1011624,
+   "ptr": [
+    1014164
+   ],
+   "jp": "{portrait:00}クッ！！{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F6FB4",
+   "offset": 1011636,
+   "ptr": [
+    1014168
+   ],
+   "jp": "{portrait:02}とんだ邪魔が入りおったが、{nl}これさえ手に入れば{nl}用はないわい！{page}わしは退くぞ、ラガマリン！{end}",
+   "en": "",
+   "max": 90,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7010",
+   "offset": 1011728,
+   "ptr": [
+    1014172
+   ],
+   "jp": "{portrait:01}・・・いい気なものね！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F702C",
+   "offset": 1011756,
+   "ptr": [
+    1014176
+   ],
+   "jp": "{portrait:00}勝ったと思うなよ！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7044",
+   "offset": 1011780,
+   "ptr": [
+    1014180
+   ],
+   "jp": "{portrait:01}ガルード様がいま鉄槌の{nl}封印を解かれたな！{page}騎士団長、理想世界で{nl}また逢おう！{end}",
+   "en": "",
+   "max": 78,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7094",
+   "offset": 1011860,
+   "ptr": [
+    1014184
+   ],
+   "jp": "{portrait:06}カイリ！！{nl}準備は出来たぞ！！{end}",
+   "en": "",
+   "max": 32,
+   "box": "data_events",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F70B8",
+   "offset": 1011896,
+   "ptr": [
+    1014188
+   ],
+   "jp": "{portrait:07}愚かな・・・！！{page}鉄槌の力・・・、開放半ばで{nl}断ち切ろうなど・・・{page}魔道の支配も、{nl}愚かゆえの平安も・・・、{nl}これでなくなるわ！！{end}",
+   "en": "",
+   "max": 128,
+   "box": "data_events",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F713C",
+   "offset": 1012028,
+   "ptr": [
+    1014192
+   ],
+   "jp": "{portrait:00}なんでこんな力があるの？{end}",
+   "en": "",
+   "max": 27,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7158",
+   "offset": 1012056,
+   "ptr": [
+    1014196
+   ],
+   "jp": "{portrait:00}キャーッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7168",
+   "offset": 1012072,
+   "ptr": [
+    1014200
+   ],
+   "jp": "{portrait:04}マサミッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7178",
+   "offset": 1012088,
+   "ptr": [
+    1014204
+   ],
+   "jp": "{portrait:05}大丈夫よ、{nl}気絶しているだけ{end}",
+   "en": "",
+   "max": 30,
+   "box": "data_events",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7198",
+   "offset": 1012120,
+   "ptr": [
+    1014208
+   ],
+   "jp": "{portrait:00}グエーッ！　セ、先生・・・。{end}",
+   "en": "",
+   "max": 31,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F71B8",
+   "offset": 1012152,
+   "ptr": [
+    1014212
+   ],
+   "jp": "{portrait:00}クッ、この次こそ、{nl}お前らを倒して見せる！{end}",
+   "en": "",
+   "max": 44,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F71E8",
+   "offset": 1012200,
+   "ptr": [
+    1014216
+   ],
+   "jp": "{portrait:00}きゃーっ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F71F8",
+   "offset": 1012216,
+   "ptr": [
+    1014220
+   ],
+   "jp": "{portrait:02}きゃーっ！{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7208",
+   "offset": 1012232,
+   "ptr": [
+    1014224
+   ],
+   "jp": "{portrait:01}アンナ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7218",
+   "offset": 1012248,
+   "ptr": [
+    1014228
+   ],
+   "jp": "{portrait:03}ミラ！！{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7224",
+   "offset": 1012260,
+   "ptr": [
+    1014232
+   ],
+   "jp": "{portrait:00}グッ！{nl}・・・奴等の力、{nl}読み誤ったか・・・。{page}エ・エクリ・・プス様・・・。{end}",
+   "en": "",
+   "max": 76,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7274",
+   "offset": 1012340,
+   "ptr": [
+    1014236
+   ],
+   "jp": "{portrait:02}キール・・・！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7288",
+   "offset": 1012360,
+   "ptr": [
+    1014240
+   ],
+   "jp": "{portrait:00}グッ！{nl}・・・奴等の力、{nl}読み誤ったか・・・。{end}",
+   "en": "",
+   "max": 47,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F72B8",
+   "offset": 1012408,
+   "ptr": [
+    1014244
+   ],
+   "jp": "{portrait:02}思ってた以上に手強いな！{nl}キール、私は退く！{nl}手に負えないようだったら{nl}離脱しろ！！{end}",
+   "en": "",
+   "max": 84,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7310",
+   "offset": 1012496,
+   "ptr": [
+    1014248
+   ],
+   "jp": "{portrait:03}！！{page}・・・うっ・・・、{page}ギモヂワルーイ・・・。{end}",
+   "en": "",
+   "max": 49,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7344",
+   "offset": 1012548,
+   "ptr": [
+    1014252
+   ],
+   "jp": "{portrait:01}クッ！{nl}俺の運もここまで{nl}みたいだな・・・。{end}",
+   "en": "",
+   "max": 45,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7374",
+   "offset": 1012596,
+   "ptr": [
+    1014256
+   ],
+   "jp": "{portrait:05}グフッ！{nl}・・・姐さん・・・{end}",
+   "en": "",
+   "max": 30,
+   "box": "data_events",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7394",
+   "offset": 1012628,
+   "ptr": [
+    1014260
+   ],
+   "jp": "{portrait:03}シャダム！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F73A4",
+   "offset": 1012644,
+   "ptr": [
+    1014264
+   ],
+   "jp": "{portrait:04}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F73D4",
+   "offset": 1012692,
+   "ptr": [
+    1014268
+   ],
+   "jp": "{portrait:04}グフッ！{nl}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
+   "en": "",
+   "max": 53,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F740C",
+   "offset": 1012748,
+   "ptr": [
+    1014272
+   ],
+   "jp": "{portrait:03}この私がやられるとは・・・{page}シャダム・・・{nl}エスカル・・・ドゥ・・・{end}",
+   "en": "",
+   "max": 69,
+   "box": "data_events",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7454",
+   "offset": 1012820,
+   "ptr": [
+    1014276
+   ],
+   "jp": "{portrait:05}姐さんッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7464",
+   "offset": 1012836,
+   "ptr": [
+    1014280
+   ],
+   "jp": "{portrait:02}元の・・・世界に・・・。{end}",
+   "en": "",
+   "max": 27,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7480",
+   "offset": 1012864,
+   "ptr": [
+    1014284
+   ],
+   "jp": "{portrait:05}姐さーんッ！！{nl}貴様ら許さん！！{end}",
+   "en": "",
+   "max": 34,
+   "box": "data_events",
+   "speaker": "portrait_05",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F74A4",
+   "offset": 1012900,
+   "ptr": [
+    1014288
+   ],
+   "jp": "{portrait:02}エスカルドゥ・・・、{nl}あとは・・頼んだ・・よ・・。{end}",
+   "en": "",
+   "max": 52,
+   "box": "data_events",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F74DC",
+   "offset": 1012956,
+   "ptr": [
+    1014292
+   ],
+   "jp": "{plain}{portrait:FF}この世界の人間の{nl}習得できる魔法など{nl}所詮限界があったか。{end}",
+   "en": "",
+   "max": 60,
+   "box": "data_events",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F751C",
+   "offset": 1013020,
+   "ptr": [
+    1014296
+   ],
+   "jp": "{portrait:00}グッ！{end}",
+   "en": "",
+   "max": 9,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7528",
+   "offset": 1013032,
+   "ptr": [
+    1014300
+   ],
+   "jp": "{portrait:01}グヘッ！！{end}",
+   "en": "",
+   "max": 13,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7538",
+   "offset": 1013048,
+   "ptr": [
+    1014304
+   ],
+   "jp": "{portrait:00}ガァァァァァァァァ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7554",
+   "offset": 1013076,
+   "ptr": [
+    1014308
+   ],
+   "jp": "{portrait:00}グッ！・・・{nl}ストレイガァァァッ・・・！！{end}",
+   "en": "",
+   "max": 44,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7584",
+   "offset": 1013124,
+   "ptr": [
+    1014312
+   ],
+   "jp": "{portrait:00}キャーッ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7594",
+   "offset": 1013140,
+   "ptr": [
+    1014316
+   ],
+   "jp": "{portrait:00}この私が・・・{nl}やられるなんて！！・・・。{end}",
+   "en": "",
+   "max": 44,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F75C4",
+   "offset": 1013188,
+   "ptr": [
+    1014320
+   ],
+   "jp": "{portrait:00}何故だ？！{nl}何故・・・貴様らに{nl}こんな力が・・・！！{end}",
+   "en": "",
+   "max": 53,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F75FC",
+   "offset": 1013244,
+   "ptr": [
+    1014324
+   ],
+   "jp": "{portrait:01}グァッ！{nl}・・・我利様ぁぁぁーっ！{end}",
+   "en": "",
+   "max": 36,
+   "box": "data_events",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7624",
+   "offset": 1013284,
+   "ptr": [
+    1014328
+   ],
+   "jp": "{portrait:00}グォォォッ！・・・{end}",
+   "en": "",
+   "max": 21,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F763C",
+   "offset": 1013308,
+   "ptr": [
+    1014332
+   ],
+   "jp": "{portrait:00}・・・。{end}",
+   "en": "",
+   "max": 11,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7648",
+   "offset": 1013320,
+   "ptr": [
+    1014336
+   ],
+   "jp": "{portrait:00}・・・{nl}姐さん！！・・・{end}",
+   "en": "",
+   "max": 26,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7664",
+   "offset": 1013348,
+   "ptr": [
+    1014340
+   ],
+   "jp": "{portrait:00}・・・{nl}グワッ！！{end}",
+   "en": "",
+   "max": 20,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F767C",
+   "offset": 1013372,
+   "ptr": [
+    1014344
+   ],
+   "jp": "{portrait:09}早く、エレベーターへ！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "data_events",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7698",
+   "offset": 1013400,
+   "ptr": [
+    1014348
+   ],
+   "jp": "{portrait:09}早くドアを！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_events",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F76AC",
+   "offset": 1013420,
+   "ptr": [
+    1014352
+   ],
+   "jp": "{portrait:00}グッ・・・こ、これで・・・{nl}私・・・おわり・・・なのか？{page}エ、エクリ・・・プ・・・ス{nl}グォォォォーーーーー！！{end}",
+   "en": "",
+   "max": 110,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F771C",
+   "offset": 1013532,
+   "ptr": [
+    1014356
+   ],
+   "jp": "{portrait:0D}！！{end}",
+   "en": "",
+   "max": 7,
+   "box": "data_events",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7724",
+   "offset": 1013540,
+   "ptr": [
+    1014360
+   ],
+   "jp": "{portrait:0E}何故だ！？{nl}何故起動しないっ？{end}",
+   "en": "",
+   "max": 32,
+   "box": "data_events",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7748",
+   "offset": 1013576,
+   "ptr": [
+    1014364
+   ],
+   "jp": "{plain}{portrait:FF}{nl}　うわーーー！！！{end}",
+   "en": "",
+   "max": 23,
+   "box": "data_events",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7760",
+   "offset": 1013600,
+   "ptr": [
+    1014368
+   ],
+   "jp": "{portrait:06}うおおっーー！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "data_events",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7774",
+   "offset": 1013620,
+   "ptr": [
+    1014372
+   ],
+   "jp": "{portrait:07}きゃーー！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "data_events",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7784",
+   "offset": 1013636,
+   "ptr": [
+    1014376
+   ],
+   "jp": "{portrait:04}馬鹿な・・・、{nl}このワシ・・・が・・・。{end}",
+   "en": "",
+   "max": 42,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F77B0",
+   "offset": 1013680,
+   "ptr": [
+    1014380
+   ],
+   "jp": "{portrait:04}うぉぉぉぉぉぉぉぉ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F77CC",
+   "offset": 1013708,
+   "ptr": [
+    1014384
+   ],
+   "jp": "{portrait:00}しまった！{nl}鉄槌が！！{end}",
+   "en": "",
+   "max": 24,
+   "box": "data_events",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F77E8",
+   "offset": 1013736,
+   "ptr": [
+    1014388
+   ],
+   "jp": "{portrait:0E}エクリプス！{nl}やったぞ！！{nl}鉄槌が起動したぞっ！！{end}",
+   "en": "",
+   "max": 51,
+   "box": "data_events",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F781C",
+   "offset": 1013788,
+   "ptr": [
+    1014392
+   ],
+   "jp": "{portrait:0A}早く、エレベーターに！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "data_events",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7838",
+   "offset": 1013816,
+   "ptr": [
+    1014396
+   ],
+   "jp": "{portrait:0A}早くドアを！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_events",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F784C",
+   "offset": 1013836,
+   "ptr": [
+    1014400
+   ],
+   "jp": "{portrait:0B}エレベーターへ急ぐのよー！！{end}",
+   "en": "",
+   "max": 31,
+   "box": "data_events",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F786C",
+   "offset": 1013868,
+   "ptr": [
+    1014404
+   ],
+   "jp": "{portrait:0B}早くドアを閉めてー！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "data_events",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7888",
+   "offset": 1013896,
+   "ptr": [
+    1014408
+   ],
+   "jp": "{portrait:0C}エレベーターへ急ぐギャ！！{end}",
+   "en": "",
+   "max": 29,
+   "box": "data_events",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F78A8",
+   "offset": 1013928,
+   "ptr": [
+    1014412
+   ],
+   "jp": "{portrait:0C}早くドアを！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_events",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F78BC",
+   "offset": 1013948,
+   "ptr": [
+    1014416
+   ],
+   "jp": "{portrait:0D}早く、エレベーターへ！！{end}",
+   "en": "",
+   "max": 27,
+   "box": "data_events",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F78D8",
+   "offset": 1013976,
+   "ptr": [
+    1014420
+   ],
+   "jp": "{portrait:0D}ドアを、はやく！！{end}",
+   "en": "",
+   "max": 21,
+   "box": "data_events",
+   "speaker": "portrait_0D",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F78F0",
+   "offset": 1014000,
+   "ptr": [
+    1014424
+   ],
+   "jp": "{portrait:0E}エレベーターへ急ぐんだ！！{end}",
+   "en": "",
+   "max": 29,
+   "box": "data_events",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "exe_0F7910",
+   "offset": 1014032,
+   "ptr": [
+    1014428
+   ],
+   "jp": "{portrait:0E}早くドアを！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "data_events",
+   "speaker": "portrait_0E",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

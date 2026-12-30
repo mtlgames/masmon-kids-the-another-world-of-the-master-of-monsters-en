@@ -1,0 +1,147 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 59,
+ "start": 143360,
+ "entries": [
+  {
+   "id": "comd_023004",
+   "offset": 143364,
+   "ptr": [
+    143744
+   ],
+   "jp": "{portrait:0A}レイマー！　今だ！　頼む！！{end}",
+   "en": "",
+   "max": 31,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023024",
+   "offset": 143396,
+   "ptr": [
+    143748
+   ],
+   "jp": "{portrait:0A}レイマー！！・・・{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02303C",
+   "offset": 143420,
+   "ptr": [
+    143752
+   ],
+   "jp": "{plain}{portrait:0C}・・・ご苦労！{end}",
+   "en": "",
+   "max": 18,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023050",
+   "offset": 143440,
+   "ptr": [
+    143756
+   ],
+   "jp": "{portrait:0A}レ、レイマー！{nl}早くしてくれっ！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023078",
+   "offset": 143480,
+   "ptr": [
+    143760
+   ],
+   "jp": "{plain}{portrait:0C}・・・鉄槌の起動は目前だ、{nl}お前の役目は終わったのだ。{end}",
+   "en": "",
+   "max": 57,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0230B4",
+   "offset": 143540,
+   "ptr": [
+    143764
+   ],
+   "jp": "{portrait:0A}なっ、何故だ！！{nl}は、計ったかっ！！{nl}レイマーッ！！{end}",
+   "en": "",
+   "max": 53,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0230EC",
+   "offset": 143596,
+   "ptr": [
+    143768
+   ],
+   "jp": "{portrait:0A}ウォォォォォッ！・・・{end}",
+   "en": "",
+   "max": 25,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023108",
+   "offset": 143624,
+   "ptr": [
+    143772
+   ],
+   "jp": "{plain}{portrait:0C}お前らも残念だったな、{nl}この世界で残りの人生を全う{nl}するがいい・・・。{end}",
+   "en": "",
+   "max": 72,
+   "box": "dialogue",
+   "speaker": "portrait_0C",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_023154",
+   "offset": 143700,
+   "ptr": [
+    143776
+   ],
+   "jp": "{portrait:06}みんな、ヤバイよ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02316C",
+   "offset": 143724,
+   "ptr": [
+    143780
+   ],
+   "jp": "{portrait:00}急ぎましょう！！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

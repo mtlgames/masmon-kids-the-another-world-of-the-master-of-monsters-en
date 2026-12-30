@@ -1,0 +1,560 @@
+{
+ "file": "PRE.BIN",
+ "entries": [
+  {
+   "id": "pre_011AFC",
+   "offset": 72444,
+   "ptr": [
+    76332
+   ],
+   "jp": "買う　　　{end}",
+   "en": "",
+   "max": 11,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B08",
+   "offset": 72456,
+   "ptr": [
+    76336
+   ],
+   "jp": "売る　　　{end}",
+   "en": "",
+   "max": 11,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B14",
+   "offset": 72468,
+   "ptr": [
+    76340
+   ],
+   "jp": "ショップを出る{end}",
+   "en": "",
+   "max": 15,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B24",
+   "offset": 72484,
+   "ptr": [
+    76348
+   ],
+   "jp": "宝珠　{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B2C",
+   "offset": 72492,
+   "ptr": [
+    76352
+   ],
+   "jp": "呪文書{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B34",
+   "offset": 72500,
+   "ptr": [],
+   "jp": "Ｅｍ{end}",
+   "en": "",
+   "max": 5,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B3C",
+   "offset": 72508,
+   "ptr": [],
+   "jp": "所持金{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B44",
+   "offset": 72516,
+   "ptr": [
+    76344
+   ],
+   "jp": "いらっしゃいまーせ。{end}",
+   "en": "",
+   "max": 21,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B5C",
+   "offset": 72540,
+   "ptr": [
+    76356
+   ],
+   "jp": "どちらかしら？{end}",
+   "en": "",
+   "max": 15,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B6C",
+   "offset": 72556,
+   "ptr": [
+    76360
+   ],
+   "jp": "どれがいいかしら？{end}",
+   "en": "",
+   "max": 19,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B80",
+   "offset": 72576,
+   "ptr": [
+    76364
+   ],
+   "jp": "この宝珠でいいの？{end}",
+   "en": "",
+   "max": 19,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B94",
+   "offset": 72596,
+   "ptr": [
+    76368
+   ],
+   "jp": "はい{end}",
+   "en": "",
+   "max": 5,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011B9C",
+   "offset": 72604,
+   "ptr": [
+    76372
+   ],
+   "jp": "いいえ{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BA4",
+   "offset": 72612,
+   "ptr": [
+    76376
+   ],
+   "jp": "いくつ欲しいの？{end}",
+   "en": "",
+   "max": 17,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BB8",
+   "offset": 72632,
+   "ptr": [
+    76380
+   ],
+   "jp": "合計で{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BC0",
+   "offset": 72640,
+   "ptr": [
+    76384
+   ],
+   "jp": "になるけど{end}",
+   "en": "",
+   "max": 11,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BCC",
+   "offset": 72652,
+   "ptr": [
+    76388
+   ],
+   "jp": "いいかしら？{end}",
+   "en": "",
+   "max": 13,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BDC",
+   "offset": 72668,
+   "ptr": [
+    76392
+   ],
+   "jp": "まいどあり～！{end}",
+   "en": "",
+   "max": 15,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011BEC",
+   "offset": 72684,
+   "ptr": [
+    76396
+   ],
+   "jp": "この呪文書でいいの？{end}",
+   "en": "",
+   "max": 21,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C04",
+   "offset": 72708,
+   "ptr": [
+    76400
+   ],
+   "jp": "いまの所持金だと個{end}",
+   "en": "",
+   "max": 19,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C18",
+   "offset": 72728,
+   "ptr": [
+    76404
+   ],
+   "jp": "買えるけど、いくつ欲しいの？{end}",
+   "en": "",
+   "max": 29,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C38",
+   "offset": 72760,
+   "ptr": [
+    76408
+   ],
+   "jp": "お金、足りないわよ！{end}",
+   "en": "",
+   "max": 21,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C50",
+   "offset": 72784,
+   "ptr": [
+    76412
+   ],
+   "jp": "どの宝珠を売りたいの？{end}",
+   "en": "",
+   "max": 23,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C68",
+   "offset": 72808,
+   "ptr": [
+    76416,
+    76432
+   ],
+   "jp": "いくつ売りたいの？{end}",
+   "en": "",
+   "max": 19,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C7C",
+   "offset": 72828,
+   "ptr": [
+    76420
+   ],
+   "jp": "で買い取るけど{end}",
+   "en": "",
+   "max": 15,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011C8C",
+   "offset": 72844,
+   "ptr": [
+    76424
+   ],
+   "jp": "この宝珠は買い取れないわよ{end}",
+   "en": "",
+   "max": 27,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CA8",
+   "offset": 72872,
+   "ptr": [
+    76428
+   ],
+   "jp": "どの呪文書を売りたいの？{end}",
+   "en": "",
+   "max": 25,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CC4",
+   "offset": 72900,
+   "ptr": [
+    76440
+   ],
+   "jp": "０{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CC8",
+   "offset": 72904,
+   "ptr": [
+    76444
+   ],
+   "jp": "１{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CCC",
+   "offset": 72908,
+   "ptr": [
+    76448
+   ],
+   "jp": "２{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CD0",
+   "offset": 72912,
+   "ptr": [
+    76452
+   ],
+   "jp": "３{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CD4",
+   "offset": 72916,
+   "ptr": [
+    76456
+   ],
+   "jp": "４{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CD8",
+   "offset": 72920,
+   "ptr": [
+    76460
+   ],
+   "jp": "５{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CDC",
+   "offset": 72924,
+   "ptr": [
+    76464
+   ],
+   "jp": "６{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CE0",
+   "offset": 72928,
+   "ptr": [
+    76468
+   ],
+   "jp": "７{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CE4",
+   "offset": 72932,
+   "ptr": [
+    76472
+   ],
+   "jp": "８{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CE8",
+   "offset": 72936,
+   "ptr": [
+    76476
+   ],
+   "jp": "９{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CEC",
+   "offset": 72940,
+   "ptr": [
+    76480
+   ],
+   "jp": "　{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "pre_011CF0",
+   "offset": 72944,
+   "ptr": [
+    76436
+   ],
+   "jp": "０１２３４５６７８９{end}",
+   "en": "",
+   "max": 21,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "pre_011D08",
+   "offset": 72968,
+   "ptr": [],
+   "jp": "捨てる{end}",
+   "en": "",
+   "max": 7,
+   "box": "pre_shop",
+   "speaker": "",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

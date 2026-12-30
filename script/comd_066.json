@@ -1,0 +1,217 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 66,
+ "start": 163840,
+ "entries": [
+  {
+   "id": "comd_028004",
+   "offset": 163844,
+   "ptr": [
+    164696
+   ],
+   "jp": "{portrait:0A}何じゃ？！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028014",
+   "offset": 163860,
+   "ptr": [
+    164700
+   ],
+   "jp": "{portrait:01}デューン！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028024",
+   "offset": 163876,
+   "ptr": [
+    164704
+   ],
+   "jp": "{portrait:07}カイリ殿、{nl}お待ちしておりました。{page}今こそ、賢者の与し時・・・。{nl}カイリ殿、{nl}下がってください！{end}",
+   "en": "",
+   "max": 95,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028084",
+   "offset": 163972,
+   "ptr": [
+    164708
+   ],
+   "jp": "{portrait:00}デューン！{nl}あれは、アグネラでは！{end}",
+   "en": "",
+   "max": 36,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0280AC",
+   "offset": 164012,
+   "ptr": [
+    164712
+   ],
+   "jp": "{portrait:07}判っております。ガルードは{nl}鉄槌の魔力の渦に巻き込まれ{nl}たのを良いことに、{page}非物質状態でアグネラに同化{nl}したのでしょう。{end}",
+   "en": "",
+   "max": 119,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028124",
+   "offset": 164132,
+   "ptr": [
+    164716
+   ],
+   "jp": "{portrait:04}小賢しい！{nl}青二才に何が出来るかっ！！{nl}我が力、思い知らせてやる！！{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02816C",
+   "offset": 164204,
+   "ptr": [
+    164720
+   ],
+   "jp": "{portrait:07}元とはいえ、呪文審議委員会{nl}の長老ともあろう者が、賢者{nl}隠棲の聖地で、古代呪文が無{nl}効化されることを{page}お忘れですか？！{end}",
+   "en": "",
+   "max": 117,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0281E4",
+   "offset": 164324,
+   "ptr": [
+    164724
+   ],
+   "jp": "{portrait:02}・・・クッ！！{end}",
+   "en": "",
+   "max": 17,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0281F8",
+   "offset": 164344,
+   "ptr": [
+    164728
+   ],
+   "jp": "{portrait:07}それでは・・・。{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_02820C",
+   "offset": 164364,
+   "ptr": [
+    164732
+   ],
+   "jp": "{portrait:08}等しき者、正しき者、聖なる{nl}姿を映す鏡、真なる姿をその{nl}天秤にて諮れ！！{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028258",
+   "offset": 164440,
+   "ptr": [
+    164736
+   ],
+   "jp": "{portrait:00}アグネラ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028268",
+   "offset": 164456,
+   "ptr": [
+    164740
+   ],
+   "jp": "{portrait:02}カイリ！！{page}{emotion:0207}ガルード！！{nl}よくもこの俺の体で好き放題{nl}してくれたな！！{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0282B4",
+   "offset": 164532,
+   "ptr": [
+    164744
+   ],
+   "jp": "{portrait:00}ガルード、{nl}これであなたの始めた謀略も{nl}終わりね！{end}",
+   "en": "",
+   "max": 51,
+   "box": "dialogue",
+   "speaker": "portrait_00",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0282E8",
+   "offset": 164584,
+   "ptr": [
+    164748
+   ],
+   "jp": "{portrait:09}カイリ殿、{nl}共に戦わせていただきます！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_028314",
+   "offset": 164628,
+   "ptr": [
+    164752
+   ],
+   "jp": "{portrait:0B}面白い！{nl}木っ端ども、ここを真・魔法{nl}世界の聖地にしてくれるわ！！{end}",
+   "en": "",
+   "max": 67,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

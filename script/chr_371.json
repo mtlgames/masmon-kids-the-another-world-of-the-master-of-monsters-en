@@ -1,0 +1,91 @@
+{
+ "file": "CHR.BIN",
+ "chunk": 371,
+ "start": 5980160,
+ "entries": [
+  {
+   "id": "chr_5B4004",
+   "offset": 5980164,
+   "ptr": [
+    5980344
+   ],
+   "jp": "{portrait:01}{knight}、{nl}私は撤退するわ！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5B4020",
+   "offset": 5980192,
+   "ptr": [
+    5980348
+   ],
+   "jp": "{portrait:02}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
+   "en": "",
+   "max": 36,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5B4048",
+   "offset": 5980232,
+   "ptr": [
+    5980352
+   ],
+   "jp": "{portrait:03}{knight}、{nl}私は下がります！！{end}",
+   "en": "",
+   "max": 25,
+   "box": "battle_quote",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5B4064",
+   "offset": 5980260,
+   "ptr": [
+    5980364
+   ],
+   "jp": "{portrait:01}きゃーっ！！{end}",
+   "en": "",
+   "max": 15,
+   "box": "battle_quote",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5B4074",
+   "offset": 5980276,
+   "ptr": [
+    5980368
+   ],
+   "jp": "{portrait:02}クッ！！{nl}無念っ！！{end}",
+   "en": "",
+   "max": 22,
+   "box": "battle_quote",
+   "speaker": "portrait_02",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "chr_5B408C",
+   "offset": 5980300,
+   "ptr": [
+    5980372
+   ],
+   "jp": "{portrait:03}うわっ！！{nl}私の力では及ばなかったか！！{end}",
+   "en": "",
+   "max": 42,
+   "box": "battle_quote",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}

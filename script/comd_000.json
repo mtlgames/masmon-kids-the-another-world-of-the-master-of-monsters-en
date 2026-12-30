@@ -1,0 +1,329 @@
+{
+ "file": "COMD.BIN",
+ "chunk": 0,
+ "start": 0,
+ "entries": [
+  {
+   "id": "comd_000004",
+   "offset": 4,
+   "ptr": [
+    1220
+   ],
+   "jp": "{portrait:03}陛下、本当に{color14}封印{color15}をといて{nl}よろしいのですか？{end}",
+   "en": "",
+   "max": 48,
+   "box": "dialogue",
+   "speaker": "portrait_03",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000038",
+   "offset": 56,
+   "ptr": [
+    1224
+   ],
+   "jp": "{portrait:06}うむ、そうしなければ、{nl}今の{color14}ガルード{color15}に対抗することは{nl}至難の業だ・・・。{end}",
+   "en": "",
+   "max": 75,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000084",
+   "offset": 132,
+   "ptr": [
+    1228
+   ],
+   "jp": "{portrait:08}{color14}ガルード{color15}は日増しに魔力を{nl}増大させているという話です。{end}",
+   "en": "",
+   "max": 58,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0000C0",
+   "offset": 192,
+   "ptr": [
+    1232
+   ],
+   "jp": "{portrait:01}しかし・・・、{nl}聖騎士を解凍してしまったら、{nl}{color14}鉄槌{color15}が無防備に。{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000104",
+   "offset": 260,
+   "ptr": [
+    1236
+   ],
+   "jp": "{portrait:06}そうなる前に、{nl}すべての{color14}聖騎士{color15}を解凍して戻る{nl}しかないのだ。{end}",
+   "en": "",
+   "max": 63,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000144",
+   "offset": 324,
+   "ptr": [
+    1240
+   ],
+   "jp": "{portrait:04}私の司祭としての秘術を{nl}尽くしてでも、この{color14}宝物殿{color15}は{nl}お守りいたします！{end}",
+   "en": "",
+   "max": 73,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000190",
+   "offset": 400,
+   "ptr": [
+    1244
+   ],
+   "jp": "{portrait:08}そうです、騎士団長！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0001A8",
+   "offset": 424,
+   "ptr": [
+    1248
+   ],
+   "jp": "{portrait:08}我々の一命をかけても、{nl}この王城にガルードたちを{nl}近づけはしません！{end}",
+   "en": "",
+   "max": 69,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0001F0",
+   "offset": 496,
+   "ptr": [
+    1252
+   ],
+   "jp": "{portrait:01}・・・わかりました、陛下！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000210",
+   "offset": 528,
+   "ptr": [
+    1256
+   ],
+   "jp": "{portrait:06}一刻をあらそうことだ、{nl}カイリ、頼むぞ。{end}",
+   "en": "",
+   "max": 42,
+   "box": "dialogue",
+   "speaker": "portrait_06",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00023C",
+   "offset": 572,
+   "ptr": [
+    1260
+   ],
+   "jp": "{portrait:01}はい、父の名に賭けても！{end}",
+   "en": "",
+   "max": 27,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000258",
+   "offset": 600,
+   "ptr": [
+    1264
+   ],
+   "jp": "{portrait:04}陛下、{nl}それでは{color14}”誓約の石”{color15}を{nl}カイリ様に。{end}",
+   "en": "",
+   "max": 47,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000288",
+   "offset": 648,
+   "ptr": [
+    1268
+   ],
+   "jp": "{portrait:09}なんだ？！{end}",
+   "en": "",
+   "max": 13,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000298",
+   "offset": 664,
+   "ptr": [
+    1272
+   ],
+   "jp": "{portrait:01}何？！{end}",
+   "en": "",
+   "max": 9,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0002A4",
+   "offset": 676,
+   "ptr": [
+    1276
+   ],
+   "jp": "{portrait:07}奴等め、気づきおったか？！{end}",
+   "en": "",
+   "max": 29,
+   "box": "dialogue",
+   "speaker": "portrait_07",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0002C4",
+   "offset": 708,
+   "ptr": [
+    1280
+   ],
+   "jp": "{portrait:0A}クククッ{nl}討って出てこないから何を{nl}してると思ったら・・・、{page}伝説の{color14}聖騎士{color15}に{nl}頼ろうとしてたんだー。{page}それとも、{color14}魔道器{color15}の鉄槌を{nl}使えるヒトが、{nl}まだ残っていたのかしら？{nl}ククククッ！{end}",
+   "en": "",
+   "max": 181,
+   "box": "dialogue",
+   "speaker": "portrait_0A",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00037C",
+   "offset": 892,
+   "ptr": [
+    1284
+   ],
+   "jp": "{portrait:08}貴様、何がおかしい！{end}",
+   "en": "",
+   "max": 23,
+   "box": "dialogue",
+   "speaker": "portrait_08",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000394",
+   "offset": 916,
+   "ptr": [
+    1288
+   ],
+   "jp": "{portrait:09}うわっ！{end}",
+   "en": "",
+   "max": 11,
+   "box": "dialogue",
+   "speaker": "portrait_09",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0003A0",
+   "offset": 928,
+   "ptr": [
+    1292
+   ],
+   "jp": "{portrait:04}こ、こんな神聖な場所で{nl}{color14}召喚{color15}できるなんて！{nl}本当に奴等の力は{nl}増大しているんだわ！！{end}",
+   "en": "",
+   "max": 86,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_0003F8",
+   "offset": 1016,
+   "ptr": [
+    1296
+   ],
+   "jp": "{portrait:01}陛下、{nl}ここはお下がりください！{nl}おまえ達、陛下を早く結界へ{nl}お連れするのよ！{end}",
+   "en": "",
+   "max": 78,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000448",
+   "offset": 1096,
+   "ptr": [
+    1300
+   ],
+   "jp": "{portrait:01}モーリン・・・、{nl}援護をお願い！{end}",
+   "en": "",
+   "max": 34,
+   "box": "dialogue",
+   "speaker": "portrait_01",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_00046C",
+   "offset": 1132,
+   "ptr": [
+    1304
+   ],
+   "jp": "{portrait:04}はい、カイリ様！{end}",
+   "en": "",
+   "max": 19,
+   "box": "dialogue",
+   "speaker": "portrait_04",
+   "status": "new",
+   "notes": ""
+  },
+  {
+   "id": "comd_000480",
+   "offset": 1152,
+   "ptr": [
+    1308
+   ],
+   "jp": "{portrait:0B}おまえら、まとめて、{nl}あの世におくってやるわーっ、{nl}ククククッ！{end}",
+   "en": "",
+   "max": 65,
+   "box": "dialogue",
+   "speaker": "portrait_0B",
+   "status": "new",
+   "notes": ""
+  }
+ ]
+}
