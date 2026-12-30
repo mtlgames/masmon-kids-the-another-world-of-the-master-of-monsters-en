@@ -6,3 +6,7 @@
 - emulator-qa.md (§Hooks, PCSX-Redux): Lua `io.open()` resolves relative paths against PCSX-Redux's own folder, not the repo root; pass absolute paths (or `ROOT .. rel`) via `--var`.
 - pipeline.md (§Extract): 57 COMD lines contain 02 inside control arguments. A byte search for the terminator truncates them. Skip argument bytes in both the extractor and the RAM viewer.
 - pipeline.md (§Extract): CHR can have another text pool after commands and pointers. A kana scan also misses the fixed level template at EXE +0xEC590. Check all pointers and full-width Latin and digit runs.
+- platform-ps1.md (§Text): PRE +0x1864 was a one-glyph shop counter copied by lwl/lwr. Search for isolated aligned SJIS pairs followed by the game terminator and NUL.
+- platform-ps1.md (§EXE): a load in a jump delay slot feeding the target instruction passed armips -erroronwarning and drew one repeated glyph in PCSX. Test pixel patterns, not just boot success.
+- pipeline.md (§Marker): battle names used a second renderer with no reference to the main font. Corrupt tiles where IDs should appear exposed the independent 4bpp kana path.
+- emulator-qa.md (§Hooks): this game's narration leaves ink in transparent pixels between test pages. Boot each field plate independently and account for duplicated texels at screen-quad seams in pixel tests.

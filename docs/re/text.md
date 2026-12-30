@@ -1,11 +1,13 @@
 # Text engine, encoding, control codes, and text ranges
 
+Phase 5 corrections and English limits are in [marker.md](marker.md). The shared renderer has a companion dedicated to battle names. The original disc has 2,747 extracted records including a separate one-glyph counter.
+
 All findings below are **verified** by MIPS disassembly of `SLPS_014.26` (`0x80149734..0x8014A75C`, `0x80168D7C..0x8016924C`), live PCSX-Redux execution breakpoint on `0x80149734` (`work/qa/recon_probe/log.txt`), and masked `jp_left.py --sjis` coverage scans (0 unmapped runs in `SLPS_014.26` and `PRE.BIN[0]`).
 
 ## 1. Encoding and Font Engine (verified)
 - **Encoding:** Standard big-endian 2-byte **Shift-JIS** (`cp932`) mixed with 1-byte control codes (`0x01..0x1F`).
   - Note: Psy-Q's `KanjiFnt` helper (`0x801A6800`, table at `0x801DF804`) and BIOS `Krom2RawAdd` (`0x801A7270`, B0:51) are linked into `SLPS_014.26` but **unused** (`0` callers of `Krom2RawAdd`).
-- **Single shared renderer (`0x80149734`, file `0x069F34`):**
+- **Shared renderer (`0x80149734`, file `0x069F34`):**
   - Called at **70 sites** in `SLPS_014.26` and **16 sites** in `PRE.BIN[0]` (`0x80020000` overlay). Confirmed live in PCSX-Redux for both prologue narration (`0x801CC4E0`) and event dialogue (`0x80012006`, `0x8001203A`).
   - **Parameters:** `$a0` = pointer to string; `$a1` = destination 4bpp software pixel buffer in RAM (e.g. `0x8005E30C` in dialogue, `0x80020004` in prologue).
   - **Text box descriptor (`0x801E09D8`):** holds VRAM `RECT` (`+0x00..+0x07`: `x, y, w_halfwords, h`), initial pixel offset (`+0x08` x, `+0x09` y), glyph advance in bytes (`+0x0A`, 4bpp -> 2 px/byte), line pitch (`+0x0B`), foreground palette index (`+0x0C`), background fill nibble (`+0x0D`), `LoadImage` upload flag (`+0x0E`), and typewriter-mode flag (`+0x0F`: `0` = draw whole string at once, `1` = draw 1 glyph per call and save state in `*(0xFD4($gp))`).
@@ -87,7 +89,8 @@ Masking these ranges plus the font tables/bitmaps leaves **0 Japanese runs** (`j
 
 ### D. `PRE.BIN` slot `[0]` (Prep/Shop/Spellbook/Config overlay)
 - Sectors `0..41` (`0x00000..0x14FFF`, 86,016 B), loaded to **`0x80020000`** (`0x80020000..0x80034FFF`).
-- The overlay has 360 records. File offsets below use exclusive ends.
+- The overlay has 361 records. File offsets below use exclusive ends.
+  - `[0x1864,0x1868)` is 回, end, NUL padding. Shop code at +0xC858 copies the word to the stack.
   - `[0x1C,0x1020)` contains 85 descriptions, including the blank at `0x101C`. The 218 pointers start at `0x12DEC`.
   - `[0x11AFC,0x11D10)` contains 40 shop labels and prompts. There are 38 pointers at `0x12A2C..0x12AC0`. The tables at `0x19F0` and `0x12BF0` lead to other data.
   - `[0x12C7C,0x12DEC)` contains four terminated prompts and the 18-byte suffix at `0x12DC0`. Code at `0x1CD0` copies the suffix and appends the terminator.
@@ -104,4 +107,4 @@ Masking these ranges plus the font tables/bitmaps leaves **0 Japanese runs** (`j
 - Five blank templates have `status=data`, including the five-space buffer at EXE `0x3D80`. Preserve their spacing. The BIOS title includes a NUL and needs a full-width Shift-JIS translation. Leave the save identifier at `0xD5D3C` intact.
 - The first text table in each COMD and CHR chunk is independently indexed at EXE offsets `0xED0F4 + 8*n` and `0x42D0 + 4*n` respectively, where n counts dialogue chunks including the stub. The nine pointers at COMD[62] `+0x1998` target commands. PRE `0x12BC7` only looks like an interior pointer to `0x14001` because it spans two coordinate records. Neither is a relocation site.
 
-`python -X utf8 -m unittest tests.test_extract` checks 2,746 records (90,849 bytes) and 2,582 pointer locations against the original. It also checks padding, boundaries and residual Shift-JIS runs. Code-generated strings, artwork and actual display widths still require marker and emulator checks.
+`python -X utf8 -m unittest tests.test_extract` checks 2,747 records (90,852 bytes) and 2,582 pointer locations against the original. It also checks padding, boundaries and residual Shift-JIS runs.

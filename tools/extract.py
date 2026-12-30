@@ -36,6 +36,7 @@ POOLS = {
     },
     PRE: {
         "pre_descriptions": [(0x1C, 0x1020)],
+        "pre_counter": [(0x1864, 0x1868)],
         "pre_shop": [(0x11AFC, 0x11D10)],
         "pre_discard": [(0x12C7C, 0x12DC0), (0x12DD4, 0x12DEC)],
         "pre_menu": [(0x14BBC, 0x14BF4), (0x14C64, 0x14C84)],
@@ -165,10 +166,11 @@ def entry(name, group, off, ptr, jp, size, lang):
     speaker = f"portrait_{portrait[1]}" if portrait and portrait[1] != "FF" else ""
     prefix = "exe" if name == EXE else name.split(".")[0].lower()
     blank = not re.sub(r"\{\w+(?::[0-9A-F]+)?\}|　", "", jp)
+    digits = group == "rdata_digits" or group == "pre_shop" and 0x11CC4 <= off <= 0x11CF0
     return {
         "id": f"{prefix}_{off:06X}", "offset": off, "ptr": ptr,
         "jp": jp, lang: "", "max": size, "box": group, "speaker": speaker,
-        "status": "data" if blank else "new", "notes": "",
+        "status": "data" if blank or digits else "new", "notes": "",
     }
 
 

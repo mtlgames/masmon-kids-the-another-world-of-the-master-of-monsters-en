@@ -1,0 +1,43 @@
+group	wrap	line_max	shot	note	lines
+speech_portrait	px	28	work/qa/marker/run/viewer/0001_comd_000004_p1.png	168x60, 16px pitch. Four JP lines need reflow	4
+plain_portrait	stored	28	work/qa/marker/run/viewer/0002_comd_00C198_p1.png	168x60, straight frame	4
+plain_empty	stored	28	work/qa/marker/run/viewer/0003_comd_006284_p1.png	168x60, no portrait	4
+speech_empty	stored	28	work/qa/marker/run/viewer/0004_comd_0170E4_p1.png	168x60, no portrait	4
+data_hero_vars	none	10	work/qa/marker/run/viewer/0005_chr_455804_p1.png	Inline in a 28-cell line, reserve longest knight	1
+data_prologue	stored	40	work/qa/marker/run/narration/final.png	256x140, 18px pitch, 240px safe inside fade	8
+roster_name	none	12	work/qa/marker/run/units/final.png	72px name, also used in 80px heading	1
+roster_class	none	12	work/qa/marker/run/units/final.png	12-byte fixed second column	1
+alignment	none	6	work/qa/marker/run/fields/1/fields1.png	Third tabbed field, 36px	1
+roster_number	none	4	work/qa/marker/run/fields/1/fields1.png	Final tabbed field, 24px	1
+data_level	none	6	work/qa/marker/run/units/final.png	6 bytes before half-space and two live numeric slots	1
+unit_list	none	18	work/qa/marker/run/battle/final.png	Compact, 4px per byte up to 72px	1
+unit_name	none	18	work/qa/marker/run/battle/f002250.png	HUD, same 4px face, 72px	1
+terrain	none	6	work/qa/marker/run/battle/f002250.png	48x12 texture, six source bytes	1
+movement	none	4	work/qa/marker/run/battle/final.png	32x12 next to movement icon	1
+toggle	none	4	work/qa/marker/run/config/final.png	32x12 each, yes and no	1
+config	none	20	work/qa/marker/run/config/final.png	160,112,112,64px uploads, retain per-label byte caps	1
+card_message	none	30	work/qa/marker/run/save/f001940.png	Dynamic 8px per byte through 240px	1
+card_prompt	none	32	work/qa/marker/run/save/f002540.png	One line per buffer, 192px of ink	1
+shop_book	none	18	work/qa/marker/run/shop/final.png	Shop copies exactly first 18 title bytes	1
+pre_counter	none	2	work/qa/marker/run/shop/final.png	16px after count, also fixed bytes 29-30	1
+prep_book	none	18	work/qa/marker/run/discard/f001520.png	Same names next to cost and charge columns	1
+pre_discard	stored	34	work/qa/marker/run/discard/f001650.png	240x48, preserve cursor and blank rows	3
+pre_descriptions	stored	34	work/qa/marker/run/inspect/f001520.png	240x92, conservative three rows	3
+book	none	16	work/qa/marker/run/fields/2/fields2.png	Single-line field, 96px safe ink, keep per-record limits	1
+choice	none	16	work/qa/marker/run/fields/2/fields2.png	Two cursor stops within 96px	1
+class	none	16	work/qa/marker/run/fields/2/fields2.png	Single-line field, 96px safe ink, keep per-record limits	1
+condition	none	6	work/qa/marker/run/fields/1/fields1.png	Single-line field, 36px safe ink, keep per-record limits	1
+data_save_hdr	none	38	work/qa/marker/run/fields/3/fields3.png	19 full-width SJIS glyphs, also verify the game-written header	1
+equipment	none	22	work/qa/marker/run/fields/2/fields2.png	Single-line field, 132px safe ink, keep per-record limits	1
+hud	none	6	work/qa/marker/run/fields/1/fields1.png	Single-line field, 36px safe ink, keep per-record limits	1
+list_heading	none	14	work/qa/marker/run/fields/1/fields1.png	Single-line field, 84px safe ink, keep per-record limits	1
+pre_equipped	none	18	work/qa/marker/run/fields/2/fields2.png	Fixed suffix after 12-byte name	1
+pre_knights	none	12	work/qa/marker/run/fields/1/fields1.png	Fixed 12-byte name before suffix	1
+prep_actions	stored	6	work/qa/marker/run/fields/1/fields1.png	40x44 or 40x32 template, live buttons use art	3
+prep_menu	stored	10	work/qa/marker/run/fields/1/fields1.png	72x92 template, live buttons use art	6
+rdata_discard	none	32	work/qa/marker/run/fields/3/fields3.png	Single-line field, 192px safe ink, keep per-record limits	1
+result	none	22	work/qa/marker/run/fields/2/fields2.png	Single-line field, 132px safe ink, keep per-record limits	1
+shop_label	none	14	work/qa/marker/run/fields/2/fields2.png	Shop template, live labels use art	1
+shop_line	none	28	work/qa/marker/run/fields/3/fields3.png	Shop template, live speech uses art	1
+spell	none	18	work/qa/marker/run/fields/2/fields2.png	Single-line field, 108px safe ink, keep per-record limits	1
+summon	none	26	work/qa/marker/run/fields/3/fields3.png	Single-line field, 156px safe ink, keep per-record limits	1

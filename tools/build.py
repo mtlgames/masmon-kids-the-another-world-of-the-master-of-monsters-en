@@ -31,7 +31,15 @@ def rebuild(output: Path, edit=None) -> Path:
 
 
 if __name__ == "__main__":
-    image = rebuild(OUTPUT)
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--marker", action="store_true", help="Install the English font and ID probes")
+    args = parser.parse_args()
+    edit = None
+    if args.marker:
+        import marker
+        edit = marker.install
+    image = rebuild(OUTPUT, edit)
     with image.open("rb") as f:
         print(f"{image.name}  {image.stat().st_size:,} bytes  SHA-1 {hashlib.file_digest(f, 'sha1').hexdigest()}")
     print(image.with_suffix(".cue"))

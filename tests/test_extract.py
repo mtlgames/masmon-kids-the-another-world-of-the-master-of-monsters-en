@@ -49,8 +49,8 @@ class Extraction(unittest.TestCase):
                 counts[name] += 1
                 sizes[name] += len(raw)
                 refs[name] += len(row["ptr"])
-        self.assertEqual(counts, {x.EXE: 900, x.PRE: 360, x.COMD: 1203, x.CHR: 283})
-        self.assertEqual(sizes, {x.EXE: 17001, x.PRE: 11635, x.COMD: 54194, x.CHR: 8019})
+        self.assertEqual(counts, {x.EXE: 900, x.PRE: 361, x.COMD: 1203, x.CHR: 283})
+        self.assertEqual(sizes, {x.EXE: 17001, x.PRE: 11638, x.COMD: 54194, x.CHR: 8019})
         self.assertEqual(refs, {x.EXE: 840, x.PRE: 256, x.COMD: 1203, x.CHR: 283})
 
     def test_static_coverage(self):
@@ -98,6 +98,14 @@ class Extraction(unittest.TestCase):
                     and not any(lo <= m.start() < hi for lo, hi in exclusions)]
             # Numeric parameter arrays and a sequence of 0x7eXX tile indices.
             self.assertEqual(hits, [0xD744A, 0xD7456] if name == x.EXE else [0x12872])
+            # Include isolated counters like PRE 0x1864. The only other matches
+            # are sra instructions in the main executable.
+            for m in re.finditer(rb"[\x81-\x98][\x40-\xfc]\x02\x00", data):
+                pos = m.start()
+                if pos % 4 or covered[pos] or any(a <= pos < b for a, b in exclusions):
+                    continue
+                self.assertEqual(name, x.EXE)
+                self.assertIn(m[0], (b"\x83\x80\x02\0", b"\x83\x88\x02\0", b"\x83\x90\x02\0"))
 
     def test_dialogue_coverage(self):
         for name, table, step, total in [(x.COMD, 0xED0F4, 8, 68), (x.CHR, 0x42D0, 4, 34)]:

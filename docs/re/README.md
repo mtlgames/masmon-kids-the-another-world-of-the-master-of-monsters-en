@@ -13,5 +13,6 @@ Addresses are for the dump in `rom.sha1` (`SLPS-01426`) unless a note says other
 |---|---|---|
 | [disc-and-memory.md](disc-and-memory.md) | Prior work, ISO9660 layout, CD loader, all 12 `.BIN` sector tables, PS-X EXE + 3 MIPS overlays, RAM map, free space (63.7 KB kanji font block) | verified |
 | [text.md](text.md) | Shift-JIS encoding, custom 11×11 1bpp->4bpp renderer (`0x80149734`), all control codes (`0x01..0x1F`), all text ranges & pointer tables (`SLPS_014.26`, `COMD.BIN`, `CHR.BIN`, `PRE.BIN[0]`) | verified |
+| [marker.md](marker.md) | English renderer hooks, battle-name font, window measurements, fixed copies and scope of emulator evidence | verified for listed probes |
 | [graphics.md](graphics.md) | Complete static TIM graphics-text survey (`OTH`, `SEL`, `PRE`, `MISTAI`, `END21`, `EVE`, `MAG`, `MAP`), duplicate TIMs, FMV & XA audio notes | verified |
 | [game-state.md](game-state.md) | Main loop dispatcher (`0x800E6E10`), stage/event/mode RAM addresses, text hook point for Phase 2 debug tool | verified |

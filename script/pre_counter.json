@@ -1,0 +1,17 @@
+{
+ "file": "PRE.BIN",
+ "entries": [
+  {
+   "id": "pre_001864",
+   "offset": 6244,
+   "ptr": [],
+   "jp": "回{end}",
+   "en": "",
+   "max": 3,
+   "box": "pre_counter",
+   "speaker": "",
+   "status": "new",
+   "notes": "Shop uses after remaining charge count, copied from 0x80021864."
+  }
+ ]
+}

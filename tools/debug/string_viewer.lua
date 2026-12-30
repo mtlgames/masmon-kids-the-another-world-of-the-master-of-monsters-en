@@ -210,6 +210,8 @@ L.on_frame(function(n)
 
   if state == "settle" then
     local it = items[idx]
+    local d = 0x801E09D8
+    L.log(string.format("BOX %s %dx%d pitch=%d", it.id, peek(d+4)*4, peek(d+6), peek(d+11)))
     local shot_name = string.format("%04d_%s_p%d.png", idx, it.id:gsub("[^%w_%-]", "_"), page)
     L.shot(shot_name)
     L.log(string.format("SHOT %s id=%s page=%d frame=%d more=%s", shot_name, it.id, page, n, tostring(pending_more)))
