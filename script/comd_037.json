@@ -108,7 +108,7 @@
     87408
    ],
    "jp": "{portrait:01}もしかすると、洗脳して、{nl}有子の学校の生徒のように、{nl}魔力を持てる人間を探して{nl}いたのかもしれないわね。{end}",
-   "en": "{portrait:01}Maybe he was brainwashing{nl}them to find people with{nl}a gift for magic, like{nl}the students at your{page}school, Yuko.{end}",
+   "en": "{portrait:01}Maybe he was brainwashing{nl}them to find people with a{nl}gift for magic, like the{nl}kids at your school, Yuko.{end}",
    "max": 104,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -262,7 +262,7 @@
     87452
    ],
    "jp": "{portrait:10}大丈夫ですわ。{nl}私とミラとは魔星の力で交{nl}信できるのですわ。{page}きっと、聖騎士が見つかった{nl}ら連絡が来ると思いますわ。{end}",
-   "en": "{portrait:10}She will be quite all{nl}right. Mira and I can speak{nl}to each other through the{nl}power of our Magic Star.{page}I dare say she will{nl}contact us as soon as{nl}she finds a Holy Knight.{end}",
+   "en": "{portrait:10}She will be quite all{nl}right. Mira and I can speak{nl}to each other through the{nl}power of the Magic Star.{page}I dare say she will{nl}contact us as soon as{nl}she finds a Holy Knight.{end}",
    "max": 115,
    "box": "dialogue",
    "speaker": "Anna",

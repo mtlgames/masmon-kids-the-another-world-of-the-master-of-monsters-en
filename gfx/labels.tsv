@@ -3,10 +3,10 @@ pause	14,190,76,12	lit	Retry Mission	章の始めから
 pause	14,210,76,12	lit	Load Data	データロード
 pause	14,230,76,12	lit	Quit	終了する
 pause	118,178,75,12	dim	Load Data	データロード
-hud	3,3,55,9	plate	SAVE	セーブ
-hud	3,19,55,9	plate	LOAD	ロード
-hud	3,35,48,9	plate	CARD	メモリーカード１
-hud	3,51,48,9	plate	CARD	メモリーカード２
+hud	4,3,55,9	plate	SAVE	セーブ
+hud	4,19,55,9	plate	LOAD	ロード
+hud	4,35,48,9	plate4	MEMORY CARD	メモリーカード１
+hud	4,51,48,9	plate4	MEMORY CARD	メモリーカード２
 hud	2,114,44,12	dim	Retry	リトライ
 hud	50,114,44,12	dim	Save	セーブ
 hud	2,130,44,12	dim	Load	ロード
@@ -25,7 +25,7 @@ hud	210,242,44,12	lit	Retry	リトライ
 hud	2,194,28,12	lit4	Move	移動
 hud	34,194,28,12	lit4	Spell	呪文
 hud	2,210,28,12	lit4	Attack	攻撃
-hud	34,210,28,12	lit4	Info	情報
+hud	34,210,28,12	lit4	Details	情報
 hud	2,226,28,12	lit4	Summon	召喚
 hud	34,226,28,12	lit4	Setup	設定
 hud	2,242,28,12	lit4	Dismiss	送還
@@ -36,7 +36,7 @@ hud	66,210,28,12	dim4	Attack	攻撃
 hud	66,226,28,12	dim4	Summon	召喚
 hud	66,242,28,12	dim4	Dismiss	送還
 hud	178,194,28,12	lit4	Sea	水上
-hud	178,210,28,12	lit4	Under	水中
+hud	178,210,28,12	lit4	Dive	水中
 hud	178,226,28,12	lit4	Air	空中
 hud	178,242,28,12	lit4	Land	地上
 hud	144,193,30,14	white	Land	陸上
@@ -46,14 +46,14 @@ hud	113,241,30,14	white	Low	低空
 hud	144,241,30,14	white	High	高空
 hud	104,225,40,15	plain1	Land	地上
 hud	90,82,12,12	badge	St	石
-hud	106,82,12,12	badge	Cf	混
+hud	106,82,12,12	badge	Da	混
 hud	122,82,12,12	badge	Sl	睡
 hud	138,82,12,12	badge	Bl	盲
-hud	154,82,12,12	badge	Pa	麻
+hud	154,82,12,12	badge	Su	麻
 hud	170,82,12,12	badge	Po	毒
-hud	0,160,31,16	pop	Para	マヒ
+hud	0,160,31,16	pop	Stun	マヒ
 hud	32,160,34,16	pop	Miss	ミス
-hud	0,176,34,16	pop	Poison	どく
+hud	0,176,31,16	pop	Poison	どく
 titlemenu	32,0,74,16	menu	New Game	はじめから
 titlemenu	32,16,68,16	menu	Continue	つづきから
 titlemenu	32,32,56,16	menu	Sound	サウンド
@@ -134,8 +134,18 @@ talk1	0,224,181,13	talk	Sorry, I can't buy that orb.	この宝珠は買い取れ
 talk2	0,16,123,13	talk	How many to sell?	いくつ売りたいの？
 talk2	0,32,165,13	talk	Which spellbook will you sell?	どの呪文書を売りたいの？
 talk2	0,48,153,13	talk	You can't buy this orb.	この宝珠は買えないわよ
+book	7,23,123,14	times	Roppa Tome +2	呪文書ロッパー＋２
 book	202,24,13,13	times	x	回
-news	0,0,256,88	news	NEWS FLASH|At around 1:48 p.m. today, a large|explosion destroyed the Prime Minister's|official residence. PM Reima and his|secretary are missing, and 13 guards and|passers-by are reported injured.	《ニュース速報》...
+roster30	143,0,80,15	name	Monster 1	モンスターモンスタ1
+roster30	143,16,80,15	name	Monster 2	モンスターモンスタ2
+roster30	143,32,80,15	name	Monster 3	モンスターモンスタ3
+roster30	143,48,80,15	name	Monster 4	モンスターモンスタ4
+roster30	143,64,80,15	name	Monster 5	モンスターモンスタ5
+roster30	143,80,80,15	name	Monster 6	モンスターモンスタ6
+roster30	143,96,80,15	name	Monster 7	モンスターモンスタ7
+roster30	143,112,80,15	name	Monster 8	モンスターモンスタ8
+roster30	143,128,80,15	name	Monster 9	モンスターモンスタ9
+news	0,0,256,88	news	NEWS FLASH|At around 1:48 p.m. today, a large|explosion destroyed the official residence|of Prime Minister Reima. He and his|secretary are missing, and 13 guards and|passers-by are reported injured.	《ニュース速報》...
 quake	110,0,86,16	quakec	Quake Alert	〈地震速報〉
 quake	80,16,126,16	quake	An earthquake is now	ただ今、この地域で
 quake	80,64,96,16	quake	hitting this area!	地震が発生中!
@@ -182,18 +192,18 @@ credits3	0,0,29,14	role	From	原作
 credits3	40,0,141,14	role	Character Design	キャラクターデザイン
 credits3	192,0,57,14	role	Concept	企画原案
 credits3	0,14,96,14	role	Planning & Story	企画・シナリオ
-credits3	104,14,83,14	role	BG Design	ＢＧデザイン
-credits3	200,14,38,14	role	Music:	作曲：
+credits3	104,14,83,14	role	Backgrounds	ＢＧデザイン
+credits3	200,14,38,14	role4	Music:	作曲：
 credits3	0,28,152,14	role	Character Digitizing	キャラクターデジタイズ
 credits3	160,28,82,14	role	Programmer	プログラマー
-credits3	0,42,180,14	role	BG Design & Textures	ＢＧデザイン＆テクスチャー
-credits3	192,42,38,14	role	Lyrics:	作詞：
+credits3	0,42,180,14	role	Backgrounds & Textures	ＢＧデザイン＆テクスチャー
+credits3	192,42,38,14	role4	Lyrics:	作詞：
 credits3	0,56,153,14	role	Title Animation	タイトルアニメーション
-credits3	160,56,38,14	role	Arr.:	編曲：
-credits3	208,56,24,14	role	Vo.:	歌：
+credits3	160,56,38,14	role4	Arranger:	編曲：
+credits3	208,56,24,14	role4	Vocal:	歌：
 credits3	0,70,167,14	role	Assistant Programmer	アシスタントプログラマー
 credits3	176,70,66,14	role	Promotion	プロモート
-credits3	0,84,174,14	role	BGM / Sound Effects	Ｂ．Ｇ．Ｍ． / Sound Effects
+credits3	0,84,174,14	role	Music / Sound Effects	Ｂ．Ｇ．Ｍ． / Sound Effects
 credits3	184,84,56,14	role	Debugging	デバッグ
 credits3	0,98,112,14	role	Sound Design	サウンドデザイン
 credits3	120,98,96,14	role	Recording	レコーディング
@@ -209,9 +219,9 @@ credits3	104,168,83,14	role	Director	ディレクター
 credits3	0,182,195,14	role	Executive Producer	エクゼクティブプロデューサー
 credits3	0,196,167,14	role	Assistant Director	アシスタントディレクター
 credits3	56,210,107,14	role	(Pole To Win)	（ポールトゥウィン）
-credits3	0,224,55,14	role	CD No.	ＣＤ番号
+credits3	0,224,55,14	role	CD Number	ＣＤ番号
 banner	4,102,246,23	banner	Our Future with Prime Minister Reima	嶺間首相と未来を考える
-station	0,225,127,30	station	Masmon Sta.	間守門駅
+station	0,225,127,30	station	Masmon Station	間守門駅
 park	232,74,17,33	park	P|A|R|K	公園
 safety	126,25,124,19	shutter	SAFETY + FIRST	安全＋第一
 safety	130,104,43,14	fence	SAFETY	安全

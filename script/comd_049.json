@@ -94,7 +94,7 @@
     118788
    ],
    "jp": "{portrait:11}俺は・・・この世界に来て、{nl}もう５年になるのさ。{end}",
-   "en": "{portrait:11}Me... It's been five{nl}years now since I{nl}came to this world.{end}",
+   "en": "{portrait:11}I've been... I've been in{nl}this world five years now.{end}",
    "max": 50,
    "box": "dialogue",
    "speaker": "Crank",
@@ -430,7 +430,7 @@
     118884
    ],
    "jp": "{portrait:0E}今年で３歳だ。・・・もう、{nl}皆に会うことも無いかもしれ{nl}ないと思ってな。{page}名前は、カイリからもらって{nl}海里（かいり）というんだ。{end}",
-   "en": "{portrait:0E}She turns three this year.{nl}...Ya see, I figured I might{nl}never see any of you again.{page}I named her after ya.{nl}She's Kairi too, written{nl}with the characters for{nl}\"sea\" and \"village\".{end}",
+   "en": "{portrait:0E}She turns three this year.{nl}...Ya see, I figured I might{nl}never see any of you again.{page}I named her after ya.{nl}She's a Kairi, too.{end}",
    "max": 127,
    "box": "dialogue",
    "speaker": "Crank",

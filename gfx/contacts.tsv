@@ -1,0 +1,9 @@
+#sheet	x,y,w,h	what the text touches
+hud	90,82,12,12	the badge's own frame, which stays
+hud	24,64,23,13	the turn plate and the ターン scribbled over it, both rebuilt in render()
+savebox	8,41,32,14	the button's frame
+savebox	64,41,48,14	the button's frame
+select	112,3,106,26	the other half of the headline, redrawn by its own row
+select	0,35,96,26	the other half of the headline, redrawn by its own row
+select	96,35,122,26	the other half of the headline, redrawn by its own row
+station	0,225,127,30	the sign's mottled background and the next texture

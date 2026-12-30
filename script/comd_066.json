@@ -66,7 +66,7 @@
     164712
    ],
    "jp": "{portrait:07}判っております。ガルードは{nl}鉄槌の魔力の渦に巻き込まれ{nl}たのを良いことに、{page}非物質状態でアグネラに同化{nl}したのでしょう。{end}",
-   "en": "{portrait:07}I am aware. Garude took{nl}advantage of being{nl}swept into the vortex{nl}of the Hammer's magic.{page}I believe he merged{nl}with Agnera in an{nl}immaterial state.{end}",
+   "en": "{portrait:07}I am aware. When the{nl}Hammer's magic swept him{nl}into its vortex, Garude{nl}seized his chance.{page}I believe he merged{nl}with Agnera while he{nl}had no physical form.{end}",
    "max": 119,
    "box": "dialogue",
    "speaker": "Dune",
@@ -94,7 +94,7 @@
     164720
    ],
    "jp": "{portrait:07}元とはいえ、呪文審議委員会{nl}の長老ともあろう者が、賢者{nl}隠棲の聖地で、古代呪文が無{nl}効化されることを{page}お忘れですか？！{end}",
-   "en": "{portrait:07}You were once an elder of{nl}the Spell Council. Can you{nl}of all people have forgotten{page}that ancient spells are{nl}nullified in the holy land{nl}of the Sage's seclusion!?{end}",
+   "en": "{portrait:07}You were once an elder of{nl}the Spell Council. Can you{nl}of all people have forgotten{page}that ancient spells{nl}fail here, in the holy{nl}land where the Sage{nl}lived in seclusion!?{end}",
    "max": 117,
    "box": "dialogue",
    "speaker": "Dune",
@@ -178,7 +178,7 @@
     164744
    ],
    "jp": "{portrait:00}ガルード、{nl}これであなたの始めた謀略も{nl}終わりね！{end}",
-   "en": "{portrait:00}Garude, this is the end{nl}of the plot you started!{end}",
+   "en": "{portrait:00}Garude, your little{nl}scheme ends here!{end}",
    "max": 51,
    "box": "dialogue",
    "speaker": "Kairi",

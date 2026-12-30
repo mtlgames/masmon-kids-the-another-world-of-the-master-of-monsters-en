@@ -402,7 +402,7 @@
     153396
    ],
    "jp": "{portrait:0A}あんたなんか、無理に決まっ{nl}てるじゃない！{end}",
-   "en": "{portrait:0A}Like, there's totally{nl}no way you could!{end}",
+   "en": "{portrait:0A}You? King? Like{nl}that'll ever happen!{end}",
    "max": 44,
    "box": "dialogue",
    "speaker": "Yuko",
@@ -556,7 +556,7 @@
     153440
    ],
    "jp": "{portrait:04}・・・・！　有子？！{nl}・・・しまった！！{nl}あなたが来ちゃだめなのよー{nl}！！{end}",
-   "en": "{portrait:04}...! Yuko!? ...Oh no!! You{nl}weren't supposed to cooome!!{end}",
+   "en": "{portrait:04}...! Yuko!? ...Oh nooo!!{nl}You weren't supposed to{nl}come with us!!{end}",
    "max": 74,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -696,7 +696,7 @@
     153480
    ],
    "jp": "{portrait:01}違うのクランク、{nl}これがあなたの聖騎士として{nl}の任務よ！{page}聖騎士として、あの世界の{nl}平和を見届けて！！{nl}そして、有子に伝えて、{nl}ありがとうって！！{end}",
-   "en": "{portrait:01}No, Crank. This is your{nl}duty as a Holy Knight!{page}As a Holy Knight, watch{nl}over the peace of that{nl}world!! And tell Yuko I{nl}said thank you!!{end}",
+   "en": "{portrait:01}No, Crank. This is your{nl}duty as a Holy Knight!{page}As a Holy Knight, make{nl}sure that world stays{nl}at peace!! And tell{nl}Yuko I said thank you!!{end}",
    "max": 143,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -1102,7 +1102,7 @@
     153596
    ],
    "jp": "{portrait:02}閉じていくわ・・・。{end}",
-   "en": "{portrait:02}It's closing...{end}",
+   "en": "{portrait:02}The field's closing...{end}",
    "max": 23,
    "box": "dialogue",
    "speaker": "Kairi",

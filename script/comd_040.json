@@ -66,7 +66,7 @@
     93104
    ],
    "jp": "{portrait:07}私も聖騎士の端くれだ、{nl}おまえ如きに簡単にやられ{nl}ると思うな！！{end}",
-   "en": "{portrait:07}I may be the least of them,{nl}but I am a Holy Knight. Do{nl}not think the likes of you{nl}can beat me so easily!!{end}",
+   "en": "{portrait:07}I too am a Holy Knight,{nl}if a humble one. Do not{nl}think the likes of you{nl}can beat me so easily!!{end}",
    "max": 65,
    "box": "dialogue",
    "speaker": "Barl",
@@ -125,7 +125,7 @@
    "en": "{plain}{portrait:FF}{pitch:00}It's true! There was a{nl}dragon flying around,{nl}I'm telling you!{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "",
+   "speaker": "Off-screen(Agnera/Bolt/Kairi)",
    "status": "done",
    "notes": ""
   },
@@ -139,7 +139,7 @@
    "en": "{plain}{portrait:FF}{pitch:06}Maybe you were{nl}still drunk, nyo?{end}",
    "max": 45,
    "box": "dialogue",
-   "speaker": "",
+   "speaker": "Off-screen(Agnera/Bolt/Kairi)",
    "status": "done",
    "notes": ""
   },
@@ -153,7 +153,7 @@
    "en": "{plain}{portrait:FF}{pitch:02}I'm having a hard time{nl}believing that...{end}",
    "max": 37,
    "box": "dialogue",
-   "speaker": "",
+   "speaker": "Off-screen(Agnera/Bolt/Kairi)",
    "status": "done",
    "notes": ""
   },
@@ -167,7 +167,7 @@
    "en": "{plain}{portrait:FF}{pitch:00}C'mon, please{nl}believe me, Kairi!{end}",
    "max": 37,
    "box": "dialogue",
-   "speaker": "",
+   "speaker": "Off-screen(Agnera/Bolt/Kairi)",
    "status": "done",
    "notes": ""
   },
@@ -195,7 +195,7 @@
    "en": "{plain}{portrait:FF}{pitch:06}That's Barl's voice, nya!{end}",
    "max": 24,
    "box": "dialogue",
-   "speaker": "",
+   "speaker": "Off-screen(Agnera/Bolt/Kairi)",
    "status": "done",
    "notes": ""
   },

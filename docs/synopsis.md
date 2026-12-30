@@ -1,6 +1,8 @@
 # Synopsis and who is who
 
 Read from the Japanese script. `scripts:` lines feed `tools/batches.py chapters` (globs under `script/`, story order).
+`lines:` lines place part of a file under a label. A `-- if ...` line in a chapter file says when the lines after it are
+shown, until the next `--` line; it is read from the event code by `tools/flow.py`.
 Speaker names per scene: `docs/speakers.txt`.
 
 ## Who is who
@@ -67,10 +69,20 @@ in comd_062 and comd_064 are alternatives: the game shows one per surviving comp
 scripts: comd_058.json comd_059.json comd_060.json comd_061.json comd_062.json comd_064.json comd_065.json comd_066.json comd_067.json
 
 ## Narration and battle events
-data_prologue is not in story order: exe_0ECCE0 opens the game, then 0EC6AC, 0EC7B0 and 0EC7E8 (the Hammer runs wild);
-0ECA14 is the bad ending. data_events are lines shouted in battle through the whole story, in story order after the
-first eleven (a copy of comd_007).
-scripts: data_prologue.json data_events.json data_treasure.json
+Listed by event, not by file offset. data_events are lines shouted in battle through the whole story, in story order after
+the first sixteen.
+lines: data_prologue.json exe_0ECCE0 narration that opens the game
+lines: data_prologue.json exe_0EC6AC narration before mission 01, after the first Holy Knight is thawed
+lines: data_prologue.json exe_0EC7B0 narration before mission 02, at the ruins of Meduk
+lines: data_prologue.json exe_0EC7E8 narration before mission 12, after the Hammer has run wild
+lines: data_events.json exe_0F68B8-exe_0F6AE0 one conversation, a copy of comd_007
+lines: data_events.json exe_0F6B3C-exe_0F6B84 separate cries, not a conversation
+lines: data_events.json exe_0F6B98-exe_0F7664 battle lines, mission by mission
+lines: data_events.json exe_0F767C-exe_0F7698 mission 26, escape from the tower: at the elevator, then at its door
+lines: data_events.json exe_0F76AC-exe_0F77E8 battle lines of the last missions
+lines: data_events.json exe_0F781C-exe_0F7910 the same pair of elevator lines from five companions, one pair shown
+lines: data_treasure.json exe_0D7A84-exe_0D7AB4 pickups in battle
+lines: data_prologue.json exe_0ECA14 bad ending
 
 ## Retreat quotes
 Lines when a unit falls or retreats, one set per stage. {knight} is the player's chosen leader.

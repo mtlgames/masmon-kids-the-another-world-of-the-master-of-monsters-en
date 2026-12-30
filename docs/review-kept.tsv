@@ -1,0 +1,2 @@
+#review	id	why the finding was declined (tools/batches.py check reads this)
+rest6	comd_027998	The line is shown only when Barsa is here and Egsine is gone (tools/flow.py comd_065), so naming her is right; the chapter 7 review asked for the name.

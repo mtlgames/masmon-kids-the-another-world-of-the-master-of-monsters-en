@@ -80,7 +80,7 @@
     109220
    ],
    "jp": "{portrait:11}そう、我々の目的は、レイマー{nl}から鉄槌の在処を聞き出して、{nl}元の世界に戻れるようにする{nl}こと。{end}",
-   "en": "{portrait:11}Right. We just want Reima{nl}to tell us where the{nl}Hammer is, so we can go{nl}back to our own world.{end}",
+   "en": "{portrait:11}Right. We need Reima to{nl}tell us exactly where{nl}the Hammer's kept, so{nl}we can get home.{end}",
    "max": 94,
    "box": "dialogue",
    "speaker": "Agnera?",
@@ -150,7 +150,7 @@
     109240
    ],
    "jp": "{portrait:15}あっ！{nl}・・・ミラ！？{nl}・・・わかった、港ね、{nl}すぐ行くから待ってて！！{end}",
-   "en": "{portrait:15}Oh! ...Mira!? ...Got it,{nl}the harbor! We'll be right{nl}there! Wait for us!!{end}",
+   "en": "{portrait:15}Oh! ...Mira!? ...I see,{nl}the harbor! We'll be right{nl}there! Wait for us!!{end}",
    "max": 72,
    "box": "dialogue",
    "speaker": "Anna",
@@ -178,7 +178,7 @@
     109248
    ],
    "jp": "{portrait:12}わからない、{nl}急いで港に来てって！{end}",
-   "en": "{portrait:12}I don't know! She said{nl}to hurry to the harbor!{end}",
+   "en": "{portrait:12}I couldn't say! She wants{nl}us to hurry to the harbor!{end}",
    "max": 36,
    "box": "dialogue",
    "speaker": "Anna",

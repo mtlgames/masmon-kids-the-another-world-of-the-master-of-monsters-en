@@ -24,7 +24,7 @@
     115144
    ],
    "jp": "{portrait:1C}クッ！{nl}魔星がもう一つあれば！！{end}",
-   "en": "{portrait:1C}Kh! If I just had one{nl}more Magic Star!!{end}",
+   "en": "{portrait:1C}Kh! If only I had the{nl}other Magic Star!!{end}",
    "max": 34,
    "box": "dialogue",
    "speaker": "Mira",
@@ -66,7 +66,7 @@
     115156
    ],
    "jp": "{portrait:19}フフッ、美しいわね。{nl}かばい合う姿って。{page}そういうの、嫌いだけどね。{end}",
-   "en": "{portrait:19}Heh heh, how beautiful.{nl}The two of you,{nl}shielding each other.{page}Not that I care for{nl}that sort of thing.{end}",
+   "en": "{portrait:19}Heh heh, how beautiful.{nl}The two of you,{nl}shielding each other.{page}I do so hate that{nl}sort of thing.{end}",
    "max": 69,
    "box": "dialogue",
    "speaker": "Ragamarin",

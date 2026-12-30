@@ -10,6 +10,26 @@
     j advance
     lw v0, 0x18(s0)
 
+; Terrain names: always upload the whole 48px field. The game took 8px per source byte, which cut English at six
+; letters and left the tail of a longer name behind a shorter one. Draw them in the 4px face of the unit name above
+; them: an orb covers the field from pixel 45.
+.org 0x8011242c
+    addiu v0, zero, 12
+.org 0x80112478
+    jal 0x8014a780
+.org 0x80112f90
+    addiu v0, zero, 12
+.org 0x80112fdc
+    jal 0x8014a780
+.org 0x801152a0
+    addiu v0, zero, 12
+.org 0x801152ec
+    jal 0x8014a780
+.org 0x80117444
+    addiu v0, zero, 12
+.org 0x80117490
+    jal 0x8014a780
+
 ; Last part of the retired level-1 kanji bitmap. Preserve full-width numbers.
 .org 0x801c9000
 .area 0x100

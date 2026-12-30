@@ -7,12 +7,18 @@ SHEET is a name in SHEETS, card00..card35, prep00..prep32 or roster00..roster33.
 gfx/labels.tsv    sheet, x,y,w,h, style, English ('|' breaks a line)    one row per Japanese label
 gfx/cards.tsv     card, title, up to 3 clear conditions                  mission cards: art and layout record
 gfx/rosters.tsv   sheet, column, row, Japanese name                      monster lists; English from glossary.md
+gfx/survey.tsv    sheet, x,y,w,h, Japanese     every Japanese text the survey found, to prove the tables above miss none
+                  FILE@offset, -, Japanese, reason                       an image kept as it is
+gfx/contacts.tsv  sheet, x,y,w,h, what         label rects whose original text touches other art, checked by eye
 The build calls install(tree).
 """
 import argparse
 import csv
+import json
+import re
 import struct
 import sys
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -21,6 +27,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 import gfx_logo
 import latin
+import rectcover
 import tim
 from disc import ROOT
 
@@ -81,6 +88,7 @@ STYLES = {
     "quake": dict(font=SANS, size=12, ink=13, bg=0, align="l"),
     "quakec": dict(font=SANS, size=12, ink=13, bg=0),
     "plate": dict(font="rows", ink=(15, 15, 15, 7, 7, 8, 8), outline=14, bg=(14, 9, 6, 9, 6, 5, 6, 5, 14)),
+    "plate4": dict(font="small", ink=(15, 15, 15, 7, 7, 8, 8), outline=14, bg=(14, 9, 6, 9, 6, 5, 6, 5, 14)),
     "plain1": dict(font="rows", ink=1, bg=0),
     "pop": dict(font="small", ink=(1, 1, 7, 7, 4, 6), outline=8, bg=0, align="l"),
     "times": dict(font="rows", ink=12, bg=1, align="l"),
@@ -92,8 +100,9 @@ STYLES = {
     "credit": dict(font=SANS, size=15, ink=1, bg=2, align="l"),
     "staff": dict(font=SANS, size=11, ink=1, bg=2, align="l"),
     "role": dict(font="rows", ink=1, bg=2, align="l"),
+    "role4": dict(font="small", ink=1, bg=2, align="l"),
     "banner": dict(font="LiberationSans-Bold.ttf", size=13, ink=(11, 14, 4), bg=(3,) * 3 + (2,) * 10 + (1,) * 10),
-    "station": dict(font="LiberationSans-Bold.ttf", size=20, ink=(1, 1, 2, 2, 2, 4, 4, 0), outline=14, drop=13,
+    "station": dict(font="LiberationSans-Bold.ttf", size=16, ink=(1, 1, 2, 2, 2, 4, 4, 0), outline=14, drop=13,
                     bg=(9, 9, 9, 10, 9, 10, 9, 10, 7, 10, 7, 10, 7, 7, 7, 7, 5, 7, 5, 7, 5, 5, 5, 8, 5, 8, 5, 8, 8, 8)),
     "goal": dict(font=SANS, size=13, ink=15, bg=0, align="l", leading=16),
     "smoke": dict(font="small", ink=0, bg=(11, 11, 11, 11, 13, 13, 7, 7, 7, 7, 5, 5, 9, 9), leading=7),
@@ -323,13 +332,16 @@ def card(i, t, exe, problems):
 
 @lru_cache(None)
 def monsters():
-    """Japanese to English names: the glossary's Monsters section."""
+    """Japanese to English names: the glossary's Monsters section. Later forms of a cell ("Lord / Load") are other
+    meanings of the word, not names. The script's own monster table must agree."""
     section = (ROOT / "glossary.md").read_text(encoding="utf-8").split("\n## Monsters\n")[1].split("\n## ")[0]
     rows = [[c.strip() for c in r.split("|")[1:3]] for r in section.splitlines() if r.startswith("| ")]
-    return dict(rows)
-
-
-SHORT = {"ヤマタノオロチ": "Yamata Orochi"}
+    names = {jp: en.split(" / ")[0] for jp, en in rows}
+    for e in json.loads((ROOT / "script/data_monsters.json").read_text(encoding="utf-8"))["entries"]:
+        jp, en = (e[k].removesuffix("{end}") for k in ("jp", "en"))
+        if names.get(jp, en) != en:
+            raise SystemExit(f"{jp}: glossary {names[jp]!r}, script {en!r}")
+    return names
 
 
 def roster(sheet, idx, problems):
@@ -337,7 +349,7 @@ def roster(sheet, idx, problems):
     for where, column, row, jp in table("rosters.tsv"):
         if where != sheet:
             continue
-        name = SHORT.get(jp) or monsters().get(jp)
+        name = monsters().get(jp)
         if not name:
             problems.append(f"{sheet}: no English for {jp}")
             continue
@@ -358,6 +370,125 @@ def roster(sheet, idx, problems):
             continue
         cell[:] = bg
         cell[3:14, 0:m.shape[1]][m] = used.argmax()
+
+
+# --- battle menu plates ----------------------------------------------------------------------------
+
+PLATE = STYLES["plate"]["bg"]  # colour of each of the nine striped rows
+
+
+def plates(idx):
+    """Take every stroke of セーブ, ロード and メモリーカード off the four plates, frame rows included; the slot
+    numbers (colours 11 and 13, 10 and 12, with their outline) stay."""
+    for top in (0, 16, 32, 48):
+        area = idx[top + 1:top + 14, 1:61]
+        clean = np.empty_like(area)
+        clean[0], clean[1], clean[11], clean[12] = 2, 4, 3, 1
+        clean[2:11] = np.array(PLATE)[:, None]
+        clean[2:11, 2] = clean[2:11, 58] = 14
+        clean[2:11, 59] = 3
+        clean[2:12, 1] = 4
+        clean[1:12, 0] = 2
+        clean[0, 0], clean[12, 0] = 1, 15
+        number = np.isin(area, (10, 11, 12, 13))
+        area[:] = np.where(grow(number) if number.any() else False, area, clean)
+
+
+# --- what the survey found ------------------------------------------------------------------------
+
+def plain(text):
+    """Japanese letters only: the survey and the label tables differ in brackets, marks and widths."""
+    return "".join(c for c in unicodedata.normalize("NFKC", text) if "ぁ" <= c <= "ヺ" or c == "ー" or "一" <= c <= "鿿")
+
+
+def surveyed():
+    """{(file, offset): [Japanese strings]} for every image docs/re/graphics.md lists by its own offset."""
+    out, section = {}, ""
+    for line in (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line
+        code = re.findall(r"`([^`]+)`", line)
+        name = next((c for c in code if re.match(r"\w+\.BIN", c)), None)
+        if not name and "END21.BIN" in section and line.startswith("| `"):
+            name = "END21.BIN"
+        if not name or section[3:5] not in ("1.", "2.", "5.", "6.") or not line.startswith(("| `", "- `")):
+            continue
+        offset = next((int(c, 16) for c in code if re.fullmatch(r"0x[0-9A-Fa-f]+", c)), None)
+        if offset is not None:
+            out[name.split("[")[0], offset] = [p for c in code if (p := plain(c))]
+    return out
+
+
+def left_over(old, new, rect):
+    """Share of the original lettering in rect that still shows the same colour. Taken for the colour that changed most:
+    English and Japanese on a small badge share much of their outline."""
+    x, y, w, h = rect
+    a, b = old[y:y + h, x:x + w], new[y:y + h, x:x + w]
+    count = np.bincount(a.ravel())
+    count[count.argmax()] = 0
+    colors = np.where(count > count.sum() / 10)[0]
+    return min(((a == b)[a == c].mean() for c in colors), default=0.0)
+
+
+def coverage(sheets, problems):
+    """Every Japanese text the survey lists is gone from the English images. sheets: {name: (original, English) index
+    planes}. gfx/survey.tsv holds the survey's own rects, so a label missing from the drawing tables shows up here."""
+    rows, kept = {}, set()
+    for sheet, rect, jp, *why in table("survey.tsv"):
+        if sheet in SHEETS:
+            rows.setdefault(sheet, []).append((tuple(map(int, rect.split(","))), jp))
+        elif why and why[0]:
+            name, offset = sheet.split("@")
+            kept.add((name, int(offset, 16)))
+        else:
+            problems.append(f"survey.tsv: {sheet} is no sheet and gives no reason to keep it")
+    where = {place: sheet for sheet, places in SHEETS.items() for place in places}
+    for place, texts in surveyed().items():
+        sheet = where.get(place)
+        if place in kept or not texts or sheet in ("logo", "prepframe"):
+            continue
+        if sheet not in rows:
+            problems.append(f"{place[0]} {place[1]:#x}: surveyed, but in neither survey.tsv nor the drawing tables")
+            continue
+        listed = [plain(jp) for _, jp in rows[sheet]]
+        problems += [f"{sheet}: surveyed {t} is missing from survey.tsv" for t in texts
+                     if t not in "".join(listed) and not any(t in s for s in listed)]
+    for sheet, (old, new) in sheets.items():
+        areas = [(rect, jp) for rect, jp in rows.get(sheet, [])]
+        kind = sheet[:-2]
+        if kind == "roster" and sheet not in rows:  # names sit right of the L/N/C badge, one per 16 rows
+            areas = [((160, y, 64, 16), f"row {y // 16}") for y in range(0, 256, 16) if (old[y:y + 16, 160:224] == 15).any()]
+        elif kind == "prep":  # more than a stray dot (prep23 has one)
+            areas = [((x, y, 64, 16), f"cell {x // 64},{y // 16}") for y in range(0, 256, 16) for x in range(0, 256, 64)
+                     if (cell := old[y:y + 16, x:x + 64]).size - np.bincount(cell.ravel()).max() > 4]
+        elif kind == "card":
+            areas = [((0, y, 256, 16), f"row {y}") for y in range(24, 200, 16)] + [((141, 2, 100, 21), "header")]
+        elif sheet in ("logo", "prepframe"):
+            areas = [((0, 0, old.shape[1], old.shape[0]), "logo")] if (old == new).all() else []
+        elif not areas:
+            problems.append(f"{sheet}: not in survey.tsv")
+        for rect, jp in areas:
+            if (share := left_over(old, new, rect)) > 0.6:
+                problems.append(f"{sheet} {rect}: {share:.0%} of the original {jp} is still there")
+
+
+def edges(sheet, old, problems):
+    """Original strokes that start inside a label's rect and run out of it would stay as stray pixels. Beside a button's
+    frame the rect's ink joins the frame, so there only the lettering's own colours are followed. gfx/contacts.tsv lists
+    what is left: text that touches a neighbour of the same colour, each checked by eye."""
+    known = {(s, r) for s, r, *_ in table("contacts.tsv")}
+    for name, rect, style, *_ in table("labels.tsv"):
+        if name != sheet or (name, rect) in known or sheet == "hud" and style.startswith("plate"):  # plates() clears those
+            continue
+        x, y, w, h = map(int, rect.split(","))
+        run = rectcover.spill(old.tolist(), (x, y, w, h))
+        if run[4]:
+            s = STYLES[style]
+            colors = {*np.ravel(s["ink"]), s.get("shadow", s.get("outline"))} - {None}
+            run = rectcover.spill(np.isin(old, list(colors)).tolist(), (x, y, w, h))
+        if any(run[:4]):
+            problems.append(f"{sheet} {rect}: the original runs past it: left {run[0]}, right {run[1]}, top {run[2]}, "
+                            f"bottom {run[3]}{', joining other art' if run[4] else ''}")
 
 
 # --- whole build -----------------------------------------------------------------------------------
@@ -393,14 +524,16 @@ def render(sheet, read, exe, problems):
         t.idx[ys - 128, xs + 128] = frame[ys, xs]
         # ターン is scribbled over the left end of the turn plate: rebuild that end from the clean right one
         plate = t.idx[64:77]
-        plate[:, :2] = 0
-        plate[:, 2:16] = plate[:, 47:61][:, ::-1]
+        plate[:, :4] = 0
+        plate[:, 4:16] = plate[:, 48:60][:, ::-1]
         plate[:, 16:24] = plate[:, 15:16]
+        plates(t.idx)
     if sheet.startswith("card"):
         labels("card", t, problems)
         card(int(sheet[-2:]), t, exe, problems)
     elif sheet[:-2] in ("prep", "roster"):
         roster(sheet, t.idx, problems)
+        labels(sheet, t, problems)
     else:
         labels(sheet, t, problems)
     return t
@@ -425,6 +558,21 @@ def install(tree):
     (tree / "SLPS_014.26").write_bytes(exe)
 
 
+def check():
+    """Problems in the drawing tables, their rects and the survey's coverage."""
+    original = lru_cache(None)(lambda name: (tim.FILES / name).read_bytes())
+    exe, problems, sheets = bytearray(original("SLPS_014.26")), [], {}
+    for sheet, places in SHEETS.items():
+        first = tim.Tim(original(places[0][0]), places[0][1])
+        for name, offset in places[1:]:
+            if tim.Tim(original(name), offset).pack() != first.pack():
+                problems.append(f"{sheet}: {name} {offset:#x} is not a copy of the first")
+        sheets[sheet] = first.idx, render(sheet, original, exe, problems).idx
+        edges(sheet, first.idx, problems)
+    coverage(sheets, problems)
+    return problems
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="command", required=True)
@@ -441,11 +589,7 @@ def main():
     exe = bytearray(original("SLPS_014.26"))
     problems = []
     if a.command == "check":
-        for sheet, places in SHEETS.items():
-            for name, offset in places:
-                if tim.Tim(original(name), offset).pack() != tim.Tim(original(places[0][0]), places[0][1]).pack():
-                    problems.append(f"{sheet}: {name} {offset:#x} is not a copy of the first")
-            render(sheet, original, exe, problems)
+        problems = check()
         print("\n".join(problems) or f"{len(SHEETS)} sheets, 0 problems")
         sys.exit(bool(problems))
     tiles = []

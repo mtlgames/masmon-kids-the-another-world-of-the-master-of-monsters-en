@@ -178,7 +178,7 @@
     162856
    ],
    "jp": "{portrait:12}あいつ・・・、{nl}帰ってこれなかった・・・{nl}グワッ！{end}",
-   "en": "{portrait:12}She... couldn't make{nl}it back... Gwah!{end}",
+   "en": "{portrait:12}Egsine... She couldn't{nl}make it back... Gwah!{end}",
    "max": 51,
    "box": "dialogue",
    "speaker": "Barsa",

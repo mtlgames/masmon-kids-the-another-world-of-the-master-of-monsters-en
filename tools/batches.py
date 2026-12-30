@@ -1,22 +1,24 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
-    python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, all
-                                                          shipped English; FILE: only the lines over their box, for
-                                                          a fit agent to shorten and `fix` to apply
+    python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, phase 6
+                                                          as a whole: lint, every story verdict current, every review
+                                                          finding closed, every text reviewed, gfx.py check; FILE:
+                                                          only the lines over their box, for a fit agent to shorten
+                                                          and `fix` to apply
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry] [--since PAIRS]   review fixes, id<TAB>English rows from any
                                                           batches: check, then overwrite (--dry: check only); --since:
                                                           skip and list rows whose English changed after that pairs file
                                                           (default: the work/review/ one FILE is named after, as
                                                           fix_b012.tsv for b012.txt; `--since none` turns it off)
-    python -X utf8 tools/batches.py lint                  whole script: check, and every JP line has English or a
-                                                          script/keep_jp.txt line "id reason" (the one-command check)
+    python -X utf8 tools/batches.py lint                  the text alone: each line's English passes every rule, and
+                                                          every JP line has some or a script/keep_jp.txt "id reason"
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
     python -X utf8 tools/batches.py pairs --rest --out FILE   the same for each different text whose English of today
-                                                          is in no pairs file of work/review/ and in no story chapter
-                                                          with a current verdict (qa_gate.py)
+                                                          is in no work/review/ NAME.txt that has its NAME.report.md,
+                                                          and in no story chapter with a current verdict (qa_gate.py)
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
@@ -105,8 +107,9 @@ def docs():
                 e["_row"] = row  # merge writes the English back here
                 entries.append(e)
         if path.stem.startswith("comd_"):
-            for e in entries:
-                e["speaker"] = speakers().get((path.stem[5:], e["speaker"][-2:]), e["speaker"])
+            for e in entries:  # by the line's own code: a merge writes the name over the extracted portrait_XX
+                if slot := re.search(r"\{portrait:(..)\}", e["jp"]):
+                    e["speaker"] = speakers().get((path.stem[5:], slot[1]), e["speaker"])
         loaded.append((path, doc, entries))
     files = Counter(i for _, i in {(p.stem, e["id"]) for p, _, es in loaded for e in es})  # files each id is in
     for path, doc, entries in loaded:
@@ -172,17 +175,28 @@ def width_problems(entry, en):
 
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
-    out, heading = [], None
+    under script/, in story order). `lines: FILE FIRST-LAST label` lines instead place part of a file, ids by offset.
+    A string among the entries is a label: such a part's, or when a line is shown (tools/flow.py)."""
+    import flow
+    out, heading, script = [], None, {p.name: es for p, _, es in docs()}
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
-        elif heading and line.lower().startswith("scripts:"):
-            out.append((heading, []))
-            for g in line.split(":", 1)[1].split():
+        elif heading and line.startswith(("scripts:", "lines:")):
+            kind, _, rest = line.partition(":")
+            if not out or out[-1][0] != heading:
+                out.append((heading, []))
+            rows = out[-1][1]
+            if kind == "lines":
+                name, span, label = rest.split(None, 2)
+                first, _, last = span.partition("-")
+                rows.append(label)
+                rows.extend(e for e in script[name] if first <= e["id"] <= (last or first))
+                continue
+            for g in rest.split():
                 for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    es = script[path.name]
+                    rows.extend(flow.labelled(int(path.stem[5:]), es) if path.stem.startswith("comd_") else es)
     return out
 
 
@@ -439,16 +453,18 @@ def merge(new, overwrite):
     print(f"merged: {changed} entries changed")
 
 
-def check_all(entries, terms, strict):
-    """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
+def check_all(entries, terms, whole):
+    """All shipped English, and no JP without English unless script/keep_jp.txt lists it; whole (check, not lint) also
+    wants the review evidence and the graphics."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
-    if strict:
-        path = SCRIPT / "keep_jp.txt"
-        rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
-        keep = {r[0] for r in rows if r and not r[0].startswith("#")}
-        bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
-        bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
-                if needs_english(e) and i not in keep and e["id"] not in keep]
+    path = SCRIPT / "keep_jp.txt"
+    rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
+    keep = {r[0] for r in rows if r and not r[0].startswith("#")}
+    bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
+    bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
+            if needs_english(e) and i not in keep and e["id"] not in keep]
+    if whole:
+        bad += evidence(entries)
     print(f"{len(entries)} entries, {len(bad)} problems")
     print("\n".join(bad[:200]))
     return 1 if bad else 0
@@ -489,35 +505,79 @@ def flat(en):
     return "".join(en.split())
 
 
-def story_read():
-    """{(id, its flat() English)} in the story chapters with a current verdict: the file is the one `qa_gate.py init`
-    hashed and the verdict isn't older than that text. Reads the layout chapters() writes; change both together."""
+def story_gate():
+    """({id: chapter file} with a current passing verdict, problems) of work/qa/story."""
     story = ROOT / "work/qa/story"
     if not (story / "manifest.tsv").exists():
-        return set()
+        return {}, ["story: no work/qa/story/manifest.tsv (batches.py chapters, qa_gate.py init, then the reviews)"]
     from skill import SKILL  # tools/skill.py
     sys.path.insert(0, f"{SKILL}/scripts")
     import qa_gate
-    m, missing, *_ = qa_gate.problems(str(story / "manifest.tsv"), str(story / "verdicts"))
+    m, missing, bad, moved, _ = qa_gate.problems(str(story / "manifest.tsv"), str(story / "verdicts"))
+    out = [f"story: {i}: no current verdict" for i in missing] + [f"story: {i}: verdict {v[0]}" for i, v in bad]
+    out += [f"story: {i}: changed since qa_gate.py init" for i in moved]
+    return {i: ROOT / m[i][0] for i in m.keys() - {*missing, *moved, *(i for i, _ in bad)}}, out
+
+
+def story_read():
+    """{(id, its flat() English)} in the story chapters with a current verdict: the file is the one `qa_gate.py init`
+    hashed and the verdict isn't older than that text. Reads the layout chapter_files() makes; change both together."""
     read = set()
-    for path, sha in (m[i][:2] for i in m.keys() - set(missing)):
-        if qa_gate.sha1(ROOT / path) == sha:
-            for block in re.split(r"(?m)^(?:>> |##|==|-- )", (ROOT / path).read_text(encoding="utf-8")):  # or a branch label
-                read.add((block.split(" | ", 1)[0], flat(block.partition("\n   ")[2])))
+    for path in story_gate()[0].values():
+        for block in re.split(r"(?m)^(?:>> |##|==|-- )", path.read_text(encoding="utf-8")):  # or a branch label
+            read.add((block.split(" | ", 1)[0], flat(block.partition("\n   ")[2])))
     return read
 
 
-def unseen(out):
-    """Ids of the translated entries whose English of today no other pairs file in work/review/ and no current story
+def reports():
+    """(report path, {id: digest of the English it read}) per finished review in work/review/. A pairs file nobody
+    reported on proves nothing."""
+    for hashes in sorted((ROOT / "work/review").glob("*.txt.hashes")):
+        report = hashes.with_name(hashes.name.removesuffix(".txt.hashes") + ".report.md")
+        if report.exists() and re.search(r"(?m)^#+ Assessment", report.read_text(encoding="utf-8")):
+            yield report, dict(r[:2] for r in read_tsv(hashes))
+
+
+def findings(report):
+    """Ids under a report's Critical and Important headings."""
+    section = ""
+    for line in report.read_text(encoding="utf-8").splitlines():
+        if m := re.match(r"#+ (\w+)", line):
+            section = m[1]
+        elif section in ("Critical", "Important") and (m := re.match(r"\s*((?:[-*]\s|\d+\.\s|[*`]).*?)(?: [-–—] |: |$)", line)):
+            yield from re.findall(r"\b(?:comd|exe|pre|chr)_[0-9A-F]+\b", m[1])
+
+
+def unseen():
+    """Ids of the translated entries whose English of today no finished review in work/review/ and no current story
     chapter has shown, one per different text."""
-    seen = {tuple(r[:2]) for f in (ROOT / "work/review").glob("*.txt.hashes") if f.name != f"{out.name}.hashes" for r in read_tsv(f)}
+    seen = {row for _, rows in reports() for row in rows.items()}
     story_ = story_read()
     done = {k: (e["jp"], e["en"]) for k, e in index().items() if e.get("jp") and e.get("en")}
     read = {line for k, line in done.items() if (k, digest(line[1])) in seen or (k, flat(line[1])) in story_}
-    left = {line: k for k, line in done.items() if line not in read}
-    print(f"{len(left)} different texts ({sum(line in left for line in done.values())} script rows) in no pairs file and no "
-          "story chapter with a current verdict, as they read today")
-    return set(left.values())
+    return {line: k for k, line in done.items() if line not in read}
+
+
+def evidence(entries):
+    """What still stands between the script and "reviewed": chapters that read differently today, story verdicts,
+    findings whose English never changed (docs/review-kept.tsv: report, id, reason for the ones declined), entries no
+    review has read, and the graphics tables."""
+    import gfx
+    out = story_gate()[1]
+    folder = ROOT / "work/qa/story/chapters"
+    for name, text in chapter_files(ROOT / "docs/synopsis.md")[0].items():
+        if not (folder / name).exists() or (folder / name).read_text(encoding="utf-8") != text:
+            out.append(f"story: {name}: not what the script says today (batches.py chapters, qa_gate.py init, review it)")
+    path = ROOT / "docs/review-kept.tsv"
+    kept = {tuple(r[:2]) for r in read_tsv(path) if len(r) > 2 and r[2].strip()} if path.exists() else set()
+    for report, read in reports():
+        name = report.name.removesuffix(".report.md")
+        out += [f"review {name}: {i}: finding open, the English is the one it flagged" for i in dict.fromkeys(findings(report))
+                if (name, i) not in kept and i in entries and digest(entries[i].get("en") or "") == read.get(i)]
+    if left := unseen():
+        out.append(f"{len(left)} texts no review has read as they are today (batches.py pairs --rest): "
+                   f"{sorted(left.values())[:12]}")
+    return out + [f"gfx: {p}" for p in gfx.check()]
 
 
 def pairs(names, out, lang2=None, ids=()):
@@ -556,17 +616,25 @@ def pairs(names, out, lang2=None, ids=()):
     return 0
 
 
-def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
-    out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+def chapter_files(synopsis):
+    """({file name: text}, ids placed): `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    files, placed = {}, set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
+        rows = [f"-- {e}\n" if isinstance(e, str) else
+                f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n"
+                for e in entries if isinstance(e, str) or e.get("jp")]
+        files[f"{n:02d}_{slug}.txt"] = "".join(rows) + f"## END - {sum(r[0] == '>' for r in rows)} entries\n"
+        placed |= {entry_key(e) for e in entries if not isinstance(e, str)}
+    return files, placed
+
+
+def chapters(synopsis, out):
+    """One file per chapter for the story pass."""
+    out.mkdir(parents=True, exist_ok=True)
+    written, placed = chapter_files(synopsis)
+    for name, text in written.items():
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
@@ -646,7 +714,9 @@ def main(argv):
         if not out or not args:
             sys.exit(__doc__)
         if args == ["--rest"]:
-            return pairs([], ROOT / out, lang2, unseen(ROOT / out))
+            left = unseen()
+            print(f"{len(left)} different texts in no finished review and no story chapter with a current verdict")
+            return pairs([], ROOT / out, lang2, set(left.values()))
         return pairs(args, ROOT / out, lang2)
     if cmd == "fix":  # a reviewer's corrections across batches: merge takes only whole batches
         dry, since = "--dry" in args, opt(args, "--since")
@@ -678,7 +748,7 @@ def main(argv):
         overflow(ROOT / over, [r for b in names for r in read_out(b)] if names else
                  [(i, e.get("en", "")) for i, e in entries.items()], entries)
     if cmd == "lint" or cmd == "check" and not names:
-        return check_all(entries, terms_, cmd == "lint")
+        return check_all(entries, terms_, cmd == "check")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
     failed = 0

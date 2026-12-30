@@ -17,6 +17,8 @@ Use `windows.group(e)` and [boxes.tsv](../boxes.tsv) for the field and line budg
 
 The original dialogue control dispatch, 11-row mask blitter, numeric Shift-JIS path, sound and VRAM upload remain in place. `tools/asm/latin.asm` intercepts lookup at 80149B48 and advance at 80149CAC. Printable ASCII 20–7E consumes one byte and advances 6px (three framebuffer bytes). Odd-length expansions join directly. The default knight in the marker has five letters including brackets. The font occupies 801C9100..801C9929, code starts at 801C9000.
 
+Terrain names in the unit panel had their own path: four sites (80112478, 80112FDC, 801152EC, 80117490) called the shared 8px renderer and uploaded 8px per source byte into a 48x12 field, so English stopped at six letters. `latin.asm` points them at the compact renderer below and always uploads the whole field: 11 letters before the orb at pixel 45 (`TERRAIN` in `check_marker.py`; in game with "Bus Stop", "Guard Booth" and "Residence" in `work/qa/terrain/sheet.png`).
+
 The separate battle-name renderer at 8014A780 copied 8px katakana tiles from RAM. Its six callers include 80112014 (HUD) and 8011E67C (roster). The latter showed tile noise on the first ASCII build. These callers use 4px per string byte excluding the terminator, or a 72px rectangle for eight special names. The new path draws 4px ASCII directly from the supplied name in both cases. It uses 801C8000..801C8BDF and code at 801C8C00. Reserve 801C8000..801CA0D7 from relocation. Keep the original non-kanji font for live numbers.
 
 ## Evidence and scope

@@ -87,6 +87,14 @@ Card layout: the overlay routine at `0x80177DAC` cuts each card out of its sheet
 with two or more, one for `or`. Bytes 2-4 of a slice are top row, width-1 and height-1. `tools/gfx.py` `card()` rewrites
 them to fit the English. Read from the code; **not yet seen running with the new values** (phase 7).
 
+Two sheets hold a condition the original never draws: their records (EXE file offsets `0xEE6DC` and `0xEE86C`) count one
+and two conditions. `card()` keeps those counts and clears the unused art, so nothing is missing in play:
+
+| Card | Unused Japanese | English, if it is ever needed |
+|---|---|---|
+| `008` | モンスターを全滅させよ！ | Defeat all monsters! |
+| `027` | カイリ、仲間をエレベーターにのせよ！ | Get Kairi and her allies onto the elevator! |
+
 ---
 
 ## 4. Pre-rendered Monster Roster Name Sheets (`SEL.BIN` 34 TIMs + `PRE.BIN` 33 TIMs — all in scope)
@@ -117,16 +125,16 @@ Both `SEL.BIN` (character/monster select screen) and `PRE.BIN` (prep screen) sto
 Environmental textures in 3D maps (all 256×256 4bpp). All legible Japanese is redrawn in English (D10):
 - `MAP.BIN[002]` (`0x043800`): `公園` = `PARK`
 - `MAP.BIN[024]` (`0x215000`): **kept.** Phase 1 read a `神社` plaque here; at 6x it is a blurred stone carving that isn't legible in Japanese either.
-- `MAP.BIN[033]` (`0x2C9000`): `間守門駅` = `Masmon Sta.`, `通行止め` under the round road sign = `NO ENTRY` (+ English parodies `SIMLARK`, `Denny'm`)
-- `MAP.BIN[037]` (`0x320800`): **`嶺間首相と未来を考える`** = `Our Future with Prime Minister Reima`, `禁煙` = `SMOKE FREE`, `赤坂園` = `AKASAKA` (phase 1 read `禁煙` as `非常口`)
+- `MAP.BIN[033]` (`0x2C9000`): `間守門駅` = `Masmon Station`, `通行止め` under the round road sign = `NO ENTRY` (+ English parodies `SIMLARK`, `Denny'm`)
+- `MAP.BIN[037]` (`0x320800`): **`嶺間首相と未来を考える`** = `Our Future with Prime Minister Reima`, `禁煙` = `SMOKE FREE`, `赤坂園` = `AKASAKA` (phase 1 read 禁煙 as 非常口)
 - `MAP.BIN[039]` (`0x35A000`): `安全＋第一` = `SAFETY + FIRST`, `安全`, `第一` = `SAFETY`, `FIRST`
-- `MAP.BIN[044]` (`0x3D0000`): `構内徐行` = `GO SLOW` (phase 1 misread it as `横内銀行`; the `UR` board is a blur)
-- `MAP.BIN[049]` (`0x473800`): `セール` = `SALE`, `ーゲン` (tail of `バーゲン`) = `DEALS`
+- `MAP.BIN[044]` (`0x3D0000`): `構内徐行` = `GO SLOW` (phase 1 misread it as 横内銀行; the `UR` board is a blur)
+- `MAP.BIN[049]` (`0x473800`): `セール` = `SALE`, `ーゲン` (tail of バーゲン) = `DEALS`
 - *(English-only map signs: `034` `Bomb`/`9870`, `035` `JEEP`/`TANAKA`/`9870`, `036` `CITY HALL`, `038` `Bar`/`Cafe`.)*
 
 ---
 
 ## 7. FMV & XA Audio Streams
 - **`TO.STR`** (7.4 s): Toshiba EMI spinning particle logo — English only, no translation needed.
-- **`MOV.STR`** (80.9 s): Opening anime FMV with Masaaki Endoh vocal theme song (*Wild Wind*). Visual inspection of sampled frames (`work/qa/recon_fmv/`) confirmed **no burned-in Japanese credits or lyrics** (only one brief diegetic rice-shop background sign `米店`). Note: re-encoding `MOV.STR` to burn song subtitles carries ~24 MB into the xdelta patch (over `patchaudit.py`'s 16 MB `MAX_CARRY_MB` threshold — would require an explicit owner decision or runtime subtitle overlay).
+- **`MOV.STR`** (80.9 s): Opening anime FMV with Masaaki Endoh vocal theme song (*Wild Wind*). Visual inspection of sampled frames (`work/qa/recon_fmv/`) confirmed **no burned-in Japanese credits or lyrics** (only one brief diegetic rice-shop background sign `米店`, above the shop and on the right in `f004400.png`: **kept**, D12). Note: re-encoding `MOV.STR` to burn song subtitles carries ~24 MB into the xdelta patch (over `patchaudit.py`'s 16 MB `MAX_CARRY_MB` threshold — would require an explicit owner decision or runtime subtitle overlay).
 - **`END.XA`** (95 MB, Mode 2 Form 2, file 1 ch 0/1): Audio streams (ending song *Stray Night's Courage* / BGM/voices; inspect channels during Phase 2/6 if voiced dialogue exists).

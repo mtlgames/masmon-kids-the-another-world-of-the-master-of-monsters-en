@@ -178,7 +178,7 @@
     160404
    ],
    "jp": "{portrait:01}閉じていくわ・・・。{end}",
-   "en": "{portrait:01}It's closing...{end}",
+   "en": "{portrait:01}The field's closing...{end}",
    "max": 23,
    "box": "dialogue",
    "speaker": "Kairi",

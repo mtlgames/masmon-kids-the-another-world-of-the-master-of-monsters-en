@@ -150,7 +150,7 @@
     105672
    ],
    "jp": "{portrait:13}何？！{nl}カイリ、何かいるわ！{end}",
-   "en": "{portrait:13}Oh my! Kairi, there{nl}is something here!{end}",
+   "en": "{portrait:13}What was that!? Kairi,{nl}there's something here!{end}",
    "max": 30,
    "box": "dialogue",
    "speaker": "Anna",
@@ -346,7 +346,7 @@
     105728
    ],
    "jp": "{portrait:0C}外をうろつくのに都合がよ{nl}くてな、特にこの服はなぁ、{nl}クヘヘヘヘッ！{page}それに、魔力は、昔より増{nl}しているんだ、取りあえず、{nl}借りを返させてもらうぜ！！{page}そして、お前らを手土産に、{nl}第一線に返り咲いてやる！！{nl}グヘヘヘヘッ！{end}",
-   "en": "{portrait:0C}They're real handy for{nl}prowlin' around{nl}outside, 'specially{nl}these ones. Kuhehehehe!{page}And my magic's stronger{nl}than it used to be. So{nl}for starters, I'm{nl}payin' ya back!!{page}Then I'll bring you lot{nl}in as a gift and get{nl}myself back on the front{nl}line!! Gwehehehehe!{end}",
+   "en": "{portrait:0C}Makes it real easy to go{nl}prowlin' around outside,{nl}'specially this uniform!{nl}Kuhehehehe!{page}And my magic's stronger{nl}than it used to be. So{nl}for starters, I'm{nl}payin' ya back!!{page}Then I'll bring you lot{nl}in as a gift and get{nl}myself back on the front{nl}line!! Gwehehehehe!{end}",
    "max": 217,
    "box": "dialogue",
    "speaker": "Barsa",

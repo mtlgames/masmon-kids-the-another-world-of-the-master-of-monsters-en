@@ -611,7 +611,7 @@
     874364
    ],
    "jp": "障害物{end}",
-   "en": "Block{end}",
+   "en": "Obstacle{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -653,7 +653,7 @@
     874376
    ],
    "jp": "荒れ地{end}",
-   "en": "Wastes{end}",
+   "en": "Wasteland{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -737,7 +737,7 @@
     874400
    ],
    "jp": "鉄　柵{end}",
-   "en": "Fence{end}",
+   "en": "Iron Fence{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -891,7 +891,7 @@
     874444
    ],
    "jp": "渡し板{end}",
-   "en": "Plank{end}",
+   "en": "Gangplank{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -905,7 +905,7 @@
     874448
    ],
    "jp": "建　物{end}",
-   "en": "House{end}",
+   "en": "Building{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -947,7 +947,7 @@
     874460
    ],
    "jp": "台　座{end}",
-   "en": "Plinth{end}",
+   "en": "Pedestal{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -961,7 +961,7 @@
     874464
    ],
    "jp": "城　壁{end}",
-   "en": "Wall{end}",
+   "en": "Castle Wall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -989,7 +989,7 @@
     874472
    ],
    "jp": "校　庭{end}",
-   "en": "Yard{end}",
+   "en": "Schoolyard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1017,7 +1017,7 @@
     874480
    ],
    "jp": "地　蔵{end}",
-   "en": "Jizo{end}",
+   "en": "Jizo Statue{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1031,7 +1031,7 @@
     874484
    ],
    "jp": "本　堂{end}",
-   "en": "Temple{end}",
+   "en": "Main Hall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1045,7 +1045,7 @@
     874488
    ],
    "jp": "手すり{end}",
-   "en": "Rail{end}",
+   "en": "Handrail{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1059,7 +1059,7 @@
     874492
    ],
    "jp": "境　内{end}",
-   "en": "Court{end}",
+   "en": "Temple Yard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1101,7 +1101,7 @@
     874504
    ],
    "jp": "花　壇{end}",
-   "en": "Garden{end}",
+   "en": "Flowerbed{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1143,7 +1143,7 @@
     874516
    ],
    "jp": "歩　道{end}",
-   "en": "Walk{end}",
+   "en": "Sidewalk{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1157,7 +1157,7 @@
     874520
    ],
    "jp": "噴　水{end}",
-   "en": "Fount{end}",
+   "en": "Fountain{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1241,7 +1241,7 @@
     874544
    ],
    "jp": "鞍　馬{end}",
-   "en": "Horse{end}",
+   "en": "Gym Horse{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1255,7 +1255,7 @@
     874548
    ],
    "jp": "踏み台{end}",
-   "en": "Board{end}",
+   "en": "Springboard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1353,7 +1353,7 @@
     874576
    ],
    "jp": "足　場{end}",
-   "en": "Ledge{end}",
+   "en": "Scaffold{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1367,7 +1367,7 @@
     874580
    ],
    "jp": "鋼　材{end}",
-   "en": "Steel{end}",
+   "en": "Steel Beams{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1395,7 +1395,7 @@
     874588
    ],
    "jp": "赤　土{end}",
-   "en": "Clay{end}",
+   "en": "Red Clay{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1409,7 +1409,7 @@
     874592
    ],
    "jp": "重　機{end}",
-   "en": "Digger{end}",
+   "en": "Machinery{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1437,7 +1437,7 @@
     874600
    ],
    "jp": "大　岩{end}",
-   "en": "Rock{end}",
+   "en": "Boulder{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1451,7 +1451,7 @@
     874604
    ],
    "jp": "バス停{end}",
-   "en": "Bus{end}",
+   "en": "Bus Stop{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1479,7 +1479,7 @@
     874612
    ],
    "jp": "ガード{end}",
-   "en": "Guard{end}",
+   "en": "Guardrail{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1535,7 +1535,7 @@
     874628
    ],
    "jp": "街　灯{end}",
-   "en": "Lamp{end}",
+   "en": "Streetlight{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1549,7 +1549,7 @@
     874632
    ],
    "jp": "車止め{end}",
-   "en": "Post{end}",
+   "en": "Bollard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1577,7 +1577,7 @@
     874640
    ],
    "jp": "警備室{end}",
-   "en": "Booth{end}",
+   "en": "Guard Booth{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1647,7 +1647,7 @@
     874660
    ],
    "jp": "列車止{end}",
-   "en": "Buffer{end}",
+   "en": "Buffer Stop{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1661,7 +1661,7 @@
     874664
    ],
    "jp": "通　路{end}",
-   "en": "Aisle{end}",
+   "en": "Passage{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1703,7 +1703,7 @@
     874676
    ],
    "jp": "官　邸{end}",
-   "en": "Estate{end}",
+   "en": "Residence{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1745,7 +1745,7 @@
     874688
    ],
    "jp": "倉　庫{end}",
-   "en": "Depot{end}",
+   "en": "Warehouse{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
@@ -1815,7 +1815,7 @@
     874708
    ],
    "jp": "石　垣{end}",
-   "en": "Wall{end}",
+   "en": "Stone Wall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",

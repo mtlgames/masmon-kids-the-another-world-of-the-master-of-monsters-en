@@ -27,3 +27,39 @@
 - [x] `comd_024118` - later story-review Minor - applied
 - [x] `exe_0ECCE0` - later story-review Minor - applied
 - [x] `exe_0ECA14` - later story-review Minor - applied
+- [x] `comd_004174` - phase 6 re-review Minor - applied
+- [x] `comd_00497C` - phase 6 re-review Minor - applied
+- [x] `comd_00610C` - phase 6 re-review Minor - kept: the coloured phrase has to stay whole
+- [x] `comd_0120E4` - phase 6 re-review Minor - applied
+- [x] `comd_0142BC` - phase 6 re-review Minor - applied
+- [x] `comd_015134` - phase 6 re-review Minor - applied
+- [x] `comd_016894` - phase 6 re-review Minor - kept: reworded in this pass already, each round asked for another shade
+- [x] `comd_022944` - phase 6 re-review Minor - applied
+- [x] `comd_0249DC` - phase 6 re-review Minor - kept: Maureen is curt on purpose
+- [x] `comd_024CC8` - phase 6 re-review Minor - applied
+- [x] `comd_025048` - phase 6 re-review Minor - applied
+- [x] `comd_02816C` - phase 6 re-review Minor - applied
+- [x] `exe_0F69FC` - phase 6 re-review Minor - applied
+- [x] `exe_0F7010` - phase 6 re-review Minor - applied
+- [x] `exe_0F784C` - phase 6 re-review Minor - kept: Egsine's drawl is on the last word throughout
+- [x] `exe_0ECA14` - phase 6 re-review Minor - applied
+- [x] `comd_017C6C` - phase 6 re-review Minor - kept: 'too' answers Belle's line about friends
+- [x] `comd_01C8AC` - phase 6 re-review Minor - applied
+- [x] `comd_01CB60` - phase 6 re-review Minor - kept: the stammer already opens the line
+- [x] `comd_003A38` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_0051EC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_013144` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_014064` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_0169CC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_019004` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_019948` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_01AA0C` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_01B274` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_0230EC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_0249DC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_024D68` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_0280AC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `exe_0EC6AC` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `exe_0F68F0` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `exe_0EC7E8` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `exe_0ECA14` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording

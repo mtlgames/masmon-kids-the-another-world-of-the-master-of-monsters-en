@@ -94,7 +94,7 @@
     19288
    ],
    "jp": "{portrait:01}・・・あれは、{nl}ガルードの秘蔵っ子、{nl}ベルだわ。{end}",
-   "en": "{portrait:01}...That's Belle, Garude's{nl}treasured protege.{end}",
+   "en": "{portrait:01}...That's Belle,{nl}Garude's prized protege.{end}",
    "max": 49,
    "box": "dialogue",
    "speaker": "Kairi",

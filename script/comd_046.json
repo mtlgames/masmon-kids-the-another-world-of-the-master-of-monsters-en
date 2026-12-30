@@ -178,7 +178,7 @@
     111944
    ],
    "jp": "{portrait:0D}その馬鹿なことが出来るのは、{nl}このクアトロ様だけなんだよ！{nl}！この力、ストレイガが与えて{nl}くれたのかも知れんな、{page}私のために！！{end}",
-   "en": "{portrait:0D}Insane, you say? Only{nl}the great Quattro-sama{nl}could pull it off!!{page}Perhaps this power{nl}was Strega's gift to{nl}me... to me alone!!{end}",
+   "en": "{portrait:0D}Insane, you say? Only{nl}the great Quattro-sama{nl}could pull it off!!{page}Perhaps Strega gave me{nl}this power... all for me!!{end}",
    "max": 127,
    "box": "dialogue",
    "speaker": "Quattro",
@@ -332,7 +332,7 @@
     111988
    ],
    "jp": "{portrait:10}グゴゴゴゴッ！{end}",
-   "en": "{portrait:10}Gugogogogoh!{end}",
+   "en": "{portrait:10}Groooaaargh!{end}",
    "max": 17,
    "box": "dialogue",
    "speaker": "Quattro",

@@ -38,12 +38,12 @@
 035 Kairi:00,01,02 Agnera:03,04 Bolt:05,06 Anna:09,0A,0B Maureen:10,11,12
 036 Kairi:01 Bolt:0B Gari:11 Eclipse:13,14,15 Kiel:16
 037 Kairi:00,01,02,03 Agnera:04,05 Yuko:06,07,08,09,0A Bolt:0B,0C,0D Abbot:0E Anna:10 Maureen:12
-038 Agnera:08,09 Kairi:0A Bolt:0E,0F,10,11 Abbot:12,13 Belle:15,16,17,18,1B
+038 Agnera:08,09,0A Bolt:0E,0F,10,11 Abbot:12,13 Belle:15,16,17,18,1B
 039 Kairi:01,02,03,04,05,06 Agnera:07,08 Yuko:0B,0C,0D Bolt:0F Abbot:13 Maureen:14 Belle:1A
 040 Kairi:00 Agnera:02 Bolt:04 Barl:06,07,08 Escardu:09,0A Off-screen(Agnera/Bolt/Kairi):FF
 041 Kairi:00 Agnera:01 Yuko:03 Escardu:0B Freese:0C Shadam:0E Yuko+Agnera:FF
 042 Kairi:00,01,02 Yuko:03,04,0C Bolt:05,06,07,08,0A Agnera:0B,0D,16 Anna:0E Belle:0F,10,11,12,13,14,15
-043 Kairi:00,06 Bolt:05
+043 Kairi:00 Bolt:05 Barl:06
 044 Kairi:00,01,03 Agnera:04,05,06,07 Yuko:08 Egsine:09 Barsa:0C,0D,0F Bolt:10 Anna:13,14
 045 Kairi:00,01,02 Egsine:0A,0B Barsa:0D,0E,0F Agnera?:11 Anna:12,15
 046 Kairi:00,01,02,03 Agnera:04,06,0A,0B,0C Barsa:08,09 Quattro:0D,0E,0F,10 Anna:11,12

@@ -92,7 +92,7 @@
     1010472
    ],
    "jp": "{portrait:02}そんなのは、{nl}力だけの世界だニャ。{end}",
-   "en": "{portrait:02}A world like that's got{nl}nothing but power, nya.{end}",
+   "en": "{portrait:02}A world like that's got{nl}nyothing but power, nya.{end}",
    "max": 36,
    "box": "data_events",
    "speaker": "portrait_02",
@@ -582,7 +582,7 @@
     1014172
    ],
    "jp": "{portrait:01}・・・いい気なものね！{end}",
-   "en": "{portrait:01}...How very carefree of you!{end}",
+   "en": "{portrait:01}...How nice for you!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_01",
@@ -904,7 +904,7 @@
     1014264
    ],
    "jp": "{portrait:04}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
-   "en": "{portrait:04}S-sorry... Bo...ss...{end}",
+   "en": "{portrait:04}I'm... sorry... B-Boss...{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_04",
@@ -918,7 +918,7 @@
     1014268
    ],
    "jp": "{portrait:04}グフッ！{nl}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
-   "en": "{portrait:04}Guhf! S-sorry... Bo...ss...{end}",
+   "en": "{portrait:04}Guhf! I'm...{nl}sorry... B-Boss...{end}",
    "max": 53,
    "box": "data_events",
    "speaker": "portrait_04",
@@ -1212,7 +1212,7 @@
     1014352
    ],
    "jp": "{portrait:00}グッ・・・こ、これで・・・{nl}私・・・おわり・・・なのか？{page}エ、エクリ・・・プ・・・ス{nl}グォォォォーーーーー！！{end}",
-   "en": "{portrait:00}Gh... I-is this...{nl}the end... for me...?{page}E-Ecli...pse... Gwoooooh!!{end}",
+   "en": "{portrait:00}Gh... I-is this...{nl}the end... for me...?{page}E-E...clipse... Gwoooooh!!{end}",
    "max": 110,
    "box": "data_events",
    "speaker": "portrait_00",
@@ -1296,7 +1296,7 @@
     1014376
    ],
    "jp": "{portrait:04}馬鹿な・・・、{nl}このワシ・・・が・・・。{end}",
-   "en": "{portrait:04}Impossible... Me...{nl}of all people...{end}",
+   "en": "{portrait:04}Impossible... That{nl}I... should fall...{end}",
    "max": 42,
    "box": "data_events",
    "speaker": "portrait_04",

@@ -108,7 +108,7 @@
     17020
    ],
    "jp": "{portrait:09}世界は波打ち変動します、{nl}人は揺らぎそのものです。{nl}あなたの見つめている世界に、{nl}私たちは{color14}光{color15}を感じます。{end}",
-   "en": "{portrait:09}The world surges and{nl}shifts, and people{nl}are ever wavering.{page}In the world that you look{nl}toward, we sense a {color14}light{color15}.{end}",
+   "en": "{portrait:09}The world surges and{nl}shifts, and people{nl}are ever wavering.{page}In the world you{nl}envision, we see a {color14}light{color15}.{end}",
    "max": 106,
    "box": "dialogue",
    "speaker": "Barl",

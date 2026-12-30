@@ -8,9 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 STEPS = (  # independent of each other: they run at the same time
     *(["-m", "unittest", f"tests.{p.stem}"] for p in sorted((ROOT / "tests").glob("test_*.py"))),
-    ["tools/batches.py", "check"],
-    ["tools/batches.py", "lint"],
-    ["tools/gfx.py", "check"],
+    ["tools/batches.py", "check"],  # lint, the review evidence and gfx.py check
 )
 
 

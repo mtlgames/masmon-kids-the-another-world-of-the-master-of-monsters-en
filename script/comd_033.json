@@ -136,7 +136,7 @@
     75052
    ],
    "jp": "{portrait:19}そういえば、ロッタイトの{nl}神殿にガリ様が御宣託が{nl}欲しいと・・・。{end}",
-   "en": "{portrait:19}Now that you mention{nl}it, Gari-sama came to{nl}the temple in Lottite,{nl}asking for an oracle...{end}",
+   "en": "{portrait:19}Now that you mention{nl}it, Gari-sama came to{nl}the temple in Lottite,{nl}seeking a prophecy...{end}",
    "max": 67,
    "box": "dialogue",
    "speaker": "Anna",

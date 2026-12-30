@@ -20,6 +20,7 @@ RUN = marker.OUT / "run"
 CUE = build.OUTPUT / build.CUE
 PY = [sys.executable, "-X", "utf8"]
 SKILL = PY + ["tools/skill.py"]
+TERRAIN = "Guard Boot|"  # the widest terrain name's length, to the last visible column
 
 
 def check_disc(image):
@@ -51,7 +52,7 @@ def commands():
     yield emu("battle", "battle_unit_info", 2800, "--debugger", "--script",
               "tools/debug/boxes.lua", "--shots", "2250")
     yield emu("labels", "battle_unit_info", 2800, "--script", "tools/debug/poke_labels.lua",
-              "--var", "TERRAIN='Bridg|'")
+              "--var", f"TERRAIN='{TERRAIN}'", "--shots", "2250")
     yield PY + ["tools/debug/view_strings.py", "--rom", CUE, "--out", RUN / "viewer",
                 "--tsv", marker.OUT / "stress.tsv", "--frames", "3900", "--sheet"]
     for plate in range(1, 4):
@@ -116,6 +117,7 @@ def verify():
                 check_ink(shot, 112, 40+16*j, marker.ruler(tags[key], 27) + "|")
     check_ink(RUN / "event/final.png", 112, 40, f"[{tags['comd_000004']}]")
     check_ink(RUN / "battle/final.png", 32, 136, f"[{tags['exe_0EFEEC']}]", tiny=True)
+    check_ink(RUN / "labels/f002250.png", 180, 216, TERRAIN, tiny=True)
     check_ink(RUN / "narration/final.png", 40, 56, f"[{tags['exe_0EC6AC']}]")
     card = (RUN / "save/memcard1.mcd").read_bytes()
     title = marker.patches()[extract.EXE][0xD5D14]
