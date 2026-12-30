@@ -1,0 +1,55 @@
+# MasMon Kids (SLPS-01426) scene list for scene_states.py regen + tools/debug/warp.lua
+# Format: scene<TAB>addr=val<TAB>frames
+# Every scene is reached from a cold boot (no user save, no playthrough).
+
+# Title, sound options, and continue/load screen
+title	80020000=06	1400
+title_sound	80020000=06	1500
+title_load	80020000=1C	1350
+
+# Narration screens (0x80169714: prologue, ch1, ch2, ch12, bad ending)
+narration_prologue	801E0866=02	1350
+narration_ch1	801E0866=02	1350
+narration_ch2	801E0866=02	1350
+narration_ch12	801E0866=02	1350
+narration_badend	801E0866=02	1350
+
+# Story event scenes (COMD.BIN / EVE.BIN, including TV news event 0x2A)
+event_s00_pre	801E0866=06	1780
+event_s00_post	801E0866=06	1780
+event_s12_pre	801E0866=06	1780
+event_tv_news	801E08AC=2A	1800
+event_s33_post	801E08AC=43	1780
+
+# Master and monster roster selection screens (SEL.BIN[045,046,048..081])
+select_master	801E0598=0A	1350
+select_monster	801E0598=0A	1350
+
+# Prep, spellbook, and shop screens (PRE.BIN[0] + PRE.BIN[080..089])
+prep_main	80020000=04	1350
+prep_spellbook	80020000=04	1550
+prep_shop	80020000=04	1550
+prep_shop_buy_orb	80020000=04	1900
+prep_shop_buy_book	80020000=04	1950
+prep_shop_sell	80020000=04	1950
+
+# Mission title & clear-condition cards (MISTAI.BIN[000..035])
+mission_card_00	801E0598=00	1250
+mission_card_20	801E0598=14	1250
+mission_card_31	801E0598=21	1250
+
+# Tactical battle, battle submenus, and Game Over (OTH.BIN[000,001], MAP.BIN)
+battle_s00	801E04EA=01	1600
+battle_s12	801E04EA=01	1600
+battle_unit_menu	801E04EA=01	2460
+battle_info_menu	801E04EA=01	2680
+battle_unit_info	801E04EA=01	2800
+battle_system_menu	801E04EA=01	2720
+battle_config	801E04EA=01	2900
+battle_gameover	801E0705=0A	1800
+
+# Post-battle flow: Stage Clear Results, Inter-stage Save, Ending Credits & Illustration
+stage_results	801E063C=05	1800
+interstage_save	80020000=1C	1350
+ending_credits	80020000=20	1450
+ending_illust	80020000=20	2450

@@ -8,7 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> build/masmon_kids_en.bin + .cue (phase 3 writes it; must run `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/masmon_kids_en.cue --out work/qa/smoke --frames 1500 --smoke` (until a build exists: `"rom/MasMon Kids - The Another World of the Master of Monsters (Japan).cue"`)
-- Warp:     `tools/debug/warp.lua` + `tools/debug/scenes.tsv` (phase 2 writes them; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/debug/check_phase2.py [--rom "<cue>"] [--resume]` (wraps `scene_states.py regen tools/debug/scenes.tsv --warp tools/debug/warp.lua --out work/states` + `work/saves/test_*.mcd`); string viewer: `tools/debug/view_strings.py`; save editor: `tools/debug/save.py` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version 1.0` (phase 9 writes it; local zip only, never publish without the user)
 - Disc:     `python -X utf8 tools/disc.py list`, or `x work/disc` to extract every file
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
