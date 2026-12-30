@@ -2,7 +2,9 @@
 
 Read from the Japanese script. `scripts:` lines feed `tools/batches.py chapters` (globs under `script/`, story order).
 `lines:` lines place part of a file under a label. A `-- if ...` line in a chapter file says when the lines after it are
-shown, until the next `--` line; it is read from the event code by `tools/flow.py`.
+shown, until the next `--` line; it is read from the event code by `tools/flow.py`. `all routes`: every playthrough
+gets there, often the common line after alternatives. `in all other cases`: the last alternative of a chain. Lines keep the order the game stores them in: after a choice an
+alternative's last line can stand before the common lines it follows in play.
 Speaker names per scene: `docs/speakers.txt`.
 
 ## Who is who

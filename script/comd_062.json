@@ -1032,7 +1032,7 @@
     153576
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}みんな、クランクを援護する{nl}のよ！！{end}",
-   "en": "{portrait:01}I won't let you interfere!!{nl}Everyone, cover Crank!!{end}",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Everyone, hold him off!!{end}",
    "max": 59,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -1046,7 +1046,7 @@
     153580
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}リーマー！　クランクを援護{nl}するのよ！！{end}",
-   "en": "{portrait:01}I won't let you interfere!!{nl}Reamer! Cover Crank!!{end}",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Reamer! Cover Yuko!!{end}",
    "max": 63,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -1060,7 +1060,7 @@
     153584
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}バール！　クランクを援護{nl}するのよ！！{end}",
-   "en": "{portrait:01}I won't let you interfere!!{nl}Barl! Cover Crank!!{end}",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Barl! Cover Yuko!!{end}",
    "max": 61,
    "box": "dialogue",
    "speaker": "Kairi",
@@ -1074,7 +1074,7 @@
     153588
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}ボルト！　クランクを援護{nl}するのよ！！{end}",
-   "en": "{portrait:01}I won't let you interfere!!{nl}Bolt! Cover Crank!!{end}",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Bolt! Cover Yuko!!{end}",
    "max": 61,
    "box": "dialogue",
    "speaker": "Kairi",

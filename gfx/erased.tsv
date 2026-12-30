@@ -1,0 +1,5 @@
+#sheet	x,y,w,h	why no English stands in for it
+select	128,130,32,30	人, the counter after the number of masters still to choose: "Left:" before the number says it
+talk1	111,160,16,13	個, the counter after a number: the next label's "of these" says it
+hud	24,64,23,13	the end of ターンスウジ ("turn digits"), the artist's note on the gap where the game draws the number
+hud	104,241,9,14	グコ, a stray mark beside 低空: no words to translate

@@ -63,3 +63,92 @@
 - [x] `exe_0F68F0` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
 - [x] `exe_0EC7E8` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
 - [x] `exe_0ECA14` - phase 6 last-round Minor - kept: a matter of taste, the chapter passed with this wording
+- [x] `comd_000480` - b001 Minor - applied: reworded since that review
+- [x] `comd_0028F0` - b001 Minor - applied: reworded since that review
+- [x] `comd_002A90` - b001 Minor - applied: reworded since that review
+- [x] `comd_0030E0` - b001 Minor - applied: reworded since that review
+- [x] `comd_00403C` - b001, rest Minor - applied: reworded since that review
+- [x] `comd_0048AC` - b001 Minor - applied: reworded since that review
+- [x] `comd_004B00` - b001 Minor - applied: reworded since that review
+- [x] `comd_0061B4` - b002 Minor - applied: reworded since that review
+- [x] `comd_0068EC` - b002 Minor - applied: reworded since that review
+- [x] `comd_006B80` - b002 Minor - applied: reworded since that review
+- [x] `comd_00A048` - b002 Minor - applied: reworded since that review
+- [x] `comd_00A118` - b002 Minor - applied: reworded since that review
+- [x] `comd_00A1BC` - b002 Minor - applied: reworded since that review
+- [x] `comd_00AA50` - b002 Minor - applied: reworded since that review
+- [x] `comd_00B240` - b003 Minor - applied: reworded since that review
+- [x] `comd_00B918` - b003 Minor - applied: reworded since that review
+- [x] `comd_00C8B8` - b003 Minor - applied: reworded since that review
+- [x] `comd_00C964` - b003 Minor - applied: reworded since that review
+- [x] `comd_00D23C` - b003 Minor - applied: reworded since that review
+- [x] `comd_00D604` - b003, rest Minor - applied: reworded since that review
+- [x] `comd_00F9B4` - b003 Minor - kept: the answer ("A delinquent? C'mon, no delinquent's going to beat the Captain") picks up the word, and Takeru's class is Delinquent
+- [x] `comd_01017C` - b003 Minor - applied: reworded since that review
+- [x] `comd_0108D4` - b004 Minor - applied: reworded since that review
+- [x] `comd_011014` - b004 Minor - applied: reworded since that review
+- [x] `comd_011804` - b004 Minor - applied: reworded since that review
+- [x] `comd_0122EC` - b004 Minor - applied: reworded since that review
+- [x] `comd_015804` - b005 Minor - applied: reworded since that review
+- [x] `comd_016308` - b005 Minor - applied: reworded since that review
+- [x] `comd_016AEC` - b005 Minor - applied: reworded since that review
+- [x] `comd_017848` - b005 Minor - applied: reworded since that review
+- [x] `comd_017DEC` - b005 Minor - applied: reworded since that review
+- [x] `comd_01901C` - b006 Minor - applied: reworded since that review
+- [x] `comd_01B198` - b006 Minor - applied: reworded since that review
+- [x] `comd_01B384` - b006 Minor - applied: reworded since that review
+- [x] `comd_01C9A8` - b006 Minor - applied: reworded since that review
+- [x] `comd_01D9D0` - b006, rest Minor - applied: reworded since that review
+- [x] `comd_01EDE0` - b007 Minor - applied: reworded since that review
+- [x] `comd_01F854` - b007 Minor - applied: reworded since that review
+- [x] `comd_020100` - b007 Minor - applied: reworded since that review
+- [x] `comd_0211C0` - b007 Minor - applied: reworded since that review
+- [x] `comd_023804` - b007 Minor - applied: reworded since that review
+- [x] `comd_024D28` - b008 Minor - applied: reworded since that review
+- [x] `comd_024DC8` - b008 Minor - applied: reworded since that review
+- [x] `comd_024E70` - b008 Minor - applied: reworded since that review
+- [x] `comd_024EA0` - b008 Minor - applied: reworded since that review
+- [x] `comd_024ED8` - b008 Minor - applied: reworded since that review
+- [x] `comd_024F0C` - b008 Minor - applied: reworded since that review
+- [x] `comd_025394` - b008 Minor - applied: reworded since that review
+- [x] `comd_025620` - b008 Minor - applied: reworded since that review
+- [x] `comd_0271C0` - b008 Minor - applied: reworded since that review
+- [x] `comd_02565C` - b008, rest Minor - applied: reads as suggested, the same as `comd_0271FC`
+- [x] `comd_0271FC` - b008 Minor - applied: reworded since that review
+- [x] `comd_027914` - b008 Minor - applied: reworded since that review
+- [x] `comd_027B68` - b008 Minor - applied: reworded since that review
+- [x] `comd_028840` - b008 Minor - applied: reworded since that review
+- [x] `exe_0F6A24` - b008 Minor - applied: reworded since that review
+- [x] `exe_0F6B4C` - b009 Minor - applied: reworded since that review
+- [x] `exe_0F6BFC` - b009 Minor - applied: reworded since that review
+- [x] `exe_0F6CF0` - b009 Minor - applied: reworded since that review
+- [x] `exe_0F6D78` - b009 Minor - applied: reworded since that review
+- [x] `exe_0F7224` - b009 Minor - applied: reworded since that review
+- [x] `exe_0F75C4` - b009 Minor - applied: reworded since that review
+- [x] `chr_4C88C4` - rest Minor - applied: reworded since that review
+- [x] `chr_445078` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `chr_44F078` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `chr_53E0B4` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `chr_5658B4` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `chr_5800B4` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `chr_5A50B4` - rest Minor - kept: Belle's line it used to repeat now reads "I'm pulling out!!", so this one is Crank's own
+- [x] `comd_006804` - rest Minor - applied: reworded since that review
+- [x] `comd_028268` - rest Minor - applied: reworded since that review
+- [x] `exe_0D55C4` - rest Minor - kept: the class column of the unit lists holds 12 letters, and the status card must use the same word
+- [x] `exe_005C0C` - rest Minor - kept: the class column of the unit lists holds 12 letters, and the status card must use the same word
+- [x] `exe_0D55E0` - rest Minor - kept: the class column of the unit lists holds 12 letters, and the status card must use the same word
+- [x] `exe_0056E4` - rest Minor - kept: the class column of the unit lists holds 12 letters, and the status card must use the same word
+- [x] `exe_005B94` - rest Minor - kept: the class column of the unit lists holds 12 letters, and the status card must use the same word
+- [x] `exe_0F46B8` - rest Minor - applied: reworded since that review
+- [x] `exe_0F5044` - rest Minor - kept: 16 letters is all the book list holds; the spell `exe_0F46B8` now matches it
+- [x] `pre_013D8F` - rest Minor - kept: 16 letters is all the book list holds; the spell `exe_0F46B8` now matches it
+- [x] `exe_1007F0` - rest Minor - applied: reworded since that review
+- [x] `pre_014C64` - rest Minor - kept "Drop": the menu's cells hold 6 letters and "Discard" has 7; a whole word beats an abbreviation. The painted button (gfx/labels.tsv) has the room and says "Discard"
+- [x] `pre_012DD4` - rest Minor - kept without its period: 22 letters is the limit, with it the line has 23
+- [x] `pre_011BB8` - rest Minor - applied: reworded since that review
+- [x] `pre_011BC0` - rest Minor - kept: the other half, `pre_011BB8`, changed: "That's" + price + "in total."
+- [x] `comd_017AC8` - rest3, rest4 Minor - reworded after the first note; the second one asks for another shade of the same line
+- [x] `exe_0F7784` - rest3, rest4 Minor - reworded after the first note; the second one asks for the wording the first one rejected
+- [x] `exe_001F30` - rest3 Minor - kept: "Unit Information Order" is 22 letters for 20, and "Info" would be an abbreviation
+- [x] `exe_0F73A4` - rest4 Minor - applied: reworded since that review
+- [x] `exe_0F73D4` - rest4 Minor - applied: reworded since that review

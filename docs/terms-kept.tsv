@@ -1,0 +1,5 @@
+#id	Japanese term	why its English is left out (tools/batches.py lint reads this)
+comd_0254A4	クランク	The game also plays this line when Yuko leaves without Crank (command 44, tools/flow.py): no name, right on both routes.
+comd_0254E0	クランク	Played only when Crank is gone and Yuko leaves; the Japanese names the wrong one.
+comd_025520	クランク	Played only when Crank is gone and Yuko leaves; the Japanese names the wrong one.
+comd_025560	クランク	Played only when Crank is gone and Yuko leaves; the Japanese names the wrong one.

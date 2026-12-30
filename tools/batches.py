@@ -196,7 +196,10 @@ def story(synopsis):
             for g in rest.split():
                 for path in sorted(SCRIPT.glob(g)):
                     es = script[path.name]
-                    rows.extend(flow.labelled(int(path.stem[5:]), es) if path.stem.startswith("comd_") else es)
+                    if path.stem.startswith("comd_"):
+                        last = next((r for r in reversed(rows) if isinstance(r, str)), "all routes")
+                        es = flow.labelled(int(path.stem[5:]), es, last)
+                    rows.extend(es)
     return out
 
 
@@ -299,7 +302,8 @@ def problems(entry, en, terms):
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        if (hit and not any(" ".join(e.split()).lower() in en_terms for e in ens)
+                and not any((entry.get("id"), j) in terms_kept(ROOT) for j in jps)):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
@@ -317,6 +321,13 @@ def problems(entry, en, terms):
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
     return out + width_problems(entry, en) + stub(en, jp)
+
+
+@lru_cache(None)
+def terms_kept(root):
+    """{(id, Japanese term)} whose glossary English a line leaves out on purpose (docs/terms-kept.tsv, with the reason)."""
+    path = root / "docs/terms-kept.tsv"
+    return {tuple(r[:2]) for r in read_tsv(path) if len(r) > 2 and r[2].strip()} if path.exists() else set()
 
 
 def free(token):
@@ -505,6 +516,17 @@ def flat(en):
     return "".join(en.split())
 
 
+def story_rows(names):
+    """Chapters the manifest leaves out, and rows for no chapter: the verdicts only answer for the rows it has."""
+    folder = ROOT / "work/qa/story"
+    path = folder / "manifest.tsv"
+    listed = {r[0]: ROOT / r[1] for r in read_tsv(path)} if path.exists() else {}
+    want = {Path(n).stem: folder / "chapters" / n for n in names}
+    return ([f"story: {i}: not in work/qa/story/manifest.tsv (qa_gate.py init, then review it)"
+             for i in want if listed.get(i) != want[i]]
+            + [f"story: {i}: in the manifest, but docs/synopsis.md has no such chapter" for i in listed.keys() - want.keys()])
+
+
 def story_gate():
     """({id: chapter file} with a current passing verdict, problems) of work/qa/story."""
     story = ROOT / "work/qa/story"
@@ -538,13 +560,13 @@ def reports():
             yield report, dict(r[:2] for r in read_tsv(hashes))
 
 
-def findings(report):
-    """Ids under a report's Critical and Important headings."""
+def findings(report, sections=("Critical", "Important")):
+    """Ids under these headings of a report."""
     section = ""
     for line in report.read_text(encoding="utf-8").splitlines():
         if m := re.match(r"#+ (\w+)", line):
             section = m[1]
-        elif section in ("Critical", "Important") and (m := re.match(r"\s*((?:[-*]\s|\d+\.\s|[*`]).*?)(?: [-–—] |: |$)", line)):
+        elif section in sections and (m := re.match(r"\s*((?:[-*]\s|\d+\.\s|[*`]).*?)(?: [-–—] |: |$)", line)):
             yield from re.findall(r"\b(?:comd|exe|pre|chr)_[0-9A-F]+\b", m[1])
 
 
@@ -560,20 +582,25 @@ def unseen():
 
 def evidence(entries):
     """What still stands between the script and "reviewed": chapters that read differently today, story verdicts,
-    findings whose English never changed (docs/review-kept.tsv: report, id, reason for the ones declined), entries no
-    review has read, and the graphics tables."""
+    findings whose English never changed (docs/review-kept.tsv: report, id, reason for the ones declined), Minor notes
+    docs/polish.md doesn't answer, entries no review has read, and the graphics tables."""
     import gfx
-    out = story_gate()[1]
+    files = chapter_files(ROOT / "docs/synopsis.md")[0]
+    out = story_gate()[1] + story_rows(files)
     folder = ROOT / "work/qa/story/chapters"
-    for name, text in chapter_files(ROOT / "docs/synopsis.md")[0].items():
+    for name, text in files.items():
         if not (folder / name).exists() or (folder / name).read_text(encoding="utf-8") != text:
             out.append(f"story: {name}: not what the script says today (batches.py chapters, qa_gate.py init, review it)")
     path = ROOT / "docs/review-kept.tsv"
     kept = {tuple(r[:2]) for r in read_tsv(path) if len(r) > 2 and r[2].strip()} if path.exists() else set()
+    polish = ROOT / "docs/polish.md"
+    answered = set(re.findall(r"\b[a-z]+_[0-9A-F]+\b", polish.read_text(encoding="utf-8"))) if polish.exists() else set()
     for report, read in reports():
         name = report.name.removesuffix(".report.md")
         out += [f"review {name}: {i}: finding open, the English is the one it flagged" for i in dict.fromkeys(findings(report))
                 if (name, i) not in kept and i in entries and digest(entries[i].get("en") or "") == read.get(i)]
+        out += [f"review {name}: {i}: Minor note without an answer in docs/polish.md"
+                for i in dict.fromkeys(findings(report, ("Minor",))) if i not in answered]
     if left := unseen():
         out.append(f"{len(left)} texts no review has read as they are today (batches.py pairs --rest): "
                    f"{sorted(left.values())[:12]}")

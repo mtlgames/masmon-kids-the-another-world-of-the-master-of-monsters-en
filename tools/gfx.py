@@ -10,6 +10,7 @@ gfx/rosters.tsv   sheet, column, row, Japanese name                      monster
 gfx/survey.tsv    sheet, x,y,w,h, Japanese     every Japanese text the survey found, to prove the tables above miss none
                   FILE@offset, -, Japanese, reason                       an image kept as it is
 gfx/contacts.tsv  sheet, x,y,w,h, what         label rects whose original text touches other art, checked by eye
+gfx/erased.tsv    sheet, x,y,w,h, why          the only label rects that may have no English
 The build calls install(tree).
 """
 import argparse
@@ -241,14 +242,35 @@ def table(name):
         return [r for r in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if r and not r[0].startswith("#")]
 
 
+def blank(text):
+    """Any of its lines holds no lettering."""
+    return any(not line.strip() for line in text.split("|"))
+
+
+def erased():
+    """{(sheet, rect)} of the Japanese that goes without English, each with its reason."""
+    return {(r[0], r[1]) for r in table("erased.tsv") if len(r) > 2 and r[2].strip()}
+
+
 def labels(sheet, t, problems):
     for name, rect, style, text, *_ in table("labels.tsv"):
-        if name == sheet:
-            palette = t.rgb(STYLES[style]["smooth"])[0] if "smooth" in STYLES[style] else None
-            try:
-                draw(t.idx, tuple(map(int, rect.split(","))), style, text, palette)
-            except Misfit as e:
-                problems.append(f"{sheet} {rect}: {e}")
+        if name != sheet:
+            continue
+        palette = t.rgb(STYLES[style]["smooth"])[0] if "smooth" in STYLES[style] else None
+        x, y, w, h = place = tuple(map(int, rect.split(",")))
+        if blank(text):
+            if text or (sheet, rect) not in erased():
+                problems.append(f"{sheet} {rect}: no English (gfx/erased.tsv lists the labels that need none, and why)")
+            text = ""
+        try:
+            draw(t.idx, place, style, "")
+            cleared = t.idx[y:y + h, x:x + w].copy()
+            if text:
+                draw(t.idx, place, style, text, palette)
+                if (t.idx[y:y + h, x:x + w] == cleared).all():
+                    problems.append(f"{sheet} {rect}: {text!r} leaves no lettering")
+        except Misfit as e:
+            problems.append(f"{sheet} {rect}: {e}")
 
 
 # --- mission cards --------------------------------------------------------------------------------
@@ -291,6 +313,9 @@ def card(i, t, exe, problems):
     at = struct.unpack_from("<I", exe, CARD_POINTERS + 4 * i - EXE_BASE)[0] - EXE_BASE
     if exe[at] != len(goals):
         problems.append(f"card{i:02}: {len(goals)} conditions, the game draws {exe[at]}")
+        return
+    if any(map(blank, [row[1], *goals])):
+        problems.append(f"card{i:02}: a title or condition has no English")
         return
     idx = t.idx
     idx[24:200] = 0
@@ -472,6 +497,26 @@ def coverage(sheets, problems):
                 problems.append(f"{sheet} {rect}: {share:.0%} of the original {jp} is still there")
 
 
+def lettered(problems):
+    """Every surveyed text has an English label over it or a line in gfx/erased.tsv: a neighbour's clear rect can wipe a
+    text whose own row is missing, and coverage() only sees that the Japanese went."""
+    def over(a, b):
+        (x, y, w, h), (x2, y2, w2, h2) = (map(int, r.split(",")) for r in (a, b))
+        return x < x2 + w2 and x2 < x + w and y < y2 + h2 and y2 < y + h
+
+    rows, gone, drawn = table("labels.tsv"), erased(), {}
+    for sheet, rect, _, text, *_ in rows:
+        if not blank(text):
+            drawn.setdefault(sheet, []).append(rect)
+    x, y, w, h = SMALL_LOGO
+    drawn["hud"].append(f"{x + 128},{y - 128},{w},{h}")  # logo() draws it
+    for sheet, rect, jp, *_ in table("survey.tsv"):
+        if sheet in SHEETS and not any(over(rect, r) for r in [*drawn.get(sheet, []), *(r for s, r in gone if s == sheet)]):
+            problems.append(f"{sheet} {rect}: no English label stands in for {jp}")
+    problems += [f"erased.tsv: {s} {r}: labels.tsv has no blank row there"
+                 for s, r in sorted(gone - {(r[0], r[1]) for r in rows if not r[3]})]
+
+
 def edges(sheet, old, problems):
     """Original strokes that start inside a label's rect and run out of it would stay as stray pixels. Beside a button's
     frame the rect's ink joins the frame, so there only the lettering's own colours are followed. gfx/contacts.tsv lists
@@ -570,6 +615,7 @@ def check():
         sheets[sheet] = first.idx, render(sheet, original, exe, problems).idx
         edges(sheet, first.idx, problems)
     coverage(sheets, problems)
+    lettered(problems)
     return problems
 
 

@@ -10,3 +10,6 @@
 - platform-ps1.md (§EXE): a load in a jump delay slot feeding the target instruction passed armips -erroronwarning and drew one repeated glyph in PCSX. Test pixel patterns, not just boot success.
 - pipeline.md (§Marker): battle names used a second renderer with no reference to the main font. Corrupt tiles where IDs should appear exposed the independent 4bpp kana path.
 - emulator-qa.md (§Hooks): this game's narration leaves ink in transparent pixels between test pages. Boot each field plate independently and account for duplicated texels at screen-quad seams in pixel tests.
+- translation.md (§Review): `qa_gate.py check` answers only for the rows in its manifest. Compare the manifest with the generated chapter list, or a dropped row passes.
+- graphics.md (§Survey): "the Japanese is gone" also passes for a label nobody translated. Fail on an empty English cell unless a list gives the reason.
+- translation.md (§Story pass): labels that say when a branch is shown need the interpreter's own jump commands. Intersecting conditions called common lines the last alternative; a bit set over every party combination tells them apart.
