@@ -10,11 +10,11 @@
     10976
    ],
    "jp": "{portrait:07}あそこだニャー。{end}",
-   "en": "",
+   "en": "{portrait:07}There it is, nyaaa.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     10980
    ],
    "jp": "{portrait:00}どこ？{end}",
-   "en": "",
+   "en": "{portrait:00}Where?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     10984
    ],
    "jp": "{portrait:05}待っていたぞ！{end}",
-   "en": "",
+   "en": "{portrait:05}I've been waiting for you!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     10988
    ],
    "jp": "{portrait:0B}また何か出てきたニャ！{end}",
-   "en": "",
+   "en": "{portrait:0B}Something else{nl}popped out, nya!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     10992
    ],
    "jp": "{portrait:01}アグネラ！{end}",
-   "en": "",
+   "en": "{portrait:01}Agnera!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     10996
    ],
    "jp": "{portrait:04}カイリ！{nl}聖騎士解凍は{nl}あきらめるんだな！{end}",
-   "en": "",
+   "en": "{portrait:04}Kairi! Give up on thawing{nl}the Holy Knights!{end}",
    "max": 43,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     11000
    ],
    "jp": "{portrait:02}・・・アグネラ、{nl}魔法近衛兵団長のあなただけは、{nl}ロッタイトを裏切らないと{nl}思っていたのに！{end}",
-   "en": "",
+   "en": "{portrait:02}...Agnera, you're Captain{nl}of the Magic Royal Guard.{page}You were the one{nl}person I thought would{nl}never betray Lottite!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     11004
    ],
    "jp": "{portrait:0A}裏切り者ニャのか？！{end}",
-   "en": "",
+   "en": "{portrait:0A}A traitor, is he nyow!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     11008
    ],
    "jp": "{portrait:06}ウルサイ、ネコごときに{nl}{color14}裏切り者{color15}呼ばわり{nl}されたくないわ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Shut it! I won't be called{nl}a {color14}traitor{color15} by some cat!!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     11012
    ],
    "jp": "{portrait:01}でも、あなたは{nl}ガルードについて{nl}反逆に力を貸しているのよ！{end}",
-   "en": "",
+   "en": "{portrait:01}But you've sided with{nl}Garude. You're helping{nl}his rebellion!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     11016
    ],
    "jp": "{portrait:04}違う、{nl}オレは魔法都市ロッタイトの{nl}未来の姿を求めているだけだ！{end}",
-   "en": "",
+   "en": "{portrait:04}Wrong. All I want is the{nl}future that Lottite, city{nl}of magic, ought to have!{end}",
    "max": 65,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     11020
    ],
    "jp": "{portrait:01}何故、{nl}ロッタイトは呪文を共存のため{nl}に役立ててきたわ！{end}",
-   "en": "",
+   "en": "{portrait:01}Why? Lottite has always{nl}used its spells to help{nl}people live together!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     11024
    ],
    "jp": "{portrait:04}しかし、ガルードは{nl}新たな魔法力を与えてくれた！{nl}呪文審議会が見つけ出した、{nl}希望の力をだ！{end}",
-   "en": "",
+   "en": "{portrait:04}But Garude gave us a new{nl}magical power! A power{nl}of hope, discovered by{nl}the Spell Council!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     11028
    ],
    "jp": "{portrait:01}でも、力だけの呪文は{nl}必要ないわ！{end}",
-   "en": "",
+   "en": "{portrait:01}But we don't need spells{nl}that are nothing but power!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     11032
    ],
    "jp": "{portrait:04}もういい、カイリ、{nl}この力が正義なのか悪なのか、{nl}自分の目で確かめるといい！{end}",
-   "en": "",
+   "en": "{portrait:04}Enough, Kairi! See for{nl}yourself whether this{nl}power is good or evil!{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   }
  ]

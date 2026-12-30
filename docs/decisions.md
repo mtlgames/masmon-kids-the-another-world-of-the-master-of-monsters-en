@@ -17,3 +17,5 @@ D1-D9 come from the owner's standing answers for harness runs.
 | D7 | 2026-12-30 | Existing saves, memory cards or savestates | - | None provided: build the debug tool |
 | D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | `codex` |
 | D9 | 2026-12-30 | Publishing | - | Never `gh release create`, never change the repo's visibility. The run ends at a built and verified release zip |
+| D10 | 2026-12-31 | Signs painted on the 3D maps (agent default under D5) | redraw the story banner only, redraw all | Redraw all legible ones; the blurred carving in `MAP.BIN[024]` stays (`docs/re/graphics.md` §6) |
+| D11 | 2026-12-31 | Opening movie song (agent default, the owner may overrule) | burn in subtitles (~24 MB more in the patch), runtime overlay, none | None: no Japanese text is on screen in the movie |

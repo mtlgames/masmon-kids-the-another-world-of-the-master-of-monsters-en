@@ -10,11 +10,11 @@
     133780
    ],
    "jp": "{portrait:01}アグネラ・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Agnera...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     133784
    ],
    "jp": "{portrait:05}なんだ？{end}",
-   "en": "",
+   "en": "{portrait:05}What is it?{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     133788
    ],
    "jp": "{portrait:01}なんで鉄槌がオーバーロード{nl}したことを知っているの？{end}",
-   "en": "",
+   "en": "{portrait:01}How do you know that the{nl}Hammer went into overload?{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     133792
    ],
    "jp": "{portrait:05}・・・そりゃ、{nl}・・・俺はあの時ガルードの{nl}近くにいたからな。{page}魔戦士とはいえ、魔力に関す{nl}る知識はあるさ・・・。{end}",
-   "en": "",
+   "en": "{portrait:05}...Well, I mean... I{nl}was right near Garude{nl}when it happened.{page}I may be a Battle Mage,{nl}but I do know a thing{nl}or two about magic...{end}",
    "max": 113,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     133796
    ],
    "jp": "{portrait:02}・・・そう。{nl}なんか・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...I see. It's just...{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     133800
    ],
    "jp": "{portrait:06}・・・なんだよ。{end}",
-   "en": "",
+   "en": "{portrait:06}...What?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     133804
    ],
    "jp": "{portrait:00}ううん、何でもないわ・・・。{nl}・・・こうなったら、レイマー{nl}のところに乗り込むしかないわ{nl}ね。{end}",
-   "en": "",
+   "en": "{portrait:00}No, it's nothing... ...At{nl}this point, all we can do{nl}is storm Reima's place.{end}",
    "max": 94,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     133808
    ],
    "jp": "{portrait:05}そうだな。{end}",
-   "en": "",
+   "en": "{portrait:05}Yeah.{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     133812
    ],
    "jp": "{portrait:0E}あっ！　アンナ？！{nl}聖騎士像がみっかった？！{nl}・・・そう！　わかった、{nl}カイリに伝えるわ！！{end}",
-   "en": "",
+   "en": "{portrait:0E}Oh! Anna!? They found{nl}the Holy Knight{nl}statue!? ...Right! Got{nl}it, I'll tell Kairi!!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     133816
    ],
    "jp": "{portrait:0C}リーマーが見つかったのか？！{end}",
-   "en": "",
+   "en": "{portrait:0C}Hey, they found Reamer!?{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Crank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     133820
    ],
    "jp": "{portrait:03}何処なの？！{end}",
-   "en": "",
+   "en": "{portrait:03}Where!?{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     133824
    ],
    "jp": "{portrait:0F}渋谷だって。{end}",
-   "en": "",
+   "en": "{portrait:0F}Shibuya, she says.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     133828
    ],
    "jp": "{portrait:08}渋谷って言っても広いわよ。{end}",
-   "en": "",
+   "en": "{portrait:08}Shibuya's, like, a{nl}big place, you know.{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     133832
    ],
    "jp": "{portrait:0D}モハイ像って、言ってた。{end}",
-   "en": "",
+   "en": "{portrait:0D}She said the Mohai statue.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     133836
    ],
    "jp": "{portrait:00}有子、案内してくれる？{end}",
-   "en": "",
+   "en": "{portrait:00}Yuko, can you{nl}show us the way?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     133840
    ],
    "jp": "{portrait:09}うん、それじゃ、{nl}みんな行くわよ。{end}",
-   "en": "",
+   "en": "{portrait:09}Sure. Okay,{nl}everybody, let's go!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   }
  ]

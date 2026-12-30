@@ -10,11 +10,11 @@
     126548
    ],
    "jp": "{portrait:00}見て！{end}",
-   "en": "",
+   "en": "{portrait:00}Look!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     126552
    ],
    "jp": "{portrait:07}あれが？！{end}",
-   "en": "",
+   "en": "{portrait:07}Hey, is that it!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     126556
    ],
    "jp": "{portrait:09}ガランの鉄槌だ！{end}",
-   "en": "",
+   "en": "{portrait:09}It is the Hammer of Garan!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     126560
    ],
    "jp": "{portrait:04}おわっ！{end}",
-   "en": "",
+   "en": "{portrait:04}Whoa!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     126564
    ],
    "jp": "{portrait:00}イーズル！{end}",
-   "en": "",
+   "en": "{portrait:00}Easel!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     126568
    ],
    "jp": "{portrait:0D}よくもここをかぎ付けてきた{nl}ものよ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0D}I say, you did well to sniff{nl}this place out, eh, lass...{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     126572
    ],
    "jp": "{portrait:00}鉄槌を渡してもらうわ！{end}",
-   "en": "",
+   "en": "{portrait:00}You're going to hand{nl}over the Hammer!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     126576
    ],
    "jp": "{portrait:0D}ほほーっ、勇ましいのう、{nl}さすが騎士団長。しかしな、{nl}おぬしらが鉄槌を手に入れて{nl}どうするつもりじゃ？{end}",
-   "en": "",
+   "en": "{portrait:0D}Hohoo, such spirit! A{nl}true Captain, eh? But{nl}what will you lot do once{nl}you have the Hammer?{end}",
    "max": 102,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     126580
    ],
    "jp": "{portrait:00}・・・！{end}",
-   "en": "",
+   "en": "{portrait:00}...!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     126584
    ],
    "jp": "{portrait:0C}この{color14}せわしない世界{color15}も住んで{nl}みれば、捨てたものじゃぁな{nl}い・・・。{page}騎士団長よ、そう思わんか？{nl}ロッタイトでは{color14}魔力{color15}はただの{nl}{color14}力{color15}に成り果てた、{nl}・・・まぁ、いい。{page}ワシがレイマーなどの政治屋{nl}にこの鉄槌を易々と渡すと思{nl}うか？{page}無限の魔力を生み出す{color14}魔道器{color15}{nl}だぞ、ヒャッハッハッ！！{nl}この国の{color14}科学{color15}とやらを集めに{nl}集めても、この鉄槌を揺るが{page}すこともできんよ。{end}",
-   "en": "",
+   "en": "{portrait:0C}This {color14}hectic world{color15} isn't{nl}half bad once you've lived{nl}in it a while, eh...{page}Don't you think so, Captain?{nl}In Lottite, {color14}magic{color15} has sunk{nl}to mere {color14}power{color15}... Ah, well.{page}Did you think I'd just{nl}hand this Hammer over to{nl}politicians like Reima?{page}It's an {color14}arcane relic{color15}{nl}that makes limitless{nl}magic! Hyah-hah-hah!!{page}Pile up all the {color14}science{color15}{nl}in this country, lass,{nl}and it couldn't so much{nl}as rattle this Hammer.{end}",
    "max": 353,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     126588
    ],
    "jp": "{portrait:00}何を言いたいの？！{end}",
-   "en": "",
+   "en": "{portrait:00}What are you trying to say!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     126592
    ],
    "jp": "{portrait:0D}簡単なことじゃよ。{nl}騎士団長よ、・・・ワシと組{nl}まぬか？！{page}ワシにはガルードと双へきを{nl}成す魔道の知識がある、そし{nl}ておまえらの行動力があれば{page}レイマーなど恐れるに足りん{nl}！！{page}それどころか、この世界を征{nl}服する事さえ可能なのだ！！{end}",
-   "en": "",
+   "en": "{portrait:0D}It's quite simple,{nl}Captain... Won't you{nl}join hands with me!?{page}My knowledge of the arcane{nl}arts rivals Garude's, and{nl}you lot know how to get{nl}things done.{page}Together, we'd have nothing{nl}to fear from Reima!!{page}Why, we could even conquer{nl}this whole world!!{end}",
    "max": 226,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     126596
    ],
    "jp": "{portrait:08}そんなの私はイヤよ！！{end}",
-   "en": "",
+   "en": "{portrait:08}No way, I'm totally{nl}against that!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     126600
    ],
    "jp": "{portrait:02}そんな事絶対させないわ！！{end}",
-   "en": "",
+   "en": "{portrait:02}I'll never let you do that!!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     126604
    ],
    "jp": "{portrait:0E}勇ましいな騎士団長・・・。{page}たとえお前らがこの鉄槌を手{nl}に入れたとしても、お前達の{nl}魔道の知識で、いったい何が{nl}出来るのだ？！{page}ガルード亡き後、魔道を極め{nl}たのはワシしかおるまいよ。{end}",
-   "en": "",
+   "en": "{portrait:0E}Such spirit, Captain...{page}Say you do get this Hammer.{nl}With what little you lot{nl}know of the arcane arts,{nl}what could you possibly do!?{page}With Garude gone, I'm{nl}the only one left who{nl}has mastered them, eh?{end}",
    "max": 179,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     126608
    ],
    "jp": "{portrait:05}・・・だからどうしたってん{nl}だ！？　イーズル！{nl}俺達がこの世界に転移したのが{nl}鉄槌が{color14}魔力{color15}の過負荷で{page}{color14}オーバーロード{color15}したことが{nl}原因なら、もう一度、同じ事{nl}をすればいいだけだろうに！！{nl}それとも、ガルードを超えられ{page}なかったお前に、ガルード以上{nl}の事が出来るとでも言うのか？{nl}！{end}",
-   "en": "",
+   "en": "{portrait:05}...So what, Easel!? If we{nl}got sent to this world{nl}because too much {color14}magic{color15}{nl}made the Hammer {color14}overload{color15},{page}then all we've gotta{nl}do is make the same{nl}thing happen again!!{page}Or what, you never could{nl}top Garude, and now{nl}you're saying you can do{nl}more than he did!?{end}",
    "max": 273,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     126612
    ],
    "jp": "{portrait:0F}・・・クッ！{end}",
-   "en": "",
+   "en": "{portrait:0F}...Kh!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     126616
    ],
    "jp": "{portrait:06}我々が集まれば出来ない事で{nl}はないことが、想像できぬ、{nl}お前ではないだろう！？{end}",
-   "en": "",
+   "en": "{portrait:06}With our combined strength,{nl}it can be done. Surely even{nl}you can see that!?{end}",
    "max": 79,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     126620
    ],
    "jp": "{portrait:01}・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     126624
    ],
    "jp": "{portrait:0F}チィッ！！魔戦士ふぜいが調{nl}子に乗りおって！！{page}こうなったら、意地でも鉄槌{nl}は渡さん！！{nl}ここで屍となるがいい！！{end}",
-   "en": "",
+   "en": "{portrait:0F}Tch!! Mighty cocky for a{nl}mere Battle Mage, eh!?{page}You'll get the Hammer{nl}over my dead body!! I'll{nl}make corpses of you all!!{end}",
    "max": 113,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   }
  ]

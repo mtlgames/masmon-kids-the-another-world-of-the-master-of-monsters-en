@@ -6,11 +6,11 @@
    "offset": 6048,
    "ptr": [],
    "jp": "　　　どの呪文書を捨てますか？{end}",
-   "en": "",
+   "en": "   Discard which spellbook?{end}",
    "max": 31,
    "box": "rdata_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -18,11 +18,11 @@
    "offset": 6080,
    "ptr": [],
    "jp": "　よろしいですか？　はい　いいえ{end}",
-   "en": "",
+   "en": "  Are you sure?     Yes   No{end}",
    "max": 33,
    "box": "rdata_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

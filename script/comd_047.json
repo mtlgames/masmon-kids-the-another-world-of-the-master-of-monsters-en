@@ -10,11 +10,11 @@
     113008
    ],
    "jp": "{portrait:05}クアトロの奴・・・{nl}馬鹿しやがって・・・。{end}",
-   "en": "",
+   "en": "{portrait:05}Quattro, ya fool...{nl}Goin' and doin'{nl}somethin' that stupid...{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     113012
    ],
    "jp": "{portrait:0A}・・・彼もこの戦いの{nl}犠牲者なんだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0A}...He was a victim{nl}of this war too...{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     113016
    ],
    "jp": "{portrait:07}みんな・・・{nl}そうなのねー・・・。{end}",
-   "en": "",
+   "en": "{portrait:07}We aaall are... aren't we...{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     113020
    ],
    "jp": "{portrait:03}カイリ、先を急ごう。{end}",
-   "en": "",
+   "en": "{portrait:03}Kairi, let's hurry on.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     113024
    ],
    "jp": "{portrait:12}・・・そうですわ、{nl}ミラが聖騎士様をみつけて{nl}くれてますわ！{end}",
-   "en": "",
+   "en": "{portrait:12}...Yes, indeed. Mira has{nl}found us a Holy Knight!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     113028
    ],
    "jp": "{portrait:0A}早くレイマーから鉄槌を奪還{nl}しなければ、犠牲者が増える{nl}だけだ。{end}",
-   "en": "",
+   "en": "{portrait:0A}If we don't take the{nl}Hammer back from{nl}Reima soon, there'll{nl}only be more victims.{end}",
    "max": 65,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     113032
    ],
    "jp": "{portrait:01}そうね・・・、{nl}行きましょう。{nl}そして、我々の世界に{nl}戻りましょう。{end}",
-   "en": "",
+   "en": "{portrait:01}You're right... Let's{nl}go. And let's get back{nl}to our own world.{end}",
    "max": 68,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

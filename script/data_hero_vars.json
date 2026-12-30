@@ -8,11 +8,11 @@
     970960
    ],
    "jp": "カイリ{return}",
-   "en": "",
+   "en": "Kairi{return}",
    "max": 7,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     970964
    ],
    "jp": "アグネラ{return}",
-   "en": "",
+   "en": "Agnera{return}",
    "max": 9,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     970968
    ],
    "jp": "バーサ{return}",
-   "en": "",
+   "en": "Barsa{return}",
    "max": 7,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     970972
    ],
    "jp": "エグシーヌ{return}",
-   "en": "",
+   "en": "Egsine{return}",
    "max": 11,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     970976
    ],
    "jp": "ミラ{return}",
-   "en": "",
+   "en": "Mira{return}",
    "max": 5,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     970980
    ],
    "jp": "アンナ{return}",
-   "en": "",
+   "en": "Anna{return}",
    "max": 7,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     970984
    ],
    "jp": "モーリン{return}",
-   "en": "",
+   "en": "Maureen{return}",
    "max": 9,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     970988
    ],
    "jp": "ベル{return}",
-   "en": "",
+   "en": "Belle{return}",
    "max": 5,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     970992
    ],
    "jp": "デューン{return}",
-   "en": "",
+   "en": "Dune{return}",
    "max": 9,
    "box": "data_hero_vars",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     135908
    ],
    "jp": "{portrait:09}カイリ！{end}",
-   "en": "",
+   "en": "{portrait:09}Kairi!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     135912
    ],
    "jp": "{portrait:00}どれ？{end}",
-   "en": "",
+   "en": "{portrait:00}Which one?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     135916
    ],
    "jp": "{portrait:07}これだニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}This one, nya.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     135920
    ],
    "jp": "{portrait:0A}これは間違いなくリーマー{nl}だな・・・。{end}",
-   "en": "",
+   "en": "{portrait:0A}Yeah, that's Reamer.{nl}Ain't no mistake...{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     135924
    ],
    "jp": "{portrait:04}ボルト、バール、アンナ、{nl}ありがとう、{nl}よく見つけてくれたわ！{end}",
-   "en": "",
+   "en": "{portrait:04}Bolt, Barl, Anna, thank you.{nl}You did so well to find him!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     135928
    ],
    "jp": "{portrait:00}早速、解凍しましょう。{end}",
-   "en": "",
+   "en": "{portrait:00}Let's thaw him right away.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     135932
    ],
    "jp": "{portrait:11}待ちなよ！{end}",
-   "en": "",
+   "en": "{portrait:11}Hold it right there!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     135936
    ],
    "jp": "{portrait:01}ベル！{end}",
-   "en": "",
+   "en": "{portrait:01}Belle!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     135940
    ],
    "jp": "{portrait:06}仲間になるニャか？！{end}",
-   "en": "",
+   "en": "{portrait:06}Are you joining us, nya!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     135944
    ],
    "jp": "{portrait:10}・・・私は私なりに答えを{nl}出したのよ。{nl}私は・・・、お前たちと決着{nl}をつけるわ！！{end}",
-   "en": "",
+   "en": "{portrait:10}...I found my own{nl}answer, in my own way.{nl}I'm... going to settle{nl}things with you people!!{end}",
    "max": 82,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     135948
    ],
    "jp": "{portrait:01}なんで！？そんな必要が、{end}",
-   "en": "",
+   "en": "{portrait:01}Why!? There's no need to--{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     135952
    ],
    "jp": "{portrait:13}あるんだよっ！{nl}むかつく女だね。{end}",
-   "en": "",
+   "en": "{portrait:13}Oh yes there is! Ugh, you{nl}really get on my nerves.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     135956
    ],
    "jp": "{portrait:0B}レイマーと切れているなら、{nl}俺達と一緒に戦えばいいじゃ{nl}ねぇか？！{end}",
-   "en": "",
+   "en": "{portrait:0B}Hey, if you're through{nl}with Reima, why not just{nl}fight alongside us!?{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     135960
    ],
    "jp": "{portrait:10}馬鹿だねぇ！{nl}レイマーはレイマー、{nl}お前たちはお前たち、だよ。{page}私は別に大義名分で戦ってい{nl}るわけじゃぁないの！{end}",
-   "en": "",
+   "en": "{portrait:10}Ugh, you idiot! Reima's one{nl}thing. You lot are another.{page}It's not like I'm fighting{nl}for some noble cause!{end}",
    "max": 111,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     135964
    ],
    "jp": "{portrait:01}私たちと戦ってどうするつも{nl}りなの？！{end}",
-   "en": "",
+   "en": "{portrait:01}What good will it do{nl}you to fight us!?{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     135968
    ],
    "jp": "{portrait:07}自分の心の中で決着をつけた{nl}いんだニャ・・・。{end}",
-   "en": "",
+   "en": "{portrait:07}She wants to settle it{nl}in her own heart, nya...{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     135972
    ],
    "jp": "{portrait:13}・・・。{nl}う・る・さ・い・ね！{nl}駄ネコ！！{page}ベル様は自由なんだよ！{nl}さぁ、行くよ！！{end}",
-   "en": "",
+   "en": "{portrait:13}... Oh. Just. Shut.{nl}Up! Stupid cat!!{page}The great Belle-sama{nl}is a free spirit!{nl}Now, here I come!!{end}",
    "max": 83,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   }
  ]

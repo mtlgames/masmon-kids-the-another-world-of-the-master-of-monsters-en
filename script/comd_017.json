@@ -10,11 +10,11 @@
     38948
    ],
    "jp": "{portrait:00}さぁ！　城に急ぎましょう！{end}",
-   "en": "",
+   "en": "{portrait:00}Come on! Let's hurry{nl}to the castle!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

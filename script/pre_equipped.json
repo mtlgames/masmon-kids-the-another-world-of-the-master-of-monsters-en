@@ -7,11 +7,11 @@
    "offset": 77248,
    "ptr": [],
    "jp": "が装備しています。",
-   "en": "",
+   "en": " has it equipped. ",
    "max": 18,
    "box": "pre_equipped",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     145952
    ],
    "jp": "{portrait:0D}そうだ、エクリプス。このま{nl}ま一定の魔力を注入すれば、{nl}暴走などしないで、鉄槌の力{nl}は起動出来るはずだ。{end}",
-   "en": "",
+   "en": "{portrait:0D}That's it, Eclipse. Keep the{nl}magic flowing steadily, and{nl}the Hammer should activate{nl}without running wild.{end}",
    "max": 104,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     145956
    ],
    "jp": "{portrait:08}あと、少しです・・・、{nl}レイマー様。{end}",
-   "en": "",
+   "en": "{portrait:08}Just a little{nl}more... Reima-sama.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     145960
    ],
    "jp": "{portrait:0E}おぉ！　ついにやったぞ！{nl}このまま{color14}魔力{color15}を臨界点まで{nl}かけ続けるのだ。{end}",
-   "en": "",
+   "en": "{portrait:0E}Ohh! We've done it at{nl}last! Keep pouring in{nl}{color14}magic{color15} until it reaches{nl}the critical point.{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     145964
    ],
    "jp": "{portrait:08}ハイ！　レイマー様。{end}",
-   "en": "",
+   "en": "{portrait:08}Yes, Reima-sama!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     145968
    ],
    "jp": "{portrait:00}レイマー！{end}",
-   "en": "",
+   "en": "{portrait:00}Reima!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     145972
    ],
    "jp": "{portrait:07}カイリ様！　鉄槌が・・・！{end}",
-   "en": "",
+   "en": "{portrait:07}Kairi-sama! The Hammer...!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     145976
    ],
    "jp": "{portrait:05}起動するニャ！！{end}",
-   "en": "",
+   "en": "{portrait:05}It's starting, nya!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     145980
    ],
    "jp": "{portrait:0D}エクリプス・・・！{nl}あと少しだ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Eclipse...! Just{nl}a little more!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     145984
    ],
    "jp": "{portrait:04}ヤバイぞ！　カイリ、鉄槌の{nl}起動はすぐだ！！{nl}はやく、あのフィールドの中{nl}に入り込むんだ！！{end}",
-   "en": "",
+   "en": "{portrait:04}This is bad! Kairi, the{nl}Hammer's about to start!!{nl}Quick, we've gotta get{nl}inside that field!!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     145988
    ],
    "jp": "{portrait:01}みんな！　遅れないで！！{end}",
-   "en": "",
+   "en": "{portrait:01}Everyone! Don't{nl}fall behind!!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     145992
    ],
    "jp": "{portrait:06}奴等にはかまうな！{nl}あのフィールドに急ぐんだ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Forget about those guys!{nl}Hurry to that field!!{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     145996
    ],
    "jp": "{portrait:0C}いくよっ！{end}",
-   "en": "",
+   "en": "{portrait:0C}Here we go!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   }
  ]

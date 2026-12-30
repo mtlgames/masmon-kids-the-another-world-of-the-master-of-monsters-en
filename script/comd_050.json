@@ -10,11 +10,11 @@
     121904
    ],
    "jp": "{portrait:04}クククッ、ここよー。{end}",
-   "en": "",
+   "en": "{portrait:04}Kukuku, it's riiight here.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     121908
    ],
    "jp": "{portrait:05}最上階が空中庭園とかになっ{nl}ているグワッ！{end}",
-   "en": "",
+   "en": "{portrait:05}The top floor's s'posed{nl}to be some kinda garden{nl}in the sky, gwah!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     121912
    ],
    "jp": "{portrait:08}クヒヒヒヒッ！{nl}まさかここをかぎ付けてくる{nl}とは思いませんでしたよ。{end}",
-   "en": "",
+   "en": "{portrait:08}Kuhihihihi! I must say, I{nl}never thought you would{nl}sniff out this place.{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     121916
    ],
    "jp": "{portrait:00}ガリ！{end}",
-   "en": "",
+   "en": "{portrait:00}Gari!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     121920
    ],
    "jp": "{portrait:03}またオマエか！{nl}どうせ逃げるなら今のうちに{nl}しろ！{end}",
-   "en": "",
+   "en": "{portrait:03}You again! If you're just{nl}gonna run away, do it now!{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     121924
    ],
    "jp": "{portrait:08}クヒヒヒヒッ！{nl}逃げる？！　冗談がお上手で{nl}・・・。{end}",
-   "en": "",
+   "en": "{portrait:08}Kuhihihihi! Run away!?{nl}You do have a fine{nl}sense of humor...{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     121928
    ],
    "jp": "{portrait:00}？！{end}",
-   "en": "",
+   "en": "{portrait:00}!?{end}",
    "max": 7,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     121932
    ],
    "jp": "{portrait:03}誰だ？{end}",
-   "en": "",
+   "en": "{portrait:03}Who are they?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     121936
    ],
    "jp": "{portrait:08}この者達も、魔力を持ったこ{nl}ちらの世界の人間です。そう{nl}そう、こちらの世界では、心{nl}に{color14}影{color15}を持った人間ほど、{page}魔力が強いようでしてね、{nl}クヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:08}These too are people of{nl}this world who hold{nl}magical power. Ah, yes.{page}In this world, it seems,{nl}the more {color14}shadow{color15} there is{nl}in the heart, the stronger{nl}the magic. Kuhihihi!{end}",
    "max": 146,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     121940
    ],
    "jp": "{portrait:00}彼らを解放しなさい！！{end}",
-   "en": "",
+   "en": "{portrait:00}Let those people go!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     121944
    ],
    "jp": "{portrait:08}クヒヒヒヒッ！{nl}ハイそうですか、とはいかな{nl}いですな、カイリ殿。彼らは、{nl}召喚こそ出来ませんが、マサ{page}ミやタケルの様に半人前では{nl}ないので、死にもの狂いで私{nl}のために働いてくれますよ、{nl}クヒヒヒヒッ！{page}はたして、あなた方はこちら{nl}の人間を殺せますかな？{end}",
-   "en": "",
+   "en": "{portrait:08}Kuhihihihi! I can hardly{nl}just say yes to that, my{nl}dear Kairi-dono. They{nl}cannot summon,{page}but unlike Masami{nl}and Takeru, they{nl}are no amateurs.{page}They'll fight for me as if{nl}their very lives depended{nl}on it! Kuhihihihi!{page}Now then, can you bring{nl}yourselves to kill{nl}people of this world?{end}",
    "max": 246,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     121948
    ],
    "jp": "{portrait:07}汚い奴だ！！{end}",
-   "en": "",
+   "en": "{portrait:07}You filthy rat!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     121952
    ],
    "jp": "{portrait:08}何をおっしゃいますか？{nl}私ほどきれいずきの人間は{nl}いませんよ。{end}",
-   "en": "",
+   "en": "{portrait:08}Whatever can you mean? There{nl}is no man alive who loves{nl}cleanliness more than I.{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     121956
    ],
    "jp": "{portrait:03}自分の手を汚さないからな！{end}",
-   "en": "",
+   "en": "{portrait:03}Yeah, 'cause you never{nl}get your own hands dirty!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     121960
    ],
    "jp": "{portrait:08}わかっていただけましたか？{nl}それが私の身上ですからね、{nl}クヒヒヒヒッ！{page}まぁ、今回だけは私の恐ろし{nl}さと偉大さを、あなた達にも{nl}お教えしますよ。{nl}クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:08}Ah, so you do understand?{nl}That is my finest quality,{nl}you know. Kuhihihihi!{page}Well, just this once, I{nl}shall teach you all how{nl}fearsome and how great{nl}I am. Kuhihihihi!{end}",
    "max": 157,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     121964
    ],
    "jp": "{portrait:00}みんな、気をつけて彼らには{nl}手を出さないで！{nl}ガリを倒せば、みんな正気に{nl}戻るわ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Everyone, be careful not to{nl}lay a hand on them! If we{nl}beat Gari, they'll all come{nl}back to their senses!!{end}",
    "max": 84,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

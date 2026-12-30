@@ -10,11 +10,11 @@
     129940
    ],
    "jp": "{portrait:0F}うぉぉぉぉっ！{nl}・・・なんで・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}Uooooh! ...But... why...{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     129944
    ],
    "jp": "{portrait:0F}エ・・・エンケル！{end}",
-   "en": "",
+   "en": "{portrait:0F}E... Enkel!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     129948
    ],
    "jp": "{portrait:00}エンケル？！{end}",
-   "en": "",
+   "en": "{portrait:00}Enkel!?{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     129952
    ],
    "jp": "{portrait:10}雑兵とはいえ、ここまで来れ{nl}たことは誉めてやる。{end}",
-   "en": "",
+   "en": "{portrait:10}Not bad for a bunch{nl}of foot soldiers. You{nl}made it this far.{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     129956
    ],
    "jp": "{portrait:0F}ち、ちょうどいい・・・{nl}エンケル！{nl}・・・鉄槌を・・・、{nl}奴等の力を侮るな！！{end}",
-   "en": "",
+   "en": "{portrait:0F}J-just in time, eh... Enkel!{nl}...The Hammer... Don't{nl}underestimate their power!!{end}",
    "max": 78,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     129960
    ],
    "jp": "{portrait:11}私は貴様のような{color14}魔道狂い{color15}{nl}とは違う、要らぬ世話だ！{page}レイマー様も、おまえが裏切{nl}りに走る事はすでにお見通し{nl}なのさ。{end}",
-   "en": "",
+   "en": "{portrait:11}I'm not one of you {color14}magic-mad{nl}fools{color15}. Spare me your advice!{page}Reima-sama saw long ago that{nl}you would turn traitor.{end}",
    "max": 117,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     129964
    ],
    "jp": "{portrait:0F}う、裏切りなど、・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}T-traitor? I never...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     129968
    ],
    "jp": "{portrait:0E}そ、そうか！・・・、{nl}判ったぞ！！{nl}キ、キサマは、{nl}・・・死んで・・・！！{end}",
-   "en": "",
+   "en": "{portrait:0E}I-I see!... Now I{nl}understand!! Y-you...{nl}But I thought... you{nl}were dead...!!{end}",
    "max": 74,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     129972
    ],
    "jp": "{portrait:0F}エン・・・ケル・・・、{nl}何をっ・・・！！{nl}奴が・・・！！{end}",
-   "en": "",
+   "en": "{portrait:0F}En...kel... What are{nl}you...!! He's...!!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     129976
    ],
    "jp": "{portrait:12}ギャァァァーッ！！{end}",
-   "en": "",
+   "en": "{portrait:12}Gyaaaaah!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     129980
    ],
    "jp": "{portrait:14}ひどいっ！{end}",
-   "en": "",
+   "en": "{portrait:14}How could you do{nl}such a thing!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     129984
    ],
    "jp": "{portrait:09}狂ってるぜ！{end}",
-   "en": "",
+   "en": "{portrait:09}You're outta your damn mind!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Crank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     129988
    ],
    "jp": "{portrait:10}失敗したものは死して償えば{nl}いい！！{end}",
-   "en": "",
+   "en": "{portrait:10}Those who fail can pay{nl}for it with their lives!!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     129992
    ],
    "jp": "{portrait:10}そう、裏切り者にも、{nl}死をくれてやるわ！{end}",
-   "en": "",
+   "en": "{portrait:10}Yes. And traitors{nl}get death as well!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     129996
    ],
    "jp": "{portrait:03}おわッ！！、{nl}危ない下がれ！！{end}",
-   "en": "",
+   "en": "{portrait:03}Whoa!! Watch out, get back!!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     130000
    ],
    "jp": "{portrait:11}エスカルドゥ！！{end}",
-   "en": "",
+   "en": "{portrait:11}Escardu!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     130004
    ],
    "jp": "{portrait:03}何？！{end}",
-   "en": "",
+   "en": "{portrait:03}What!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     130008
    ],
    "jp": "{portrait:11}今こそ竜騎士団の敵を討つが{nl}いい！！{end}",
-   "en": "",
+   "en": "{portrait:11}Now is your chance to{nl}avenge the Dragoons!!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     130012
    ],
    "jp": "{portrait:0B}・・・。{end}",
-   "en": "",
+   "en": "{portrait:0B}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Escardu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     130016
    ],
    "jp": "{portrait:10}せいぜい逃げ回るがいい！{nl}このビルの下敷きか？！{nl}復讐鬼エスカルドゥに殺られ{nl}るか？{page}どちらにしろお前らはここで{nl}死ぬのだよ、ハッハッハ！{end}",
-   "en": "",
+   "en": "{portrait:10}Run around all you like!{nl}Will this building crush{nl}you!? Or will the avenger{nl}Escardu cut you down!?{page}Either way, you{nl}die here. Hahaha!{end}",
    "max": 136,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     130020
    ],
    "jp": "{portrait:03}エンケル！！{end}",
-   "en": "",
+   "en": "{portrait:03}Enkel!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   }
  ]

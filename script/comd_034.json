@@ -10,11 +10,11 @@
     78640
    ],
    "jp": "{portrait:10}カイリ！{end}",
-   "en": "",
+   "en": "{portrait:10}Kairi!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     78644
    ],
    "jp": "{portrait:00}モーリン！{nl}あなたも巻き込まれたのね！{nl}よかった無事で。{end}",
-   "en": "",
+   "en": "{portrait:00}Maureen! You got caught{nl}up in this too! Thank{nl}goodness you're safe.{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     78648
    ],
    "jp": "{portrait:13}よくここまでたどり着いた{nl}わね・・・、{end}",
-   "en": "",
+   "en": "{portrait:13}You have done well to{nl}make it this far...{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     78652
    ],
    "jp": "{portrait:01}ラガマリン！{end}",
-   "en": "",
+   "en": "{portrait:01}Ragamarin!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     78656
    ],
    "jp": "{portrait:14}と、言いたいところですけど、{nl}よくよく見れば裏切り者の集{nl}団なのね。{end}",
-   "en": "",
+   "en": "{portrait:14}...is what I would like to{nl}say. But on closer{nl}inspection, you are merely{nl}a band of traitors.{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     78660
    ],
    "jp": "{portrait:03}何をっ！{end}",
-   "en": "",
+   "en": "{portrait:03}What was that!?{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     78664
    ],
    "jp": "{portrait:05}先に裏切ったのはおまえら{nl}だニャ。{end}",
-   "en": "",
+   "en": "{portrait:05}You're the ones who turned{nl}traitor first, nya.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     78668
    ],
    "jp": "{portrait:14}好きに吠えるがいいわ。{nl}聖騎士はその、汚らしいケ{nl}モノだけ？！{end}",
-   "en": "",
+   "en": "{portrait:14}Bark all you like. Is that{nl}filthy beast the only Holy{nl}Knight you have!?{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     78672
    ],
    "jp": "{portrait:08}ニャにおぅーっ！！{end}",
-   "en": "",
+   "en": "{portrait:08}What did mew saaay!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     78676
    ],
    "jp": "{portrait:14}それなら私は先回りして、{nl}聖騎士から片づける事に{nl}するわ。{end}",
-   "en": "",
+   "en": "{portrait:14}In that case, I shall go{nl}on ahead and dispose of{nl}the Holy Knights first.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     78680
    ],
    "jp": "{portrait:15}ガリ、ここは頼んだわ。{end}",
-   "en": "",
+   "en": "{portrait:15}Gari, I leave this{nl}place to you.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     78684
    ],
    "jp": "{portrait:0D}わがままな娘さんですね、{nl}クヒヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}What a selfish young lady{nl}she is. Kuhihihihihi!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     78688
    ],
    "jp": "{portrait:07}また出たニャ！{end}",
-   "en": "",
+   "en": "{portrait:07}Him again, nya!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     78692
    ],
    "jp": "{portrait:01}ミラ、お願い！{nl}ラガマリンを追って！{end}",
-   "en": "",
+   "en": "{portrait:01}Mira, please! Go{nl}after Ragamarin!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     78696
    ],
    "jp": "{portrait:0C}わかった！{nl}まかせて！！{end}",
-   "en": "",
+   "en": "{portrait:0C}Got it! Leave it to me!!{end}",
    "max": 26,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     78700
    ],
    "jp": "{portrait:0D}さて、と、人形がいなくては{nl}話になりませんね。{nl}モーリン、そこで召喚しな{nl}さい！{end}",
-   "en": "",
+   "en": "{portrait:0D}Now then, I can hardly do{nl}a thing without a puppet.{nl}Maureen, summon right{nl}there, if you please!{end}",
    "max": 80,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     78704
    ],
    "jp": "{portrait:0F}ハイ、・・・ガリ様。{end}",
-   "en": "",
+   "en": "{portrait:0F}Yes... Gari-sama.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     78708
    ],
    "jp": "{portrait:01}モーリン！{end}",
-   "en": "",
+   "en": "{portrait:01}Maureen!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     78712
    ],
    "jp": "{portrait:03}ヤバイ、みんな下がれ！！{end}",
-   "en": "",
+   "en": "{portrait:03}This is bad!{nl}Everybody, get back!!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     78716
    ],
    "jp": "{portrait:0D}それでは、私は失礼しますよ、{nl}クヒヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}And now, if you please,{nl}I shall take my leave.{nl}Kuhihihihihi!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     78720
    ],
    "jp": "{portrait:0F}カイリ、コロス、{nl}ミンナ、コロス。{end}",
-   "en": "",
+   "en": "{portrait:0F}Kill... Kairi.{nl}Kill... everyone.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   }
  ]

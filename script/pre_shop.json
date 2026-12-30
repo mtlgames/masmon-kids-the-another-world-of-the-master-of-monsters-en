@@ -8,11 +8,11 @@
     76332
    ],
    "jp": "買う　　　{end}",
-   "en": "",
+   "en": "Buy{end}",
    "max": 11,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     76336
    ],
    "jp": "売る　　　{end}",
-   "en": "",
+   "en": "Sell{end}",
    "max": 11,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     76340
    ],
    "jp": "ショップを出る{end}",
-   "en": "",
+   "en": "Leave Shop{end}",
    "max": 15,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     76348
    ],
    "jp": "宝珠　{end}",
-   "en": "",
+   "en": "Orbs{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     76352
    ],
    "jp": "呪文書{end}",
-   "en": "",
+   "en": "Spellbooks{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,11 +76,11 @@
    "offset": 72500,
    "ptr": [],
    "jp": "Ｅｍ{end}",
-   "en": "",
+   "en": "Em{end}",
    "max": 5,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,11 +88,11 @@
    "offset": 72508,
    "ptr": [],
    "jp": "所持金{end}",
-   "en": "",
+   "en": "Funds{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,11 +102,11 @@
     76344
    ],
    "jp": "いらっしゃいまーせ。{end}",
-   "en": "",
+   "en": "Welcome, welcome!{end}",
    "max": 21,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -116,11 +116,11 @@
     76356
    ],
    "jp": "どちらかしら？{end}",
-   "en": "",
+   "en": "Now, which will it be?{end}",
    "max": 15,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -130,11 +130,11 @@
     76360
    ],
    "jp": "どれがいいかしら？{end}",
-   "en": "",
+   "en": "Which one would you like?{end}",
    "max": 19,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -144,11 +144,11 @@
     76364
    ],
    "jp": "この宝珠でいいの？{end}",
-   "en": "",
+   "en": "This orb, then?{end}",
    "max": 19,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -158,11 +158,11 @@
     76368
    ],
    "jp": "はい{end}",
-   "en": "",
+   "en": "Yes{end}",
    "max": 5,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -172,11 +172,11 @@
     76372
    ],
    "jp": "いいえ{end}",
-   "en": "",
+   "en": "No{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -186,11 +186,11 @@
     76376
    ],
    "jp": "いくつ欲しいの？{end}",
-   "en": "",
+   "en": "How many do you want?{end}",
    "max": 17,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -200,11 +200,11 @@
     76380
    ],
    "jp": "合計で{end}",
-   "en": "",
+   "en": "That comes to{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -214,11 +214,11 @@
     76384
    ],
    "jp": "になるけど{end}",
-   "en": "",
+   "en": "in total.{end}",
    "max": 11,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -228,11 +228,11 @@
     76388
    ],
    "jp": "いいかしら？{end}",
-   "en": "",
+   "en": "Is that all right?{end}",
    "max": 13,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,11 +242,11 @@
     76392
    ],
    "jp": "まいどあり～！{end}",
-   "en": "",
+   "en": "Thanks a bunch~!{end}",
    "max": 15,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,11 +256,11 @@
     76396
    ],
    "jp": "この呪文書でいいの？{end}",
-   "en": "",
+   "en": "This spellbook, then?{end}",
    "max": 21,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,11 +270,11 @@
     76400
    ],
    "jp": "いまの所持金だと個{end}",
-   "en": "",
+   "en": "Your funds can cover{end}",
    "max": 19,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,11 +284,11 @@
     76404
    ],
    "jp": "買えるけど、いくつ欲しいの？{end}",
-   "en": "",
+   "en": "of these. How many?{end}",
    "max": 29,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -298,11 +298,11 @@
     76408
    ],
    "jp": "お金、足りないわよ！{end}",
-   "en": "",
+   "en": "You're short on cash!{end}",
    "max": 21,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,11 +312,11 @@
     76412
    ],
    "jp": "どの宝珠を売りたいの？{end}",
-   "en": "",
+   "en": "Which orb are you selling?{end}",
    "max": 23,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,11 +327,11 @@
     76432
    ],
    "jp": "いくつ売りたいの？{end}",
-   "en": "",
+   "en": "How many are you selling?{end}",
    "max": 19,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,11 +341,11 @@
     76420
    ],
    "jp": "で買い取るけど{end}",
-   "en": "",
+   "en": "is what I can offer.{end}",
    "max": 15,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -355,11 +355,11 @@
     76424
    ],
    "jp": "この宝珠は買い取れないわよ{end}",
-   "en": "",
+   "en": "I can't buy that orb!{end}",
    "max": 27,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -369,11 +369,11 @@
     76428
    ],
    "jp": "どの呪文書を売りたいの？{end}",
-   "en": "",
+   "en": "Which spellbook is it?{end}",
    "max": 25,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,11 +549,11 @@
    "offset": 72968,
    "ptr": [],
    "jp": "捨てる{end}",
-   "en": "",
+   "en": "Discard{end}",
    "max": 7,
    "box": "pre_shop",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     5497204
    ],
    "jp": "{portrait:01}{knight}、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}{knight}, I'm falling back!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     5497208
    ],
    "jp": "{portrait:02}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
-   "en": "",
+   "en": "{portrait:02}{knight}, this is as far as{nl}I go! I'm pulling out!!{end}",
    "max": 36,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     5497212
    ],
    "jp": "{portrait:06}{knight}、{nl}後は任せたギャ！！{end}",
-   "en": "",
+   "en": "{portrait:06}{knight}, the rest is{nl}up to you, gyah!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     5497216
    ],
    "jp": "{portrait:05}クックック！{nl}{knight}、{nl}わたしは下がるよー！！{end}",
-   "en": "",
+   "en": "{portrait:05}Kukuku! {knight}, I'm{nl}backing off nooow!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     5497220
    ],
    "jp": "{portrait:04}{knight}、{nl}ゴメン、わたし撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:04}{knight}, sorry,{nl}I'm falling back!!{end}",
    "max": 35,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     5497224
    ],
    "jp": "{portrait:08}{knight}、{nl}俺は撤退するぜ！！{end}",
-   "en": "",
+   "en": "{portrait:08}{knight}, I'm outta here!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_08",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     5497228
    ],
    "jp": "{portrait:07}{knight}、{nl}わたし撤退します！！{end}",
-   "en": "",
+   "en": "{portrait:07}{knight}, I'm withdrawing!!{end}",
    "max": 27,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     5497232
    ],
    "jp": "{portrait:03}{knight}、{nl}ごめん、撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:03}{knight}, sorry,{nl}I'm pulling back!!{end}",
    "max": 29,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     5497252
    ],
    "jp": "{portrait:01}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     5497256
    ],
    "jp": "{portrait:02}クッ！！{nl}無念っ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kh!! Damn it all!!{end}",
    "max": 22,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     5497260
    ],
    "jp": "{portrait:06}グワッ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Gwah!!{end}",
    "max": 13,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     5497264
    ],
    "jp": "{portrait:05}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:05}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     5497268
    ],
    "jp": "{portrait:04}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     5497272
    ],
    "jp": "{portrait:07}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

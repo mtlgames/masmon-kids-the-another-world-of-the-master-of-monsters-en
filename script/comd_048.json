@@ -10,11 +10,11 @@
     115140
    ],
    "jp": "{portrait:19}アマいわね！{nl}魔星の召喚能力など{nl}この程度なの？！{end}",
-   "en": "",
+   "en": "{portrait:19}How feeble! Is this all{nl}the summoning power a{nl}Magic Star has!?{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     115144
    ],
    "jp": "{portrait:1C}クッ！{nl}魔星がもう一つあれば！！{end}",
-   "en": "",
+   "en": "{portrait:1C}Kh! If I just had one{nl}more Magic Star!!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1C",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     115148
    ],
    "jp": "{portrait:13}ミラ、俺はいい！{nl}逃げろ！！{end}",
-   "en": "",
+   "en": "{portrait:13}Hey, Mira, forget{nl}about me! Run for it!!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     115152
    ],
    "jp": "{portrait:1D}そうはいかないわ！{nl}私はカイリ様と約束したんだ{nl}から！！{end}",
-   "en": "",
+   "en": "{portrait:1D}No way! I made a{nl}promise to Kairi-sama!!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     115156
    ],
    "jp": "{portrait:19}フフッ、美しいわね。{nl}かばい合う姿って。{page}そういうの、嫌いだけどね。{end}",
-   "en": "",
+   "en": "{portrait:19}Heh heh, how beautiful.{nl}The two of you,{nl}shielding each other.{page}Not that I care for{nl}that sort of thing.{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     115160
    ],
    "jp": "{portrait:1B}そろそろ、お遊びは終わりに{nl}しましょう。{end}",
-   "en": "",
+   "en": "{portrait:1B}Let us bring these games{nl}to an end, shall we?{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     115164
    ],
    "jp": "{portrait:15}ミラ！{end}",
-   "en": "",
+   "en": "{portrait:15}Mira!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     115168
    ],
    "jp": "{portrait:01}クランク！　ミラ！{nl}無事？！{end}",
-   "en": "",
+   "en": "{portrait:01}Crank! Mira! Are{nl}you all right!?{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     115172
    ],
    "jp": "{portrait:1A}よく追いついてきたわね、{nl}感心しちゃうわ・・・。{nl}まぁいいわ、みんなまとめて{nl}始末すればいいだけだもの。{end}",
-   "en": "",
+   "en": "{portrait:1A}You caught up. I am quite{nl}impressed... Well, no{nl}matter. I need only dispose{nl}of you all together.{end}",
    "max": 104,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   }
  ]

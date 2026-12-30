@@ -1,0 +1,69 @@
+# Who speaks in each COMD chunk: portrait slots differ per scene. Inferred from the lines; "?" is unsure.
+# tools/batches.py puts these names in the speaker field.
+000 Kairi:01 Maureen:03,04 King:06,07 Knight:08,09 Egsine:0A,0B
+001 Kairi:00,01,02 Maureen:03,05 King:06 Knight:08 Bolt:0D,0E
+002 Kairi:00,01 Bolt:03,05,06 Barsa:07,08
+003 Kairi:02 Bolt:04,06
+004 Kairi:00,01,02 Agnera:04,05,06 Bolt:07,0A,0B
+005 Kairi:00,02,03 Bolt:07,08 Barl:0B,0C,0D
+006 Kairi:00,01 Bolt:03,04,05,06,07,08 Barl:09,0A,0B Quattro:0E,0F,10,11,12
+007 Kairi:00,02 Bolt:03,05 Barl:09,0C,0D
+008 Kairi:01 Belle:05,06,07,09 Bolt:0B,0C Barl:0E,0F
+009 Kairi:00,02,03,04 Bolt:0A,0B,0C,0D Barl:0E,10 Reamer:11,12,13
+010 Kairi:01 Bolt:05 Barl:07 Reamer:0A Freese:0C,0D Shadam?:0F
+011 Kairi:00,01 Bolt:02,03,04 Barl:07,08 Reamer:0B Everyone:FF
+012 Kairi:00,01,02 Bolt:03,04,05 Barl:06,07,08,09 Reamer:0C Dune:0D,0E,0F,10
+013 Kairi:00,01,02 Bolt:03,04 Barl:07,08,09 Dune:0D
+014 Kairi:01 Bolt:04,06 Barl:08 Reamer:0B Gari:0D
+015 Kairi:00,01,02 Bolt:05,06 Barl:08,09 Reamer:0A,0B Crank:10,11,12,13,14
+016 Kairi:00 Bolt:01,02 Reamer?:03,04 Gari:05
+017 Kairi:00
+018 Kairi:00 Bolt:02,03 Reamer:05 Crank:07 Knight:0B,0C,0D Princess:0E,10 Easel:11 Ragamarin:12,13,14
+019 Kairi:00,01 Bolt:03 Barl?:04,06 Reamer:05 Crank:07,08 King:09,0A Princess:0E,0F
+020 Kairi:00 Bolt:02 Enkel:09,0A Monster:0B
+021 Kairi:00,01 Bolt:03 Barl:04 Reamer:05,06 Crank:07,08
+022 Kairi:00 Bolt:04 Barl:05 Reamer:06 Crank:09 Garude:0F,10,12
+023 Kairi:00,13 Bolt:01,03 Barl:05 Reamer:06,07,08 Crank:09 Maureen:0B Kairi?:0C Enemy:0D,0E Garude:10,11
+024 Kairi:00,01,02,03 Agnera:04,05,06,07,08,09,0A,0B Yuko:0C,0D,0E,0F,10,11,12,13 Egsine:15,16
+025 Kairi:00,01,03 Agnera:05 Yuko:0C,0E,10,14
+026 Kairi:01,02,03 Agnera:04 Yuko:06,07,08 Masami:09,0A,0B,0C
+027 Kairi:00 Agnera:05 Gari:0D
+028 Kairi:00 Yuko:07,08,0B,0C Agnera:09,0A,0F Gari:0D
+029 Kairi:00,01 Agnera:04,11,13,14,15 Yuko:06,07,0E
+030 Kairi:02,20 Agnera:0A,0B Yuko:0E Abbot:18 Quattro:1A,1B,1C,1D,1E,1F
+031 Kairi:00,01,02,04,05 Agnera:07,09,0B,0C Yuko:0E,0F,10,11,12 Bolt:13,14,15,16,17 Abbot:18,19
+032 Kairi:00,01,02,05 Agnera:08 Yuko:0C,0D,0E Bolt:11,12 Anna:15 Mira:1B
+033 Kairi:00,01,02,04,06 Agnera:07,08,09,0A,0B Yuko:0C,0F Bolt:10 Abbot:13 Anna:14,15,16,17,18,19 Mira:1A,1D,1E,1F,20,21
+034 Kairi:00,01 Agnera:03,04 Bolt:05,07,08 Mira:0C Gari:0D Maureen:0F,10 Ragamarin:13,14,15
+035 Kairi:00,01,02 Agnera:03,04 Bolt:05,06 Anna:09,0A,0B Maureen:10,11,12
+036 Kairi:01 Bolt:0B Gari:11 Eclipse:13,14,15 Kiel:16
+037 Kairi:00,01,02,03 Agnera:04,05 Yuko:06,07,08,09,0A Bolt:0B,0C,0D Abbot:0E Anna:10 Maureen:12
+038 Agnera:08,09 Kairi:0A Bolt:0E,0F,10,11 Abbot:12,13 Belle:15,16,17,18,1B
+039 Kairi:01,02,03,04,05,06 Agnera:07,08 Yuko:0B,0C,0D Bolt:0F Abbot:13 Maureen:14 Belle:1A
+040 Kairi:00 Agnera:02 Bolt:04 Barl:06,07,08 Escardu:09,0A Off-screen(Agnera/Bolt/Kairi):FF
+041 Kairi:00 Agnera:01 Yuko:03 Escardu:0B Freese:0C Shadam:0E Yuko+Agnera:FF
+042 Kairi:00,01,02 Yuko:03,04,0C Bolt:05,06,07,08,0A Agnera:0B,0D,16 Anna:0E Belle:0F,10,11,12,13,14,15
+043 Kairi:00,06 Bolt:05
+044 Kairi:00,01,03 Agnera:04,05,06,07 Yuko:08 Egsine:09 Barsa:0C,0D,0F Bolt:10 Anna:13,14
+045 Kairi:00,01,02 Egsine:0A,0B Barsa:0D,0E,0F Agnera?:11 Anna:12,15
+046 Kairi:00,01,02,03 Agnera:04,06,0A,0B,0C Barsa:08,09 Quattro:0D,0E,0F,10 Anna:11,12
+047 Kairi:01 Agnera:03,0A Barsa:05 Egsine:07 Anna:12
+048 Kairi:01 Crank:13 Anna:15 Ragamarin:19,1A,1B Mira:1C,1D
+049 Kairi:00,01,02,03,04,05,06,07 Yuko:08 Bolt:09,0A,0B Barl:0C,0D Crank:0E,0F,10,11,12 Anna:14 Mira:17 Maureen:18
+050 Kairi:00 Agnera:03 Egsine:04 Barsa:05 Crank?:07 Gari:08
+051 Kairi:00 Agnera?:01,02 Barl?:06
+052 Kairi:00,01,02 Agnera:04,05,06 Crank?:07 Yuko?:08 Barl?:09 Easel:0C,0D,0E,0F
+053 Kairi:00 Agnera:03 Crank?:09 Escardu:0B Easel:0E,0F,12 Enkel:10,11 Anna?:14
+054 Kairi:01,04 Crank:07 Yuko:0A Agnera:0B,11 Escardu:10
+055 Kairi:00,01,02,03 Agnera:05,06 Yuko:08,09 Crank?:0C Mira:0D,0E,0F
+056 Kairi:00,01,04 Bolt:06,07 Barl:09 Crank:0A,0B Belle:10,11,13
+057 Kairi:00,02,03,04,15 Yuko:05 Bolt:06,08 Barl:09 Reamer:0C,0D,0E,16 Belle:0F,12,13 Agnera:14
+058 Kairi:01 Agnera?:02 Crank?:03 Reamer?:04 Anna:05 Enkel:08,09 Bolt:0D
+059 Kairi:00 Yuko?:06 Enkel:0A Reima:0C
+060 Kairi:00,01 Agnera:04,06 Bolt:05 Maureen:07 Eclipse:08 Belle:0C Reima:0D,0E
+061 Kairi:00,02 Agnera:03 Someone:09 Eclipse:0A,0B Reima:0E,0F,10
+062 Kairi:01,02,03,04 Agnera:06 Yuko:09,0A,0B,0C Egsine:0D,0E Barsa:10 Bolt:14,15,16 Barl:17,18 Crank:19,1A,1B,1C Reamer:1D,1E Anna:1F,20 Mira:23,24 Maureen:26,27 Belle:2A,2B,2C Reima:2D,2E,2F,30,31,32
+064 Kairi:01,02 Agnera:06 Egsine:0D Barsa:10 Bolt:16 Barl:17 Reamer:1E Anna:20 Mira:23 Maureen:28 Belle:2B Reima:30,31,32
+065 Kairi:00,01,02,03 Agnera(Garude):06,08 Egsine:0D,0F Barsa:11,12 Bolt:13,14 Barl:18 Reamer:1D,1E Anna:21,22 Mira:23,25 Maureen:29 Belle:2A,2C Garude:33
+066 Kairi:00,01 Agnera:02 Agnera(Garude):04 Dune:07,08,09 Garude:0A,0B
+067 Kairi:00 Agnera:03 Dune:07,09

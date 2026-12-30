@@ -10,11 +10,11 @@
     43812
    ],
    "jp": "{portrait:05}カイリ、すまん、{nl}イーズルに鉄槌を奪われた！{end}",
-   "en": "",
+   "en": "{portrait:05}I'm sorry, Kairi. Easel{nl}got away with the Hammer!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     43816
    ],
    "jp": "{portrait:00}陛下と姫様が無事だった{nl}だけでも、上出来だわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}His Majesty and the Princess{nl}are safe. That alone is more{nl}than I'd hoped for...{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     43820
    ],
    "jp": "{portrait:0A}間に合わなかったか・・・。{end}",
-   "en": "",
+   "en": "{portrait:0A}So we were too late...{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     43824
    ],
    "jp": "{portrait:00}これからは・・・、{nl}もう守勢に回る必要も{nl}ないわね。{end}",
-   "en": "",
+   "en": "{portrait:00}From here on... we{nl}don't need to stay on{nl}the defensive anymore.{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     43828
    ],
    "jp": "{portrait:07}討って出る、か！？{end}",
-   "en": "",
+   "en": "{portrait:07}So we hit 'em back, huh!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     43832
    ],
    "jp": "{portrait:00}ガルードが鉄槌の力を{nl}解放する前に、聖騎士の力で{nl}封印するしかないわ。{end}",
-   "en": "",
+   "en": "{portrait:00}Our only choice is to seal{nl}the Hammer with the Holy{nl}Knights' power before{nl}Garude can unleash it.{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     43836
    ],
    "jp": "{portrait:05}・・・{nl}それしかないだろう・・・。{page}{emotion:030D}陛下、ガルードの情報は？{end}",
-   "en": "",
+   "en": "{portrait:05}...That does seem{nl}the only way...{page}{emotion:030D}Your Majesty, any{nl}word on Garude?{end}",
    "max": 64,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     43840
    ],
    "jp": "{portrait:09}この城が攻められる直前の{nl}情報では、イデュエルの{nl}山に集結していると聞いたが。{end}",
-   "en": "",
+   "en": "{portrait:09}The last report before{nl}this castle was attacked{nl}said that they were{nl}gathering at Mt. Iduel.{end}",
    "max": 79,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     43844
    ],
    "jp": "{portrait:04}イデュエルか。{end}",
-   "en": "",
+   "en": "{portrait:04}Iduel, is it?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Barl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     43848
    ],
    "jp": "{portrait:03}行くニャ！{end}",
-   "en": "",
+   "en": "{portrait:03}Let's go, nya!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     43852
    ],
    "jp": "{portrait:00}陛下、姫様、それでは。{end}",
-   "en": "",
+   "en": "{portrait:00}Your Majesty, Princess,{nl}we'll be on our way.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     43856
    ],
    "jp": "{portrait:09}騎士団長、{nl}すまぬ・・・。{end}",
-   "en": "",
+   "en": "{portrait:09}Captain, forgive me...{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     43860
    ],
    "jp": "{portrait:0E}聖騎士の皆さん、{nl}どうかお願いします。{end}",
-   "en": "",
+   "en": "{portrait:0E}Holy Knights, I beg of{nl}you, please help us.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     43864
    ],
    "jp": "{portrait:04}はい！{end}",
-   "en": "",
+   "en": "{portrait:04}Yes!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Barl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     43868
    ],
    "jp": "{portrait:0F}カイリ、くれぐれも{nl}命は大切にしてください。{nl}私も父上も覚悟は出来て{nl}います・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}Kairi, please, don't{nl}throw your life away. My{nl}father and I are prepared{nl}for whatever comes...{end}",
    "max": 84,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     43872
    ],
    "jp": "{portrait:01}姫様・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Princess...{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     43876
    ],
    "jp": "{portrait:0F}・・・必ず、{nl}必ず帰ってきてください。{end}",
-   "en": "",
+   "en": "{portrait:0F}...Please, you must{nl}come back. You must.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     43880
    ],
    "jp": "{portrait:03}わかっているニャ！{end}",
-   "en": "",
+   "en": "{portrait:03}We know, nya!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     43884
    ],
    "jp": "{portrait:08}姫様、誰に言ったんだ？{end}",
-   "en": "",
+   "en": "{portrait:08}Hey, who was the{nl}Princess sayin' that to?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     43888
    ],
    "jp": "{portrait:06}さぁ？{end}",
-   "en": "",
+   "en": "{portrait:06}Who can say?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Barl?",
+   "status": "done",
    "notes": ""
   }
  ]

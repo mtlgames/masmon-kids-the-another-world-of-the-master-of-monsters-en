@@ -10,11 +10,11 @@
     41728
    ],
    "jp": "{portrait:11}ラガマリンよ、まかせたぞ。{nl}ワシは鉄槌を貰い受けてくる。{nl}行くぞ！{end}",
-   "en": "",
+   "en": "{portrait:11}I leave this to you,{nl}Ragamarin. I'm off to{nl}relieve them of the Hammer,{nl}eh? Come along, you lot!{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Easel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     41732
    ],
    "jp": "{portrait:12}いい気なものね・・・。{end}",
-   "en": "",
+   "en": "{portrait:12}How nice for him...{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     41736
    ],
    "jp": "{portrait:0B}待て！{end}",
-   "en": "",
+   "en": "{portrait:0B}Halt!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     41740
    ],
    "jp": "{portrait:0C}クッ！{end}",
-   "en": "",
+   "en": "{portrait:0C}Kh!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     41744
    ],
    "jp": "{portrait:0D}ウォーッ・・・！{end}",
-   "en": "",
+   "en": "{portrait:0D}Uwooogh...!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     41748
    ],
    "jp": "{portrait:13}陛下、姫君、{nl}ロッタイトの歴史の幕を{nl}おろさせてもらいますわ！{end}",
-   "en": "",
+   "en": "{portrait:13}Your Majesty, Princess,{nl}allow me to bring down{nl}the curtain on the{nl}history of Lottite!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     41752
    ],
    "jp": "{portrait:10}あなたたちはこの王国の{nl}何が不満で、こんな振る舞い{nl}をするのですか！！{end}",
-   "en": "",
+   "en": "{portrait:10}What is it about this{nl}kingdom that displeases{nl}you so, that you would{nl}behave like this!?{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     41756
    ],
    "jp": "{portrait:14}不満？！新たな希望を{nl}目の前にすれば、過去の{nl}全ては不満になりますわ。{page}陛下にも、この希望に{nl}同意していただけるものと{nl}思っていましたが、{nl}・・・本当に残念ですわ。{end}",
-   "en": "",
+   "en": "{portrait:14}Displeases? Once you've{nl}glimpsed a new hope,{nl}how could the past{nl}possibly satisfy you?{page}I had thought Your Majesty{nl}would surely embrace this{nl}hope as well. ...Such a{nl}pity, truly.{end}",
    "max": 161,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Ragamarin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     41760
    ],
    "jp": "{portrait:00}陛下！　姫！{nl}ラガマリン、{nl}私たちが相手になるわ！{end}",
-   "en": "",
+   "en": "{portrait:00}Your Majesty! Princess!{nl}Ragamarin, you'll have{nl}to face us!{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     41764
    ],
    "jp": "{portrait:0E}カイリ！{end}",
-   "en": "",
+   "en": "{portrait:0E}Kairi!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     41768
    ],
    "jp": "{portrait:0B}騎士団長！！{nl}イーズルが宝物殿に！{end}",
-   "en": "",
+   "en": "{portrait:0B}Captain!! Easel's in{nl}the Treasure Hall!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     41772
    ],
    "jp": "{portrait:00}！{end}",
-   "en": "",
+   "en": "{portrait:00}!{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     41776
    ],
    "jp": "{portrait:07}何！{end}",
-   "en": "",
+   "en": "{portrait:07}What!?{end}",
    "max": 7,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     41780
    ],
    "jp": "{portrait:05}遅かったか！？{nl}ボルト、クランク、{nl}ここを頼む！{page}私はバールと{nl}イーズルを追う！{end}",
-   "en": "",
+   "en": "{portrait:05}Are we too late!?{nl}Bolt, Crank, take{nl}care of things here!{page}Barl and I will{nl}go after Easel!{end}",
    "max": 79,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     41784
    ],
    "jp": "{portrait:02}了解だニャ！{end}",
-   "en": "",
+   "en": "{portrait:02}You got it, nya!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     41788
    ],
    "jp": "{portrait:07}よっしゃ！{end}",
-   "en": "",
+   "en": "{portrait:07}All right!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     41792
    ],
    "jp": "{portrait:00}お願い！{end}",
-   "en": "",
+   "en": "{portrait:00}I'm counting on you!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     41796
    ],
    "jp": "{portrait:00}ボルト、クランク、{nl}陛下と姫の救出が最優先よ！{end}",
-   "en": "",
+   "en": "{portrait:00}Bolt, Crank, rescuing{nl}His Majesty and the{nl}Princess comes first!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     41800
    ],
    "jp": "{portrait:07}おう！{end}",
-   "en": "",
+   "en": "{portrait:07}You bet!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     41804
    ],
    "jp": "{portrait:03}心得たニャ！{end}",
-   "en": "",
+   "en": "{portrait:03}Understood, nya!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

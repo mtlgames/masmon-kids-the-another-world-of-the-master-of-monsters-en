@@ -10,11 +10,11 @@
     111896
    ],
    "jp": "{portrait:08}ここを抜けると、{nl}すぐ港に出るぞ。{end}",
-   "en": "",
+   "en": "{portrait:08}Get through here and we come{nl}out right by the harbor.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     111900
    ],
    "jp": "{portrait:00}これは何なの？{end}",
-   "en": "",
+   "en": "{portrait:00}What is this place?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     111904
    ],
    "jp": "{portrait:11}多分、工事中の地下鉄の駅だ{nl}と思いますわ。{end}",
-   "en": "",
+   "en": "{portrait:11}I dare say it is a{nl}subway station still{nl}under construction.{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     111908
    ],
    "jp": "{portrait:0C}ふーん・・・、{nl}大きな地下道だな。{end}",
-   "en": "",
+   "en": "{portrait:0C}Huh... That's one big{nl}underground passage.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     111912
    ],
    "jp": "{portrait:09}グワッ！　何だぁ！{end}",
-   "en": "",
+   "en": "{portrait:09}Gwah! What the!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     111916
    ],
    "jp": "{portrait:0D}とうとう見つけたぞ！！{end}",
-   "en": "",
+   "en": "{portrait:0D}At long last, I{nl}have found you!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     111920
    ],
    "jp": "{portrait:03}クアトロ！{end}",
-   "en": "",
+   "en": "{portrait:03}Quattro!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     111924
    ],
    "jp": "{portrait:08}クアトロ！　もう争っている{nl}場合じゃないぞ！{page}カイリたちは、おれたちが{nl}元の世界に戻ることも、{nl}約束してくれたんだ！{nl}グワッ！{end}",
-   "en": "",
+   "en": "{portrait:08}Quattro! This ain't the{nl}time for fightin' anymore!{page}Kairi and her lot even{nl}promised we'd get back{nl}to our own world! Gwah!{end}",
    "max": 124,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     111928
    ],
    "jp": "{portrait:0E}そんなことなど{nl}どうでもいい！！{end}",
-   "en": "",
+   "en": "{portrait:0E}I could not care{nl}less about that!!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     111932
    ],
    "jp": "{portrait:01}クアトロ、聞いて！！{end}",
-   "en": "",
+   "en": "{portrait:01}Quattro, listen to me!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     111936
    ],
    "jp": "{portrait:0D}そんな戯言を聞く気はないな！{nl}ロッタイトでは魔力の資質が{nl}無いと言われた私だったが、{nl}この世界で、神は信じられな{page}い魔力を与えてくださった！！{nl}このまま行けば、レイマー、{nl}いや、ガルードさえも超えら{nl}れる！！{end}",
-   "en": "",
+   "en": "{portrait:0D}I shall hear no such{nl}drivel! In Lottite, they{nl}said I had no gift for{nl}magic. But in this world,{page}God has granted me{nl}unbelievable magical{nl}power!! At this rate, I{nl}shall surpass Reima...{page}No, even Garude!!{end}",
    "max": 204,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     111940
    ],
    "jp": "{portrait:0B}馬鹿な！{end}",
-   "en": "",
+   "en": "{portrait:0B}That's insane!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     111944
    ],
    "jp": "{portrait:0D}その馬鹿なことが出来るのは、{nl}このクアトロ様だけなんだよ！{nl}！この力、ストレイガが与えて{nl}くれたのかも知れんな、{page}私のために！！{end}",
-   "en": "",
+   "en": "{portrait:0D}Insane, you say? Only{nl}the great Quattro-sama{nl}could pull it off!!{page}Perhaps this power{nl}was Strega's gift to{nl}me... to me alone!!{end}",
    "max": 127,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     111948
    ],
    "jp": "{portrait:02}ストレイガの事は、私たちも{nl}残念に思っているわ！{end}",
-   "en": "",
+   "en": "{portrait:02}We're sorry about what{nl}happened to Strega, too!{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     111952
    ],
    "jp": "{portrait:04}クアトロ！　俺たちに復讐し{nl}ても、何もならんぞ！！{nl}レイマーから鉄槌を奪還しな{nl}ければ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Quattro! Taking revenge on{nl}us won't get you anything!!{nl}We've gotta take the Hammer{nl}back from Reima!!{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     111956
    ],
    "jp": "{portrait:0D}復讐？！　それもいい。{nl}お前らを倒した後、レイマー{nl}共を殺って鉄槌を奪還してや{nl}る！！{page}そして、この世界に我が力を{nl}持って君臨するのだ！！{end}",
-   "en": "",
+   "en": "{portrait:0D}Revenge!? Why, that{nl}would suit me nicely.{page}Once I have beaten you, I{nl}shall kill Reima and his lot{nl}and take back the Hammer!!{page}And then I shall reign over{nl}this world with my power!!{end}",
    "max": 136,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     111960
    ],
    "jp": "{portrait:0A}・・・狂っている！{end}",
-   "en": "",
+   "en": "{portrait:0A}...He's gone mad!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     111964
    ],
    "jp": "{portrait:0D}全ての出来事は必然なのだよ！{nl}この暗い穴が、そのままお前{nl}らの墓穴となるのだよ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Everything that happens is{nl}fated, you see! This dark{nl}hole shall be your very{nl}grave, my dear fellows!{end}",
    "max": 81,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     111968
    ],
    "jp": "{portrait:0F}ウァァァッ！{end}",
-   "en": "",
+   "en": "{portrait:0F}Uwaaaaah!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     111972
    ],
    "jp": "{portrait:04}クアトロッ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Quattro!!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     111976
    ],
    "jp": "{portrait:0B}だめだ、魔力が強すぎて、{nl}制御できていない！！{end}",
-   "en": "",
+   "en": "{portrait:0B}It's no good, his{nl}magic's too strong!{nl}He can't control it!!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     111980
    ],
    "jp": "{portrait:12}・・・恐いですわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:12}...Oh, I'm so frightened...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     111984
    ],
    "jp": "{portrait:06}クアトローッ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Quattrooo!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     111988
    ],
    "jp": "{portrait:10}グゴゴゴゴッ！{end}",
-   "en": "",
+   "en": "{portrait:10}Gugogogogoh!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   }
  ]

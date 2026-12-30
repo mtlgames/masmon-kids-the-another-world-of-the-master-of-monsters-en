@@ -6,11 +6,11 @@
    "offset": 76924,
    "ptr": [],
    "jp": "この呪文書を捨ててよろしいですか？{nl}　　　　　　　　　　　　　　　　　{nl}　　　　は　い　　　いいえ　　　　{end}",
-   "en": "",
+   "en": "Discard this spellbook?           {nl}                                  {nl}        Yes         No            {end}",
    "max": 105,
    "box": "pre_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -18,11 +18,11 @@
    "offset": 77032,
    "ptr": [],
    "jp": "　　　　　　　　　　　　　　　　　{nl}　捨てる呪文書を選んでください。　{nl}　　　　　　　　　　　　　　　　　{end}",
-   "en": "",
+   "en": "                                  {nl}  Choose a spellbook to discard.  {nl}                                  {end}",
    "max": 105,
    "box": "pre_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -30,11 +30,11 @@
    "offset": 77140,
    "ptr": [],
    "jp": "　　　　　　　　　　　　　　　　　{nl}　　呪文書を持っていません。　　　{nl}　　　　　　　　　　　　　　　　　{end}",
-   "en": "",
+   "en": "                                  {nl}    You have no spellbooks.       {nl}                                  {end}",
    "max": 105,
    "box": "pre_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,11 +42,11 @@
    "offset": 77268,
    "ptr": [],
    "jp": "誰も装備していません。{end}",
-   "en": "",
+   "en": "No one has it equipped{end}",
    "max": 23,
    "box": "pre_discard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

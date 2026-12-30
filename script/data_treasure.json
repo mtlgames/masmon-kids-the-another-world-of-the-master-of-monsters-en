@@ -8,11 +8,11 @@
     883408
    ],
    "jp": "{plain}{portrait:FF}{nl}宝珠を手に入れた{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}{nl}You got an orb!{end}",
    "max": 21,
    "box": "data_treasure",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     883412
    ],
    "jp": "{plain}{portrait:FF}{nl}呪文書を手に入れた{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}{nl}You got a spellbook!{end}",
    "max": 23,
    "box": "data_treasure",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     883416
    ],
    "jp": "{plain}{portrait:FF}{nl}モンスターを発見した{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}{nl}You found a monster!{end}",
    "max": 25,
    "box": "data_treasure",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -8,11 +8,11 @@
     982848
    ],
    "jp": "ガルード{end}",
-   "en": "",
+   "en": "Garude{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     982856
    ],
    "jp": "レイマー{end}",
-   "en": "",
+   "en": "Reima{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     982864
    ],
    "jp": "エクリプス{end}",
-   "en": "",
+   "en": "Eclipse{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     982872
    ],
    "jp": "エンケル{end}",
-   "en": "",
+   "en": "Enkel{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     982880
    ],
    "jp": "ラガマリン{end}",
-   "en": "",
+   "en": "Ragamarin{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     982904
    ],
    "jp": "モーリン{end}",
-   "en": "",
+   "en": "Maureen{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     982920
    ],
    "jp": "マサトミ{end}",
-   "en": "",
+   "en": "Masatomi{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     982928
    ],
    "jp": "シャダム{end}",
-   "en": "",
+   "en": "Shadam{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     982936
    ],
    "jp": "フリース{end}",
-   "en": "",
+   "en": "Freese{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     982944
    ],
    "jp": "エスカルドゥ{end}",
-   "en": "",
+   "en": "Escardu{end}",
    "max": 13,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     982976
    ],
    "jp": "イーズル{end}",
-   "en": "",
+   "en": "Easel{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     982992
    ],
    "jp": "ストレイガ{end}",
-   "en": "",
+   "en": "Strega{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     983000
    ],
    "jp": "アグネラ{end}",
-   "en": "",
+   "en": "Agnera{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     983008
    ],
    "jp": "クアトロモンスター{end}",
-   "en": "",
+   "en": "Quattro Monster{end}",
    "max": 19,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     983016
    ],
    "jp": "クアトロ{end}",
-   "en": "",
+   "en": "Quattro{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     983024
    ],
    "jp": "エグシーヌ{end}",
-   "en": "",
+   "en": "Egsine{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     983032
    ],
    "jp": "デューン{end}",
-   "en": "",
+   "en": "Dune{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     983064
    ],
    "jp": "相条寺有子{end}",
-   "en": "",
+   "en": "Yuko Aijoji{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     983072
    ],
    "jp": "相条寺衆法{end}",
-   "en": "",
+   "en": "Shuho Aijoji{end}",
    "max": 11,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     983096
    ],
    "jp": "クランク{end}",
-   "en": "",
+   "en": "Crank{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     983104
    ],
    "jp": "リーマー{end}",
-   "en": "",
+   "en": "Reamer{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     983048
    ],
    "jp": "ドラゴン{end}",
-   "en": "",
+   "en": "Dragon{end}",
    "max": 9,
    "box": "data_bosses",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

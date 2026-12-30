@@ -9,11 +9,11 @@
     968076
    ],
    "jp": "リーマー　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Reamer      {tab}Holy Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,11 +23,11 @@
     968068
    ],
    "jp": "クランク　　{tab}港湾作業者　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Crank       {tab}Dockworker  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -37,11 +37,11 @@
     968064
    ],
    "jp": "クランク　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Crank       {tab}Holy Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -51,11 +51,11 @@
     968060
    ],
    "jp": "バール　　　{tab}作業員　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Barl        {tab}Laborer     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -65,11 +65,11 @@
     968056
    ],
    "jp": "バール　　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Barl        {tab}Holy Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,11 +79,11 @@
     968052
    ],
    "jp": "ボルト　　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Bolt        {tab}Mage Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,11 +93,11 @@
     968048
    ],
    "jp": "ボルト　　　{tab}聖騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Bolt        {tab}Holy Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     968044
    ],
    "jp": "相条寺衆法　{tab}和尚　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Shuho Aijoji{tab}Abbot       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -123,11 +123,11 @@
     968036
    ],
    "jp": "相条寺有子　{tab}女子高生　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Yuko Aijoji {tab}Schoolgirl  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,11 +138,11 @@
     968028
    ],
    "jp": "カイリ　　　{tab}騎士団長　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Kairi       {tab}Captain     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,11 +153,11 @@
     968020
    ],
    "jp": "ベル　　　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Belle       {tab}Mage Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,11 +167,11 @@
     968012
    ],
    "jp": "ベル　　　　{tab}ホステス　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Belle       {tab}Hostess     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,11 +181,11 @@
     968008
    ],
    "jp": "ベル　　　　{tab}魔剣士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Belle       {tab}Spellblade  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,11 +196,11 @@
     968004
    ],
    "jp": "デューン　　{tab}賢者　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Dune        {tab}Sage        {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,11 +210,11 @@
     967996
    ],
    "jp": "エグシーヌ　{tab}妖怪使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Egsine      {tab}Yokai Master{tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,11 +224,11 @@
     967992
    ],
    "jp": "エグシーヌ　{tab}妖魔使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Egsine      {tab}Demon Master{tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,11 +238,11 @@
     967988
    ],
    "jp": "クアトロ　　{tab}米屋　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Quattro     {tab}Rice Seller {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,11 +252,11 @@
     967984
    ],
    "jp": "クアトロ　　{tab}魔剣士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Quattro     {tab}Spellblade  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,11 +267,11 @@
     967980
    ],
    "jp": "アグネラ　　{tab}魔法剣士　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Agnera      {tab}Mage Knight {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -281,11 +281,11 @@
     967972
    ],
    "jp": "アグネラ　　{tab}ラーメン屋　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Agnera      {tab}Ramen Cook  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,11 +295,11 @@
     967968
    ],
    "jp": "アグネラ　　{tab}魔戦士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Agnera      {tab}Battle Mage {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,11 +310,11 @@
     967964
    ],
    "jp": "ストレイガ　{tab}呪術士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Strega      {tab}Hexer       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -325,11 +325,11 @@
     967956
    ],
    "jp": "タケル{color4}　　{tab}不良少年　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Takeru      {tab}Delinquent  {tab}  C   {tab}   1{end}",
    "max": 37,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -339,11 +339,11 @@
     967948
    ],
    "jp": "イーズル　　{tab}会社会長　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Easel       {tab}Chairman    {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -353,11 +353,11 @@
     967944
    ],
    "jp": "イーズル　　{tab}呪術士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Easel       {tab}Hexer       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -367,11 +367,11 @@
     967940
    ],
    "jp": "ミラ　　　　{tab}ウエイトレス{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Mira        {tab}Waitress    {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -381,11 +381,11 @@
     967936
    ],
    "jp": "ミラ　　　　{tab}魔星使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Mira        {tab}Star Mage   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -395,11 +395,11 @@
     967932
    ],
    "jp": "アンナ　　　{tab}ウエイトレス{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Anna        {tab}Waitress    {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -409,11 +409,11 @@
     967928
    ],
    "jp": "アンナ　　　{tab}魔星使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Anna        {tab}Star Mage   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -423,11 +423,11 @@
     967924
    ],
    "jp": "キール　　　{tab}暴走族　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Kiel        {tab}Biker       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -437,11 +437,11 @@
     967920
    ],
    "jp": "キール　　　{tab}魔獣使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Kiel        {tab}Beast Master{tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,11 +451,11 @@
     967916
    ],
    "jp": "エスカルドゥ{tab}ヒットマン　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Escardu     {tab}Hitman      {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -465,11 +465,11 @@
     967912
    ],
    "jp": "エスカルドゥ{tab}竜騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Escardu     {tab}Dragoon     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,11 +479,11 @@
     967908
    ],
    "jp": "フリース　　{tab}姐さん　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Freese      {tab}Boss Lady   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -493,11 +493,11 @@
     967904
    ],
    "jp": "フリース　　{tab}竜騎士団長　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Freese      {tab}Dragoon Boss{tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,11 +507,11 @@
     967900
    ],
    "jp": "シャダム　　{tab}組の幹部　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Shadam      {tab}Underboss   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -521,11 +521,11 @@
     967896
    ],
    "jp": "シャダム　　{tab}竜騎士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Shadam      {tab}Dragoon     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -536,11 +536,11 @@
     967892
    ],
    "jp": "マサトミ　　{tab}サラリーマン{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Masatomi    {tab}Salaryman   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -551,11 +551,11 @@
     967884
    ],
    "jp": "マサミ　　　{tab}女子高生　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Masami      {tab}Schoolgirl  {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -565,11 +565,11 @@
     967876
    ],
    "jp": "モーリン　　{tab}看護婦　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Maureen     {tab}Nurse       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -579,11 +579,11 @@
     967872
    ],
    "jp": "モーリン　　{tab}司祭　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Maureen     {tab}Priestess   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -593,11 +593,11 @@
     967868
    ],
    "jp": "ガリ　　　　{tab}高校教師　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Gari        {tab}Teacher     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,11 +607,11 @@
     967864
    ],
    "jp": "ガリ　　　　{tab}人形使い　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Gari        {tab}Puppeteer   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -621,11 +621,11 @@
     967860
    ],
    "jp": "バーサ　　　{tab}警察官　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Barsa       {tab}Policeman   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,11 +635,11 @@
     967856
    ],
    "jp": "バーサ　　　{tab}魔戦士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Barsa       {tab}Battle Mage {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,11 +649,11 @@
     967852
    ],
    "jp": "ラガマリン　{tab}遊び人　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Ragamarin   {tab}Playgirl    {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,11 +663,11 @@
     967848
    ],
    "jp": "ラガマリン　{tab}魔道師　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Ragamarin   {tab}Magus       {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -677,11 +677,11 @@
     967844
    ],
    "jp": "エンケル　　{tab}ＳＰ　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Enkel       {tab}Bodyguard   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -691,11 +691,11 @@
     967840
    ],
    "jp": "エンケル　　{tab}妖魔将軍　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Enkel       {tab}Dark General{tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -705,11 +705,11 @@
     967836
    ],
    "jp": "エクリプ　　{tab}代議士秘書　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Eclipse     {tab}Diet Aide   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -719,11 +719,11 @@
     967832
    ],
    "jp": "エクリプ　　{tab}魔女　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Eclipse     {tab}Sorceress   {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,11 +733,11 @@
     967828
    ],
    "jp": "レイマー　　{tab}首相　　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Reima       {tab}Premier     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,11 +747,11 @@
     967824
    ],
    "jp": "レイマー　　{tab}妖術士　　　{tab}　Ｃ　{tab}　１{end}",
-   "en": "",
+   "en": "Reima       {tab}Warlock     {tab}  C   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -761,11 +761,11 @@
     967820
    ],
    "jp": "ガルード　　{tab}魔道師　　　{tab}　Ｎ　{tab}　１{end}",
-   "en": "",
+   "en": "Garude      {tab}Magus       {tab}  N   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -775,11 +775,11 @@
     967816
    ],
    "jp": "ガルード　　{tab}魔道師　　　{tab}　Ｌ　{tab}　１{end}",
-   "en": "",
+   "en": "Garude      {tab}Magus       {tab}  L   {tab}   1{end}",
    "max": 38,
    "box": "rdata_units",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     75016
    ],
    "jp": "{portrait:16}ミラ！！{end}",
-   "en": "",
+   "en": "{portrait:16}Mira!!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     75020
    ],
    "jp": "{portrait:00}ミラ！　大丈夫？！{end}",
-   "en": "",
+   "en": "{portrait:00}Mira! Are you all right!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     75024
    ],
    "jp": "{portrait:15}カイリ様、ひどいですわ！{end}",
-   "en": "",
+   "en": "{portrait:15}Kairi-sama, how simply{nl}dreadful of you!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     75028
    ],
    "jp": "{portrait:21}アンナ！！{end}",
-   "en": "",
+   "en": "{portrait:21}Anna!!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_21",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     75032
    ],
    "jp": "{portrait:00}アンナ、大丈夫？！{end}",
-   "en": "",
+   "en": "{portrait:00}Anna, are you all right!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     75036
    ],
    "jp": "{portrait:20}カイリ様、ひどいわ！{end}",
-   "en": "",
+   "en": "{portrait:20}Kairi-sama, that{nl}was so mean!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_20",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     75040
    ],
    "jp": "{portrait:06}誤解なのよ！{end}",
-   "en": "",
+   "en": "{portrait:06}It's all a misunderstanding!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     75044
    ],
    "jp": "{portrait:09}おおむね、お前たちは、{nl}ガリに操られていたことさえ{nl}記憶にないんだろ？{end}",
-   "en": "",
+   "en": "{portrait:09}I bet you two don't even{nl}remember that Gari was{nl}controlling you, do you?{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     75048
    ],
    "jp": "{portrait:1E}？！{end}",
-   "en": "",
+   "en": "{portrait:1E}!?{end}",
    "max": 7,
    "box": "dialogue",
-   "speaker": "portrait_1E",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     75052
    ],
    "jp": "{portrait:19}そういえば、ロッタイトの{nl}神殿にガリ様が御宣託が{nl}欲しいと・・・。{end}",
-   "en": "",
+   "en": "{portrait:19}Now that you mention{nl}it, Gari-sama came to{nl}the temple in Lottite,{nl}asking for an oracle...{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     75056
    ],
    "jp": "{portrait:1D}・・・そこから・・・、{nl}・・・記憶がないわ！{end}",
-   "en": "",
+   "en": "{portrait:1D}...And after that... I{nl}don't remember a thing!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     75060
    ],
    "jp": "{portrait:04}・・・でしょ？！{end}",
-   "en": "",
+   "en": "{portrait:04}...You see!?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     75064
    ],
    "jp": "{portrait:0B}あの助平オヤジの{color14}人形{nl}{color15}にされていたのさ。{end}",
-   "en": "",
+   "en": "{portrait:0B}That dirty old man had{nl}turned you into his {color14}puppets{color15}.{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     75068
    ],
    "jp": "{portrait:17}いやーん！{end}",
-   "en": "",
+   "en": "{portrait:17}Oh nooo!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     75072
    ],
    "jp": "{portrait:20}あのウソツキ野郎、{nl}必ず殺す！！{end}",
-   "en": "",
+   "en": "{portrait:20}That lying creep!{nl}I'm gonna kill him!!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_20",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     75076
    ],
    "jp": "{portrait:0A}まさか、カイリが元凶だと{nl}言っていたのは？{end}",
-   "en": "",
+   "en": "{portrait:0A}Don't tell me the one{nl}who said Kairi was{nl}behind it all was...{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     75080
    ],
    "jp": "{portrait:18}・・・ガリの奴ですわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:18}...It was that{nl}horrid Gari...{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     75084
    ],
    "jp": "{portrait:00}・・・。アンナ、ミラ、{nl}あなた達は必ずロッタイトに{nl}連れて帰ってあげるから、{nl}私たちに力を貸して。{end}",
-   "en": "",
+   "en": "{portrait:00}...Anna, Mira, I promise{nl}I'll take you back to{nl}Lottite. So please, lend{nl}me your strength.{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     75088
    ],
    "jp": "{portrait:14}カイリ様！{end}",
-   "en": "",
+   "en": "{portrait:14}Kairi-sama!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     75092
    ],
    "jp": "{portrait:1F}カイリ様！{nl}ご迷惑をおかけいたしました。{end}",
-   "en": "",
+   "en": "{portrait:1F}Kairi-sama! We're sorry{nl}for all the trouble!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_1F",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     75096
    ],
    "jp": "{portrait:14}是非、私たちもお役に立た{nl}せてください。{end}",
-   "en": "",
+   "en": "{portrait:14}Do please let us be of{nl}help to you as well.{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     75100
    ],
    "jp": "{portrait:02}うれしいわ。{end}",
-   "en": "",
+   "en": "{portrait:02}I'm so glad.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     75104
    ],
    "jp": "{portrait:08}ところで、最近、{nl}レイマーの噂は聞かないか？{end}",
-   "en": "",
+   "en": "{portrait:08}By the way, heard any{nl}rumors about Reima lately?{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     75108
    ],
    "jp": "{portrait:1D}レイマーって、{nl}あの執政長官の？{end}",
-   "en": "",
+   "en": "{portrait:1D}Reima? You mean{nl}the Chancellor?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     75112
    ],
    "jp": "{portrait:07}そうそう、{nl}この世界では首相だがな。{end}",
-   "en": "",
+   "en": "{portrait:07}Yeah, that's him. In{nl}this world he's the{nl}prime minister, though.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     75116
    ],
    "jp": "{portrait:19}えーっ！　あの方が{nl}レイマー様なんですか？！{end}",
-   "en": "",
+   "en": "{portrait:19}Oh my! That gentleman{nl}is Reima-sama!?{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     75120
    ],
    "jp": "{portrait:0C}首相ってあなた達の知り合{nl}いなの？{end}",
-   "en": "",
+   "en": "{portrait:0C}You guys, like, know{nl}the prime minister?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,11 +388,11 @@
     75124
    ],
    "jp": "{portrait:09}知り合いには違いないが、{nl}正確には{color14}敵{color15}だな。{end}",
-   "en": "",
+   "en": "{portrait:09}We know him, all right. But{nl}to be exact, he's our {color14}enemy{color15}.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,11 +402,11 @@
     75128
    ],
    "jp": "{portrait:00}そのレイマーはこの世界で{nl}また何か企んでいるみたい{nl}なのよ。{end}",
-   "en": "",
+   "en": "{portrait:00}And it looks like Reima{nl}is plotting something{nl}in this world too.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,11 +416,11 @@
     75132
    ],
    "jp": "{portrait:14}そういえば、首相の講演会が{nl}公会堂であるって。{end}",
-   "en": "",
+   "en": "{portrait:14}Come to think of it, the{nl}prime minister is to give a{nl}lecture at the civic hall.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,11 +430,11 @@
     75136
    ],
    "jp": "{portrait:1A}お客さんも言ってたね。{end}",
-   "en": "",
+   "en": "{portrait:1A}Yeah, our customers{nl}were talking about it.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,11 +444,11 @@
     75140
    ],
    "jp": "{portrait:10}間違いなさそうだニャ。{end}",
-   "en": "",
+   "en": "{portrait:10}Then there's nyo mistake.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -458,11 +458,11 @@
     75144
    ],
    "jp": "{portrait:13}うむ、そうとわかれば、{nl}乗り込むだけじゃ！{end}",
-   "en": "",
+   "en": "{portrait:13}Aye! Now that we know,{nl}all that's left is to{nl}storm the place, eh?{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -472,11 +472,11 @@
     75148
    ],
    "jp": "{portrait:0F}・・・とうさん！{end}",
-   "en": "",
+   "en": "{portrait:0F}...Dad!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
     75152
    ],
    "jp": "{portrait:04}・・・いきましょう。{end}",
-   "en": "",
+   "en": "{portrait:04}...Let's go.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

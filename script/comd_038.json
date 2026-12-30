@@ -10,11 +10,11 @@
     89056
    ],
    "jp": "{portrait:12}こじんまりしとるが、{nl}いい店じゃぞ。{end}",
-   "en": "",
+   "en": "{portrait:12}It's a small place, but{nl}a good one, I tell ya.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     89060
    ],
    "jp": "{portrait:15}いらっしゃーい！{nl}あら、お和尚さんじゃない{nl}の？{nl}ひさしぶりねぇー！{end}",
-   "en": "",
+   "en": "{portrait:15}Welcooome! Oh, if it isn't{nl}the Abbot! It's been aaages!{end}",
    "max": 68,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     89064
    ],
    "jp": "{portrait:12}今日は、祝い酒だ、{nl}好きなもの飲ませてやって{nl}くだされ。{end}",
-   "en": "",
+   "en": "{portrait:12}We're drinking to{nl}celebrate today. Pour them{nl}whatever they like, eh?{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     89068
    ],
    "jp": "{portrait:15}あーら、お祝いなの、{nl}私もいただいていい？{end}",
-   "en": "",
+   "en": "{portrait:15}Ooooh, a celebration?{nl}Mind if I have one too?{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     89072
    ],
    "jp": "{portrait:12}もちろんじゃよ！{end}",
-   "en": "",
+   "en": "{portrait:12}But of course, my girl!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     89076
    ],
    "jp": "{portrait:08}グァハハハハハッ！{end}",
-   "en": "",
+   "en": "{portrait:08}Gwahahahahaha!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     89080
    ],
    "jp": "{portrait:0F}ギャハハハ！{end}",
-   "en": "",
+   "en": "{portrait:0F}Gyahahaha!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     89084
    ],
    "jp": "{portrait:0E}ニャハァァァーーーーッ！{end}",
-   "en": "",
+   "en": "{portrait:0E}Nyahaaaaaa!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     89088
    ],
    "jp": "{portrait:13}ええぞ！　ええぞ！{end}",
-   "en": "",
+   "en": "{portrait:13}That's the way!{nl}That's the way!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     89092
    ],
    "jp": "{portrait:16}うーっ！{nl}少し飲みすぎたわ。{end}",
-   "en": "",
+   "en": "{portrait:16}Ughhh! I drank{nl}a bit too mush.{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     89096
    ],
    "jp": "{portrait:13}ママもいい飲みっぷりじゃ{nl}ったのう。{end}",
-   "en": "",
+   "en": "{portrait:13}You can really put it{nl}away too, Mama, eh?{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     89100
    ],
    "jp": "{portrait:17}あたりまえらないの、{nl}ヒック！{nl}勧められたら、勧められた{nl}以上に飲む！{page}これがベル様の飲みかたな{nl}のよん、ヒック！！{end}",
-   "en": "",
+   "en": "{portrait:17}Well, of coursh I can!{nl}Hic! When shomeone offersh{nl}me a drink, I drink more{nl}than they offer!{page}That'sh how the great{nl}Belle-sama drinksh! Hic!!{end}",
    "max": 114,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     89104
    ],
    "jp": "{portrait:09}ベル様！？{end}",
-   "en": "",
+   "en": "{portrait:09}Belle-sama!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     89108
    ],
    "jp": "{portrait:10}ニャに？！{end}",
-   "en": "",
+   "en": "{portrait:10}What the nyeck!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     89112
    ],
    "jp": "{portrait:09}べ・べ・べ・べル！！{nl}なんれ、お前がいるんらぁ？！{end}",
-   "en": "",
+   "en": "{portrait:09}B-B-B-Belle!! Whash{nl}are you doin' here!?{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     89116
    ],
    "jp": "{portrait:18}！！　おまえらち？！{end}",
-   "en": "",
+   "en": "{portrait:18}!! It'sh you lot!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     89120
    ],
    "jp": "{portrait:10}お前も来ていたニャ？！{end}",
-   "en": "",
+   "en": "{portrait:10}You came here too, nya!?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     89124
    ],
    "jp": "{portrait:1B}こっこっこっ、{nl}ここれあったが、{nl}百年目らよ！{end}",
-   "en": "",
+   "en": "{portrait:1B}N-n-n-now I've got{nl}you! Your time ish up!{end}",
    "max": 47,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     89128
    ],
    "jp": "{portrait:13}なんじゃ、おまえらもすみ{nl}におけないのう、ママと知{nl}り合いだったのか？{end}",
-   "en": "",
+   "en": "{portrait:13}What's this? You sly{nl}dogs, eh? So you{nl}already knew Mama here?{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     89132
    ],
    "jp": "{portrait:1B}やかましい！！{end}",
-   "en": "",
+   "en": "{portrait:1B}Shuddup!!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     89136
    ],
    "jp": "{portrait:1B}お前らのおかげれ、{nl}こんな所で働くはめにらっ{nl}たんらからっ！！{end}",
-   "en": "",
+   "en": "{portrait:1B}It'sh all your fault{nl}I ended up workin' in{nl}a plashe like thish!!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     89140
    ],
    "jp": "{portrait:10}自業自得だニャ！{end}",
-   "en": "",
+   "en": "{portrait:10}You brought it on{nl}yourself, nya!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     89144
    ],
    "jp": "{portrait:1B}こうらったら、みんらまと{nl}めて、ギッタンギッタンに{nl}してくれるっ！{end}",
-   "en": "",
+   "en": "{portrait:1B}That doesh it! I'll beat{nl}the whole lot of you to{nl}a pulp, all at onshe!{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     89148
    ],
    "jp": "{portrait:0A}返り討ちよ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}You're the one{nl}who's going down!!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     89152
    ],
    "jp": "{portrait:11}ニャーッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Nyaaa!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

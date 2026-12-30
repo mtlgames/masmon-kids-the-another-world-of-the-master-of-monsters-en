@@ -10,11 +10,11 @@
     61576
    ],
    "jp": "{plain}{portrait:0D}クヒヒヒヒッ！{nl}やっときましたね、{nl}カイリ殿。{page}体育館で歓迎式典でも{nl}開くとしましょう。{end}",
-   "en": "",
+   "en": "{plain}{portrait:0D}Kuhihihihi! Here at last,{nl}are we, Kairi-dono?{page}Let us hold a welcoming{nl}ceremony in the{nl}gymnasium, if you please.{end}",
    "max": 88,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     61580
    ],
    "jp": "{portrait:00}その声は、ガリ！{end}",
-   "en": "",
+   "en": "{portrait:00}That voice... Gari!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     61584
    ],
    "jp": "{portrait:05}行ってみよう！{end}",
-   "en": "",
+   "en": "{portrait:05}Let's check it out!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   }
  ]

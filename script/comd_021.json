@@ -10,11 +10,11 @@
     47552
    ],
    "jp": "{portrait:00}遅かったの？！{end}",
-   "en": "",
+   "en": "{portrait:00}Are we too late!?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     47556
    ],
    "jp": "{portrait:06}こうなったら、我々聖騎士の{nl}力で直接鉄槌に封印を施す{nl}しかないな・・・。{end}",
-   "en": "",
+   "en": "{portrait:06}Then there's only one way{nl}left. We Holy Knights use{nl}our power to seal the{nl}Hammer directly...{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     47560
    ],
    "jp": "{portrait:07}無尽蔵に魔力を生み出す、{nl}{color14}魔道器ガランの鉄槌{color15}に{nl}効力があるかはわから{nl}ねぇけどな。{end}",
-   "en": "",
+   "en": "{portrait:07}That {color14}arcane relic, the{nl}Hammer of Garan{color15}, spits{nl}out endless magic. Ain't{nl}no tellin' if it'll work.{end}",
    "max": 84,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     47564
    ],
    "jp": "{portrait:04}イチかバチですね。{end}",
-   "en": "",
+   "en": "{portrait:04}It is all or nothing, then.{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     47568
    ],
    "jp": "{portrait:08}まぁ、運わるく魔力の{nl}フィードバックを受けても、{nl}灰になるだけよ。{end}",
-   "en": "",
+   "en": "{portrait:08}Hey, if our luck's bad{nl}and we catch the magic{nl}feedback, we just turn{nl}to ash, that's all.{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     47572
    ],
    "jp": "{portrait:03}心配するニャ、カイリ。{nl}まかせておくニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}Don't worry, Kairi, nya!{nl}Leave it to us, nya!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     47576
    ],
    "jp": "{portrait:01}みんな・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Everyone...{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     47580
    ],
    "jp": "{portrait:05}行こう！　カイリ。{nl}我々はそのために聖騎士に{nl}なったのだ、{nl}覚悟は出来ている。{end}",
-   "en": "",
+   "en": "{portrait:05}Let's go, Kairi! This is{nl}why we became Holy Knights.{nl}We're prepared for it.{end}",
    "max": 78,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     47584
    ],
    "jp": "{portrait:00}・・・お願い！{end}",
-   "en": "",
+   "en": "{portrait:00}...I'm counting on you!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

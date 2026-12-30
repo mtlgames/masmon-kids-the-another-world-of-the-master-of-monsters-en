@@ -6,11 +6,11 @@
    "offset": 874820,
    "ptr": [],
    "jp": "なし{end}",
-   "en": "",
+   "en": "None{end}",
    "max": 5,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -20,11 +20,11 @@
     875536
    ],
    "jp": "召喚できません。{end}",
-   "en": "",
+   "en": "You can't summon.{end}",
    "max": 17,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -34,11 +34,11 @@
     875544
    ],
    "jp": "召喚する場所がありません。{end}",
-   "en": "",
+   "en": "No room to summon here.{end}",
    "max": 27,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -48,11 +48,11 @@
     875552
    ],
    "jp": "宝珠が足りません。{end}",
-   "en": "",
+   "en": "Not enough orbs.{end}",
    "max": 19,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,11 +62,11 @@
     875560
    ],
    "jp": "メモリーカードを選んでください{end}",
-   "en": "",
+   "en": "Select a memory card.{end}",
    "max": 31,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -76,11 +76,11 @@
     875568
    ],
    "jp": "メモリーカード・チェック中{end}",
-   "en": "",
+   "en": "Checking memory card...{end}",
    "max": 27,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -90,11 +90,11 @@
     875576
    ],
    "jp": "メモリーカードがありません{end}",
-   "en": "",
+   "en": "No memory card found.{end}",
    "max": 27,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -104,11 +104,11 @@
     875584
    ],
    "jp": "メモリーカードが初期化{end}",
-   "en": "",
+   "en": "The memory card{end}",
    "max": 23,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -118,11 +118,11 @@
     875588
    ],
    "jp": "　　されていません{end}",
-   "en": "",
+   "en": "  is not formatted.{end}",
    "max": 19,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,11 +132,11 @@
     875592
    ],
    "jp": "ロードに失敗しました{end}",
-   "en": "",
+   "en": "Load failed.{end}",
    "max": 21,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -146,11 +146,11 @@
     875600
    ],
    "jp": "メモリーカードを初期化{end}",
-   "en": "",
+   "en": "The memory card{end}",
    "max": 23,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -160,11 +160,11 @@
     875604
    ],
    "jp": "　　　しました{end}",
-   "en": "",
+   "en": "   is now formatted.{end}",
    "max": 15,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -174,11 +174,11 @@
     875608
    ],
    "jp": "フォーマットに失敗しました{end}",
-   "en": "",
+   "en": "Formatting failed.{end}",
    "max": 27,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,11 +188,11 @@
     875616
    ],
    "jp": "ファイルが壊れています{end}",
-   "en": "",
+   "en": "The file is corrupted.{end}",
    "max": 23,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -202,11 +202,11 @@
     875624
    ],
    "jp": "ファイルを削除しますか？{end}",
-   "en": "",
+   "en": "Delete this file?{end}",
    "max": 25,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -216,11 +216,11 @@
     875632
    ],
    "jp": "ファイルがありません{end}",
-   "en": "",
+   "en": "No files found.{end}",
    "max": 21,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,11 +230,11 @@
     875640
    ],
    "jp": "空きブロックが足りません{end}",
-   "en": "",
+   "en": "Not enough free blocks.{end}",
    "max": 25,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,11 +244,11 @@
     875648
    ],
    "jp": "セーブに失敗しました{end}",
-   "en": "",
+   "en": "Save failed.{end}",
    "max": 21,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -258,11 +258,11 @@
     875656
    ],
    "jp": "データをセーブしています{end}",
-   "en": "",
+   "en": "Saving data...{end}",
    "max": 25,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -272,11 +272,11 @@
     875664
    ],
    "jp": "セーブが終了しました{end}",
-   "en": "",
+   "en": "Save complete.{end}",
    "max": 21,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,11 +286,11 @@
     875672
    ],
    "jp": "削除できませんでした{end}",
-   "en": "",
+   "en": "Could not delete the file.{end}",
    "max": 21,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -300,11 +300,11 @@
     875680
    ],
    "jp": "メモリーカードを選んでください{end}",
-   "en": "",
+   "en": "Select a memory card.{end}",
    "max": 31,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -314,11 +314,11 @@
     875688
    ],
    "jp": "ファイルをチェック中です{end}",
-   "en": "",
+   "en": "Checking files...{end}",
    "max": 25,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -328,11 +328,11 @@
     875696
    ],
    "jp": "データを削除中です{end}",
-   "en": "",
+   "en": "Deleting data...{end}",
    "max": 19,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,11 +342,11 @@
     875704
    ],
    "jp": "チェックに失敗しました{end}",
-   "en": "",
+   "en": "Check failed.{end}",
    "max": 23,
    "box": "data_memcard",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

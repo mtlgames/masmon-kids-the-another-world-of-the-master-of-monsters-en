@@ -50,6 +50,8 @@ def commands():
 
     yield emu("battle", "battle_unit_info", 2800, "--debugger", "--script",
               "tools/debug/boxes.lua", "--shots", "2250")
+    yield emu("labels", "battle_unit_info", 2800, "--script", "tools/debug/poke_labels.lua",
+              "--var", "TERRAIN='Bridg|'")
     yield PY + ["tools/debug/view_strings.py", "--rom", CUE, "--out", RUN / "viewer",
                 "--tsv", marker.OUT / "stress.tsv", "--frames", "3900", "--sheet"]
     for plate in range(1, 4):

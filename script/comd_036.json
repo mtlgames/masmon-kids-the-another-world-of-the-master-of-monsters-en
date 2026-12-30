@@ -10,11 +10,11 @@
     84892
    ],
    "jp": "{portrait:11}エクリプス様、{nl}カイリ達が迫って参りまし{nl}たよ。{end}",
-   "en": "",
+   "en": "{portrait:11}Eclipse-sama, Kairi and{nl}her friends are closing{nl}in on us, I fear.{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     84896
    ],
    "jp": "{portrait:13}そういうお前は、{nl}何故ここにいる？！{nl}何故、戦わぬのだ？！{end}",
-   "en": "",
+   "en": "{portrait:13}Then what are you{nl}doing here!? Why are{nl}you not fighting!?{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     84900
    ],
    "jp": "{portrait:11}私が戦えば洗脳もできなく{nl}なりますよ、{nl}クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Were I to fight, there would{nl}be no more brainwashing, you{nl}know. Kuhihihihi!{end}",
    "max": 55,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     84904
    ],
    "jp": "{portrait:14}クッ！{nl}・・・この男を使ったのが、{nl}そもそも間違いだったよう{nl}だな。{end}",
-   "en": "",
+   "en": "{portrait:14}Kh! ...Using this man was a{nl}mistake from the very start.{end}",
    "max": 68,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     84908
    ],
    "jp": "{portrait:16}しかし、洗脳して魔力の素{nl}養のある人間から、魔力を{nl}集めねば鉄槌は起動できない{nl}と、レイマー様が・・・。{end}",
-   "en": "",
+   "en": "{portrait:16}But Reima-sama said the{nl}Hammer cannot be started{nl}unless we brainwash people{nl}with a gift for magic and{page}gather their power...{end}",
    "max": 104,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Kiel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     84912
    ],
    "jp": "{portrait:14}わかっている！{end}",
-   "en": "",
+   "en": "{portrait:14}I know that!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     84916
    ],
    "jp": "{portrait:11}そのために、エクリプス様{nl}自身が魔力鍵（キー）として、{nl}魔法を封じ、その身に魔力を{nl}集積しているのでは？{page}クッヒヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Is that not why you sealed{nl}your spells, Eclipse-sama?{page}To be the magic key{nl}and store that{nl}power in your body?{page}Kuhihihihihi!{end}",
    "max": 123,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     84920
    ],
    "jp": "{portrait:14}失せろ！！{end}",
-   "en": "",
+   "en": "{portrait:14}Get out of my sight!!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     84924
    ],
    "jp": "{portrait:11}クヒヒヒヒッ！{nl}言われなくとも退散します{nl}とも、エクリプス様、この{nl}作戦は失敗でございますな。{page}どうやらあの司祭では持ち{nl}こたえられなかったようで、{nl}それでは、失敬、{nl}クヒヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Kuhihihihi! I shall withdraw{nl}without being told,{nl}Eclipse-sama. This operation{nl}is a failure, I fear.{page}It seems that priestess{nl}could not hold out. And so,{nl}do excuse me. Kuhihihihihi!{end}",
    "max": 180,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     84928
    ],
    "jp": "{portrait:14}クッ！{nl}・・・忌々しい奴め！！{end}",
-   "en": "",
+   "en": "{portrait:14}Kh! ...That loathsome man!!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     84932
    ],
    "jp": "{portrait:15}！{end}",
-   "en": "",
+   "en": "{portrait:15}!{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     84936
    ],
    "jp": "{portrait:01}エクリプス！　キール！{end}",
-   "en": "",
+   "en": "{portrait:01}Eclipse! Kiel!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     84940
    ],
    "jp": "{portrait:0B}覚悟するニャ！{end}",
-   "en": "",
+   "en": "{portrait:0B}Get ready, nya!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     84944
    ],
    "jp": "{portrait:16}エクリプス様、{nl}私めにお任せください。{end}",
-   "en": "",
+   "en": "{portrait:16}Eclipse-sama, please{nl}leave this to me.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Kiel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     84948
    ],
    "jp": "{portrait:14}ガリのような輩を相手にし{nl}ていたとはいえ、ここまで{nl}来た奴等だ、キール、ぬか{nl}るでないぞ！{end}",
-   "en": "",
+   "en": "{portrait:14}They only had the likes{nl}of Gari to face, but they{nl}did get this far. Stay on{nl}your guard, Kiel!{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Eclipse",
+   "status": "done",
    "notes": ""
   }
  ]

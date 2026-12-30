@@ -10,11 +10,11 @@
     21392
    ],
    "jp": "{portrait:0A}しかし、{nl}よくわからない女だったニャ。{end}",
-   "en": "",
+   "en": "{portrait:0A}I just couldn't figure{nl}that woman out, nya.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     21396
    ],
    "jp": "{portrait:02}・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     21400
    ],
    "jp": "{portrait:0E}それよりも、早くリーマーを{nl}解凍しましょう。{end}",
-   "en": "",
+   "en": "{portrait:0E}More importantly, let{nl}us thaw Reamer at once.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     21404
    ],
    "jp": "{portrait:00}そうね。{end}",
-   "en": "",
+   "en": "{portrait:00}You're right.{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     21408
    ],
    "jp": "{portrait:03}{color14}アル{nl}エイデ{nl}ネ{nl}リーマー・ダグ！{color15}{page}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
-   "en": "",
+   "en": "{portrait:03}{color14}Al{nl}Eide{nl}Ne{nl}Reamer Dag!{color15}{page}Ancient Holy Knight, answer{nl}my prayer. Wake from your{nl}guardian slumber!!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     21412
    ],
    "jp": "{portrait:0D}久しぶりだニャ、{nl}リーマー！{end}",
-   "en": "",
+   "en": "{portrait:0D}Long time no see,{nl}Reamer, nya!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     21416
    ],
    "jp": "{portrait:10}リーマー！{end}",
-   "en": "",
+   "en": "{portrait:10}Reamer!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     21420
    ],
    "jp": "{portrait:11}よぉ・・・！{nl}・・・あまりに{nl}変わらな過ぎると、{nl}なんだか感慨がないな。{end}",
-   "en": "",
+   "en": "{portrait:11}Hey there... You've all{nl}changed so little, it's{nl}hard to get sentimental.{end}",
    "max": 72,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     21424
    ],
    "jp": "{portrait:0C}ニャハハハハ！{end}",
-   "en": "",
+   "en": "{portrait:0C}Nyahahaha!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     21428
    ],
    "jp": "{portrait:0E}こっちが、ロッタイト{nl}現魔法騎士団長のカイリ。{end}",
-   "en": "",
+   "en": "{portrait:0E}This is Kairi, the{nl}present Captain of the{nl}Magic Knights of Lottite.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     21432
    ],
    "jp": "{portrait:04}えっ？　{nl}{color14}現{color15}って？{end}",
-   "en": "",
+   "en": "{portrait:04}Huh? What do you{nl}mean, {color14}present{color15}?{end}",
    "max": 22,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     21436
    ],
    "jp": "{portrait:0D}リーマーは、昔の昔、{nl}魔法騎士団長だったんだニャ。{end}",
-   "en": "",
+   "en": "{portrait:0D}Way, way back, Reamer{nl}was Captain of the{nl}Magic Knights, nya.{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     21440
    ],
    "jp": "{portrait:00}じゃぁ、{nl}大先輩ってことですね。{end}",
-   "en": "",
+   "en": "{portrait:00}Oh, so you're my senpai{nl}many times over!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     21444
    ],
    "jp": "{portrait:12}・・・なんだか、{nl}テレくさいな。{end}",
-   "en": "",
+   "en": "{portrait:12}...That's a little{nl}embarrassing.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     21448
    ],
    "jp": "{portrait:0E}早速だけど、{nl}クランクはどこにいるか{nl}知っている？{end}",
-   "en": "",
+   "en": "{portrait:0E}I am sorry to rush you, but{nl}do you know where Crank is?{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     21452
    ],
    "jp": "{portrait:11}あぁ、クランクは確か{nl}ハナンに行くといってたな。{end}",
-   "en": "",
+   "en": "{portrait:11}Ah, Crank. As I recall, he{nl}said he was going to Hanan.{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     21456
    ],
    "jp": "{portrait:0B}ハナン？！{nl}って、海の上かニャ？！{end}",
-   "en": "",
+   "en": "{portrait:0B}Hanan!? You mean, out{nl}on the sea, nya!?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     21460
    ],
    "jp": "{portrait:00}孤島ですね。{end}",
-   "en": "",
+   "en": "{portrait:00}It's a remote island.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     21464
    ],
    "jp": "{portrait:11}さぁ、ハナンに急ごう、{nl}カイリ殿。{end}",
-   "en": "",
+   "en": "{portrait:11}Then let's hurry to{nl}Hanan, Kairi-dono.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     21468
    ],
    "jp": "{portrait:00}わかりました、{nl}急ぎましょう。{nl}あと、私はカイリでいいです、{nl}先輩。{end}",
-   "en": "",
+   "en": "{portrait:00}Right, let's hurry.{nl}And please, just call{nl}me Kairi, senpai.{end}",
    "max": 68,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     21472
    ],
    "jp": "{portrait:13}ははは・・・、{nl}先輩はやめよう、{nl}私もリーマーでいい。{end}",
-   "en": "",
+   "en": "{portrait:13}Hahaha... Let's drop{nl}the senpai. Just Reamer{nl}will do for me, too.{end}",
    "max": 55,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     21476
    ],
    "jp": "{portrait:0C}ニャハハハハ！{end}",
-   "en": "",
+   "en": "{portrait:0C}Nyahahaha!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

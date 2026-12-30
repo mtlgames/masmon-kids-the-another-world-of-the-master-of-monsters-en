@@ -10,11 +10,11 @@
     45900
    ],
    "jp": "{portrait:0B}ギィ！{end}",
-   "en": "",
+   "en": "{portrait:0B}Gyii!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Monster",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     45904
    ],
    "jp": "{portrait:0A}来たか。{end}",
-   "en": "",
+   "en": "{portrait:0A}So you've come.{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     45908
    ],
    "jp": "{portrait:09}魔法騎士団長・・・、{nl}久しぶりだな！{end}",
-   "en": "",
+   "en": "{portrait:09}Captain of the{nl}Magic Knights...{nl}It's been a while!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     45912
    ],
    "jp": "{portrait:00}エンケル！{end}",
-   "en": "",
+   "en": "{portrait:00}Enkel!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     45916
    ],
    "jp": "{portrait:09}包囲網を破り、聖騎士を{nl}解凍してくるとは、{nl}どうやらお前を侮りすぎて{nl}いた様だ。{end}",
-   "en": "",
+   "en": "{portrait:09}You broke through our{nl}net and thawed the{nl}Holy Knights. It seems{nl}I underestimated you.{end}",
    "max": 80,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     45920
    ],
    "jp": "{portrait:00}あなた達の企ても{nl}これまでだわ。{end}",
-   "en": "",
+   "en": "{portrait:00}Your schemes end here.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     45924
    ],
    "jp": "{portrait:09}聖騎士の力をもって、{nl}ガルード様の邪魔だてを{nl}するつもりだろうが、{nl}そうはさせん！{end}",
-   "en": "",
+   "en": "{portrait:09}You mean to use the{nl}Holy Knights' power to{nl}hinder Garude-sama. I{nl}won't allow it!{end}",
    "max": 82,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     45928
    ],
    "jp": "{portrait:00}必ず阻止して見せるわ！！{end}",
-   "en": "",
+   "en": "{portrait:00}We will stop him,{nl}no matter what!!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     45932
    ],
    "jp": "{portrait:0A}・・・その頑迷さ、{nl}父親にそっくりだ。{end}",
-   "en": "",
+   "en": "{portrait:0A}...Stubborn. Just{nl}like your father.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     45936
    ],
    "jp": "{portrait:00}・・・父を、{nl}騎士団長ホルツを{nl}謀殺したのは、{nl}あなたたちではないの！{end}",
-   "en": "",
+   "en": "{portrait:00}...My father, Captain{nl}Holtz... Weren't you the{nl}ones who had him murdered!?{end}",
    "max": 70,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     45940
    ],
    "jp": "{portrait:09}フッ！{nl}勝手に想像すればいい・・・。{nl}我々に必要なのは、崇高なる{nl}理想世界だけだ、{page}ガルード様とレイマー{nl}様のな。{end}",
-   "en": "",
+   "en": "{portrait:09}Hmph! Imagine what you{nl}like... All we need is{nl}a sublime, ideal world.{page}The world of Garude-sama{nl}and Reima-sama.{end}",
    "max": 112,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     45944
    ],
    "jp": "{portrait:00}そんなまやかしの世界！{end}",
-   "en": "",
+   "en": "{portrait:00}That world is{nl}nothing but a sham!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     45948
    ],
    "jp": "{portrait:02}願い下げだニャ。{end}",
-   "en": "",
+   "en": "{portrait:02}No thanks, nya!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     45952
    ],
    "jp": "{portrait:09}なんとでもわめくがいい。{nl}ガルード様が鉄槌の力を{nl}解放するまで、{page}私がお前の相手を{nl}してやろう。{end}",
-   "en": "",
+   "en": "{portrait:09}Squawk all you like. Until{nl}Garude-sama unleashes the{nl}power of the Hammer...{page}...I'll be your opponent.{end}",
    "max": 95,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     45956
    ],
    "jp": "{portrait:00}そうはさせないわ！{end}",
-   "en": "",
+   "en": "{portrait:00}I won't let that happen!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     45960
    ],
    "jp": "{portrait:09}強がっていられるのも{nl}今のうちだけだ。{end}",
-   "en": "",
+   "en": "{portrait:09}Act tough while you{nl}can. It won't last.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     45964
    ],
    "jp": "{portrait:0A}私の手にかかるか、{nl}レイマー様の魔法で{nl}焼き殺されるか、{nl}時間の問題だな、{page}フッ！{end}",
-   "en": "",
+   "en": "{portrait:0A}Die by my hand, or burn to{nl}death in Reima-sama's magic.{nl}It's only a matter of time.{page}Hmph!{end}",
    "max": 81,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   }
  ]

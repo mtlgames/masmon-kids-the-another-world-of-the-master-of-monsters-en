@@ -10,11 +10,11 @@
     33520
    ],
    "jp": "{portrait:0D}おそかったですな、{nl}カイリ殿。{end}",
-   "en": "",
+   "en": "{portrait:0D}You are rather late,{nl}my dear Kairi-dono.{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     33524
    ],
    "jp": "{portrait:01}ガリ！{end}",
-   "en": "",
+   "en": "{portrait:01}Gari!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     33528
    ],
    "jp": "{portrait:0D}最後の聖騎士像は{nl}我が手に落ちました。{end}",
-   "en": "",
+   "en": "{portrait:0D}The last Holy Knight statue{nl}has fallen into my hands.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     33532
    ],
    "jp": "{portrait:0D}貴方が我が軍門に下るなら、{nl}聖騎士像を無傷で返さない{nl}でもないのですが。{end}",
-   "en": "",
+   "en": "{portrait:0D}Should you surrender to us,{nl}I might just be persuaded{nl}to return the statue{nl}undamaged, if you please.{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     33536
    ],
    "jp": "{portrait:06}カイリ、{nl}あれを見るニャ！{end}",
-   "en": "",
+   "en": "{portrait:06}Kairi, look at that, nya!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     33540
    ],
    "jp": "{portrait:08}クランク！{end}",
-   "en": "",
+   "en": "{portrait:08}Crank!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     33544
    ],
    "jp": "{portrait:01}あれは、ミラ？！{nl}魔星のみこがなんで！？{end}",
-   "en": "",
+   "en": "{portrait:01}Is that Mira!? Why is{nl}a Priestess of the{nl}Magic Star here!?{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     33548
    ],
    "jp": "{portrait:0D}お忘れですかな？{nl}私の得意とする操身の術を。{nl}クヒヒヒッ！{page}カイリ殿さえこちらにつけば、{nl}この無益な争いもここで{nl}終わるでしょう。{page}真・魔法世界にロッタイトは{nl}生まれ変わるのです。{nl}そうそう、聖騎士殿には{nl}ここで石像化してもらい、{page}真・魔法世界の行く末を{nl}永遠に守護していただき{nl}ましょう。{nl}クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Have you forgotten my{nl}specialty, the art of{nl}puppetry? Kuhihihi!{page}If only you would join{nl}us, Kairi-dono, this{nl}pointless conflict{nl}could end right here.{page}Lottite will be reborn as{nl}the True World of Magic.{page}Ah yes, and the good{nl}Holy Knights shall be{nl}turned to stone here...{page}...to watch over the{nl}future of the True World{nl}of Magic for all eternity,{nl}if you please. Kuhihihihi!{end}",
    "max": 296,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     33552
    ],
    "jp": "{portrait:0B}どうする、カイリ。{end}",
-   "en": "",
+   "en": "{portrait:0B}What will you do, Kairi?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     33556
    ],
    "jp": "{portrait:01}・・・、{nl}投降しても意味はないわ、{nl}・・・戦いましょう。{end}",
-   "en": "",
+   "en": "{portrait:01}...Surrendering would be{nl}pointless. ...Let's fight.{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     33560
    ],
    "jp": "{portrait:0B}・・・速攻だな。{end}",
-   "en": "",
+   "en": "{portrait:0B}...A swift attack, then.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     33564
    ],
    "jp": "{portrait:0D}投降する相談ですかな？{nl}クヒヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Discussing your surrender,{nl}are we? Kuhihihihihi!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     33568
    ],
    "jp": "{portrait:01}行くわよ！{end}",
-   "en": "",
+   "en": "{portrait:01}Let's go!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     33572
    ],
    "jp": "{portrait:08}ハイ！{end}",
-   "en": "",
+   "en": "{portrait:08}Yes!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     33576
    ],
    "jp": "{portrait:04}ニャア！{end}",
-   "en": "",
+   "en": "{portrait:04}Nyaa!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

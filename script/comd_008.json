@@ -10,11 +10,11 @@
     19264
    ],
    "jp": "{portrait:05}あーぁ、{nl}なんか陰気なところね・・・。{end}",
-   "en": "",
+   "en": "{portrait:05}Ahhh... What a gloomy{nl}place this is...{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     19268
    ],
    "jp": "{portrait:05}わざわざ召集かけておいて、{nl}このベル様をこんな場所に{nl}出撃させるなんて、{page}エンケルの奴、{nl}何様のつもりなのかしら、{nl}もー。{end}",
-   "en": "",
+   "en": "{portrait:05}First they drag me in,{nl}then they send the great{nl}Belle-sama to fight in a{nl}dump like this.{page}Just who does that{nl}Enkel think he is? Ugh.{end}",
    "max": 120,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     19272
    ],
    "jp": "{portrait:05}こんな場所は、イーズルにでも{nl}任せればいいのよ、分相応って{nl}もんがあるでしょう、{nl}ったく。{end}",
-   "en": "",
+   "en": "{portrait:05}Leave this place to Easel{nl}or somebody. It's much{nl}more his level. Honestly.{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     19276
    ],
    "jp": "{portrait:05}・・・だるいわ、{nl}適当にやって帰ろう。{end}",
-   "en": "",
+   "en": "{portrait:05}...What a drag. I'll do{nl}just enough and go home.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     19280
    ],
    "jp": "{portrait:0E}リーマーは、このあたりに{nl}いる筈ですが・・・。{end}",
-   "en": "",
+   "en": "{portrait:0E}Reamer should be{nl}somewhere around here...{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     19284
    ],
    "jp": "{portrait:0B}誰かいるニャ。{end}",
-   "en": "",
+   "en": "{portrait:0B}Somebody's there, nya.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     19288
    ],
    "jp": "{portrait:01}・・・あれは、{nl}ガルードの秘蔵っ子、{nl}ベルだわ。{end}",
-   "en": "",
+   "en": "{portrait:01}...That's Belle, Garude's{nl}treasured protege.{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     19292
    ],
    "jp": "{portrait:0F}また、待ち伏せか！{end}",
-   "en": "",
+   "en": "{portrait:0F}Another ambush!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     19296
    ],
    "jp": "{portrait:06}待ち伏せですって？{nl}なかなか生意気な口利くわね、{nl}ボーヤ。{page}私だってこんな陰気な場所に{nl}来たくてきているわけじゃ無{nl}いの。{end}",
-   "en": "",
+   "en": "{portrait:06}An ambush, you say?{nl}You've got quite a mouth{nl}on you, little boy.{page}It's not like I came{nl}to this gloomy place{nl}because I wanted to.{end}",
    "max": 120,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     19300
    ],
    "jp": "{portrait:01}それなら、ここを通して、{nl}ベル。{nl}私たちはあなた個人に敵意が{nl}あるわけではないのよ。{end}",
-   "en": "",
+   "en": "{portrait:01}Then let us through,{nl}Belle. We have nothing{nl}against you personally.{end}",
    "max": 84,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     19304
    ],
    "jp": "{portrait:07}・・・ちょっとぐらい{nl}かわいいからって、{nl}図に乗るんじゃないわよ！{end}",
-   "en": "",
+   "en": "{portrait:07}...Don't get cocky{nl}just because you're{nl}a tiny bit cute!{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     19308
    ],
    "jp": "{portrait:0C}へそ曲がりだニャァ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0C}She's a contrary{nl}one, nyaaa...{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     19312
    ],
    "jp": "{portrait:09}うるさいネコね！{nl}頭に来たわ、通りたいなら{nl}力ずくでどうぞ！！{end}",
-   "en": "",
+   "en": "{portrait:09}Shut up, cat! Now I'm mad.{nl}You want through? Then{nl}fight your way past me!!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -82,6 +82,11 @@ Every TIM in `MISTAI.BIN` (`000`–`035`, 256×256 4bpp, VRAM `(320, 0)`, 17 sec
 | `034` | `0x121000` | 30 (v4) | 帰還 | レイマーを撃退せよ！ |
 | `035` | `0x129800` | 31 | フィードバック | ガルードを撃退せよ！ |
 
+Card layout: the overlay routine at `0x80177DAC` cuts each card out of its sheet by a record in the EXE. 36 pointers sit at
+`0x800E594C`; a record is the number of conditions (+0), the title's slice (+2), then one 6-byte slice per condition and,
+with two or more, one for `or`. Bytes 2-4 of a slice are top row, width-1 and height-1. `tools/gfx.py` `card()` rewrites
+them to fit the English. Read from the code; **not yet seen running with the new values** (phase 7).
+
 ---
 
 ## 4. Pre-rendered Monster Roster Name Sheets (`SEL.BIN` 34 TIMs + `PRE.BIN` 33 TIMs — all in scope)
@@ -109,14 +114,14 @@ Both `SEL.BIN` (character/monster select screen) and `PRE.BIN` (prep screen) sto
 
 ## 6. Diegetic 3D Map Textures (`MAP.BIN`, modern-Japan stages)
 
-Environmental textures in 3D maps (all 256×256 4bpp). Not UI, though `tim_037` is a prominent story-related political banner:
-- `MAP.BIN[002]` (`0x043800`): `公園` (Park sign)
-- `MAP.BIN[024]` (`0x215000`): `神社` (Shrine plaque)
-- `MAP.BIN[033]` (`0x2C9000`): `間守門駅` (Masumon Station sign) + English parodies `SIMLARK`, `Denny'm` + tiny prohibition sign
-- `MAP.BIN[037]` (`0x320800`): **`嶺間首相と未来を考える`** (wide Prime Minister Reima campaign banner — story-relevant!) + small `赤坂園` / `非常口` sign
-- `MAP.BIN[039]` (`0x35A000`): `安全＋第一`, `安全`, `第一` (construction wall/gate signs)
-- `MAP.BIN[044]` (`0x3D0000`): `横内銀行` (Yokouchi Bank signboard) + `UR` station board
-- `MAP.BIN[049]` (`0x473800`): `セール`, `ーゲン` (Sale / Bargain banners)
+Environmental textures in 3D maps (all 256×256 4bpp). All legible Japanese is redrawn in English (D10):
+- `MAP.BIN[002]` (`0x043800`): `公園` = `PARK`
+- `MAP.BIN[024]` (`0x215000`): **kept.** Phase 1 read a `神社` plaque here; at 6x it is a blurred stone carving that isn't legible in Japanese either.
+- `MAP.BIN[033]` (`0x2C9000`): `間守門駅` = `Masmon Sta.`, `通行止め` under the round road sign = `NO ENTRY` (+ English parodies `SIMLARK`, `Denny'm`)
+- `MAP.BIN[037]` (`0x320800`): **`嶺間首相と未来を考える`** = `Our Future with Prime Minister Reima`, `禁煙` = `SMOKE FREE`, `赤坂園` = `AKASAKA` (phase 1 read `禁煙` as `非常口`)
+- `MAP.BIN[039]` (`0x35A000`): `安全＋第一` = `SAFETY + FIRST`, `安全`, `第一` = `SAFETY`, `FIRST`
+- `MAP.BIN[044]` (`0x3D0000`): `構内徐行` = `GO SLOW` (phase 1 misread it as `横内銀行`; the `UR` board is a blur)
+- `MAP.BIN[049]` (`0x473800`): `セール` = `SALE`, `ーゲン` (tail of `バーゲン`) = `DEALS`
 - *(English-only map signs: `034` `Bomb`/`9870`, `035` `JEEP`/`TANAKA`/`9870`, `036` `CITY HALL`, `038` `Bar`/`Cafe`.)*
 
 ---

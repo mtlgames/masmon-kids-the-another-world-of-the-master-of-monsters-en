@@ -8,11 +8,11 @@
     982888
    ],
    "jp": "バーサ{end}",
-   "en": "",
+   "en": "Barsa{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     982896
    ],
    "jp": "ガリ{end}",
-   "en": "",
+   "en": "Gari{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     982912
    ],
    "jp": "マサミ{end}",
-   "en": "",
+   "en": "Masami{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     982952
    ],
    "jp": "キール{end}",
-   "en": "",
+   "en": "Kiel{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     982960
    ],
    "jp": "アンナ{end}",
-   "en": "",
+   "en": "Anna{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     982968
    ],
    "jp": "ミラ{end}",
-   "en": "",
+   "en": "Mira{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     982984
    ],
    "jp": "タケル{end}",
-   "en": "",
+   "en": "Takeru{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     983040
    ],
    "jp": "ベル{end}",
-   "en": "",
+   "en": "Belle{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     983056
    ],
    "jp": "カイリ{end}",
-   "en": "",
+   "en": "Kairi{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     983080
    ],
    "jp": "ボルト{end}",
-   "en": "",
+   "en": "Bolt{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     983088
    ],
    "jp": "バール{end}",
-   "en": "",
+   "en": "Barl{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     988416
    ],
    "jp": "ゾンビ{end}",
-   "en": "",
+   "en": "Zombie{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     988464
    ],
    "jp": "マンタ{end}",
-   "en": "",
+   "en": "Manta{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     988488
    ],
    "jp": "シーフ{end}",
-   "en": "",
+   "en": "Thief{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     988536
    ],
    "jp": "ロック{end}",
-   "en": "",
+   "en": "Roc{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     988560
    ],
    "jp": "レイス{end}",
-   "en": "",
+   "en": "Wraith{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     988584
    ],
    "jp": "オーク{end}",
-   "en": "",
+   "en": "Orc{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     988968
    ],
    "jp": "マミー{end}",
-   "en": "",
+   "en": "Mummy{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     989832
    ],
    "jp": "メイジ{end}",
-   "en": "",
+   "en": "Mage{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     989904
    ],
    "jp": "ジン{end}",
-   "en": "",
+   "en": "Djinn{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     989928
    ],
    "jp": "シルフ{end}",
-   "en": "",
+   "en": "Sylph{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     990024
    ],
    "jp": "エルフ{end}",
-   "en": "",
+   "en": "Elf{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     990048
    ],
    "jp": "ナイト{end}",
-   "en": "",
+   "en": "Knight{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,11 +330,11 @@
     990168
    ],
    "jp": "モンク{end}",
-   "en": "",
+   "en": "Monk{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,11 +344,11 @@
     990192
    ],
    "jp": "ナーガ{end}",
-   "en": "",
+   "en": "Naga{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,11 +358,11 @@
     990408
    ],
    "jp": "ロード{end}",
-   "en": "",
+   "en": "Lord{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,11 +372,11 @@
     990696
    ],
    "jp": "ルスカ{end}",
-   "en": "",
+   "en": "Lusca{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,11 +386,11 @@
     990816
    ],
    "jp": "キリン{end}",
-   "en": "",
+   "en": "Kirin{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,11 +400,11 @@
     991080
    ],
    "jp": "ヤシャ{end}",
-   "en": "",
+   "en": "Yasha{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,11 +414,11 @@
     991248
    ],
    "jp": "ヒドラ{end}",
-   "en": "",
+   "en": "Hydra{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -428,11 +428,11 @@
     991320
    ],
    "jp": "キメラ{end}",
-   "en": "",
+   "en": "Chimera{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -442,11 +442,11 @@
     991512
    ],
    "jp": "鬼火{end}",
-   "en": "",
+   "en": "Onibi{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -456,11 +456,11 @@
     991632
    ],
    "jp": "シユウ{end}",
-   "en": "",
+   "en": "Chiyou{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -470,11 +470,11 @@
     991656
    ],
    "jp": "ヌエ{end}",
-   "en": "",
+   "en": "Nue{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,11 +484,11 @@
     991824
    ],
    "jp": "ラミア{end}",
-   "en": "",
+   "en": "Lamia{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -498,11 +498,11 @@
     991848
    ],
    "jp": "王様{end}",
-   "en": "",
+   "en": "King{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -512,11 +512,11 @@
     991872
    ],
    "jp": "姫様{end}",
-   "en": "",
+   "en": "Princess{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -526,11 +526,11 @@
     991896
    ],
    "jp": "兵隊{end}",
-   "en": "",
+   "en": "Soldier{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,11 +540,11 @@
     1005860
    ],
    "jp": "火炎車{end}",
-   "en": "",
+   "en": "Fire Wheel{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -554,11 +554,11 @@
     1006088
    ],
    "jp": "フレア{end}",
-   "en": "",
+   "en": "Flare{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,11 +568,11 @@
     1006280
    ],
    "jp": "ノバ{end}",
-   "en": "",
+   "en": "Nova{end}",
    "max": 5,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,11 +582,11 @@
     1006952
    ],
    "jp": "炎の書{end}",
-   "en": "",
+   "en": "Flame Tome{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,11 +596,11 @@
     1006968
    ],
    "jp": "炎の書{end}",
-   "en": "",
+   "en": "Flame Tome{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -610,11 +610,11 @@
     1008440
    ],
    "jp": "愛の書{end}",
-   "en": "",
+   "en": "Love Tome{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -624,11 +624,11 @@
     1008456
    ],
    "jp": "愛の書{end}",
-   "en": "",
+   "en": "Love Tome{end}",
    "max": 7,
    "box": "data_misc",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

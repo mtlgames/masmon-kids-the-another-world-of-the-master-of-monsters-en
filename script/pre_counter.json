@@ -6,11 +6,11 @@
    "offset": 6244,
    "ptr": [],
    "jp": "回{end}",
-   "en": "",
+   "en": "x{end}",
    "max": 3,
    "box": "pre_counter",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": "Shop uses after remaining charge count, copied from 0x80021864."
   }
  ]

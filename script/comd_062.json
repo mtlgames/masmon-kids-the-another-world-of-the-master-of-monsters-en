@@ -10,11 +10,11 @@
     153284
    ],
    "jp": "{portrait:03}・・・ここは？！{end}",
-   "en": "",
+   "en": "{portrait:03}...Where are we!?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     153288
    ],
    "jp": "{portrait:2D}・・・転移したのか？！{nl}エクリプス・・・！{end}",
-   "en": "",
+   "en": "{portrait:2D}...Were we transported!?{nl}Eclipse...!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_2D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     153292
    ],
    "jp": "{portrait:01}レイマー！{nl}もう戦いは無益だわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Reima! There's no point{nl}in fighting anymore!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     153296
    ],
    "jp": "{portrait:2D}エクリプス・・・{end}",
-   "en": "",
+   "en": "{portrait:2D}Eclipse...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_2D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     153300
    ],
    "jp": "{portrait:02}エクリプスは・・・{nl}もういないわ！！{nl}もう、全ては終わったのよ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Eclipse... is gone!!{nl}It's all over now!!{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     153304
    ],
    "jp": "{portrait:06}エクリプスは、自分を犠牲に{nl}したのさ！{end}",
-   "en": "",
+   "en": "{portrait:06}Eclipse sacrificed herself!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     153308
    ],
    "jp": "{portrait:2D}何？！{end}",
-   "en": "",
+   "en": "{portrait:2D}What!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_2D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     153312
    ],
    "jp": "{portrait:02}・・・エクリプスは、自分を{nl}犠牲にしたのよ！{end}",
-   "en": "",
+   "en": "{portrait:02}...Eclipse{nl}sacrificed herself!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     153316
    ],
    "jp": "{portrait:2D}・・・{end}",
-   "en": "",
+   "en": "{portrait:2D}...{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_2D",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     153320
    ],
    "jp": "{portrait:16}鉄槌を起動させるためニャか？{end}",
-   "en": "",
+   "en": "{portrait:16}To start the Hammer, nya?{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     153324
    ],
    "jp": "{portrait:17}鉄槌を起動させるために！？{end}",
-   "en": "",
+   "en": "{portrait:17}She did that to{nl}start the Hammer!?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     153328
    ],
    "jp": "{portrait:1E}鉄槌を起動させるためにか？{end}",
-   "en": "",
+   "en": "{portrait:1E}To start the Hammer?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_1E",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     153332
    ],
    "jp": "{portrait:23}鉄槌を起動させるために？{end}",
-   "en": "",
+   "en": "{portrait:23}Just to start the Hammer?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_23",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     153336
    ],
    "jp": "{portrait:1F}鉄槌を起動させるためにですの{nl}？{end}",
-   "en": "",
+   "en": "{portrait:1F}Oh my, to start the Hammer?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1F",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     153340
    ],
    "jp": "{portrait:26}鉄槌を起動させるために？{end}",
-   "en": "",
+   "en": "{portrait:26}Just to start the Hammer?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_26",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     153344
    ],
    "jp": "{portrait:10}鉄槌を起動させるためギャか？{end}",
-   "en": "",
+   "en": "{portrait:10}To start the Hammer, gyah?{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     153348
    ],
    "jp": "{portrait:0D}鉄槌を起動させるためにー？{end}",
-   "en": "",
+   "en": "{portrait:0D}Sooo she could{nl}start the Hammer?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     153352
    ],
    "jp": "{portrait:2B}…そんな！{nl}鉄槌を起動させるために？！{end}",
-   "en": "",
+   "en": "{portrait:2B}...No! Just to{nl}start the Hammer!?{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_2B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     153356
    ],
    "jp": "{portrait:1A}まさか、鉄槌を起動させるた{nl}めにか！？{end}",
-   "en": "",
+   "en": "{portrait:1A}Hey, don't tell me it was{nl}to start the Hammer!?{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     153360
    ],
    "jp": "{portrait:06}そうだ。{end}",
-   "en": "",
+   "en": "{portrait:06}That's right.{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     153364
    ],
    "jp": "{portrait:01}そうよ・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Yes...{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     153368
    ],
    "jp": "{portrait:30}違う！　何も終わったわけで{nl}はない！！　この私が生き残{nl}っているからな！！{page}この{color14}魔道器{color15}さえあれば、{nl}まだまだ第２のガルードも作{nl}れる。{page}{color14}魔力{color15}に魅入られたバカ者ども{nl}そそのかしてなっ！！{end}",
-   "en": "",
+   "en": "{portrait:30}Wrong! Nothing is over!! I{nl}am still alive, after all!!{page}As long as I have this{nl}{color14}arcane relic{color15}, I can always{nl}make a second Garude.{page}I need only incite the{nl}fools bewitched by {color14}magic{color15}!!{end}",
    "max": 184,
    "box": "dialogue",
-   "speaker": "portrait_30",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     153372
    ],
    "jp": "{portrait:01}レイマー・・・{nl}あなたは、狂っている！{end}",
-   "en": "",
+   "en": "{portrait:01}Reima... You're insane!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     153376
    ],
    "jp": "{portrait:2E}狂っているだと？！{nl}政治を司る者は、権力を夢見{nl}るものなのだよ。{page}権力は利益を生み、その利益{nl}に群がる者を使い、我が権力{nl}を強固なものとする、これこ{nl}そが道理だ！！{end}",
-   "en": "",
+   "en": "{portrait:2E}Insane, you say!?{nl}Those who govern{nl}always dream of power.{page}Power breeds profit. I{nl}use those who swarm to{nl}that profit to make my{nl}own power unshakable.{page}That is the way of things!!{end}",
    "max": 161,
    "box": "dialogue",
-   "speaker": "portrait_2E",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     153380
    ],
    "jp": "{portrait:2A}あんたは、王にはなれないよ！{nl}そんな器じゃないね！！{end}",
-   "en": "",
+   "en": "{portrait:2A}You'll never be king! You{nl}just haven't got it in you!!{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_2A",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     153384
    ],
    "jp": "{portrait:06}お前は王にはなれないさ。{end}",
-   "en": "",
+   "en": "{portrait:06}You're never gonna be king.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     153388
    ],
    "jp": "{portrait:01}あなたは王にはなれないわ。{end}",
-   "en": "",
+   "en": "{portrait:01}You will never be king.{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,11 +388,11 @@
     153392
    ],
    "jp": "{portrait:31}なって見せるさ！！{end}",
-   "en": "",
+   "en": "{portrait:31}Oh, but I will be!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_31",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,11 +402,11 @@
     153396
    ],
    "jp": "{portrait:0A}あんたなんか、無理に決まっ{nl}てるじゃない！{end}",
-   "en": "",
+   "en": "{portrait:0A}Like, there's totally{nl}no way you could!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,11 +416,11 @@
     153400
    ],
    "jp": "{portrait:2C}無理無理！！{end}",
-   "en": "",
+   "en": "{portrait:2C}Never, ever!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_2C",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,11 +430,11 @@
     153404
    ],
    "jp": "{portrait:24}無理よ！　あんたなんか！！{end}",
-   "en": "",
+   "en": "{portrait:24}No way! Not you!!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_24",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,11 +444,11 @@
     153408
    ],
    "jp": "{portrait:01}あなたには無理だわ！{end}",
-   "en": "",
+   "en": "{portrait:01}You'll never pull it off!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -458,11 +458,11 @@
     153412
    ],
    "jp": "{portrait:2B}・・・なんで、{nl}あんたがいるの？！{end}",
-   "en": "",
+   "en": "{portrait:2B}...Wait, what are{nl}you doing here!?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_2B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -472,11 +472,11 @@
     153416
    ],
    "jp": "{portrait:27}カイリ様、有子が！{end}",
-   "en": "",
+   "en": "{portrait:27}Kairi-sama, Yuko is...!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_27",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
     153420
    ],
    "jp": "{portrait:20}有子？！{nl}・・・なんか変ですわ？{end}",
-   "en": "",
+   "en": "{portrait:20}Yuko!? ...Oh my, isn't{nl}something odd here?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_20",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -500,11 +500,11 @@
     153424
    ],
    "jp": "{portrait:23}・・・なんで、{nl}有子がいるの？！{end}",
-   "en": "",
+   "en": "{portrait:23}...Wait, why's Yuko here!?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_23",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,11 +514,11 @@
     153428
    ],
    "jp": "{portrait:0E}カイリ、{nl}・・・有子がいるんけどー。{end}",
-   "en": "",
+   "en": "{portrait:0E}Kairi... Yuko's{nl}heeere, you know.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,11 +528,11 @@
     153432
    ],
    "jp": "{portrait:10}グヘッ！？{nl}なんで有子がいるんだ？！{end}",
-   "en": "",
+   "en": "{portrait:10}Gweh!? What's{nl}Yuko doin' here!?{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,11 +542,11 @@
     153436
    ],
    "jp": "{portrait:0B}あれ？！{end}",
-   "en": "",
+   "en": "{portrait:0B}Huh!?{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,11 +556,11 @@
     153440
    ],
    "jp": "{portrait:04}・・・・！　有子？！{nl}・・・しまった！！{nl}あなたが来ちゃだめなのよー{nl}！！{end}",
-   "en": "",
+   "en": "{portrait:04}...! Yuko!? ...Oh no!! You{nl}weren't supposed to cooome!!{end}",
    "max": 74,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,11 +570,11 @@
     153444
    ],
    "jp": "{portrait:0C}そんな気もしたんだけど{nl}・・・、つい・・・。{end}",
-   "en": "",
+   "en": "{portrait:0C}I kinda figured, but...{nl}I couldn't help it...{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,11 +584,11 @@
     153448
    ],
    "jp": "{portrait:15}カイリ！{nl}鉄槌のフィールドは、{nl}まだ生きているニャ！{end}",
-   "en": "",
+   "en": "{portrait:15}Kairi! The Hammer's field{nl}is still active, nya!{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,11 +598,11 @@
     153452
    ],
    "jp": "{portrait:17}カイリ！{nl}鉄槌のフィールドが、{nl}まだ生きてます！{end}",
-   "en": "",
+   "en": "{portrait:17}Kairi-dono! The Hammer's{nl}field is still active!{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,11 +612,11 @@
     153456
    ],
    "jp": "{portrait:1E}カイリ！{nl}鉄槌のフィールドは、{nl}まだ生きている！{end}",
-   "en": "",
+   "en": "{portrait:1E}Kairi! The Hammer's{nl}field is still active!!{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_1E",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -626,11 +626,11 @@
     153460
    ],
    "jp": "{portrait:1A}カイリ！{nl}あれを見ろ！{nl}鉄槌のフィールドが！！{end}",
-   "en": "",
+   "en": "{portrait:1A}Kairi! Hey, look at that!{nl}The Hammer's field!!{end}",
    "max": 47,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -640,11 +640,11 @@
     153464
    ],
    "jp": "{portrait:01}・・・まだ帰れるわ！！{nl}有子！　鉄槌に向かって、{nl}急いで戻るのよ！！{end}",
-   "en": "",
+   "en": "{portrait:01}...You can still get{nl}home!! Yuko! Head for the{nl}Hammer and hurry back!!{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -654,11 +654,11 @@
     153468
    ],
    "jp": "{portrait:01}クランク・・・、{nl}あなたは戻りなさい！！{end}",
-   "en": "",
+   "en": "{portrait:01}Crank... You go back!!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -668,11 +668,11 @@
     153472
    ],
    "jp": "{portrait:1C}・・・！{nl}しかし・・・、{nl}俺は・・・。{end}",
-   "en": "",
+   "en": "{portrait:1C}...! But... I...{end}",
    "max": 39,
    "box": "dialogue",
-   "speaker": "portrait_1C",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,11 +682,11 @@
     153476
    ],
    "jp": "{portrait:01}違うのクランク、{nl}これがあなたの聖騎士として{nl}の任務よ！{end}",
-   "en": "",
+   "en": "{portrait:01}No, Crank. This is your{nl}duty as a Holy Knight!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -696,11 +696,11 @@
     153480
    ],
    "jp": "{portrait:01}違うのクランク、{nl}これがあなたの聖騎士として{nl}の任務よ！{page}聖騎士として、あの世界の{nl}平和を見届けて！！{nl}そして、有子に伝えて、{nl}ありがとうって！！{end}",
-   "en": "",
+   "en": "{portrait:01}No, Crank. This is your{nl}duty as a Holy Knight!{page}As a Holy Knight, watch{nl}over the peace of that{nl}world!! And tell Yuko I{nl}said thank you!!{end}",
    "max": 143,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -710,11 +710,11 @@
     153484
    ],
    "jp": "{portrait:1A}・・・わかった・・・、{nl}カイリ！{end}",
-   "en": "",
+   "en": "{portrait:1A}...Got it... Kairi!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,11 +724,11 @@
     153488
    ],
    "jp": "{portrait:1D}頼んだぞ、クランク！{end}",
-   "en": "",
+   "en": "{portrait:1D}It's in your hands, Crank!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -738,11 +738,11 @@
     153492
    ],
    "jp": "{portrait:1D}頼んだぞ、クランク！{nl}ボルトによろしく言ってくれ！{end}",
-   "en": "",
+   "en": "{portrait:1D}It's in your hands, Crank!{nl}Give Bolt my regards!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,11 +752,11 @@
     153496
    ],
    "jp": "{portrait:1D}頼んだぞ、クランク！{end}",
-   "en": "",
+   "en": "{portrait:1D}It's in your hands, Crank!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -766,11 +766,11 @@
     153500
    ],
    "jp": "{portrait:1D}頼んだぞ、クランク！{nl}みんなによろしく言ってくれ！{end}",
-   "en": "",
+   "en": "{portrait:1D}It's in your hands, Crank!{nl}Give everyone my regards!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -780,11 +780,11 @@
     153504
    ],
    "jp": "{portrait:18}クランク、お元気で！{end}",
-   "en": "",
+   "en": "{portrait:18}Please take care, Crank!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -794,11 +794,11 @@
     153508
    ],
    "jp": "{portrait:18}クランク、お元気で！{nl}ボルトによろしく！{end}",
-   "en": "",
+   "en": "{portrait:18}Please take care, Crank!{nl}My best wishes to Bolt!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -808,11 +808,11 @@
     153512
    ],
    "jp": "{portrait:18}クランク、お元気で！{nl}リーマーによろしく！{end}",
-   "en": "",
+   "en": "{portrait:18}Please take care, Crank!{nl}My best wishes to Reamer!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,11 +822,11 @@
     153516
    ],
    "jp": "{portrait:18}クランク、お元気で！{nl}みんなによろしく！{end}",
-   "en": "",
+   "en": "{portrait:18}Please take care, Crank! My{nl}best wishes to everyone!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,11 +836,11 @@
     153520
    ],
    "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{end}",
-   "en": "",
+   "en": "{portrait:14}Stay alive and we'll{nl}meet again, nya!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -850,11 +850,11 @@
     153524
    ],
    "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{nl}バールによろしくニャ！{end}",
-   "en": "",
+   "en": "{portrait:14}Stay alive and we'll{nl}meet again, nya! Say{nl}hi to Barl, nya!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -864,11 +864,11 @@
     153528
    ],
    "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{end}",
-   "en": "",
+   "en": "{portrait:14}Stay alive and we'll{nl}meet again, nya!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -878,11 +878,11 @@
     153532
    ],
    "jp": "{portrait:14}生きていれば、{nl}また会えるニャ！{nl}みんなによろしくニャ！{end}",
-   "en": "",
+   "en": "{portrait:14}Stay alive and we'll{nl}meet again, nya! Say{nl}hi to everybody, nya!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -892,11 +892,11 @@
     153536
    ],
    "jp": "{portrait:1B}わかった！！{nl}じゃあな、みんな！！{end}",
-   "en": "",
+   "en": "{portrait:1B}Got it!! See ya, everybody!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,11 +906,11 @@
     153540
    ],
    "jp": "{portrait:1B}わかった！！{nl}元気でな、リーマー！{end}",
-   "en": "",
+   "en": "{portrait:1B}Got it!! Take care{nl}of yourself, Reamer!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -920,11 +920,11 @@
     153544
    ],
    "jp": "{portrait:1B}わかった！！{nl}元気でな、バール！{end}",
-   "en": "",
+   "en": "{portrait:1B}Got it!! Take care{nl}of yourself, Barl!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,11 +934,11 @@
     153548
    ],
    "jp": "{portrait:1B}わかった！！{nl}元気でな、ボルト！{end}",
-   "en": "",
+   "en": "{portrait:1B}Got it!! Take care{nl}of yourself, Bolt!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,11 +948,11 @@
     153552
    ],
    "jp": "{portrait:09}カイリ、{nl}私たち、また会えるわね！！{end}",
-   "en": "",
+   "en": "{portrait:09}Kairi, we'll totally see{nl}each other again, right!?{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -962,11 +962,11 @@
     153556
    ],
    "jp": "{portrait:19}いくぞ、有子！！{end}",
-   "en": "",
+   "en": "{portrait:19}Hey, let's go, Yuko!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -976,11 +976,11 @@
     153560
    ],
    "jp": "{portrait:09}オッケー！！{end}",
-   "en": "",
+   "en": "{portrait:09}Okay!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,11 +990,11 @@
     153564
    ],
    "jp": "{portrait:2F}そうはさせるかっ！！{nl}鉄槌は、わたしの物だっ！！{page}ω◎Ц□Ю●Д★Я△δ{nl}古えの闇の聖霊よ、{nl}魔力を我が身に纏わせよ！！{end}",
-   "en": "",
+   "en": "{portrait:2F}I will not allow it!!{nl}The Hammer is mine!!{page}ω◎Ц□Ю●Д★Я△δ{nl}Ancient spirits of darkness,{nl}clothe me in your magic!!{end}",
    "max": 119,
    "box": "dialogue",
-   "speaker": "portrait_2F",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1004,11 +1004,11 @@
     153568
    ],
    "jp": "{portrait:31}フッハッハッハッ、{nl}どうだ私の鉄槌の魔力は！！{end}",
-   "en": "",
+   "en": "{portrait:31}Fuhahahaha! What do you say{nl}to the magic of my Hammer!!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_31",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1018,11 +1018,11 @@
     153572
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}I won't let you interfere!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,11 +1032,11 @@
     153576
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}みんな、クランクを援護する{nl}のよ！！{end}",
-   "en": "",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Everyone, cover Crank!!{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1046,11 +1046,11 @@
     153580
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}リーマー！　クランクを援護{nl}するのよ！！{end}",
-   "en": "",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Reamer! Cover Crank!!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1060,11 +1060,11 @@
     153584
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}バール！　クランクを援護{nl}するのよ！！{end}",
-   "en": "",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Barl! Cover Crank!!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1074,11 +1074,11 @@
     153588
    ],
    "jp": "{portrait:01}邪魔はさせないわ！！{nl}ボルト！　クランクを援護{nl}するのよ！！{end}",
-   "en": "",
+   "en": "{portrait:01}I won't let you interfere!!{nl}Bolt! Cover Crank!!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,11 +1088,11 @@
     153592
    ],
    "jp": "{portrait:30}クッ！鉄槌の力が！！{end}",
-   "en": "",
+   "en": "{portrait:30}Kh! The Hammer's power!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_30",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1102,11 +1102,11 @@
     153596
    ],
    "jp": "{portrait:02}閉じていくわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}It's closing...{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1116,11 +1116,11 @@
     153600
    ],
    "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
-   "en": "",
+   "en": "{portrait:32}This is the end... Captain!!{nl}I will stake my very life to{nl}send you to hell!!{end}",
    "max": 76,
    "box": "dialogue",
-   "speaker": "portrait_32",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1130,11 +1130,11 @@
     153604
    ],
    "jp": "{portrait:30}クッ！！{nl}鉄槌の力が閉じたかッ！！{end}",
-   "en": "",
+   "en": "{portrait:30}Kh!! So the Hammer's{nl}field has closed!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_30",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,11 +1144,11 @@
     153608
    ],
    "jp": "{portrait:01}何？！{nl}結晶？！{end}",
-   "en": "",
+   "en": "{portrait:01}What!? A crystal!?{end}",
    "max": 18,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1158,11 +1158,11 @@
     153612
    ],
    "jp": "{portrait:31}ガルードの使ったにえか？！{nl}クックック、丁度いい！{nl}{color14}にえとされし魔の魂よ、{nl}我と血の盟約を交さん！！{color15}{end}",
-   "en": "",
+   "en": "{portrait:31}The sacrifice Garude{nl}used!? Kukuku, perfect!{page}{color14}O demon soul offered{nl}in sacrifice, seal a{nl}blood pact with me!!{color15}{end}",
    "max": 102,
    "box": "dialogue",
-   "speaker": "portrait_31",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     4664
    ],
    "jp": "{portrait:06}カイリ、モーリン、{nl}無事だったか！{end}",
-   "en": "",
+   "en": "{portrait:06}Kairi, Maureen,{nl}you are safe!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     4668
    ],
    "jp": "{portrait:00}はい、陛下。{end}",
-   "en": "",
+   "en": "{portrait:00}Yes, Your Majesty.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     4672
    ],
    "jp": "{portrait:03}さぁ、カイリ様、今のうちに！{end}",
-   "en": "",
+   "en": "{portrait:03}Now, Kairi-sama, while{nl}we have the chance!{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     4676
    ],
    "jp": "{portrait:02}{color14}アル{nl}エイデ{nl}ネ{nl}ボルト・カネーフ！{color15}{page}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
-   "en": "",
+   "en": "{portrait:02}{color14}Al{nl}Eide{nl}Ne{nl}Bolt Kanef!{color15}{page}Ancient Holy Knight, answer{nl}my prayer. Wake from your{nl}guardian slumber!!{end}",
    "max": 94,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     4680
    ],
    "jp": "{portrait:0E}ウニャー{end}",
-   "en": "",
+   "en": "{portrait:0E}Unyaaa...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     4684
    ],
    "jp": "{portrait:06}{color14}聖騎士ボルト{color15}殿、{nl}この騎士団長カイリとともに、{nl}残りの聖騎士解凍を{nl}お願いしますぞ！{end}",
-   "en": "",
+   "en": "{portrait:06}{color14}Holy Knight Bolt{color15}-dono,{nl}please go with Captain{nl}Kairi here and thaw the{nl}other Holy Knights!{end}",
    "max": 86,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     4688
    ],
    "jp": "{portrait:0D}陛下、カイリ殿、{nl}事情はわかっておりますニャ、{nl}このボルトめに{nl}お任せください。{end}",
-   "en": "",
+   "en": "{portrait:0D}Your Majesty, Kairi-dono, I{nl}know how things stand, nya.{nl}Just leave it to ol' Bolt.{end}",
    "max": 80,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     4692
    ],
    "jp": "{portrait:06}カイリ、頼んだぞ！{end}",
-   "en": "",
+   "en": "{portrait:06}Kairi, I am counting on you!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "King",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     4696
    ],
    "jp": "{portrait:01}モーリン、お前たち、{nl}陛下と姫様の事を頼んだわよ！{end}",
-   "en": "",
+   "en": "{portrait:01}Maureen, all of you,{nl}take care of His Majesty{nl}and the Princess!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     4700
    ],
    "jp": "{portrait:05}わかりました、カイリ様。{nl}お気をつけて！{end}",
-   "en": "",
+   "en": "{portrait:05}Understood, Kairi-sama.{nl}Please be careful!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     4704
    ],
    "jp": "{portrait:08}ハッ！{end}",
-   "en": "",
+   "en": "{portrait:08}Yes, ma'am!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     4708
    ],
    "jp": "{portrait:08}命に代えても！{end}",
-   "en": "",
+   "en": "{portrait:08}With our lives!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Knight",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     4712
    ],
    "jp": "{portrait:0D}それではカイリ殿、{nl}急ぎましょう。{end}",
-   "en": "",
+   "en": "{portrait:0D}Well then, Kairi-dono,{nl}we'd best hurry.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

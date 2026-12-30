@@ -10,11 +10,11 @@
     5175496
    ],
    "jp": "{portrait:02}{knight}、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:02}{knight}, I'm falling back!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     5175500
    ],
    "jp": "{portrait:03}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
-   "en": "",
+   "en": "{portrait:03}{knight}, this is as far as{nl}I go! I'm pulling out!!{end}",
    "max": 36,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     5175504
    ],
    "jp": "{portrait:04}いや～ん、{nl}撤退させていただきますわ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Oh nooo! I simply{nl}must take my leave!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     5175508
    ],
    "jp": "{portrait:05}{knight}、{nl}無念だが撤退する！{end}",
-   "en": "",
+   "en": "{portrait:05}{knight}, it pains me,{nl}but I must withdraw!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     5175520
    ],
    "jp": "{portrait:02}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     5175524
    ],
    "jp": "{portrait:03}クッ！！{nl}無念っ！！{end}",
-   "en": "",
+   "en": "{portrait:03}Kh!! Damn it all!!{end}",
    "max": 22,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     5175528
    ],
    "jp": "{portrait:04}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

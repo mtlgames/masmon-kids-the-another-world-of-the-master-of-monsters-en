@@ -10,11 +10,11 @@
     123100
    ],
    "jp": "{portrait:01}今回は、さすがに逃げ切れな{nl}かったようだな。{end}",
-   "en": "",
+   "en": "{portrait:01}Looks like even he couldn't{nl}get away this time.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Agnera?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     123104
    ],
    "jp": "{portrait:00}・・・そうね。{nl}ガリは最後に何を言おうとし{nl}たのかしら・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}...Yes. I wonder{nl}what Gari was trying{nl}to say at the end...{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     123108
    ],
    "jp": "{portrait:02}・・・、{nl}ただの戯れ言だろ？！{end}",
-   "en": "",
+   "en": "{portrait:02}...Just some{nl}nonsense, right!?{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Agnera?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     123112
    ],
    "jp": "{portrait:06}わからん。{end}",
-   "en": "",
+   "en": "{portrait:06}I cannot say.{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Barl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     123116
    ],
    "jp": "{portrait:00}いいわ、先ずは鉄槌を奪還し{nl}てから考えましょう！{end}",
-   "en": "",
+   "en": "{portrait:00}It's all right. Let's take{nl}back the Hammer first and{nl}think about it afterward!{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

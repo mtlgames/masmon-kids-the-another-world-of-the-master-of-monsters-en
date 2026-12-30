@@ -10,11 +10,11 @@
     5109940
    ],
    "jp": "{portrait:06}{knight}、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:06}{knight}, I'm falling back!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     5109944
    ],
    "jp": "{portrait:09}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
-   "en": "",
+   "en": "{portrait:09}{knight}, sorry, nya!{nl}I'm pulling out, nya!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_09",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     5109948
    ],
    "jp": "{portrait:0A}いや～ん、{nl}撤退させていただきますわ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Oh nooo! I simply{nl}must take my leave!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_0A",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     5109952
    ],
    "jp": "{portrait:0B}{knight}、{nl}無念だが撤退する！{end}",
-   "en": "",
+   "en": "{portrait:0B}{knight}, it pains me,{nl}but I must withdraw!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_0B",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     5109964
    ],
    "jp": "{portrait:06}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     5109968
    ],
    "jp": "{portrait:0A}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_0A",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

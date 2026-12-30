@@ -10,11 +10,11 @@
     94548
    ],
    "jp": "{portrait:0C}エスカルドゥ！{nl}ここは、いったんお引き！{end}",
-   "en": "",
+   "en": "{portrait:0C}Escardu! Pull back{nl}for now, sonny!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Freese",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     94552
    ],
    "jp": "{portrait:0B}し、しかし・・・姐さん！{nl}俺はっ！！{end}",
-   "en": "",
+   "en": "{portrait:0B}B-but... Boss! I...!!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Escardu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     94556
    ],
    "jp": "{portrait:0E}エスカルドゥ！{nl}姐さんの言う通りにしないか！{nl}ここは俺と姐さんに任せなっ{nl}！！{end}",
-   "en": "",
+   "en": "{portrait:0E}Escardu! Do as the Boss{nl}tells you! Leave this{nl}to me and the Boss!!{end}",
    "max": 78,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Shadam",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     94560
    ],
    "jp": "{portrait:03}きゃー！　やめて！{end}",
-   "en": "",
+   "en": "{portrait:03}Eeeek! Stop it!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     94564
    ],
    "jp": "{portrait:00}有子！{end}",
-   "en": "",
+   "en": "{portrait:00}Yuko!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     94568
    ],
    "jp": "{portrait:01}ぐわッ！{end}",
-   "en": "",
+   "en": "{portrait:01}Gwah!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     94572
    ],
    "jp": "{portrait:03}きゃー！{end}",
-   "en": "",
+   "en": "{portrait:03}Eeeek!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     94576
    ],
    "jp": "{portrait:FF}{pitch:00}うわーーーっ！{end}",
-   "en": "",
+   "en": "{portrait:FF}{pitch:00}Waaaaah!{end}",
    "max": 19,
    "box": "dialogue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     94580
    ],
    "jp": "{portrait:FF}{pitch:02}キャーーーッ！{end}",
-   "en": "",
+   "en": "{portrait:FF}{pitch:02}Eeeeeek!{end}",
    "max": 19,
    "box": "dialogue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     94584
    ],
    "jp": "{portrait:00}有子！　アグネラ！{end}",
-   "en": "",
+   "en": "{portrait:00}Yuko! Agnera!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     94588
    ],
    "jp": "{portrait:0C}・・・久しぶりだね、{nl}今度は逃がさないよ！{end}",
-   "en": "",
+   "en": "{portrait:0C}...It's been a while. You{nl}won't get away from me{nl}and my boys this time!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Freese",
+   "status": "done",
    "notes": ""
   }
  ]

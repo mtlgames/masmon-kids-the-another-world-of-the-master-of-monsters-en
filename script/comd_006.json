@@ -10,11 +10,11 @@
     15356
    ],
    "jp": "{portrait:0A}カイリ殿、{nl}少しお待ちを・・・。{end}",
-   "en": "",
+   "en": "{portrait:0A}Kairi-dono, one{nl}moment, please...{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     15360
    ],
    "jp": "{portrait:00}バール、{nl}どうかしたのですか？{end}",
-   "en": "",
+   "en": "{portrait:00}Barl, is something{nl}the matter?{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     15364
    ],
    "jp": "{portrait:0A}この流域でルモック河を{nl}越えられるのは{nl}この辺だけです。{end}",
-   "en": "",
+   "en": "{portrait:0A}Along this stretch of{nl}the river Lumock, this{nl}is the only place{nl}where one can cross.{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     15368
    ],
    "jp": "{portrait:03}つまり、{nl}待ち伏せされやすいって{nl}ことだニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}In other words,{nl}it's a perfect spot{nl}for an ambush, nya.{end}",
    "max": 47,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     15372
    ],
    "jp": "{portrait:01}！！{end}",
-   "en": "",
+   "en": "{portrait:01}!!{end}",
    "max": 7,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     15376
    ],
    "jp": "{portrait:05}大丈夫、それニャら、{nl}おいらが斥候にでるニャ。{end}",
-   "en": "",
+   "en": "{portrait:05}Nyo problem. In that case,{nl}I'll go scout ahead, nya.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     15380
    ],
    "jp": "{portrait:04}大丈夫みたいだニャ。{nl}考えたら、こんないかにも{nl}待ち伏せしてそうな場所で、{page}わざわざ待ち伏せしている{nl}わけ無いニャ。{end}",
-   "en": "",
+   "en": "{portrait:04}Looks all clear, nya.{nl}Come to think of it,{nl}in a spot that just{nl}screams \"ambush\"...{page}...nyobody would actually{nl}bother to set one up, nya.{end}",
    "max": 115,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     15384
    ],
    "jp": "{portrait:09}行きましょう。{end}",
-   "en": "",
+   "en": "{portrait:09}Let us be off.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     15388
    ],
    "jp": "{portrait:06}うわぁっ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Uwaaah!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     15392
    ],
    "jp": "{portrait:0F}でぁっ！！{end}",
-   "en": "",
+   "en": "{portrait:0F}Hyaaah!!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     15396
    ],
    "jp": "{portrait:0B}どうした！{nl}ボルト！！{end}",
-   "en": "",
+   "en": "{portrait:0B}What happened!? Bolt!!{end}",
    "max": 24,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     15400
    ],
    "jp": "{portrait:08}思ったとおり、{nl}敵だニャ！！{end}",
-   "en": "",
+   "en": "{portrait:08}Just like I thought,{nl}it's the enemy, nya!!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     15404
    ],
    "jp": "{portrait:0E}フッ！{nl}ばれてしまったら仕方がない！{page}ここから先は{nl}この魔剣士クアトロ様を{nl}倒して通るがいい！{end}",
-   "en": "",
+   "en": "{portrait:0E}Hmph! Found out, am I?{nl}Then it can't be helped!{page}If you wish to go any{nl}further, you shall have{nl}to defeat me, the great{nl}Spellblade Quattro-sama!{end}",
    "max": 93,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     15408
    ],
    "jp": "{portrait:03}こんなミエミエの待ち伏せ、{nl}気がつかない方が{nl}どうかしてるニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}You'd have to be nyuts{nl}not to notice an{nl}ambush this obvious.{end}",
    "max": 65,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     15412
    ],
    "jp": "{portrait:10}ケダモノのくせに一言多いね、{nl}キミは。{end}",
-   "en": "",
+   "en": "{portrait:10}You do talk too much for{nl}a beast, my dear fellow.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     15416
    ],
    "jp": "{portrait:07}ケダモノだとーっ！！{nl}オレ本気で怒ったニャ！！{end}",
-   "en": "",
+   "en": "{portrait:07}A beast!? Nyow{nl}I'm really mad!!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     15420
    ],
    "jp": "{portrait:11}それなら、ネコ君、{nl}正々堂々と勝負だ！{end}",
-   "en": "",
+   "en": "{portrait:11}In that case, my dear{nl}kitty, let us duel,{nl}fair and square!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     15424
    ],
    "jp": "{portrait:07}望むところニャ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Bring it on, nya!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     15428
    ],
    "jp": "{portrait:0A}ボルト、止めろ、{nl}こっちで合流するんだ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Bolt, stop! Fall back{nl}and join up with us!!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     15432
    ],
    "jp": "{portrait:12}そうはさせるか！！{end}",
-   "en": "",
+   "en": "{portrait:12}Oh, I think not!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     15436
    ],
    "jp": "{portrait:0A}何？！{end}",
-   "en": "",
+   "en": "{portrait:0A}What!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     15440
    ],
    "jp": "{portrait:01}挟み撃ちだわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}It's a pincer attack!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     15444
    ],
    "jp": "{portrait:07}キ、キ、キッタネーニャ！！{nl}何が正々堂々だニャ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Th-Th-That's dirty,{nl}nya!! What happened to{nl}fair and square, nya!?{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     15448
    ],
    "jp": "{portrait:12}フッ、{nl}そんなこと言ったかね？{nl}戦いとは常に非情なものさ！{end}",
-   "en": "",
+   "en": "{portrait:12}Hmph, did I say such a{nl}thing? Battle is ever a{nl}heartless affair, you see!{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Quattro",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     51960
    ],
    "jp": "{portrait:06}行くぞ！{end}",
-   "en": "",
+   "en": "{portrait:06}Let's go!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     51964
    ],
    "jp": "{portrait:09}オウッ！{end}",
-   "en": "",
+   "en": "{portrait:09}Yeah!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     51968
    ],
    "jp": "{portrait:05}ハイ！{end}",
-   "en": "",
+   "en": "{portrait:05}Yes!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     51972
    ],
    "jp": "{portrait:01}ＯＫだニャ！{end}",
-   "en": "",
+   "en": "{portrait:01}Okay, nya!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     51976
    ],
    "jp": "{portrait:06}神よわれら誓いの聖騎士に{nl}御印を！{nl}そして、災悪を封滅する力{nl}を与えよ！{end}",
-   "en": "",
+   "en": "{portrait:06}O God, grant your sign to{nl}us, your sworn Holy Knights!{nl}And give us the power to{nl}seal away this evil!{end}",
    "max": 72,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     51980
    ],
    "jp": "{portrait:11}くっ！{nl}鉄槌の力を直接封印しよう{nl}と言うのか？！{end}",
-   "en": "",
+   "en": "{portrait:11}Kh! Do they mean to{nl}seal the power of the{nl}Hammer directly!?{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     51984
    ],
    "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（苦界にひしめく亡者の指し{nl}示す闇より来る、）{end}",
-   "en": "",
+   "en": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}(From the dark to which the{nl}tormented dead point,){end}",
    "max": 106,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     51988
    ],
    "jp": "{portrait:06}邪悪なる魔力を聖騎士の{nl}名の下に、汝の業を持っ{nl}て封滅せん！！{end}",
-   "en": "",
+   "en": "{portrait:06}In the name of the Holy{nl}Knights, by your divine{nl}power, we shall seal{nl}away this evil magic!!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     51992
    ],
    "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（魔の爪よ、{nl}汝に触れる者をたたれ！）{end}",
-   "en": "",
+   "en": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}(come, O claws of evil!{nl}Smite all who touch you!){end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     51996
    ],
    "jp": "{portrait:08}やったか！{end}",
-   "en": "",
+   "en": "{portrait:08}Did we do it!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     52000
    ],
    "jp": "{portrait:11}ウォーーーッ！！{end}",
-   "en": "",
+   "en": "{portrait:11}Uwoooooh!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     52004
    ],
    "jp": "{portrait:0E}ガルード様{end}",
-   "en": "",
+   "en": "{portrait:0E}Garude-sama!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Enemy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     52008
    ],
    "jp": "{portrait:13}ガルード！{end}",
-   "en": "",
+   "en": "{portrait:13}Garude!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     52012
    ],
    "jp": "{portrait:11}グワッ！{nl}・・・暴・・・暴走か？！{end}",
-   "en": "",
+   "en": "{portrait:11}Gwah! ...It's...{nl}It's running wild!?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     52016
    ],
    "jp": "{portrait:11}グォーッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Gwoooh!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     52020
    ],
    "jp": "{portrait:0C}これはいったい！！{end}",
-   "en": "",
+   "en": "{portrait:0C}What in the world is this!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Kairi?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     52024
    ],
    "jp": "{portrait:0D}ウワァーッ！！{end}",
-   "en": "",
+   "en": "{portrait:0D}Uwaaaah!!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Enemy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     52028
    ],
    "jp": "{portrait:0B}カイリ様、{nl}ガランの鉄槌の暴走です！！{nl}早く撤退を・・・、{page}！！{nl}・・・キャーァ！！{end}",
-   "en": "",
+   "en": "{portrait:0B}Kairi-sama, the Hammer{nl}of Garan is running{nl}wild!! Please, fall{nl}back, quickly...{page}!! ...Eeeek!!{end}",
    "max": 83,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     52032
    ],
    "jp": "{portrait:00}モーリン！！{end}",
-   "en": "",
+   "en": "{portrait:00}Maureen!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     52036
    ],
    "jp": "{portrait:07}しくじったか！！{end}",
-   "en": "",
+   "en": "{portrait:07}Did we fail!?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     52040
    ],
    "jp": "{portrait:03}フギャーッ！{end}",
-   "en": "",
+   "en": "{portrait:03}Fgyaaah!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

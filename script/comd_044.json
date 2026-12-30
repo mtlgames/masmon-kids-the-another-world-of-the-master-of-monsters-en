@@ -10,11 +10,11 @@
     105632
    ],
    "jp": "{portrait:01}有子！　アグネラ！{end}",
-   "en": "",
+   "en": "{portrait:01}Yuko! Agnera!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     105636
    ],
    "jp": "{portrait:05}痛っー！{nl}・・・俺は大丈夫だ、{nl}有子は？！{end}",
-   "en": "",
+   "en": "{portrait:05}Owww! ...I'm okay.{nl}How's Yuko!?{end}",
    "max": 43,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     105640
    ],
    "jp": "{portrait:01}有子っ！{end}",
-   "en": "",
+   "en": "{portrait:01}Yuko!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     105644
    ],
    "jp": "{portrait:08}うっ・・・！{end}",
-   "en": "",
+   "en": "{portrait:08}Ugh...!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     105648
    ],
    "jp": "{portrait:14}ひどい怪我ですわ！{end}",
-   "en": "",
+   "en": "{portrait:14}Oh my, she is{nl}dreadfully hurt!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     105652
    ],
    "jp": "{portrait:01}アグネラ、有子をモーリンの{nl}所まで連れていって！{end}",
-   "en": "",
+   "en": "{portrait:01}Agnera, take{nl}Yuko to Maureen!{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     105656
    ],
    "jp": "{portrait:04}いや・・・、俺よりボルトの{nl}方が適任だろう。{end}",
-   "en": "",
+   "en": "{portrait:04}No... Bolt would be better{nl}for that job than me.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     105660
    ],
    "jp": "{portrait:01}・・・。{nl}わかったわ、ボルト、{nl}お願いできる？！{end}",
-   "en": "",
+   "en": "{portrait:01}...All right. Bolt,{nl}can you do it!?{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     105664
    ],
    "jp": "{portrait:10}ニャッ！{nl}まかしときニャ！{end}",
-   "en": "",
+   "en": "{portrait:10}Nya! Leave it to me, nya!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     105668
    ],
    "jp": "{portrait:00}ここは・・・？{end}",
-   "en": "",
+   "en": "{portrait:00}Where are we...?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     105672
    ],
    "jp": "{portrait:13}何？！{nl}カイリ、何かいるわ！{end}",
-   "en": "",
+   "en": "{portrait:13}Oh my! Kairi, there{nl}is something here!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     105676
    ],
    "jp": "{portrait:01}何？！{end}",
-   "en": "",
+   "en": "{portrait:01}What!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     105680
    ],
    "jp": "{portrait:0C}グヘヘッ、やかましいと{nl}思ったら、お前らか！！{end}",
-   "en": "",
+   "en": "{portrait:0C}Gwehehe! I was wonderin'{nl}what all the racket was,{nl}and it's you lot!!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     105684
    ],
    "jp": "{portrait:03}バーサ！　エグシーヌ！{end}",
-   "en": "",
+   "en": "{portrait:03}Barsa! Egsine!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     105688
    ],
    "jp": "{portrait:09}ククククッ！{nl}ひさしぶりなのねー。{end}",
-   "en": "",
+   "en": "{portrait:09}Kukukuku! It's been{nl}sooo long, hasn't it?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     105692
    ],
    "jp": "{portrait:0F}おっ！{nl}こいつらを捕まえたのか？{nl}さすがエンケル様の一番弟{nl}子だな、アグネラ！{end}",
-   "en": "",
+   "en": "{portrait:0F}Oh! Did ya catch these{nl}guys? That's Enkel-sama's{nl}top pupil for ya, Agnera!{end}",
    "max": 78,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     105696
    ],
    "jp": "{portrait:07}俺は今はカイリと行動して{nl}いるんだ。{end}",
-   "en": "",
+   "en": "{portrait:07}I'm traveling{nl}with Kairi now.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     105700
    ],
    "jp": "{portrait:09}裏切ったのねーっ、{nl}ククククッ！{end}",
-   "en": "",
+   "en": "{portrait:09}You betraaayed us,{nl}didn't you? Kukukuku!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     105704
    ],
    "jp": "{portrait:0C}魔戦士の風上にもおけん奴{nl}だったからなコイツは！！{end}",
-   "en": "",
+   "en": "{portrait:0C}This guy always was a{nl}disgrace to battle mages!!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     105708
    ],
    "jp": "{portrait:07}お前こそ、まだ、{nl}レイマー達についているのか？{end}",
-   "en": "",
+   "en": "{portrait:07}What about you? Are{nl}you still siding{nl}with Reima's bunch?{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     105712
    ],
    "jp": "{portrait:0C}俺たちは、この世界ではど{nl}うも歓迎されんらしくてな！{page}レイマーに言わせると、目立つ{nl}から、隠れていろとさ！！{end}",
-   "en": "",
+   "en": "{portrait:0C}Seems we ain't too{nl}welcome in this world!{page}Reima says we stand out,{nl}so we gotta stay hidden!!{end}",
    "max": 108,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     105716
    ],
    "jp": "{portrait:06}レイマーにとって、お前らは{nl}用がないわけだ。{end}",
-   "en": "",
+   "en": "{portrait:06}So Reima's got no use{nl}for you two, then.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     105720
    ],
    "jp": "{portrait:0D}うるさい！！{end}",
-   "en": "",
+   "en": "{portrait:0D}Shut up!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     105724
    ],
    "jp": "{portrait:06}それに、その服はなんだ？！{end}",
-   "en": "",
+   "en": "{portrait:06}And what's with{nl}those clothes!?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     105728
    ],
    "jp": "{portrait:0C}外をうろつくのに都合がよ{nl}くてな、特にこの服はなぁ、{nl}クヘヘヘヘッ！{page}それに、魔力は、昔より増{nl}しているんだ、取りあえず、{nl}借りを返させてもらうぜ！！{page}そして、お前らを手土産に、{nl}第一線に返り咲いてやる！！{nl}グヘヘヘヘッ！{end}",
-   "en": "",
+   "en": "{portrait:0C}They're real handy for{nl}prowlin' around{nl}outside, 'specially{nl}these ones. Kuhehehehe!{page}And my magic's stronger{nl}than it used to be. So{nl}for starters, I'm{nl}payin' ya back!!{page}Then I'll bring you lot{nl}in as a gift and get{nl}myself back on the front{nl}line!! Gwehehehehe!{end}",
    "max": 217,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   }
  ]

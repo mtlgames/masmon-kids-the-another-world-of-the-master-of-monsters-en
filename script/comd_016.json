@@ -10,11 +10,11 @@
     37344
    ],
    "jp": "{portrait:05}クヒヒヒヒ！{nl}撤退したと思ったでしょうな。{end}",
-   "en": "",
+   "en": "{portrait:05}Kuhihihihi! You thought I{nl}had withdrawn, I dare say.{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     37348
    ],
    "jp": "{portrait:03}貴様！{end}",
-   "en": "",
+   "en": "{portrait:03}You!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Reamer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     37352
    ],
    "jp": "{portrait:05}慌てているところを見ると、{nl}イーズル様のロッタイト城{nl}攻略でも見物なさるつもり{nl}かな？{end}",
-   "en": "",
+   "en": "{portrait:05}In such a hurry, are we? Off{nl}to watch Easel-sama capture{nl}Lottite Castle, perhaps?{end}",
    "max": 86,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     37356
    ],
    "jp": "{portrait:04}やはり、城攻めかっ！！{end}",
-   "en": "",
+   "en": "{portrait:04}So they are attacking{nl}the castle!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Reamer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     37360
    ],
    "jp": "{portrait:02}邪魔をする気ニャ！{end}",
-   "en": "",
+   "en": "{portrait:02}You're trying to get{nl}in our way, nya!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     37364
    ],
    "jp": "{portrait:05}今度は、こっちの{color14}人形{color15}{nl}で相手をしてやろう、{nl}クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:05}This time, this other{nl}{color14}puppet{color15} of mine shall keep{nl}you company. Kuhihihihi!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     37368
    ],
    "jp": "{portrait:00}アンナ・・・！{end}",
-   "en": "",
+   "en": "{portrait:00}Anna...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     37372
    ],
    "jp": "{portrait:01}誰だニャ？{end}",
-   "en": "",
+   "en": "{portrait:01}Who's that, nya?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     37376
    ],
    "jp": "{portrait:00}さっきと同じ、{nl}ロッタイトの魔星のみこよ！{end}",
-   "en": "",
+   "en": "{portrait:00}She's a Priestess of the{nl}Magic Star of Lottite,{nl}just like the other one!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     37380
    ],
    "jp": "{portrait:05}それでは、ロッタイトが{nl}落ちるまで、ゆっくりと{nl}していくがいい。{end}",
-   "en": "",
+   "en": "{portrait:05}Now then, do make yourselves{nl}at home until Lottite falls.{end}",
    "max": 65,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     37384
    ],
    "jp": "{portrait:04}足止めという訳か！{end}",
-   "en": "",
+   "en": "{portrait:04}So you're here to stall us!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Reamer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     37388
    ],
    "jp": "{portrait:00}仕方がないわ、{nl}戦いましょう！！{end}",
-   "en": "",
+   "en": "{portrait:00}We have no choice.{nl}Let's fight!!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

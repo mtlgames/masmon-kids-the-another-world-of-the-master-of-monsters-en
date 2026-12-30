@@ -10,11 +10,11 @@
     72448
    ],
    "jp": "{portrait:0C}ここが駅前よ。{end}",
-   "en": "",
+   "en": "{portrait:0C}Here we are, right{nl}outside the station.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     72452
    ],
    "jp": "{portrait:12}この動いてるでかいのは{nl}何だニャ？！{end}",
-   "en": "",
+   "en": "{portrait:12}What are these big{nl}moving things, nya!?{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     72456
    ],
    "jp": "{portrait:0D}えっ？！　あれは車よ。{nl}人が乗って移動するのよ。{end}",
-   "en": "",
+   "en": "{portrait:0D}Huh!? Those are cars. People{nl}ride in them to get around.{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     72460
    ],
    "jp": "{portrait:00}へーっ・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Ohhh...{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     72464
    ],
    "jp": "{portrait:11}強いのかニャ？{end}",
-   "en": "",
+   "en": "{portrait:11}Are they strong, nya?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     72468
    ],
    "jp": "{portrait:0E}強いとかじゃなくって、でも、{nl}ぶつかると大怪我するわね。{end}",
-   "en": "",
+   "en": "{portrait:0E}It's not, like, about being{nl}strong. But you'd get badly{nl}hurt if one hit you.{end}",
    "max": 58,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     72472
    ],
    "jp": "{portrait:1B}カイリ！{end}",
-   "en": "",
+   "en": "{portrait:1B}Kairi!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     72476
    ],
    "jp": "{portrait:02}アンナ！　ミラ！{nl}あなた達も来ていたのね！{end}",
-   "en": "",
+   "en": "{portrait:02}Anna! Mira! You two{nl}are here as well!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     72480
    ],
    "jp": "{portrait:1B}何をしらばっくれているのよ！{nl}私たちをこんな所に連れてき{nl}た張本人のくせに！{end}",
-   "en": "",
+   "en": "{portrait:1B}Don't play dumb! You're{nl}the one who dragged us{nl}to this place!{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     72484
    ],
    "jp": "{portrait:05}えっ？！{end}",
-   "en": "",
+   "en": "{portrait:05}What!?{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     72488
    ],
    "jp": "{portrait:15}ここで会ったからには、{nl}あなたを許しませんわ！{end}",
-   "en": "",
+   "en": "{portrait:15}Now that we've found{nl}you, we simply can't let{nl}you get away with this!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     72492
    ],
    "jp": "{portrait:1B}なんでみこの私たちが、{nl}ウェイトレスなんかしなく{nl}ちゃいけないのよ！{end}",
-   "en": "",
+   "en": "{portrait:1B}We're priestesses! Why do we{nl}have to work as waitresses!?{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     72496
    ],
    "jp": "{portrait:11}似合っているニャ！{end}",
-   "en": "",
+   "en": "{portrait:11}The outfits suit you, nya!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     72500
    ],
    "jp": "{portrait:15}うるさいですわ！{end}",
-   "en": "",
+   "en": "{portrait:15}Oh, do be quiet!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     72504
    ],
    "jp": "{portrait:1B}私たちをロッタイトに{nl}連れて帰って！{end}",
-   "en": "",
+   "en": "{portrait:1B}Take us back to Lottite!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     72508
    ],
    "jp": "{portrait:01}待って！　待って！{nl}何か話が違うわ！{end}",
-   "en": "",
+   "en": "{portrait:01}Wait! Wait! Something's{nl}not right here!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     72512
    ],
    "jp": "{portrait:15}問答無用ですわ！！{end}",
-   "en": "",
+   "en": "{portrait:15}There is simply{nl}nothing to discuss!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     72516
    ],
    "jp": "{portrait:08}聞く耳もってないな、{nl}こりゃ・・・。{end}",
-   "en": "",
+   "en": "{portrait:08}Yeah, they're not{nl}gonna listen...{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     72520
    ],
    "jp": "{portrait:1B}ロッタイトの魔星使いの力{nl}思い知らせてあげるわ！！{end}",
-   "en": "",
+   "en": "{portrait:1B}We'll show you what the Star{nl}Mages of Lottite can do!!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_1B",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     72524
    ],
    "jp": "{portrait:15}カイリ様！{nl}覚悟ですわ！！{end}",
-   "en": "",
+   "en": "{portrait:15}Kairi-sama! Do{nl}prepare yourself!!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   }
  ]

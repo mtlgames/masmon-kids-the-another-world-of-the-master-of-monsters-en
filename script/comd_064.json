@@ -10,11 +10,11 @@
     160356
    ],
    "jp": "{portrait:16}あれを見るニャ！！{end}",
-   "en": "",
+   "en": "{portrait:16}Look at that, nya!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     160360
    ],
    "jp": "{portrait:17}鉄槌が・・・！{end}",
-   "en": "",
+   "en": "{portrait:17}The Hammer...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     160364
    ],
    "jp": "{portrait:1E}鉄槌が・・・！{end}",
-   "en": "",
+   "en": "{portrait:1E}The Hammer...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_1E",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     160368
    ],
    "jp": "{portrait:06}鉄槌のフィールドが！{end}",
-   "en": "",
+   "en": "{portrait:06}The Hammer's field!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     160372
    ],
    "jp": "{portrait:28}カイリ様！　鉄槌が！！{end}",
-   "en": "",
+   "en": "{portrait:28}Kairi-sama! The Hammer!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_28",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     160376
    ],
    "jp": "{portrait:23}鉄槌が・・・！{end}",
-   "en": "",
+   "en": "{portrait:23}The Hammer...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_23",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     160380
    ],
    "jp": "{portrait:2B}・・・鉄槌が！！{end}",
-   "en": "",
+   "en": "{portrait:2B}...The Hammer!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_2B",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     160384
    ],
    "jp": "{portrait:20}鉄槌が・・・、鉄槌が！{end}",
-   "en": "",
+   "en": "{portrait:20}The Hammer... Oh{nl}my, the Hammer!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_20",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     160388
    ],
    "jp": "{portrait:10}グワッ！！鉄槌が！{end}",
-   "en": "",
+   "en": "{portrait:10}Gwah!! The Hammer!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     160392
    ],
    "jp": "{portrait:0D}鉄槌がー！{end}",
-   "en": "",
+   "en": "{portrait:0D}Looook, the Hammer!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     160396
    ],
    "jp": "{portrait:02}・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     160400
    ],
    "jp": "{portrait:30}クッ！鉄槌の力が！！{end}",
-   "en": "",
+   "en": "{portrait:30}Kh! The Hammer's power!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_30",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     160404
    ],
    "jp": "{portrait:01}閉じていくわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}It's closing...{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     160408
    ],
    "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
-   "en": "",
+   "en": "{portrait:32}This is the end... Captain!!{nl}I will stake my very life to{nl}send you to hell!!{end}",
    "max": 76,
    "box": "dialogue",
-   "speaker": "portrait_32",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     160412
    ],
    "jp": "{portrait:32}これで最後だ・・・{nl}騎士団長よ！！{nl}我が命を賭けて、{nl}地獄に送ってやるッ！！{end}",
-   "en": "",
+   "en": "{portrait:32}This is the end... Captain!!{nl}I will stake my very life to{nl}send you to hell!!{end}",
    "max": 76,
    "box": "dialogue",
-   "speaker": "portrait_32",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     160416
    ],
    "jp": "{portrait:30}クッ！！{nl}鉄槌の力が閉じたかッ！！{end}",
-   "en": "",
+   "en": "{portrait:30}Kh!! So the Hammer's{nl}field has closed!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_30",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     160420
    ],
    "jp": "{portrait:01}何？！{nl}結晶？！{end}",
-   "en": "",
+   "en": "{portrait:01}What!? A crystal!?{end}",
    "max": 18,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     160424
    ],
    "jp": "{portrait:31}ガルードの使ったにえか？！{nl}クックック、丁度いい！{nl}{color14}にえとされし魔の魂よ、{nl}我と血の盟約を交さん！！{color15}{end}",
-   "en": "",
+   "en": "{portrait:31}The sacrifice Garude{nl}used!? Kukuku, perfect!{page}{color14}O demon soul offered{nl}in sacrifice, seal a{nl}blood pact with me!!{color15}{end}",
    "max": 102,
    "box": "dialogue",
-   "speaker": "portrait_31",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   }
  ]

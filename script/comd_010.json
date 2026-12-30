@@ -10,11 +10,11 @@
     23184
    ],
    "jp": "{portrait:0F}姐さん、奴等がきました！{nl}男２人、女１人、それと{nl}見たこともない巨大な猫一匹。{end}",
-   "en": "",
+   "en": "{portrait:0F}Boss, they're here! Two men,{nl}one woman, and a giant cat{nl}like I've never seen before.{end}",
    "max": 79,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Shadam?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     23188
    ],
    "jp": "{portrait:0C}・・・エンケルの言ってた{nl}通りだ、間違いないね。{nl}ドラゴンを戦闘配置！！{nl}エスカルドゥは側面から支援！{end}",
-   "en": "",
+   "en": "{portrait:0C}...Just like Enkel said.{nl}It's them, all right.{nl}Dragons to battle stations!!{page}Escardu, support{nl}us from the flank!{end}",
    "max": 102,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Freese",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     23192
    ],
    "jp": "{portrait:05}敵だニャ！{end}",
-   "en": "",
+   "en": "{portrait:05}It's the enemy, nya!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     23196
    ],
    "jp": "{portrait:07}ドラゴン部隊か！{end}",
-   "en": "",
+   "en": "{portrait:07}A dragon unit!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     23200
    ],
    "jp": "{portrait:01}フリース！{end}",
-   "en": "",
+   "en": "{portrait:01}Freese!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     23204
    ],
    "jp": "{portrait:0C}魔法騎士団長、{nl}もう観念をおし！{nl}伝説の聖騎士だかなんだか{nl}知らないけど、{page}ロッタイト最強の傭兵、{nl}竜騎士部隊が相手になるよ！{end}",
-   "en": "",
+   "en": "{portrait:0C}Give it up already, Captain!{nl}I don't care if you've got{nl}legendary Holy Knights or{nl}whatever they are.{page}You're up against the{nl}dragoons, the strongest{nl}mercenaries in Lottite!{end}",
    "max": 124,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Freese",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     23208
    ],
    "jp": "{portrait:01}傭兵のあなたたちが{nl}ガルードに与する必要など{nl}ないじゃないの！{end}",
-   "en": "",
+   "en": "{portrait:01}You're mercenaries!{nl}You have no reason{nl}to side with Garude!{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     23212
    ],
    "jp": "{portrait:0D}フッ！{nl}{color14}傭兵{color15}だからこそ、{nl}{color14}戦い{color15}のある国が、{nl}必要なんじゃないの！{page}野郎共！{nl}ぬかるんじゃないよ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Hmph! It's because{nl}we're {color14}mercenaries{color15} that{nl}we need a country with{nl}some {color14}fighting{color15} in it!{page}All right, boys! Don't{nl}you slip up on me!{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Freese",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     23216
    ],
    "jp": "{portrait:0A}・・・ドラゴン相手に、{nl}この手勢では分が悪すぎる！{nl}カイリ、ここはあの船に乗り{nl}込んでこの場を脱出しよう！{end}",
-   "en": "",
+   "en": "{portrait:0A}...We're too few to{nl}take on dragons! Kairi,{nl}let's board that ship{nl}and get out of here!{end}",
    "max": 106,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     23220
    ],
    "jp": "{portrait:01}わかったわ！{end}",
-   "en": "",
+   "en": "{portrait:01}Got it!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

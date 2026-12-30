@@ -10,11 +10,11 @@
     55828
    ],
    "jp": "{portrait:0F}あなた、だいじょうぶ？！{end}",
-   "en": "",
+   "en": "{portrait:0F}Hey, are you okay!?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     55832
    ],
    "jp": "{portrait:01}・・・、{nl}助かったの・・・？！{end}",
-   "en": "",
+   "en": "{portrait:01}...Am I alive...!?{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     55836
    ],
    "jp": "{portrait:0D}どうしたの？{end}",
-   "en": "",
+   "en": "{portrait:0D}What's wrong?{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     55840
    ],
    "jp": "{portrait:01}ここは・・・？{end}",
-   "en": "",
+   "en": "{portrait:01}Where am I...?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     55844
    ],
    "jp": "{portrait:0C}ここは、相乗寺（あいじょ{nl}うじ）よ。{nl}・・・、もしかしてあなた、{nl}記憶無いの？{end}",
-   "en": "",
+   "en": "{portrait:0C}This is Aijoji. It's a{nl}temple. ...Wait, don't{nl}tell me you've, like,{nl}lost your memory?{end}",
    "max": 78,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     55848
    ],
    "jp": "{portrait:01}・・・記憶は、{nl}・・・ある。{nl}ボルト、リーマー・・・{nl}鉄槌はどうなったの？{end}",
-   "en": "",
+   "en": "{portrait:01}...My memory... is fine.{nl}Bolt, Reamer... What{nl}happened to the Hammer?{end}",
    "max": 74,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     55852
    ],
    "jp": "{portrait:0C}鉄槌？{end}",
-   "en": "",
+   "en": "{portrait:0C}Hammer?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     55856
    ],
    "jp": "{portrait:00}そう、鉄槌{end}",
-   "en": "",
+   "en": "{portrait:00}Yes, the Hammer.{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     55860
    ],
    "jp": "{portrait:04}その鉄槌も、{nl}この世界にあるさ、{nl}カイリ。{end}",
-   "en": "",
+   "en": "{portrait:04}That Hammer's in this{nl}world too, Kairi.{end}",
    "max": 43,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     55864
    ],
    "jp": "{portrait:10}あっ、来々軒の・・・、{end}",
-   "en": "",
+   "en": "{portrait:10}Oh, you're the guy{nl}from Rairaiken...{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     55868
    ],
    "jp": "{portrait:01}アグネラ！{end}",
-   "en": "",
+   "en": "{portrait:01}Agnera!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     55872
    ],
    "jp": "{portrait:11}もしかして、{nl}貴方が変なことしたんじゃ{nl}無いでしょうね！！{end}",
-   "en": "",
+   "en": "{portrait:11}Hold on, you didn't{nl}do something weird{nl}to her, did you!?{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     55876
    ],
    "jp": "{portrait:06}エッ！　ち、違いますよ、{nl}昔からの知り合いなんです、{nl}彼女とは、{page}なっ、カイリ、そうだよな、{nl}お前からも言ってやってくれ。{end}",
-   "en": "",
+   "en": "{portrait:06}Huh!? N-No way! She and{nl}I go way back, honest!{page}R-Right, Kairi? Isn't{nl}that right? C'mon,{nl}you tell her too!{end}",
    "max": 121,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     55880
    ],
    "jp": "{portrait:02}・・・{end}",
-   "en": "",
+   "en": "{portrait:02}...{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     55884
    ],
    "jp": "{portrait:12}やはり、{nl}なんかしたのね・・・、{nl}卑怯者、女の敵！！{end}",
-   "en": "",
+   "en": "{portrait:12}So you did do something to{nl}her... You coward! You're{nl}a menace to women!!{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     55888
    ],
    "jp": "{portrait:07}アイタ！　誤解だよ誤解！{nl}待ってくれ！　イタタタ！{end}",
-   "en": "",
+   "en": "{portrait:07}Ouch! You've got it{nl}wrong, all wrong! C'mon,{nl}wait! Ow, ow, ow!{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     55892
    ],
    "jp": "{portrait:03}クスッ、すみません、{nl}私の勘違いでした。{end}",
-   "en": "",
+   "en": "{portrait:03}Hee hee. I'm sorry,{nl}it was my mistake.{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     55896
    ],
    "jp": "{portrait:11}本当？{nl}それならいいけど・・・。{end}",
-   "en": "",
+   "en": "{portrait:11}Really? Well, okay then...{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     55900
    ],
    "jp": "{portrait:07}だから誤解っていったじゃ{nl}ないか、痛いなぁ・・・。{end}",
-   "en": "",
+   "en": "{portrait:07}I told you you had it wrong,{nl}didn't I? Man, that hurts...{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     55904
    ],
    "jp": "{portrait:00}近衛兵団長も形無しね。{nl}でも、なんでそんな格好し{nl}ているの？{page}いや！　もっと大事なこと{nl}を思い出したわ！{nl}ガルードは？{nl}ロッタイトは？！{end}",
-   "en": "",
+   "en": "{portrait:00}So much for the mighty{nl}Captain of the Royal{nl}Guard. But why are you{nl}dressed like that?{page}No, wait! I just{nl}remembered something more{nl}important! Where's Garude?{nl}What about Lottite!?{end}",
    "max": 133,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     55908
    ],
    "jp": "{portrait:04}待ってくれ、{nl}話せば長くなる・・・、{nl}先ずは、今の俺に敵意はない、{nl}これは信じてくれ！{end}",
-   "en": "",
+   "en": "{portrait:04}Hold on, it's a long{nl}story... First off, I'm{nl}not your enemy now.{nl}C'mon, believe me!{end}",
    "max": 86,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     55912
    ],
    "jp": "{portrait:00}まあ、いいわ、{nl}今は信じておく、続けて。{end}",
-   "en": "",
+   "en": "{portrait:00}Well, all right. I'll{nl}believe you for now. Go on.{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     55916
    ],
    "jp": "{portrait:04}ここは、見ての通りロッタ{nl}イトではない、平和な国だ。{page}どうやら、あの鉄槌の暴走の{nl}果てに、イデュエルにいた人{nl}間は、巻き込まれて、この世界{nl}に飛ばされたらしい。{end}",
-   "en": "",
+   "en": "{portrait:04}As you can see, this{nl}isn't Lottite. It's{nl}a peaceful country.{page}Looks like when the Hammer{nl}ran wild, everyone on Iduel{nl}got caught up in it and{nl}thrown into this world.{end}",
    "max": 158,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     55920
    ],
    "jp": "{portrait:01}ガルードは？{end}",
-   "en": "",
+   "en": "{portrait:01}And Garude?{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     55924
    ],
    "jp": "{portrait:05}いない・・・、みたいだ。{nl}俺が知っているのは、{nl}レイマーだ。{end}",
-   "en": "",
+   "en": "{portrait:05}Not here... it{nl}seems. The one I do{nl}know about is Reima.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     55928
    ],
    "jp": "{portrait:01}レイマーは何処に？！{end}",
-   "en": "",
+   "en": "{portrait:01}Where is Reima!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     55932
    ],
    "jp": "{portrait:05}・・・この国の首相だ。{nl}皆、時間も別々にこの世界{nl}に現れたんだ、{page}俺がこの世界で路頭に迷って{nl}いた頃、奴が首相に指名され{nl}たんだ。{end}",
-   "en": "",
+   "en": "{portrait:05}...He's this country's{nl}prime minister. We all{nl}turned up in this world{nl}at different times.{page}Back when I was out on{nl}the streets here, he got{nl}named prime minister.{end}",
    "max": 128,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,11 +388,11 @@
     55936
    ],
    "jp": "{portrait:01}・・・貴方はなぜ、{nl}レイマーの元に行かなかっ{nl}たの？{end}",
-   "en": "",
+   "en": "{portrait:01}...Why didn't{nl}you go to Reima?{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,11 +402,11 @@
     55940
    ],
    "jp": "{portrait:09}俺は、・・・気づいたんだ、{nl}必要以上の“力”は人間に{nl}必要ないと・・・。{page}あの鉄槌の暴走を見て、{nl}真の魔法世界など必要なく{nl}感じたんだ。{page}この世界で生活して、{nl}なおさらそう思える・・・。{end}",
-   "en": "",
+   "en": "{portrait:09}I... realized something.{nl}There's no point having more{nl}\"power\" than you need...{page}When I saw the Hammer run{nl}wild, I felt we had no need{nl}for any True World of Magic.{page}And living in this world,{nl}I feel that even more...{end}",
    "max": 182,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,11 +416,11 @@
     55944
    ],
    "jp": "{portrait:00}・・・まだ、本当に信じた{nl}わけではないけど、{nl}わからない世界だもの、{nl}協力しましょう。{end}",
-   "en": "",
+   "en": "{portrait:00}...I don't completely{nl}believe you yet, but I{nl}don't know this world at{nl}all. Let's work together.{end}",
    "max": 86,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,11 +430,11 @@
     55948
    ],
    "jp": "{portrait:0B}本当か？！{nl}カイリ、ありがとう！{nl}忠誠を誓うよ。{end}",
-   "en": "",
+   "en": "{portrait:0B}You mean it!? Thank{nl}you, Kairi! I swear{nl}my loyalty to you.{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,11 +444,11 @@
     55952
    ],
    "jp": "{portrait:07}いたっ！{end}",
-   "en": "",
+   "en": "{portrait:07}Ow!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -458,11 +458,11 @@
     55956
    ],
    "jp": "{portrait:0E}なんだか、良く分からない{nl}話だけど、私でよかったら{nl}助けになるわ。{nl}私、有子、このお寺の娘よ。{end}",
-   "en": "",
+   "en": "{portrait:0E}I don't totally get{nl}what's going on, but I'll{nl}help if I can. I'm Yuko.{nl}My dad runs this temple.{end}",
    "max": 94,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -472,11 +472,11 @@
     55960
    ],
    "jp": "{portrait:03}ありがとう、有子、{nl}私はカイリでいいわ。{end}",
-   "en": "",
+   "en": "{portrait:03}Thank you, Yuko.{nl}Just call me Kairi.{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
     55964
    ],
    "jp": "{portrait:04}ところで、{nl}聖騎士はきているのか？{end}",
-   "en": "",
+   "en": "{portrait:04}By the way, are the{nl}Holy Knights here too?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -500,11 +500,11 @@
     55968
    ],
    "jp": "{portrait:00}待って{end}",
-   "en": "",
+   "en": "{portrait:00}Wait.{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,11 +514,11 @@
     55972
    ],
    "jp": "{portrait:00}どうやら２人は石像化して{nl}いるみたい。ただ、この世{nl}界に居るのかどうかはわか{nl}らないけど・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Two of them seem to have{nl}turned to stone. But I{nl}can't tell whether they're{nl}in this world or not...{end}",
    "max": 96,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,11 +528,11 @@
     55976
    ],
    "jp": "{portrait:05}取りあえず仲間を探そう。{nl}この世界のレイマーに対抗{nl}するには、仲間が必要だ。{page}不思議なことだが、この世{nl}界に来て、魔力が増大して{nl}いる奴もいるみたいなんだ。{end}",
-   "en": "",
+   "en": "{portrait:05}First, let's find some{nl}allies. We'll need them to{nl}take on Reima in this world.{page}Funny thing is, some of{nl}us seem to have stronger{nl}magic since we came here.{end}",
    "max": 154,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,11 +542,11 @@
     55980
    ],
    "jp": "{portrait:15}ククククッ、{nl}私のようにねー！{end}",
-   "en": "",
+   "en": "{portrait:15}Kukukuku, just like meee!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,11 +556,11 @@
     55984
    ],
    "jp": "{portrait:01}エグシーヌ！{end}",
-   "en": "",
+   "en": "{portrait:01}Egsine!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,11 +570,11 @@
     55988
    ],
    "jp": "{portrait:13}出たぁ！！{end}",
-   "en": "",
+   "en": "{portrait:13}Aaaah! What's that!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,11 +584,11 @@
     55992
    ],
    "jp": "{portrait:15}レイマー様の言った{nl}通りだわー。{end}",
-   "en": "",
+   "en": "{portrait:15}It's just like{nl}Reima-sama saaaid.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,11 +598,11 @@
     55996
    ],
    "jp": "{portrait:01}エグシーヌ、{nl}レイマーに話があるの！{end}",
-   "en": "",
+   "en": "{portrait:01}Egsine, I need to{nl}talk to Reima!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,11 +612,11 @@
     56000
    ],
    "jp": "{portrait:16}レイマー様は無いと思うわー、{nl}だって、私にあなたの始末を{nl}頼んだんだからー。{page}私の力、見てみー、{nl}クククククッ！{end}",
-   "en": "",
+   "en": "{portrait:16}I don't think Reima-sama{nl}wants to taaalk. I mean, he{nl}asked me to get rid of you!{page}Take a goood look at{nl}my power! Kukukukuku!{end}",
    "max": 111,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     25244
    ],
    "jp": "{portrait:02}ハナンにも追っ手が{nl}きてるかニャ？{end}",
-   "en": "",
+   "en": "{portrait:02}You think they've{nl}sent somebody after{nl}us to Hanan too, nya?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     25248
    ],
    "jp": "{portrait:07}この分なら、待ち伏せされ{nl}るのは間違いないだろうな。{end}",
-   "en": "",
+   "en": "{portrait:07}At this rate, there will{nl}be an ambush waiting for{nl}us, without a doubt.{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     25252
    ],
    "jp": "{portrait:01}ハナンに行く前に、{nl}寄る所があるわ。{end}",
-   "en": "",
+   "en": "{portrait:01}Before Hanan, there's{nl}somewhere I want to stop.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     25256
    ],
    "jp": "{portrait:04}？・・・カイリ、{nl}何処へ寄るんニャ？{end}",
-   "en": "",
+   "en": "{portrait:04}Hm? ...Where are we{nl}stopping, Kairi, nya?{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     25260
    ],
    "jp": "{portrait:00}賢者のアルガー様の所よ。{end}",
-   "en": "",
+   "en": "{portrait:00}At the home of the{nl}sage, Algar-sama.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     25264
    ],
    "jp": "{portrait:08}そうか！{nl}賢者様なら力を貸して{nl}くれるかもしれませんね！{end}",
-   "en": "",
+   "en": "{portrait:08}Of course! A great{nl}sage like him may well{nl}lend us his strength!{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     25268
    ],
    "jp": "{portrait:00}そう、{color14}賢者の政治的不干渉{color15}を{nl}建前に、ロッタイトから半ば{nl}追放の形で、レイマーに追い{nl}出されてしまったけど、{page}アルガー様なら、きっと我々の{nl}力になってくれるでしょう。{end}",
-   "en": "",
+   "en": "{portrait:00}Yes. Reima used the{nl}{color14}political neutrality of{nl}the sages{color15} as a pretext to{nl}drive him out of Lottite.{page}It was all but exile.{page}But I'm sure Algar-sama{nl}will be on our side.{end}",
    "max": 164,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     25272
    ],
    "jp": "{portrait:08}それに賢者様なら、ガルードに{nl}対抗するための呪文も{nl}たくさん知ってらっしゃる{nl}でしょうし。{end}",
-   "en": "",
+   "en": "{portrait:08}Besides, the sage must{nl}know a great many spells{nl}that could counter Garude.{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     25276
    ],
    "jp": "{portrait:0B}・・・アルガーはまだ{nl}生きていたのか？{end}",
-   "en": "",
+   "en": "{portrait:0B}...Algar is still alive?{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     25280
    ],
    "jp": "{portrait:01}？{end}",
-   "en": "",
+   "en": "{portrait:01}?{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     25284
    ],
    "jp": "{portrait:03}知っているのニャ？{end}",
-   "en": "",
+   "en": "{portrait:03}You know him, nya?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     25288
    ],
    "jp": "{portrait:0B}・・・アルガーは{nl}私の弟だ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0B}...Algar is my{nl}younger brother...{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     25292
    ],
    "jp": "{plain}{portrait:FF}{pitch:02}エェーーーッ！！{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}{pitch:02}WHAAAAT!!?{end}",
    "max": 22,
    "box": "dialogue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     57892
    ],
    "jp": "{portrait:10}しかし魔法って本当にある{nl}のね、{nl}びっくりしちゃった。{end}",
-   "en": "",
+   "en": "{portrait:10}Wow, so magic is, like,{nl}actually real. That{nl}totally surprised me.{end}",
    "max": 55,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     57896
    ],
    "jp": "{portrait:00}使い方次第で、人は平和に{nl}なることもできるし、{nl}・・・戦いも起こるわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Depending on how it's used,{nl}it can bring people peace...{nl}or it can start wars...{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     57900
    ],
    "jp": "{portrait:14}そういえば、私の学校も、{nl}最近変なことが多いのよ。{page}みんな、魔法だとか占い{nl}だとか、変に流行っている{nl}し、性格が変わっちゃう子{nl}もいるのよ。{page}まるで、操られているみた{nl}いなのよ。{end}",
-   "en": "",
+   "en": "{portrait:14}Come to think of it, there's{nl}been a lot of weird stuff at{nl}my school lately, too.{page}Everybody's weirdly into{nl}magic and fortune-telling,{nl}and some kids' personalities{nl}totally change.{page}It's like somebody's{nl}controlling them, you know?{end}",
    "max": 174,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     57904
    ],
    "jp": "{portrait:05}怪しいな、{nl}操られる・・・か。{end}",
-   "en": "",
+   "en": "{portrait:05}That's fishy.{nl}Controlling them, huh...{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     57908
    ],
    "jp": "{portrait:01}・・・人形遣い。{end}",
-   "en": "",
+   "en": "{portrait:01}...The puppeteer.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     57912
    ],
    "jp": "{portrait:0E}ねぇ、{nl}一度見に行かない？{end}",
-   "en": "",
+   "en": "{portrait:0E}Hey, you want to{nl}go take a look?{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     57916
    ],
    "jp": "{portrait:03}それじゃ、{nl}行ってみましょう。{end}",
-   "en": "",
+   "en": "{portrait:03}All right, let's go and see.{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     57920
    ],
    "jp": "{portrait:0C}でも、その格好じゃ、{nl}カイリの方が逆に怪しまれ{nl}ちゃうから、私の制服を貸{nl}してあげるわ。{end}",
-   "en": "",
+   "en": "{portrait:0C}But dressed like that,{nl}you're the one who'll{nl}look suspicious, Kairi.{nl}I'll lend you my uniform.{end}",
    "max": 88,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     57924
    ],
    "jp": "{portrait:00}ありがとう。{end}",
-   "en": "",
+   "en": "{portrait:00}Thank you.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

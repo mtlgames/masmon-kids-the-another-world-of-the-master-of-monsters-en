@@ -8,11 +8,11 @@
     78156
    ],
    "jp": "自分の周囲１個所に、{nl}サモンサークルを書き起こせる。{end}",
-   "en": "",
+   "en": "Draws a summoning circle on{nl}one space next to the caster.{end}",
    "max": 52,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     78152
    ],
    "jp": "巨大な地震を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A colossal earthquake that{nl}deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 56,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,11 +40,11 @@
     78140
    ],
    "jp": "重力異常を起こし、{nl}敵１体に瀕死のダメージを与える{end}",
-   "en": "",
+   "en": "Warps gravity to deal{nl}near-fatal damage to one enemy.{end}",
    "max": 50,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,11 +55,11 @@
     78128
    ],
    "jp": "地震とマグマで、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Quakes and magma deal heavy damage{nl}to enemies over a wide area.{end}",
    "max": 48,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,11 +70,11 @@
     78120
    ],
    "jp": "大地の悲しみを集中させ、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Focuses the earth's sorrow to{nl}deal heavy damage to one enemy.{end}",
    "max": 52,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -85,11 +85,11 @@
     78112
    ],
    "jp": "木々の香気で、{nl}敵に大ダメージを与え、{nl}石化させる{end}",
-   "en": "",
+   "en": "The scent of trees deals{nl}heavy damage to the enemy{nl}and turns it to stone.{end}",
    "max": 49,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,11 +100,11 @@
     78104
    ],
    "jp": "大きな地震を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A great earthquake that{nl}deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 56,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,11 +115,11 @@
     78096
    ],
    "jp": "木々の香気で、{nl}敵１体に大ダメージを与え、{nl}混乱に陥れる{end}",
-   "en": "",
+   "en": "The scent of trees deals{nl}heavy damage to one{nl}enemy and confuses it.{end}",
    "max": 55,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -130,11 +130,11 @@
     78088
    ],
    "jp": "岩石を降らせて、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Falling rocks deal heavy{nl}damage to several enemies.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -145,11 +145,11 @@
     78080
    ],
    "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}視界を奪う{end}",
-   "en": "",
+   "en": "The scent of trees damages{nl}one enemy and blinds it.{end}",
    "max": 51,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -160,11 +160,11 @@
     78072
    ],
    "jp": "地震を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "An earthquake that deals heavy{nl}damage to several enemies.{end}",
    "max": 48,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -175,11 +175,11 @@
     78064
    ],
    "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}マヒに陥らせる{end}",
-   "en": "",
+   "en": "The scent of trees damages{nl}one enemy and stuns it.{end}",
    "max": 55,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     78056
    ],
    "jp": "海の悲しみを集中させ、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Focuses the sea's sorrow{nl}to damage one enemy.{end}",
    "max": 48,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -205,11 +205,11 @@
     78048
    ],
    "jp": "木々の香気で、{nl}敵１体にダメージを与え、{nl}眠りに陥らせる{end}",
-   "en": "",
+   "en": "The scent of trees damages one{nl}enemy and puts it to sleep.{end}",
    "max": 55,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     78040
    ],
    "jp": "森の悲しみを集中させ、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Focuses the forest's sorrow{nl}to damage one enemy.{end}",
    "max": 48,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,11 +237,11 @@
     78032
    ],
    "jp": "木々の香気で、{nl}味方１体を回復させる{end}",
-   "en": "",
+   "en": "The scent of trees heals one ally.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,11 +252,11 @@
     78016
    ],
    "jp": "木の槍で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A wooden spear damages one enemy.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -268,11 +268,11 @@
     78008
    ],
    "jp": "仲間１体を、{nl}瞬間移動させる{end}",
-   "en": "",
+   "en": "Teleports one ally.{end}",
    "max": 28,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,11 +284,11 @@
     77996
    ],
    "jp": "巨大な竜巻で、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A colossal tornado deals heavy{nl}damage to several enemies.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -300,11 +300,11 @@
     77984
    ],
    "jp": "高熱の電光で、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Searing lightning deals{nl}heavy damage to one enemy.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     77972
    ],
    "jp": "電撃の嵐を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "An electric storm that{nl}deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 54,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -331,11 +331,11 @@
     77960
    ],
    "jp": "風神の剣を召喚し、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Summons Fujin's sword to deal{nl}heavy damage to one enemy.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,11 +347,11 @@
     77952
    ],
    "jp": "竜巻を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A tornado that deals heavy damage{nl}to enemies over a wide area.{end}",
    "max": 50,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,11 +363,11 @@
     77940
    ],
    "jp": "巨大な落雷で、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A colossal thunderbolt deals{nl}heavy damage to several enemies.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -379,11 +379,11 @@
     77928
    ],
    "jp": "巨大な電撃で、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "A colossal electric shock{nl}damages several enemies.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -394,11 +394,11 @@
     77916
    ],
    "jp": "電撃のショックで、{nl}敵１体に大ダメージを与え、{nl}マヒに陥らせる{end}",
-   "en": "",
+   "en": "An electric shock deals heavy{nl}damage to one enemy and stuns it.{end}",
    "max": 61,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -409,11 +409,11 @@
     77908
    ],
    "jp": "落雷の雨で、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "A rain of thunderbolts{nl}damages several enemies.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -424,11 +424,11 @@
     77900
    ],
    "jp": "小さな竜巻を引き起こし、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "A small tornado that deals{nl}heavy damage to one enemy.{end}",
    "max": 52,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,11 +439,11 @@
     77892
    ],
    "jp": "落雷で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A thunderbolt damages one enemy.{end}",
    "max": 34,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,11 +454,11 @@
     77884
    ],
    "jp": "突風の刃で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A blade of wind damages one enemy.{end}",
    "max": 38,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -469,11 +469,11 @@
     77876
    ],
    "jp": "電撃で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "An electric shock{nl}damages one enemy.{end}",
    "max": 34,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -485,11 +485,11 @@
     77868
    ],
    "jp": "聖なる力で、{nl}味方１体を非常に大きく回復させる{end}",
-   "en": "",
+   "en": "Holy power restores a huge{nl}amount of health to one ally.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -501,11 +501,11 @@
     77844
    ],
    "jp": "聖なる力で、{nl}複数の味方を回復させる{end}",
-   "en": "",
+   "en": "Holy power heals several allies.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,11 +516,11 @@
     77832
    ],
    "jp": "聖なる力で、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Holy power deals heavy damage{nl}to enemies over a wide area.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -534,11 +534,11 @@
     77856
    ],
    "jp": "聖なる力で、{nl}味方１体を大きく回復させる{end}",
-   "en": "",
+   "en": "Holy power restores a lot{nl}of health to one ally.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,11 +549,11 @@
     77800
    ],
    "jp": "聖なる力で、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Holy power deals heavy{nl}damage to several enemies.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -565,11 +565,11 @@
     77792
    ],
    "jp": "聖なる力で、{nl}敵１体にダメージを与え、{nl}混乱に陥らせる{end}",
-   "en": "",
+   "en": "Holy power damages one{nl}enemy and confuses it.{end}",
    "max": 53,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,11 +584,11 @@
     77824
    ],
    "jp": "聖なる力で、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Holy power deals heavy{nl}damage to one enemy.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -600,11 +600,11 @@
     77772
    ],
    "jp": "聖なる力で、{nl}魔法攻撃のダメージを軽減させる{end}",
-   "en": "",
+   "en": "Holy power reduces damage{nl}from magic attacks.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,11 +616,11 @@
     77760
    ],
    "jp": "聖なる力で、{nl}直接攻撃のダメージを軽減させる{end}",
-   "en": "",
+   "en": "Holy power reduces damage{nl}from direct attacks.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -632,11 +632,11 @@
     77748
    ],
    "jp": "聖なる癒しで、{nl}味方１体の状態を回復させる{end}",
-   "en": "",
+   "en": "A holy cure removes one{nl}ally's status ailments.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -647,11 +647,11 @@
     77736
    ],
    "jp": "聖なる光で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Holy light damages one enemy.{end}",
    "max": 38,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -668,11 +668,11 @@
     77728
    ],
    "jp": "聖なる回復の力で、{nl}味方１体を少し回復させる{end}",
-   "en": "",
+   "en": "Holy healing power restores{nl}a little health to one ally.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -683,11 +683,11 @@
     77696
    ],
    "jp": "聖なる力で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Holy power damages one enemy.{end}",
    "max": 38,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,11 +699,11 @@
     77688
    ],
    "jp": "絶対０度の冷気で、{nl}複数の敵に瀕死のダメージを与える{end}",
-   "en": "",
+   "en": "Cold at absolute zero{nl}deals near-fatal damage{nl}to several enemies.{end}",
    "max": 52,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,11 +715,11 @@
     77676
    ],
    "jp": "瞬時に敵を凍らせ、{nl}瀕死のダメージを与える{end}",
-   "en": "",
+   "en": "Instantly freezes the enemy{nl}for near-fatal damage.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -731,11 +731,11 @@
     77664
    ],
    "jp": "氷の弾丸で、{nl}敵１体に瀕死のダメージを与える{end}",
-   "en": "",
+   "en": "Ice bullets deal near-fatal{nl}damage to one enemy.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,11 +747,11 @@
     77652
    ],
    "jp": "氷の竜巻を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "An ice tornado that deals heavy{nl}damage to several enemies.{end}",
    "max": 52,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,11 +763,11 @@
     77640
    ],
    "jp": "敵を氷漬けにし、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Encases one enemy in{nl}ice for heavy damage.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -779,11 +779,11 @@
     77628
    ],
    "jp": "氷の槍で、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "An ice spear deals heavy{nl}damage to one enemy.{end}",
    "max": 38,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -795,11 +795,11 @@
     77616
    ],
    "jp": "氷の渦で、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "A whirl of ice deals heavy{nl}damage to one enemy.{end}",
    "max": 38,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,11 +811,11 @@
     78160
    ],
    "jp": "冷気で凍らせ、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Freezing cold deals heavy{nl}damage to several enemies.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -827,11 +827,11 @@
     77596
    ],
    "jp": "冷気で凍らせ、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Freezing cold deals heavy{nl}damage to one enemy.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,11 +843,11 @@
     77584
    ],
    "jp": "氷の槍で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "An ice spear damages one enemy.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,11 +858,11 @@
     77572
    ],
    "jp": "冷気で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Cold air damages one enemy.{end}",
    "max": 34,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -873,11 +873,11 @@
     77564
    ],
    "jp": "魔星の炎を降り注がせ、{nl}広範囲の敵に瀕死のダメージを与える{end}",
-   "en": "",
+   "en": "Rains down the Magic Star's{nl}flames for near-fatal damage{nl}to enemies over a wide area.{end}",
    "max": 58,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -888,11 +888,11 @@
     77556
    ],
    "jp": "反粒子の対消滅反応で、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Antiparticle annihilation{nl}deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 54,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -903,11 +903,11 @@
     77548
    ],
    "jp": "超高熱の爆発を引き起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A superheated explosion{nl}that deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 58,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -918,11 +918,11 @@
     77540
    ],
    "jp": "灼熱のマグマを呼び起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Calls up scorching magma{nl}to deal heavy damage to{nl}enemies over a wide area.{end}",
    "max": 58,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,11 +933,11 @@
     77532
    ],
    "jp": "核融合反応を起こさせ、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Nuclear fusion deals heavy damage{nl}to enemies over a wide area.{end}",
    "max": 54,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,11 +948,11 @@
     77524
    ],
    "jp": "高熱の火球で、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "Searing fireballs{nl}damage several enemies.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -963,11 +963,11 @@
     77516
    ],
    "jp": "炎の竜巻を起こし、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A fiery tornado that{nl}deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 50,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -978,11 +978,11 @@
     77508
    ],
    "jp": "大きな爆発を引き起こし、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A great explosion that deals{nl}heavy damage to several enemies.{end}",
    "max": 54,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -993,11 +993,11 @@
     77500
    ],
    "jp": "炎の嵐を起こし、{nl}複数の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "A firestorm that deals heavy{nl}damage to several enemies.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1008,11 +1008,11 @@
     77492
    ],
    "jp": "炎の矢で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A flaming arrow damages one enemy.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,11 +1023,11 @@
     77484
    ],
    "jp": "炎の壁を作り出し、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "Raises a wall of fire that{nl}damages several enemies.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1038,11 +1038,11 @@
     77476
    ],
    "jp": "炎の渦を巻き起こし、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "Stirs up a whirl of flame{nl}that damages several enemies.{end}",
    "max": 48,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1053,11 +1053,11 @@
     77468
    ],
    "jp": "爆発の高熱で、{nl}敵１体にダメージを与え、{nl}マヒに陥らせる{end}",
-   "en": "",
+   "en": "The heat of an explosion{nl}damages one enemy and stuns it.{end}",
    "max": 55,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1068,11 +1068,11 @@
     77460
    ],
    "jp": "火の玉で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A ball of fire damages one enemy.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1083,11 +1083,11 @@
     77452
    ],
    "jp": "爆発を引き起こし、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "An explosion that{nl}damages one enemy.{end}",
    "max": 44,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1098,11 +1098,11 @@
     77444
    ],
    "jp": "火柱を起こし、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A pillar of fire{nl}damages one enemy.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1113,11 +1113,11 @@
     77436
    ],
    "jp": "暗黒の力で、{nl}魔法攻撃のダメージを軽減する{end}",
-   "en": "",
+   "en": "Dark power reduces damage{nl}from magic attacks.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1128,11 +1128,11 @@
     77428
    ],
    "jp": "暗黒の力で、{nl}直接攻撃のダメージを軽減する{end}",
-   "en": "",
+   "en": "Dark power reduces damage{nl}from direct attacks.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,11 +1144,11 @@
     77420
    ],
    "jp": "魔界のエネルギーを流出させ、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "Unleashes energy from the{nl}demon world for heavy damage{nl}to enemies over a wide area.{end}",
    "max": 60,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1160,11 +1160,11 @@
     77408
    ],
    "jp": "魔界の門の圧力で、{nl}広範囲の敵に大ダメージを与える{end}",
-   "en": "",
+   "en": "The pressure of the demon{nl}gate deals heavy damage to{nl}enemies over a wide area.{end}",
    "max": 50,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1175,11 +1175,11 @@
     77396
    ],
    "jp": "地獄の雷で、{nl}敵１体に大ダメージを与える{end}",
-   "en": "",
+   "en": "Lightning from hell deals{nl}heavy damage to one enemy.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1191,11 +1191,11 @@
     77388
    ],
    "jp": "地獄の炎で、{nl}広範囲の敵を焼き尽くす{end}",
-   "en": "",
+   "en": "The flames of hell burn up{nl}enemies over a wide area.{end}",
    "max": 36,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,11 +1207,11 @@
     77376
    ],
    "jp": "狂気の叫びで、{nl}敵１体ににダメージを与え、{nl}マヒに陥らせる{end}",
-   "en": "",
+   "en": "A scream of madness damages{nl}one enemy and stuns it.{end}",
    "max": 57,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1223,11 +1223,11 @@
     77364
    ],
    "jp": "死の爆炎で、{nl}複数の敵にダメージを与える{end}",
-   "en": "",
+   "en": "A deadly blast damages{nl}several enemies.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1239,11 +1239,11 @@
     77352
    ],
    "jp": "暗黒面の誘惑で、{nl}敵１体ににダメージを与え、{nl}恐慌に陥らせる{end}",
-   "en": "",
+   "en": "The lure of the dark side{nl}damages one enemy and{nl}throws it into a panic.{end}",
    "max": 59,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1255,11 +1255,11 @@
     77340
    ],
    "jp": "強烈な毒素で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A potent toxin damages one enemy.{end}",
    "max": 40,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,11 +1271,11 @@
     77328
    ],
    "jp": "暗黒物質を生成し、{nl}敵１体にダメージを与え、{nl}視界を奪う{end}",
-   "en": "",
+   "en": "Creates dark matter that damages{nl}one enemy and blinds it.{end}",
    "max": 55,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,11 +1287,11 @@
     77316
    ],
    "jp": "暗黒の衝撃波で、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "A shock wave of darkness{nl}damages one enemy.{end}",
    "max": 42,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1303,11 +1303,11 @@
     77304
    ],
    "jp": "死の炎を引き起こし、{nl}敵１体にダメージを与える{end}",
-   "en": "",
+   "en": "Kindles deathly flames{nl}that damage one enemy.{end}",
    "max": 46,
    "box": "pre_descriptions",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {

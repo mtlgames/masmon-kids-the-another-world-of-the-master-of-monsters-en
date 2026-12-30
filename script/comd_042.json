@@ -10,11 +10,11 @@
     98972
    ],
    "jp": "{plain}{portrait:12}はぁーっ・・・、{nl}あの小娘に関わってから、{nl}ロクな事がないわ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:12}Haaah... Nothing's gone{nl}right since I got mixed up{nl}with that little girl. Ugh.{end}",
    "max": 64,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     98976
    ],
    "jp": "{plain}{portrait:12}・・・こんな世界に{nl}迷い込むし、店もクビになる{nl}し、・・・疫病神ね。{end}",
-   "en": "",
+   "en": "{plain}{portrait:12}...I wound up in this stupid{nl}world, I got fired from the{nl}bar... That girl's a jinx.{end}",
    "max": 70,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     98980
    ],
    "jp": "{plain}{portrait:13}・・・はぁーっ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:13}...Haaah.{end}",
    "max": 20,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     98984
    ],
    "jp": "{plain}{portrait:14}・・・あの駄ネコも問題ね、{nl}忌々しい。{end}",
-   "en": "",
+   "en": "{plain}{portrait:14}...That mangy cat's{nl}a problem too. Ugh,{nl}what a pest.{end}",
    "max": 41,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     98988
    ],
    "jp": "{portrait:0A}フギャー！{nl}誰が駄ネコだニャ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Fgyaaa! Who are you{nl}calling a mangy cat, nya!?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     98992
    ],
    "jp": "{plain}{portrait:15}キャァァァァッ！{end}",
-   "en": "",
+   "en": "{plain}{portrait:15}Eeeeeeek!{end}",
    "max": 20,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     98996
    ],
    "jp": "{portrait:07}よぅ！{nl}ベル、元気ないだニャ！{end}",
-   "en": "",
+   "en": "{portrait:07}Hey there! You're looking{nl}down, Belle, nya!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     99000
    ],
    "jp": "{portrait:14}アイタタタタッ！{nl}コンノォ、駄ネコ！！{end}",
-   "en": "",
+   "en": "{portrait:14}Owowowow! Why,{nl}you mangy cat!!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     99004
    ],
    "jp": "{portrait:07}そんなにおこるニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}Nyo need to get so mad.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     99008
    ],
    "jp": "{portrait:14}怒って当然よっ！！{end}",
-   "en": "",
+   "en": "{portrait:14}Of course I'm mad!!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     99012
    ],
    "jp": "{portrait:08}なにしてるニャ？{end}",
-   "en": "",
+   "en": "{portrait:08}What are you doing, nya?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     99016
    ],
    "jp": "{portrait:14}こうしているのも元はといえ{nl}ば、お前たちが店で暴れたか{nl}らじゃないのさっ！！{end}",
-   "en": "",
+   "en": "{portrait:14}I'm only sitting here{nl}because you lot went wild in{nl}my bar in the first place!!{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     99020
    ],
    "jp": "{portrait:07}あれは、ベルが暴れだしたのが{nl}きっかけだニャ。{nl}おまえ酒癖わるいニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}It started because you{nl}went wild, Belle, nya.{nl}You're a nyasty drunk.{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     99024
    ],
    "jp": "{portrait:12}・・・。{end}",
-   "en": "",
+   "en": "{portrait:12}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     99028
    ],
    "jp": "{plain}{portrait:06}ベル。{end}",
-   "en": "",
+   "en": "{plain}{portrait:06}Belle.{end}",
    "max": 10,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     99032
    ],
    "jp": "{plain}{portrait:10}・・・ん？{end}",
-   "en": "",
+   "en": "{plain}{portrait:10}...Hm?{end}",
    "max": 14,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     99036
    ],
    "jp": "{plain}{portrait:06}仲間にならニャいか？{end}",
-   "en": "",
+   "en": "{plain}{portrait:06}Why nyot join us?{end}",
    "max": 24,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     99040
    ],
    "jp": "{plain}{portrait:11}・・・んー。{end}",
-   "en": "",
+   "en": "{plain}{portrait:11}...Hmmm.{end}",
    "max": 16,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     99044
    ],
    "jp": "{plain}{portrait:06}一緒にレイマーと戦って、{nl}元の世界にもどるニャ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:06}Let's fight Reima{nl}together and go back{nl}to our own world, nya.{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     99048
    ],
    "jp": "{plain}{portrait:11}・・・・・・やめとくわ。{nl}・・・だめなのよ、どうも{nl}・・・仲間って奴は・・・。{page}わたし・・・わがままだしね。{nl}わたしがガルードの配下にい{nl}たのも、ガルードが私を自由{nl}にさせてくれたから。{page}エンケルやレイマーは、規律{nl}だとか命令だとかうるさいじ{nl}ゃん。{page}ガルードも本当は私と同じな{nl}のよ、何かと理想とか同士と{nl}かって、他人の力を使うだけ{nl}使っといて、美味しいところ{page}盗っていく様な、悪徳執政官{nl}なんか信じてはいなかったと{nl}思うわ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:11}...I'll pass. ...I'm just{nl}no good at... having{nl}friends, I guess...{page}I'm... selfish, you{nl}know. I only served{nl}under Garude because he{nl}let me do as I liked.{page}Enkel and Reima just go on{nl}and on about discipline{nl}and orders. Ugh.{page}Deep down, Garude's the{nl}same as me. That crooked{nl}Chancellor talks of ideals{nl}and comrades, uses people{page}for all they're worth,{nl}then steals the best part.{nl}I don't think Garude ever{nl}believed in him.{end}",
    "max": 416,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     99052
    ],
    "jp": "{plain}{portrait:06}おいらにも昔は仲間がたくさ{nl}んいたニャ。でも、鎖国の禁{nl}を犯して疫病の薬を持ってき{nl}た仲間を、仲間は迎え入れる{page}事が出来ず、そしてみんない{nl}なくなってしまったニャ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:06}I had lots of friends once{nl}too, nya. Some broke the law{nl}and left our land to bring{nl}back medicine for a plague.{page}But the others couldn't take{nl}them back in. And then every{nl}one of them was gone, nya.{end}",
    "max": 163,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     99056
    ],
    "jp": "{plain}{portrait:11}・・・。{end}",
-   "en": "",
+   "en": "{plain}{portrait:11}...{end}",
    "max": 12,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     99060
    ],
    "jp": "{plain}{portrait:06}・・・。{end}",
-   "en": "",
+   "en": "{plain}{portrait:06}...{end}",
    "max": 12,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     99064
    ],
    "jp": "{plain}{portrait:11}でも、かったるいからねー。{nl}わたしは、自由に生きたいん{nl}だ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:11}But it's all sooo{nl}much bother. I just{nl}want to live free.{end}",
    "max": 62,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     99068
    ],
    "jp": "{portrait:0F}・・・ひとりでやってみるよ。{nl}それに、あんた達とは白黒つ{nl}けなきゃ、このベル様の気持{nl}ちもおさまらないし、ね。{end}",
-   "en": "",
+   "en": "{portrait:0F}...I'll try going it alone.{page}Besides, the great{nl}Belle-sama won't be{nl}satisfied till I've settled{nl}things with you lot.{end}",
    "max": 110,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     99072
    ],
    "jp": "{portrait:07}ニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}Nya.{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     99076
    ],
    "jp": "{portrait:0F}そうそう、鉄槌はレイマーが{nl}持ってるわけではないみたい{nl}ね。レイマーに献金している{nl}会社にあるみたいよ。{page}じゃーねー、ネコちゃん。{end}",
-   "en": "",
+   "en": "{portrait:0F}Oh, right. Seems Reima{nl}doesn't have the Hammer.{nl}Some company that{nl}donates to him has it.{page}Bye-byeee, kitty.{end}",
    "max": 129,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,11 +388,11 @@
     99080
    ],
    "jp": "{portrait:08}・・・またニャ、ベル。{end}",
-   "en": "",
+   "en": "{portrait:08}...See you, Belle, nya.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,11 +402,11 @@
     99084
    ],
    "jp": "{portrait:00}ボルト、いきなりいなくなっ{nl}て、何しているの？{end}",
-   "en": "",
+   "en": "{portrait:00}Bolt, you vanished all of a{nl}sudden. What are you doing?{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,11 +416,11 @@
     99088
    ],
    "jp": "{portrait:07}ベルがいたニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}Belle was here, nya.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,11 +430,11 @@
     99092
    ],
    "jp": "{portrait:02}何？！{end}",
-   "en": "",
+   "en": "{portrait:02}What!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,11 +444,11 @@
     99096
    ],
    "jp": "{portrait:06}レイマーが献金を受けている{nl}会社って知ってるニャか？{end}",
-   "en": "",
+   "en": "{portrait:06}Do you know the company{nl}that gives donations to{nl}Reima, nya?{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -458,11 +458,11 @@
     99100
    ],
    "jp": "{portrait:0D}なんか、それ聞いたことある{nl}な。{end}",
-   "en": "",
+   "en": "{portrait:0D}Y'know, I think I've heard{nl}something about that.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -472,11 +472,11 @@
     99104
    ],
    "jp": "{portrait:03}知ってる、ニュースでやって{nl}いたもん！{end}",
-   "en": "",
+   "en": "{portrait:03}I know it! It was,{nl}like, on the news!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
     99108
    ],
    "jp": "{portrait:04}わたし、場所しってるよー。{end}",
-   "en": "",
+   "en": "{portrait:04}I totally know{nl}where it is, too.{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -500,11 +500,11 @@
     99112
    ],
    "jp": "{portrait:05}あぁ、イーズルのいる所だ{nl}ギャ！{end}",
-   "en": "",
+   "en": "{portrait:05}Oh, that's where{nl}Easel is, nya!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,11 +514,11 @@
     99116
    ],
    "jp": "{portrait:07}鉄槌はそこにあるってベルが{nl}教えてくれたニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}Belle told me the{nl}Hammer's there, nya.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,11 +528,11 @@
     99120
    ],
    "jp": "{portrait:01}！{nl}なんで・・・？！{end}",
-   "en": "",
+   "en": "{portrait:01}! But why...!?{end}",
    "max": 22,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,11 +542,11 @@
     99124
    ],
    "jp": "{portrait:02}ワナじゃないだろうなぁ。{end}",
-   "en": "",
+   "en": "{portrait:02}This had better{nl}not be a trap.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,11 +556,11 @@
     99128
    ],
    "jp": "{portrait:07}大丈夫だニャ、あいつはそん{nl}なに悪い奴じゃないニャ。{end}",
-   "en": "",
+   "en": "{portrait:07}It's fine, nya. She's{nl}nyot such a bad person.{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,11 +570,11 @@
     99132
    ],
    "jp": "{portrait:00}鉄槌さえ手に入れれば、{nl}元の世界に戻れるかも{nl}しれないわ。{end}",
-   "en": "",
+   "en": "{portrait:00}If we can just get the{nl}Hammer, we may be able to{nl}go back to our own world.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,11 +584,11 @@
     99136
    ],
    "jp": "{portrait:16}でも、俺達だけでは、鉄槌は{nl}制御できないだろう・・・。{end}",
-   "en": "",
+   "en": "{portrait:16}But we can't control the{nl}Hammer by ourselves...{end}",
    "max": 56,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,11 +598,11 @@
     99140
    ],
    "jp": "{portrait:01}でも、鉄槌がなければ、{nl}レイマーたちも困るでしょう。{nl}そうすれば、レイマー達と話{nl}し合う機会も生まれるわ！{end}",
-   "en": "",
+   "en": "{portrait:01}But without the Hammer,{nl}Reima's side will be in{nl}trouble too.{page}That could give us a{nl}chance to talk things{nl}over with them!{end}",
    "max": 106,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,11 +612,11 @@
     99144
    ],
    "jp": "{portrait:01}ボルト、{page}{emotion:0001}バール、手分けして{nl}リーマーを探してくれる？{nl}石像化している事は確かだか{nl}ら。{end}",
-   "en": "",
+   "en": "{portrait:01}Bolt,{page}{emotion:0001}Barl, could you split up and{nl}look for Reamer? I'm certain{nl}he's been turned to stone.{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -626,11 +626,11 @@
     99148
    ],
    "jp": "{portrait:0B}そうだな、制御できなくても、{nl}聖騎士がそろえば、最悪、{nl}封印は出来るな。{end}",
-   "en": "",
+   "en": "{portrait:0B}Right. Even if we can't{nl}control it, with all the{nl}Holy Knights together,{nl}we can at least seal it.{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -640,11 +640,11 @@
     99152
    ],
    "jp": "{portrait:08}わかったニャ。{end}",
-   "en": "",
+   "en": "{portrait:08}Got it, nya.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -654,11 +654,11 @@
     99156
    ],
    "jp": "{portrait:00}アンナも一緒に行ってもらえ{nl}る？見つけたらミラと連絡と{nl}ってちょうだい。{end}",
-   "en": "",
+   "en": "{portrait:00}Anna, could you go{nl}with them? When you{nl}find him, please get{nl}in touch with Mira.{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -668,11 +668,11 @@
     99160
    ],
    "jp": "{portrait:0E}おまかせですわ！{end}",
-   "en": "",
+   "en": "{portrait:0E}Do leave it to me!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,11 +682,11 @@
     99164
    ],
    "jp": "{portrait:0C}それじゃ、行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:0C}Okay, let's go!{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -696,11 +696,11 @@
     99168
    ],
    "jp": "{portrait:01}私たちは・・・、{nl}鉄槌を奪還しに行きましょう。{end}",
-   "en": "",
+   "en": "{portrait:01}As for us... let's go and{nl}take back the Hammer.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

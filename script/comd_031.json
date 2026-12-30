@@ -10,11 +10,11 @@
     70908
    ],
    "jp": "{portrait:14}ウニャー！{end}",
-   "en": "",
+   "en": "{portrait:14}Unyaaa!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     70912
    ],
    "jp": "{portrait:15}カイリ！{nl}見つけてもらえないかと{nl}思ったニャ。{end}",
-   "en": "",
+   "en": "{portrait:15}Kairi! I thought you were{nl}never gonna find me, nya!{end}",
    "max": 47,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     70916
    ],
    "jp": "{portrait:0F}ネ、ネ、ネ、ネ、ネ、ネコが{nl}しゃべってる・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}A c-c-c-c-c-cat...{nl}It's talking...{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     70920
    ],
    "jp": "{portrait:19}・・・、道理で盗人が欲し{nl}がる訳じゃな・・・、{nl}ありがたやありがたや・・・。{end}",
-   "en": "",
+   "en": "{portrait:19}...So that's why the{nl}thief wanted it, eh?{nl}Praise be, praise be...{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_19",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     70924
    ],
    "jp": "{portrait:13}お前が有子だな、{nl}仲良くしてくれニャ。{end}",
-   "en": "",
+   "en": "{portrait:13}So you're Yuko. Let's{nl}be friends, nya.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     70928
    ],
    "jp": "{portrait:0E}・・・う、うん。{end}",
-   "en": "",
+   "en": "{portrait:0E}...S-sure.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     70932
    ],
    "jp": "{portrait:13}ところでカイリ、{nl}大きな建物でレイマーが人{nl}を集めてるニャ。{end}",
-   "en": "",
+   "en": "{portrait:13}By the way, Kairi, Reima's{nl}gathering up people in a{nl}big building, nya.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     70936
    ],
    "jp": "{portrait:01}石像化で、見えたの？{end}",
-   "en": "",
+   "en": "{portrait:01}You could see that{nl}while you were stone?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     70940
    ],
    "jp": "{portrait:13}そうだニャ。{nl}人がたくさんいる、{nl}キラキラ光る城みたいな家{nl}だニャ。{end}",
-   "en": "",
+   "en": "{portrait:13}Sure could, nya. It's{nl}a house like a shiny,{nl}sparkly castle, with{nl}lots of people in it.{end}",
    "max": 68,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     70944
    ],
    "jp": "{portrait:10}うーん、多分、{nl}公会堂の事じゃないかな？{end}",
-   "en": "",
+   "en": "{portrait:10}Hmm, you probably mean,{nl}like, the civic hall?{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     70948
    ],
    "jp": "{portrait:18}うむ、このあたりで人が{nl}たくさん集まるのは、{nl}駅前近辺と公会堂じゃな。{end}",
-   "en": "",
+   "en": "{portrait:18}Aye. Round here, crowds only{nl}gather by the station or at{nl}the civic hall, I tell ya.{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     70952
    ],
    "jp": "{portrait:07}多分、レイマーは人を集めて、{nl}ガリにでも操らせるんじゃな{nl}いか？{end}",
-   "en": "",
+   "en": "{portrait:07}Reima's probably{nl}gathering people so he{nl}can have Gari control{nl}them or something, right?{end}",
    "max": 65,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     70956
    ],
    "jp": "{portrait:16}それはありえるニャ。{nl}お前も人形じゃニャいのか？{end}",
-   "en": "",
+   "en": "{portrait:16}Could be, nya. You sure{nl}you're nyot a puppet too?{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     70960
    ],
    "jp": "{portrait:0C}なっ、何いってんだよ、{nl}俺はカイリに忠誠を誓った{nl}んだ。{end}",
-   "en": "",
+   "en": "{portrait:0C}Wh-what are you{nl}talking about? I swore{nl}my loyalty to Kairi.{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     70964
    ],
    "jp": "{portrait:16}本当かニャ？{nl}嘘だったらこの場で{nl}叩き斬るニャ。{end}",
-   "en": "",
+   "en": "{portrait:16}Is that the truth, nya?{nl}If it's a lie, I'll cut{nl}you down right here.{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     70968
    ],
    "jp": "{portrait:0C}カイリーッ、{nl}何とかいってやってくれよ。{end}",
-   "en": "",
+   "en": "{portrait:0C}Kairiii! C'mon, say{nl}something to him!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     70972
    ],
    "jp": "{portrait:04}そうね、・・・。{end}",
-   "en": "",
+   "en": "{portrait:04}Well, let's see...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     70976
    ],
    "jp": "{portrait:0B}考え込むなよ！{nl}学校で一緒に戦ったじゃな{nl}いかぁ、頼むよ、{nl}カイリ様。{end}",
-   "en": "",
+   "en": "{portrait:0B}Don't stop to think about{nl}it! We fought side by side{nl}at the school, didn't we?{nl}C'mon, please, Kairi-sama!{end}",
    "max": 70,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     70980
    ],
    "jp": "{portrait:11}女の敵だし。{end}",
-   "en": "",
+   "en": "{portrait:11}Plus, he's a{nl}menace to women.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     70984
    ],
    "jp": "{portrait:17}斬った方がよさそうだニャ。{end}",
-   "en": "",
+   "en": "{portrait:17}Sounds like I'd better{nl}cut him down, nya.{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     70988
    ],
    "jp": "{portrait:05}少なくとも、{nl}今は大丈夫そうね。{end}",
-   "en": "",
+   "en": "{portrait:05}He seems safe enough.{nl}For now, at least.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     70992
    ],
    "jp": "{portrait:00}それよりも、公会堂って所{nl}に偵察に行った方がよさそ{nl}うね。{end}",
-   "en": "",
+   "en": "{portrait:00}More importantly, I think{nl}we should go and scout{nl}out this civic hall.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     70996
    ],
    "jp": "{portrait:09}フーっ・・・。{nl}よし！　行こう！{nl}行って、この身の潔白を{nl}証明して見せる！{end}",
-   "en": "",
+   "en": "{portrait:09}Phew... All right!{nl}Let's go! I'll go there{nl}and prove I'm innocent!{end}",
    "max": 74,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     71000
    ],
    "jp": "{portrait:18}では、ワシが案内して{nl}進ぜよう。{end}",
-   "en": "",
+   "en": "{portrait:18}Then I'll show{nl}you the way, eh?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     71004
    ],
    "jp": "{portrait:12}とうさん・・・。{nl}ごめんね、カイリ、{nl}好奇心旺盛なのよ・・・。{end}",
-   "en": "",
+   "en": "{portrait:12}Dad... Sorry, Kairi. He's{nl}just, you know, really{nl}curious about everything...{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     71008
    ],
    "jp": "{portrait:00}仲間が増えて心強いわ、{nl}さぁ、行きましょう。{end}",
-   "en": "",
+   "en": "{portrait:00}It's good to have{nl}more friends with us.{nl}Come on, let's go.{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

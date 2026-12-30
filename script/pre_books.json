@@ -19,11 +19,11 @@
    "offset": 78195,
    "ptr": [],
    "jp": "{color11}死の炎の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfire Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -31,11 +31,11 @@
    "offset": 78226,
    "ptr": [],
    "jp": "{color11}死の炎の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfire Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -43,11 +43,11 @@
    "offset": 78257,
    "ptr": [],
    "jp": "{color11}死の炎の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfire Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,11 +55,11 @@
    "offset": 78288,
    "ptr": [],
    "jp": "{color11}死の波の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathwave Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -67,11 +67,11 @@
    "offset": 78319,
    "ptr": [],
    "jp": "{color11}死の波の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathwave Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,11 +79,11 @@
    "offset": 78350,
    "ptr": [],
    "jp": "{color11}死の波の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathwave Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -91,11 +91,11 @@
    "offset": 78381,
    "ptr": [],
    "jp": "{color11}暗黒の霧の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Mist Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,11 +103,11 @@
    "offset": 78412,
    "ptr": [],
    "jp": "{color11}暗黒の霧の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Mist Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -115,11 +115,11 @@
    "offset": 78443,
    "ptr": [],
    "jp": "{color11}暗黒の霧の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Mist Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,11 +127,11 @@
    "offset": 78474,
    "ptr": [],
    "jp": "{color11}悪魔の唾液の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Demon Drool Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,11 +139,11 @@
    "offset": 78505,
    "ptr": [],
    "jp": "{color11}悪魔の唾液の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Demon Drool Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -151,11 +151,11 @@
    "offset": 78536,
    "ptr": [],
    "jp": "{color11}悪魔の唾液の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Demon Drool Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -163,11 +163,11 @@
    "offset": 78567,
    "ptr": [],
    "jp": "{color11}暗黒の誘惑の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Lure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -175,11 +175,11 @@
    "offset": 78598,
    "ptr": [],
    "jp": "{color11}暗黒の誘惑の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Lure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,11 +187,11 @@
    "offset": 78629,
    "ptr": [],
    "jp": "{color11}暗黒の誘惑の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Lure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -199,11 +199,11 @@
    "offset": 78660,
    "ptr": [],
    "jp": "{color11}死の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathblow Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -211,11 +211,11 @@
    "offset": 78691,
    "ptr": [],
    "jp": "{color11}死の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathblow Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,11 +223,11 @@
    "offset": 78722,
    "ptr": [],
    "jp": "{color11}死の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathblow Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -235,11 +235,11 @@
    "offset": 78753,
    "ptr": [],
    "jp": "{color11}狂気の叫びの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Mad Scream Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -247,11 +247,11 @@
    "offset": 78784,
    "ptr": [],
    "jp": "{color11}狂気の叫びの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Mad Scream Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -259,11 +259,11 @@
    "offset": 78815,
    "ptr": [],
    "jp": "{color11}狂気の叫びの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Mad Scream Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,11 +271,11 @@
    "offset": 78846,
    "ptr": [],
    "jp": "{color11}地獄の火炎の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hellfire Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,11 +283,11 @@
    "offset": 78877,
    "ptr": [],
    "jp": "{color11}地獄の火炎の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hellfire Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,11 +295,11 @@
    "offset": 78908,
    "ptr": [],
    "jp": "{color11}地獄の火炎の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hellfire Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,11 +307,11 @@
    "offset": 78939,
    "ptr": [],
    "jp": "{color11}地獄の雷の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hellbolt Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,11 +319,11 @@
    "offset": 78970,
    "ptr": [],
    "jp": "{color11}地獄の雷の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hellbolt Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -331,11 +331,11 @@
    "offset": 79001,
    "ptr": [],
    "jp": "{color11}魔界の歪みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Rift Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -343,11 +343,11 @@
    "offset": 79032,
    "ptr": [],
    "jp": "{color11}魔界の歪みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Rift Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -355,11 +355,11 @@
    "offset": 79063,
    "ptr": [],
    "jp": "{color11}魔界の歪みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Rift Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -367,11 +367,11 @@
    "offset": 79094,
    "ptr": [],
    "jp": "{color11}地獄の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Tome                   x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -379,11 +379,11 @@
    "offset": 79125,
    "ptr": [],
    "jp": "{color11}地獄の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Tome                   x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,11 +391,11 @@
    "offset": 79156,
    "ptr": [],
    "jp": "{color11}地獄の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Tome                   x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,11 +403,11 @@
    "offset": 79187,
    "ptr": [],
    "jp": "{color11}暗黒の盾の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Shield Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -415,11 +415,11 @@
    "offset": 79218,
    "ptr": [],
    "jp": "{color11}暗黒の盾の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Shield Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,11 +427,11 @@
    "offset": 79249,
    "ptr": [],
    "jp": "{color11}暗黒の衣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Veil Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,11 +439,11 @@
    "offset": 79280,
    "ptr": [],
    "jp": "{color11}暗黒の衣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Dark Veil Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,11 +451,11 @@
    "offset": 79311,
    "ptr": [],
    "jp": "{color11}炎の書　　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,11 +463,11 @@
    "offset": 79342,
    "ptr": [],
    "jp": "{color11}炎の書　　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,11 +475,11 @@
    "offset": 79373,
    "ptr": [],
    "jp": "{color11}爆炎の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blast Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -487,11 +487,11 @@
    "offset": 79404,
    "ptr": [],
    "jp": "{color11}爆炎の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blast Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -499,11 +499,11 @@
    "offset": 79435,
    "ptr": [],
    "jp": "{color11}火球の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fireball Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,11 +511,11 @@
    "offset": 79466,
    "ptr": [],
    "jp": "{color11}火球の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fireball Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -523,11 +523,11 @@
    "offset": 79497,
    "ptr": [],
    "jp": "{color11}火竜の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Drakefire Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -535,11 +535,11 @@
    "offset": 79528,
    "ptr": [],
    "jp": "{color11}火竜の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Drakefire Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -547,11 +547,11 @@
    "offset": 79559,
    "ptr": [],
    "jp": "{color11}炎の翼の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Wing Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,11 +559,11 @@
    "offset": 79590,
    "ptr": [],
    "jp": "{color11}炎の翼の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Wing Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -571,11 +571,11 @@
    "offset": 79621,
    "ptr": [],
    "jp": "{color11}炎の壁の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fire Wall Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,11 +583,11 @@
    "offset": 79652,
    "ptr": [],
    "jp": "{color11}炎の壁の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fire Wall Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -595,11 +595,11 @@
    "offset": 79683,
    "ptr": [],
    "jp": "{color11}炎の矢の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Arrow Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,11 +607,11 @@
    "offset": 79714,
    "ptr": [],
    "jp": "{color11}炎の矢の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flame Arrow Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -619,11 +619,11 @@
    "offset": 79745,
    "ptr": [],
    "jp": "{color11}炎の嵐の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Firestorm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -631,11 +631,11 @@
    "offset": 79776,
    "ptr": [],
    "jp": "{color11}炎の嵐の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Firestorm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,11 +643,11 @@
    "offset": 79807,
    "ptr": [],
    "jp": "{color11}劫火の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Inferno Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -655,11 +655,11 @@
    "offset": 79838,
    "ptr": [],
    "jp": "{color11}劫火の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Inferno Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -667,11 +667,11 @@
    "offset": 79869,
    "ptr": [],
    "jp": "{color11}火炎車の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fire Wheel Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -679,11 +679,11 @@
    "offset": 79900,
    "ptr": [],
    "jp": "{color11}火炎車の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fire Wheel Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -691,11 +691,11 @@
    "offset": 79931,
    "ptr": [],
    "jp": "{color11}高熱火球の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Plasma Ball Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -703,11 +703,11 @@
    "offset": 79962,
    "ptr": [],
    "jp": "{color11}高熱火球の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Plasma Ball Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,11 +715,11 @@
    "offset": 79993,
    "ptr": [],
    "jp": "{color11}高熱照射の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Heat Ray Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,11 +727,11 @@
    "offset": 80024,
    "ptr": [],
    "jp": "{color11}高熱照射の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Heat Ray Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,11 +739,11 @@
    "offset": 80055,
    "ptr": [],
    "jp": "{color11}天地崩壊の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Cataclysm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -751,11 +751,11 @@
    "offset": 80086,
    "ptr": [],
    "jp": "{color11}天地崩壊の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Cataclysm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,11 +763,11 @@
    "offset": 80117,
    "ptr": [],
    "jp": "{color11}灼熱地獄の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Blaze Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -775,11 +775,11 @@
    "offset": 80148,
    "ptr": [],
    "jp": "{color11}灼熱地獄の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Hell Blaze Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -787,11 +787,11 @@
    "offset": 80179,
    "ptr": [],
    "jp": "{color11}魔星開放の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Starbreak Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -799,11 +799,11 @@
    "offset": 80210,
    "ptr": [],
    "jp": "{color11}魔星開放の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Starbreak Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,11 +811,11 @@
    "offset": 80241,
    "ptr": [],
    "jp": "{color11}魔星の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Star Wrath Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -823,11 +823,11 @@
    "offset": 80272,
    "ptr": [],
    "jp": "{color11}魔星の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Star Wrath Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -835,11 +835,11 @@
    "offset": 80303,
    "ptr": [],
    "jp": "{color11}冷気の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Chill Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,11 +847,11 @@
    "offset": 80334,
    "ptr": [],
    "jp": "{color11}冷気の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Chill Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -859,11 +859,11 @@
    "offset": 80365,
    "ptr": [],
    "jp": "{color11}氷槍の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Spear Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -871,11 +871,11 @@
    "offset": 80396,
    "ptr": [],
    "jp": "{color11}氷槍の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Spear Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -883,11 +883,11 @@
    "offset": 80427,
    "ptr": [],
    "jp": "{color11}氷槍の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Spear Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,11 +895,11 @@
    "offset": 80458,
    "ptr": [],
    "jp": "{color11}氷結の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Freeze Tome                 x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -907,11 +907,11 @@
    "offset": 80489,
    "ptr": [],
    "jp": "{color11}氷結の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Freeze Tome                 x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,11 +919,11 @@
    "offset": 80520,
    "ptr": [],
    "jp": "{color11}氷結の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Freeze Tome                 x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -931,11 +931,11 @@
    "offset": 80551,
    "ptr": [],
    "jp": "{color11}氷の嵐の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Storm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,11 +943,11 @@
    "offset": 80582,
    "ptr": [],
    "jp": "{color11}氷の嵐の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Storm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -955,11 +955,11 @@
    "offset": 80613,
    "ptr": [],
    "jp": "{color11}氷の竜巻の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Twister Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,11 +967,11 @@
    "offset": 80644,
    "ptr": [],
    "jp": "{color11}氷の竜巻の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Twister Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,11 +979,11 @@
    "offset": 80675,
    "ptr": [],
    "jp": "{color11}氷の竜巻の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Twister Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -991,11 +991,11 @@
    "offset": 80706,
    "ptr": [],
    "jp": "{color11}氷竜の牙の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Fang Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,11 +1003,11 @@
    "offset": 80737,
    "ptr": [],
    "jp": "{color11}氷竜の牙の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Fang Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1015,11 +1015,11 @@
    "offset": 80768,
    "ptr": [],
    "jp": "{color11}氷竜の牙の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Fang Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1027,11 +1027,11 @@
    "offset": 80799,
    "ptr": [],
    "jp": "{color11}氷の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Blast Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1039,11 +1039,11 @@
    "offset": 80830,
    "ptr": [],
    "jp": "{color11}氷の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Blast Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,11 +1051,11 @@
    "offset": 80861,
    "ptr": [],
    "jp": "{color11}氷の衝撃の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Blast Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1063,11 +1063,11 @@
    "offset": 80892,
    "ptr": [],
    "jp": "{color11}死の吹雪の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfrost Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,11 +1075,11 @@
    "offset": 80923,
    "ptr": [],
    "jp": "{color11}死の吹雪の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfrost Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1087,11 +1087,11 @@
    "offset": 80954,
    "ptr": [],
    "jp": "{color11}死の吹雪の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Deathfrost Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1099,11 +1099,11 @@
    "offset": 80985,
    "ptr": [],
    "jp": "{color11}氷の弾丸の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Bullet Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,11 +1111,11 @@
    "offset": 81016,
    "ptr": [],
    "jp": "{color11}氷の弾丸の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Bullet Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1123,11 +1123,11 @@
    "offset": 81047,
    "ptr": [],
    "jp": "{color11}氷の弾丸の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Bullet Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1135,11 +1135,11 @@
    "offset": 81078,
    "ptr": [],
    "jp": "{color11}絶対零度の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Absolute 0 Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1147,11 +1147,11 @@
    "offset": 81109,
    "ptr": [],
    "jp": "{color11}絶対零度の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Absolute 0 Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1159,11 +1159,11 @@
    "offset": 81140,
    "ptr": [],
    "jp": "{color11}絶対零度の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Absolute 0 Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1171,11 +1171,11 @@
    "offset": 81171,
    "ptr": [],
    "jp": "{color11}瞬間氷結の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flashfreeze Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1183,11 +1183,11 @@
    "offset": 81202,
    "ptr": [],
    "jp": "{color11}瞬間氷結の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flashfreeze Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,11 +1195,11 @@
    "offset": 81233,
    "ptr": [],
    "jp": "{color11}瞬間氷結の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Flashfreeze Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1207,11 +1207,11 @@
    "offset": 81264,
    "ptr": [],
    "jp": "{color11}女神の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Sigh Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1219,11 +1219,11 @@
    "offset": 81295,
    "ptr": [],
    "jp": "{color11}女神の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Sigh Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1231,11 +1231,11 @@
    "offset": 81326,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,11 +1243,11 @@
    "offset": 81357,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1255,11 +1255,11 @@
    "offset": 81388,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1267,11 +1267,11 @@
    "offset": 81419,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1279,11 +1279,11 @@
    "offset": 81450,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1291,11 +1291,11 @@
    "offset": 81481,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1303,11 +1303,11 @@
    "offset": 81512,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1315,11 +1315,11 @@
    "offset": 81543,
    "ptr": [],
    "jp": "{color11}回復の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Healing Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1327,11 +1327,11 @@
    "offset": 81574,
    "ptr": [],
    "jp": "{color11}聖なる光の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Light Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,11 +1339,11 @@
    "offset": 81605,
    "ptr": [],
    "jp": "{color11}聖なる光の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Light Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1351,11 +1351,11 @@
    "offset": 81636,
    "ptr": [],
    "jp": "{color11}聖なる癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Cure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,11 +1363,11 @@
    "offset": 81667,
    "ptr": [],
    "jp": "{color11}聖なる癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Cure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,11 +1375,11 @@
    "offset": 81698,
    "ptr": [],
    "jp": "{color11}聖なる癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Cure Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1387,11 +1387,11 @@
    "offset": 81729,
    "ptr": [],
    "jp": "{color11}聖なる盾の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Shield Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1399,11 +1399,11 @@
    "offset": 81760,
    "ptr": [],
    "jp": "{color11}聖なる盾の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Shield Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1411,11 +1411,11 @@
    "offset": 81791,
    "ptr": [],
    "jp": "{color11}聖なる盾の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Shield Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,11 +1423,11 @@
    "offset": 81822,
    "ptr": [],
    "jp": "{color11}聖なる衣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Veil Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1435,11 +1435,11 @@
    "offset": 81853,
    "ptr": [],
    "jp": "{color11}聖なる衣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Veil Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1447,11 +1447,11 @@
    "offset": 81884,
    "ptr": [],
    "jp": "{color11}聖なる衣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Veil Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1459,11 +1459,11 @@
    "offset": 81915,
    "ptr": [],
    "jp": "{color11}聖十字軍の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Crusade Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1471,11 +1471,11 @@
    "offset": 81946,
    "ptr": [],
    "jp": "{color11}聖十字軍の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Crusade Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1483,11 +1483,11 @@
    "offset": 81977,
    "ptr": [],
    "jp": "{color11}魅惑の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Charm Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1495,11 +1495,11 @@
    "offset": 82008,
    "ptr": [],
    "jp": "{color11}奪心の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Heartsteal Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,11 +1507,11 @@
    "offset": 82039,
    "ptr": [],
    "jp": "{color11}混乱の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Confusion Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,11 +1519,11 @@
    "offset": 82070,
    "ptr": [],
    "jp": "{color11}神の裁きの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Judgment Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1531,11 +1531,11 @@
    "offset": 82101,
    "ptr": [],
    "jp": "{color11}神の裁きの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Judgment Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,11 +1543,11 @@
    "offset": 82132,
    "ptr": [],
    "jp": "{color11}天国の門の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Heaven Gate Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1555,11 +1555,11 @@
    "offset": 82163,
    "ptr": [],
    "jp": "{color11}天国の門の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Heaven Gate Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1567,11 +1567,11 @@
    "offset": 82194,
    "ptr": [],
    "jp": "{color11}愛の書　　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Love Tome                   x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1579,11 +1579,11 @@
    "offset": 82225,
    "ptr": [],
    "jp": "{color11}愛の書　　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Love Tome                   x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1591,11 +1591,11 @@
    "offset": 82256,
    "ptr": [],
    "jp": "{color11}女神の涙の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Tear Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1603,11 +1603,11 @@
    "offset": 82287,
    "ptr": [],
    "jp": "{color11}女神の涙の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Tear Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1615,11 +1615,11 @@
    "offset": 82318,
    "ptr": [],
    "jp": "{color11}神軍降臨の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Host Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1627,11 +1627,11 @@
    "offset": 82349,
    "ptr": [],
    "jp": "{color11}神軍降臨の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Holy Host Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,11 +1639,11 @@
    "offset": 82380,
    "ptr": [],
    "jp": "{color11}聖者の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Saint Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1651,11 +1651,11 @@
    "offset": 82411,
    "ptr": [],
    "jp": "{color11}聖者の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Saint Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1663,11 +1663,11 @@
    "offset": 82442,
    "ptr": [],
    "jp": "{color11}聖者の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Saint Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,11 +1675,11 @@
    "offset": 82473,
    "ptr": [],
    "jp": "{color11}女神の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Cure Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1687,11 +1687,11 @@
    "offset": 82504,
    "ptr": [],
    "jp": "{color11}女神の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Cure Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1699,11 +1699,11 @@
    "offset": 82535,
    "ptr": [],
    "jp": "{color11}女神の癒しの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Divine Cure Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1711,11 +1711,11 @@
    "offset": 82566,
    "ptr": [],
    "jp": "{color11}祝福の光の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blest Light Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1723,11 +1723,11 @@
    "offset": 82597,
    "ptr": [],
    "jp": "{color11}祝福の光の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blest Light Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1735,11 +1735,11 @@
    "offset": 82628,
    "ptr": [],
    "jp": "{color11}祝福の光の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blest Light Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1747,11 +1747,11 @@
    "offset": 82659,
    "ptr": [],
    "jp": "{color11}電撃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Shock Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1759,11 +1759,11 @@
    "offset": 82690,
    "ptr": [],
    "jp": "{color11}電撃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Shock Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,11 +1771,11 @@
    "offset": 82721,
    "ptr": [],
    "jp": "{color11}風刃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wind Blade Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1783,11 +1783,11 @@
    "offset": 82752,
    "ptr": [],
    "jp": "{color11}風刃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wind Blade Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1795,11 +1795,11 @@
    "offset": 82783,
    "ptr": [],
    "jp": "{color11}雷撃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Thunder Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1807,11 +1807,11 @@
    "offset": 82814,
    "ptr": [],
    "jp": "{color11}雷撃の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Thunder Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1819,11 +1819,11 @@
    "offset": 82845,
    "ptr": [],
    "jp": "{color11}竜巻の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Tornado Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,11 +1831,11 @@
    "offset": 82876,
    "ptr": [],
    "jp": "{color11}竜巻の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Tornado Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1843,11 +1843,11 @@
    "offset": 82907,
    "ptr": [],
    "jp": "{color11}千の落雷の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}1000 Bolts Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1855,11 +1855,11 @@
    "offset": 82938,
    "ptr": [],
    "jp": "{color11}千の落雷の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}1000 Bolts Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1867,11 +1867,11 @@
    "offset": 82969,
    "ptr": [],
    "jp": "{color11}マヒの網の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stun Web Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1879,11 +1879,11 @@
    "offset": 83000,
    "ptr": [],
    "jp": "{color11}マヒの網の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stun Web Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1891,11 +1891,11 @@
    "offset": 83031,
    "ptr": [],
    "jp": "{color11}放電の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Discharge Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,11 +1903,11 @@
    "offset": 83062,
    "ptr": [],
    "jp": "{color11}放電の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Discharge Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1915,11 +1915,11 @@
    "offset": 83093,
    "ptr": [],
    "jp": "{color11}放電の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Discharge Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1927,11 +1927,11 @@
    "offset": 83124,
    "ptr": [],
    "jp": "{color11}雷神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Raijin Fury Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1939,11 +1939,11 @@
    "offset": 83155,
    "ptr": [],
    "jp": "{color11}雷神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Raijin Fury Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1951,11 +1951,11 @@
    "offset": 83186,
    "ptr": [],
    "jp": "{color11}雷神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Raijin Fury Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1963,11 +1963,11 @@
    "offset": 83217,
    "ptr": [],
    "jp": "{color11}飛竜の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wyvern Gale Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1975,11 +1975,11 @@
    "offset": 83248,
    "ptr": [],
    "jp": "{color11}飛竜の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wyvern Gale Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1987,11 +1987,11 @@
    "offset": 83279,
    "ptr": [],
    "jp": "{color11}飛竜の吐息の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wyvern Gale Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1999,11 +1999,11 @@
    "offset": 83310,
    "ptr": [],
    "jp": "{color11}衝撃の剣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Shock Sword Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2011,11 +2011,11 @@
    "offset": 83341,
    "ptr": [],
    "jp": "{color11}衝撃の剣の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Shock Sword Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2023,11 +2023,11 @@
    "offset": 83372,
    "ptr": [],
    "jp": "{color11}いかづちの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Lightning Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2035,11 +2035,11 @@
    "offset": 83403,
    "ptr": [],
    "jp": "{color11}いかづちの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Lightning Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2047,11 +2047,11 @@
    "offset": 83434,
    "ptr": [],
    "jp": "{color11}いかづちの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Lightning Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2059,11 +2059,11 @@
    "offset": 83465,
    "ptr": [],
    "jp": "{color11}古代呪文　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ancient Spell               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2071,11 +2071,11 @@
    "offset": 83496,
    "ptr": [],
    "jp": "{color11}古代呪文　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ancient Spell               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2083,11 +2083,11 @@
    "offset": 83527,
    "ptr": [],
    "jp": "{color11}古代呪文　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ancient Spell               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2095,11 +2095,11 @@
    "offset": 83558,
    "ptr": [],
    "jp": "{color11}風神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fujin Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2107,11 +2107,11 @@
    "offset": 83589,
    "ptr": [],
    "jp": "{color11}風神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fujin Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2119,11 +2119,11 @@
    "offset": 83620,
    "ptr": [],
    "jp": "{color11}風神の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Fujin Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2131,11 +2131,11 @@
    "offset": 83651,
    "ptr": [],
    "jp": "{color11}瞬間移動の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Teleport Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,11 +2143,11 @@
    "offset": 83682,
    "ptr": [],
    "jp": "{color11}瞬間移動の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Teleport Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2155,11 +2155,11 @@
    "offset": 83713,
    "ptr": [],
    "jp": "{color11}瞬間移動の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Teleport Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,11 +2167,11 @@
    "offset": 83744,
    "ptr": [],
    "jp": "{color11}木の槍の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wood Spear Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2179,11 +2179,11 @@
    "offset": 83775,
    "ptr": [],
    "jp": "{color11}木の槍の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Wood Spear Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2191,11 +2191,11 @@
    "offset": 83806,
    "ptr": [],
    "jp": "{color11}回復の香気の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Aroma Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2203,11 +2203,11 @@
    "offset": 83837,
    "ptr": [],
    "jp": "{color11}回復の香気の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Aroma Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2215,11 +2215,11 @@
    "offset": 83868,
    "ptr": [],
    "jp": "{color11}回復の香気の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Aroma Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2227,11 +2227,11 @@
    "offset": 83899,
    "ptr": [],
    "jp": "{color11}回復の香気の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Aroma Cure Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2239,11 +2239,11 @@
    "offset": 83930,
    "ptr": [],
    "jp": "{color11}木々の痛みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Forest Pain Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2251,11 +2251,11 @@
    "offset": 83961,
    "ptr": [],
    "jp": "{color11}木々の痛みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Forest Pain Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2263,11 +2263,11 @@
    "offset": 83992,
    "ptr": [],
    "jp": "{color11}眠りの種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Sleep Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2275,11 +2275,11 @@
    "offset": 84023,
    "ptr": [],
    "jp": "{color11}眠りの種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Sleep Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2287,11 +2287,11 @@
    "offset": 84054,
    "ptr": [],
    "jp": "{color11}海の痛みの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Sea Pain Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,11 +2299,11 @@
    "offset": 84085,
    "ptr": [],
    "jp": "{color11}海の痛みの書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Sea Pain Tome               x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2311,11 +2311,11 @@
    "offset": 84116,
    "ptr": [],
    "jp": "{color11}マヒの種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stun Seed Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2323,11 +2323,11 @@
    "offset": 84147,
    "ptr": [],
    "jp": "{color11}マヒの種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stun Seed Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2335,11 +2335,11 @@
    "offset": 84178,
    "ptr": [],
    "jp": "{color11}地震の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Quake Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2347,11 +2347,11 @@
    "offset": 84209,
    "ptr": [],
    "jp": "{color11}地震の書　　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Quake Tome                  x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2359,11 +2359,11 @@
    "offset": 84240,
    "ptr": [],
    "jp": "{color11}盲目の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blind Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2371,11 +2371,11 @@
    "offset": 84271,
    "ptr": [],
    "jp": "{color11}盲目の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Blind Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2383,11 +2383,11 @@
    "offset": 84302,
    "ptr": [],
    "jp": "{color11}岩石の弾丸の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Rock Bullet Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2395,11 +2395,11 @@
    "offset": 84333,
    "ptr": [],
    "jp": "{color11}岩石の弾丸の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Rock Bullet Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2407,11 +2407,11 @@
    "offset": 84364,
    "ptr": [],
    "jp": "{color11}魅惑の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Charm Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2419,11 +2419,11 @@
    "offset": 84395,
    "ptr": [],
    "jp": "{color11}魅惑の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Charm Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2431,11 +2431,11 @@
    "offset": 84426,
    "ptr": [],
    "jp": "{color11}大地震の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Big Quake Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2443,11 +2443,11 @@
    "offset": 84457,
    "ptr": [],
    "jp": "{color11}大地震の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Big Quake Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2455,11 +2455,11 @@
    "offset": 84488,
    "ptr": [],
    "jp": "{color11}石化の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stone Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2467,11 +2467,11 @@
    "offset": 84519,
    "ptr": [],
    "jp": "{color11}石化の種子の書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Stone Seed Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2479,11 +2479,11 @@
    "offset": 84550,
    "ptr": [],
    "jp": "{color11}大地の痛みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Earth Pain Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2491,11 +2491,11 @@
    "offset": 84581,
    "ptr": [],
    "jp": "{color11}大地の痛みの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Earth Pain Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2503,11 +2503,11 @@
    "offset": 84612,
    "ptr": [],
    "jp": "{color11}溶岩流の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Lava Flow Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2515,11 +2515,11 @@
    "offset": 84643,
    "ptr": [],
    "jp": "{color11}溶岩流の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Lava Flow Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2527,11 +2527,11 @@
    "offset": 84674,
    "ptr": [],
    "jp": "{color11}重力集中の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Gravity Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2539,11 +2539,11 @@
    "offset": 84705,
    "ptr": [],
    "jp": "{color11}重力集中の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Gravity Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2551,11 +2551,11 @@
    "offset": 84736,
    "ptr": [],
    "jp": "{color11}重力集中の書　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Gravity Tome                x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2563,11 +2563,11 @@
    "offset": 84767,
    "ptr": [],
    "jp": "{color11}大地の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Earth Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2575,11 +2575,11 @@
    "offset": 84798,
    "ptr": [],
    "jp": "{color11}大地の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Earth Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2587,11 +2587,11 @@
    "offset": 84829,
    "ptr": [],
    "jp": "{color11}大地の怒りの書　　　　　　　回",
-   "en": "",
+   "en": "{color11}Earth Fury Tome             x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2599,11 +2599,11 @@
    "offset": 84860,
    "ptr": [],
    "jp": "{color11}魔法陣作成法の書　　　　　　回",
-   "en": "",
+   "en": "{color11}Circlecraft Tome            x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2611,11 +2611,11 @@
    "offset": 84891,
    "ptr": [],
    "jp": "{color11}氷の嵐の書　　　　　　　　　回",
-   "en": "",
+   "en": "{color11}Ice Storm Tome              x ",
    "max": 31,
    "box": "pre_books",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

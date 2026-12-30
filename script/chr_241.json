@@ -10,11 +10,11 @@
     4188332
    ],
    "jp": "{portrait:08}カイリ、{nl}撤退するニャー！{nl}すまんニャ！！{end}",
-   "en": "",
+   "en": "{portrait:08}Kairi, I'm pulling out,{nl}nyaa! Sorry, nya!!{end}",
    "max": 43,
    "box": "battle_quote",
    "speaker": "portrait_08",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     4188336
    ],
    "jp": "{portrait:09}カイリ、{nl}無念だが撤退する！{end}",
-   "en": "",
+   "en": "{portrait:09}Kairi, it pains me,{nl}but I must withdraw!{end}",
    "max": 30,
    "box": "battle_quote",
    "speaker": "portrait_09",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     4188340
    ],
    "jp": "{portrait:0A}カイリ、{nl}撤退する！！{nl}気をつけろ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Kairi, I'm falling{nl}back!! Watch yourself!!{end}",
    "max": 39,
    "box": "battle_quote",
    "speaker": "portrait_0A",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     4188344
    ],
    "jp": "{portrait:06}グッ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Gh!!{end}",
    "max": 11,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     4188348
    ],
    "jp": "{portrait:04}姐さん！{nl}撤退します！{nl}すみません！{end}",
-   "en": "",
+   "en": "{portrait:04}Boss! I'm pulling{nl}back! I'm sorry!{end}",
    "max": 37,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     4188380
    ],
    "jp": "{portrait:07}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

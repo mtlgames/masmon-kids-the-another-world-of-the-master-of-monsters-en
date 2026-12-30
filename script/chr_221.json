@@ -10,11 +10,11 @@
     4032616
    ],
    "jp": "{portrait:02}カイリ様、{nl}お役に立てなくてすみません！{end}",
-   "en": "",
+   "en": "{portrait:02}Kairi-sama! I'm sorry I{nl}couldn't be of more use!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     4032620
    ],
    "jp": "{portrait:01}きゃーっ！！{nl}こんなところで{nl}やられちゃうなんて！！{end}",
-   "en": "",
+   "en": "{portrait:01}Eeeek!! I can't{nl}believe I got beaten{nl}in a place like this!!{end}",
    "max": 53,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

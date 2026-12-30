@@ -10,11 +10,11 @@
     66084
    ],
    "jp": "{portrait:00}相変わらず、{nl}逃げ足だけは速い奴！{end}",
-   "en": "",
+   "en": "{portrait:00}Same as ever. The{nl}only thing he's good{nl}at is running away!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     66088
    ],
    "jp": "{portrait:11}カイリ、取りあえず、{nl}聖騎士を探してみた方が{nl}よくはないか？{end}",
-   "en": "",
+   "en": "{portrait:11}Kairi, shouldn't we{nl}try looking for the{nl}Holy Knights, for now?{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     66092
    ],
    "jp": "{portrait:01}探すって言っても・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Look for them? But{nl}where would we even...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     66096
    ],
    "jp": "{portrait:04}大丈夫さ、{nl}そうそうたくさんの石像の{nl}ある世界でもないから。{end}",
-   "en": "",
+   "en": "{portrait:04}It'll be fine. It's not{nl}like this world's got all{nl}that many stone statues.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     66100
    ],
    "jp": "{portrait:06}そんなことないよ、{nl}地蔵とか、観音とか、{nl}うちもお寺だからたくさん{nl}あるよ。{end}",
-   "en": "",
+   "en": "{portrait:06}That's not true. There's{nl}Jizo, and Kannon...{nl}We're a temple, so we've{nl}got, like, tons of them.{end}",
    "max": 76,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     66104
    ],
    "jp": "{portrait:00}・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     66108
    ],
    "jp": "{portrait:13}い、いや、さ、{nl}巨大な猫の石像なんて、{nl}ないじゃん、普通。{end}",
-   "en": "",
+   "en": "{portrait:13}W-Well, yeah, but{nl}c'mon, nobody's got a{nl}stone statue of a giant{nl}cat. Not normally.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     66112
    ],
    "jp": "{portrait:06}あるよ、それもうちに。{end}",
-   "en": "",
+   "en": "{portrait:06}We do. Right at our place.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     66116
    ],
    "jp": "{portrait:14}・・・！{nl}あるーっ！？{nl}どこどこ！{end}",
-   "en": "",
+   "en": "{portrait:14}...! You dooo!?{nl}Where, where!?{end}",
    "max": 35,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     66120
    ],
    "jp": "{portrait:07}さっきのうちの境内に。{end}",
-   "en": "",
+   "en": "{portrait:07}On the temple grounds,{nl}where we just were.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     66124
    ],
    "jp": "{portrait:15}俺たちついてそう！！{end}",
-   "en": "",
+   "en": "{portrait:15}Looks like our luck's in!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     66128
    ],
    "jp": "{portrait:0E}あなた達、仲が良いの？{nl}悪いの？{end}",
-   "en": "",
+   "en": "{portrait:0E}So do you two get{nl}along, or not?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     66132
    ],
    "jp": "{portrait:01}・・・、{nl}さ、有子、{nl}早く戻りましょう！{end}",
-   "en": "",
+   "en": "{portrait:01}...C-Come on, Yuko,{nl}let's hurry back!{end}",
    "max": 41,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

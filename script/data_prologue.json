@@ -8,11 +8,11 @@
     970852
    ],
    "jp": "{mute}しかし、既にガルードは王国騎士団の動き{nl}に呼応して、自らの兵を二分し、５人の側{nl}近にカイリ追撃部隊の指揮を執らせた。{nl}ガルードの右腕である妖魔将軍エンケルを{nl}はじめ、女魔剣士ベル、人形使いガリ、{nl}魔戦士アグネラ、魔剣士クアトロの遊撃部{nl}隊がカイリ追撃を開始した。{end}",
-   "en": "",
+   "en": "{mute}But Garude had already answered the{nl}royal knights' moves. He split his army{nl}in two and had five close aides lead{nl}the hunt for Kairi: his right hand, the{nl}Dark General Enkel, the Spellblade{nl}Belle, the Puppeteer Gari, the Battle{nl}Mage Agnera and the Spellblade Quattro.{nl}Their raiding parties set out.{end}",
    "max": 258,
    "box": "data_prologue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     970856
    ],
    "jp": "{mute}メドゥク遺跡、{nl}ロッタイトの古代の王が眠る墓である。{end}",
-   "en": "",
+   "en": "{mute}The ruins of Meduk, the tomb where{nl}the ancient kings of Lottite sleep.{end}",
    "max": 53,
    "box": "data_prologue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     970860
    ],
    "jp": "{mute}ロッタイト暦４５１２年　魔道器{color14}ガランの{nl}鉄槌{color15}が暴走した。その暴走した魔力は、イ{nl}デュエルの山を削ぎ落とし、数週間もの間{nl}溶けた岩石によりいぶっていたという。{nl}またその力は、攻防中の、ロッタイト魔法{nl}騎士団長カイリ、解凍した聖騎士、大魔道{nl}師ガルードを始めとする反乱軍の面々を、{nl}ことごとく飲み去ってしまった。{pause}これにより、呪文審議委員大魔道師ガル{nl}ードに端を発した、真・魔法世界を求めた{nl}ロッタイトの内乱は幕を閉じたのであった。{nl}その後、峰を失ったこのイデュエルを{nl}{color14}魔の山{color15}と、人々は呼ぶようになった。{pause}{pitch:02}・・・{pause}・・た、・・・だい・・・ぶ？{pause}・・・だいじょうぶ？{end}",
-   "en": "",
+   "en": "{mute}Lottite Year 4512. The arcane relic{nl}called the {color14}Hammer of Garan{color15} ran wild.{nl}Its magic sheared the peak off Mt.{nl}Iduel, which smoldered for weeks, they{nl}say. It swallowed all who fought there:{nl}Kairi, Captain of the Magic Knights,{nl}the thawed Holy Knights, and the rebels{nl}led by the Archmagus Garude.{pause}So ended the civil war of Lottite,{nl}begun by the Archmagus Garude of{nl}the Spell Council in pursuit of the{nl}True World of Magic. In time,{nl}people came to call Iduel, its peak{nl}now lost, the {color14}Cursed Mountain{color15}.{pause}{pitch:02}...{pause}...ou, ...all... ight?{pause}...Are you all right?{end}",
    "max": 553,
    "box": "data_prologue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     970864
    ],
    "jp": "{mute}ロッタイト暦４５１２年　魔道器{color14}ガランの{nl}鉄槌{color15}が暴走した。その暴走した魔力は、イ{nl}デュエルの山を削ぎ落とし、数週間もの間、{nl}溶けた岩石によりいぶっていたという。また{nl}その力は、攻防中の、ロッタイト魔法騎士団{nl}長カイリ、解凍した聖騎士、大魔道師ガルー{nl}ドを始めとする　反乱軍の面々をことごとく{nl}飲み去ってしまった。{pause}これにより、呪文審議委員大魔道師ガル{nl}ードに端を発した、真・魔法世界を求めた{nl}ロッタイトの内乱は幕を閉じたのであった。{nl}しかし、王国は次第にその魔力を失い、衰退{nl}への道を辿っていった。{pause}４年後、この内乱以後患い続けた国王が崩御{nl}すると、王女は議会政を宣言し退位するが、{nl}隣国である工業国家フロイエント国の介入を{nl}受け長い植民時代を迎える事になる。{nl}峰を失ったこのイデュエルを{color14}魔の山{color15}と、{nl}言い伝える人もなく・・・。{pause}{end}",
-   "en": "",
+   "en": "{mute}Lottite Year 4512. The arcane relic{nl}called the {color14}Hammer of Garan{color15} ran wild.{nl}Its magic sheared the peak off Mt.{nl}Iduel, which smoldered for weeks, they{nl}say. It swallowed all who fought there:{nl}Kairi, Captain of the Magic Knights,{nl}the thawed Holy Knights, and the rebels{nl}led by the Archmagus Garude.{pause}So ended the civil war of Lottite,{nl}begun by the Archmagus Garude of{nl}the Spell Council in pursuit of{nl}the True World of Magic. But the{nl}kingdom slowly lost its magic, and{nl}started down the road to decline.{pause}Four years later the king, ill ever{nl}since the war, passed away. The princess{nl}declared parliamentary rule and gave up{nl}the throne, but the neighboring{nl}industrial nation of Floient stepped in,{nl}and a long colonial age began. No one{nl}was left to pass on the tale of peakless{nl}Iduel, the {color14}Cursed Mountain{color15}...{pause}{end}",
    "max": 713,
    "box": "data_prologue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     970868
    ],
    "jp": "{mute}魔法王国ロッタイト。{nl}この国では、古代からの呪文が人々に恩恵{nl}を与えている平和な国であった。{nl}人々は呪文から法を学び、法に従って呪文{nl}を遣い、生活を潤わせていた。{nl}ロッタイト神聖呪文審議会の呪文審議長、{nl}ガルードが王国に反旗を翻すまでは・・・。{pause}内戦に陥ってから、２つの月＝ルミナとノ{nl}クト＝が１４回のぼった。{nl}王都ロッタイトは度重なる攻防戦で、荒れ{nl}果て、{color14}森の王都{color15}と呼ばれた面影はない。{nl}炭化した木立とがれきの中に、かろうじて{nl}王城とその郭は見て取れるだけだった。{pause}ガルードが発掘した、古代呪文により、ロ{nl}ッタイト軍は敗走を重ね、ガルード軍に投{nl}降する部隊も日増しに増えていった。{nl}既に、魔法騎士団以外のロッタイト軍は、{nl}ガルード配下に併合されてしまっていた。{pause}この内戦で心身共に疲弊した国王は、騎士{nl}団長カイリに、城の地下の宝物殿に眠って{nl}いる「邪悪な魔力を封印する力」を持つと{nl}いう{color14}聖騎士像{color15}の石像化を解き、ともにこの{nl}世界を守護しているという、残りの３人の{nl}伝説の{color14}聖騎士{color15}の解凍を秘密裏に命じたので{nl}あった。{pause}{end}",
-   "en": "",
+   "en": "{mute}The magical kingdom of Lottite. It was{nl}a peaceful land, blessed by spells from{nl}ancient times. Its people learned law{nl}from the spells, cast spells according{nl}to the law, and lived in plenty. Until{nl}Garude, head of Lottite's Sacred Spell{nl}Council, raised the flag of revolt{nl}against the kingdom...{pause}Since the civil war began, the two{nl}moons, Lumina and Noct, had risen{nl}fourteen times. Battle after battle{nl}had ravaged Lottite, the royal{nl}capital. Little remained of its glory{nl}as the {color14}Forest Capital{color15}. Amid charred{nl}trees and rubble, only the castle and{nl}its walls could still be made out.{pause}The ancient spells that Garude had{nl}unearthed drove the army of{nl}Lottite from defeat to defeat, and{nl}more units surrendered to him by{nl}the day. By now, every force in{nl}Lottite but the Magic Knights had{nl}been absorbed into Garude's army.{pause}Worn out in body and mind, the king{nl}gave Captain Kairi a secret order:{nl}thaw the {color14}Holy Knight statue{color15} in the{nl}treasure hall beneath the castle. That{nl}knight was said to have the power to{nl}seal evil magic. Together they would{nl}thaw the other three legendary {color14}Holy{nl}Knights{color15} said to guard the world.{pause}{end}",
    "max": 897,
    "box": "data_prologue",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -30,11 +30,11 @@
    "offset": 1049792,
    "ptr": [],
    "jp": "Ｘ：{end}",
-   "en": "",
+   "en": "X:{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,11 +42,11 @@
    "offset": 1049800,
    "ptr": [],
    "jp": "Ｚ：{end}",
-   "en": "",
+   "en": "Z:{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,11 +54,11 @@
    "offset": 1049808,
    "ptr": [],
    "jp": "Ｈ：{end}",
-   "en": "",
+   "en": "H:{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
    "offset": 1049816,
    "ptr": [],
    "jp": "Ｆ：{end}",
-   "en": "",
+   "en": "F:{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     873736
    ],
    "jp": "地上{end}",
-   "en": "",
+   "en": "Land{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     873740
    ],
    "jp": "霊的{end}",
-   "en": "",
+   "en": "Soul{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     873744
    ],
    "jp": "忍者{end}",
-   "en": "",
+   "en": "Ninja{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     873748
    ],
    "jp": "水中{end}",
-   "en": "",
+   "en": "Water{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     873752
    ],
    "jp": "低空{end}",
-   "en": "",
+   "en": "Low{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     873756
    ],
    "jp": "高空{end}",
-   "en": "",
+   "en": "High{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
    "offset": 1049872,
    "ptr": [],
    "jp": "日{end}",
-   "en": "",
+   "en": " {end}",
    "max": 3,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -174,11 +174,11 @@
    "offset": 1049876,
    "ptr": [],
    "jp": "体{end}",
-   "en": "",
+   "en": " {end}",
    "max": 3,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -186,11 +186,11 @@
    "offset": 1049880,
    "ptr": [],
    "jp": "Ｅｍ{end}",
-   "en": "",
+   "en": "Em{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -200,11 +200,11 @@
     874196
    ],
    "jp": "魔導師{end}",
-   "en": "",
+   "en": "Magus{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -214,11 +214,11 @@
     874200
    ],
    "jp": "妖術師{end}",
-   "en": "",
+   "en": "Warlock{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -228,11 +228,11 @@
     874204
    ],
    "jp": "代議士{end}",
-   "en": "",
+   "en": "Politician{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,11 +242,11 @@
     874216
    ],
    "jp": "ＳＰ{end}",
-   "en": "",
+   "en": "Bodyguard{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -256,11 +256,11 @@
     874220
    ],
    "jp": "遊び人{end}",
-   "en": "",
+   "en": "Playgirl{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,11 +270,11 @@
     874224
    ],
    "jp": "魔戦士{end}",
-   "en": "",
+   "en": "Battle Mage{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -284,11 +284,11 @@
     874228
    ],
    "jp": "警　官{end}",
-   "en": "",
+   "en": "Policeman{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -298,11 +298,11 @@
     874240
    ],
    "jp": "司　祭{end}",
-   "en": "",
+   "en": "Priestess{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,11 +312,11 @@
     874252
    ],
    "jp": "竜騎士{end}",
-   "en": "",
+   "en": "Dragoon{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -326,11 +326,11 @@
     874264
    ],
    "jp": "姉さん{end}",
-   "en": "",
+   "en": "Boss Lady{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,11 +340,11 @@
     874268
    ],
    "jp": "竜戦士{end}",
-   "en": "",
+   "en": "Dragon Fighter{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -354,11 +354,11 @@
     874276
    ],
    "jp": "暴走族{end}",
-   "en": "",
+   "en": "Biker{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -368,11 +368,11 @@
     874292
    ],
    "jp": "呪術師{end}",
-   "en": "",
+   "en": "Hexer{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -382,11 +382,11 @@
     874304
    ],
    "jp": "米　屋{end}",
-   "en": "",
+   "en": "Rice Seller{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,11 +396,11 @@
     874312
    ],
    "jp": "賢　者{end}",
-   "en": "",
+   "en": "Sage{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -410,11 +410,11 @@
     874316
    ],
    "jp": "魔剣士{end}",
-   "en": "",
+   "en": "Spellblade{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -424,11 +424,11 @@
     874340
    ],
    "jp": "聖騎士{end}",
-   "en": "",
+   "en": "Holy Knight{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -438,11 +438,11 @@
     874344
    ],
    "jp": "地蔵{end}",
-   "en": "",
+   "en": "Jizo Statue{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -450,11 +450,11 @@
    "offset": 1050032,
    "ptr": [],
    "jp": "ど　く{end}",
-   "en": "",
+   "en": "Poison{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,11 +462,11 @@
    "offset": 1050040,
    "ptr": [],
    "jp": "盲　目{end}",
-   "en": "",
+   "en": "Blind{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -474,11 +474,11 @@
    "offset": 1050048,
    "ptr": [],
    "jp": "石　化{end}",
-   "en": "",
+   "en": "Stone{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
    "offset": 1050056,
    "ptr": [],
    "jp": "気　絶{end}",
-   "en": "",
+   "en": "Faint{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -498,11 +498,11 @@
    "offset": 1050064,
    "ptr": [],
    "jp": "恐　慌{end}",
-   "en": "",
+   "en": "Panic{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -510,11 +510,11 @@
    "offset": 1050072,
    "ptr": [],
    "jp": "不　安{end}",
-   "en": "",
+   "en": "Unease{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,11 +522,11 @@
    "offset": 1050080,
    "ptr": [],
    "jp": "ま　ひ{end}",
-   "en": "",
+   "en": "Stun{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -534,11 +534,11 @@
    "offset": 1050088,
    "ptr": [],
    "jp": "混　乱{end}",
-   "en": "",
+   "en": "Dazed{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,11 +546,11 @@
    "offset": 1050096,
    "ptr": [],
    "jp": "睡　眠{end}",
-   "en": "",
+   "en": "Asleep{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -558,11 +558,11 @@
    "offset": 1050104,
    "ptr": [],
    "jp": "ねむり{end}",
-   "en": "",
+   "en": "Sleep{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,11 +570,11 @@
    "offset": 1050112,
    "ptr": [],
    "jp": "しびれ{end}",
-   "en": "",
+   "en": "Numb{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,11 +597,11 @@
     874360
    ],
    "jp": "　床　{end}",
-   "en": "",
+   "en": "Floor{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -611,11 +611,11 @@
     874364
    ],
    "jp": "障害物{end}",
-   "en": "",
+   "en": "Block{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,11 +625,11 @@
     874368
    ],
    "jp": "石　像{end}",
-   "en": "",
+   "en": "Statue{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -639,11 +639,11 @@
     874372
    ],
    "jp": "魔法陣{end}",
-   "en": "",
+   "en": "Circle{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -653,11 +653,11 @@
     874376
    ],
    "jp": "荒れ地{end}",
-   "en": "",
+   "en": "Wastes{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -667,11 +667,11 @@
     874380
    ],
    "jp": "　岩　{end}",
-   "en": "",
+   "en": "Rock{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -681,11 +681,11 @@
     874384
    ],
    "jp": "　木　{end}",
-   "en": "",
+   "en": "Tree{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -695,11 +695,11 @@
     874388
    ],
    "jp": "草　地{end}",
-   "en": "",
+   "en": "Grass{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -709,11 +709,11 @@
     874392
    ],
    "jp": "遺　跡{end}",
-   "en": "",
+   "en": "Ruins{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -723,11 +723,11 @@
     874396
    ],
    "jp": "感圧機{end}",
-   "en": "",
+   "en": "Sensor{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,11 +737,11 @@
     874400
    ],
    "jp": "鉄　柵{end}",
-   "en": "",
+   "en": "Fence{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -751,11 +751,11 @@
     874404
    ],
    "jp": "　塔　{end}",
-   "en": "",
+   "en": "Tower{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,11 +765,11 @@
     874408
    ],
    "jp": "　道　{end}",
-   "en": "",
+   "en": "Road{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -779,11 +779,11 @@
     874412
    ],
    "jp": "岩　場{end}",
-   "en": "",
+   "en": "Crags{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,11 +793,11 @@
     874416
    ],
    "jp": "　川　{end}",
-   "en": "",
+   "en": "River{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,11 +807,11 @@
     874420
    ],
    "jp": "　橋　{end}",
-   "en": "",
+   "en": "Bridge{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -821,11 +821,11 @@
     874424
    ],
    "jp": "　海　{end}",
-   "en": "",
+   "en": "Sea{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -835,11 +835,11 @@
     874428
    ],
    "jp": "デッキ{end}",
-   "en": "",
+   "en": "Deck{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -849,11 +849,11 @@
     874432
    ],
    "jp": "　船　{end}",
-   "en": "",
+   "en": "Ship{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -863,11 +863,11 @@
     874436
    ],
    "jp": "積み荷{end}",
-   "en": "",
+   "en": "Cargo{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -877,11 +877,11 @@
     874440
    ],
    "jp": "屋　根{end}",
-   "en": "",
+   "en": "Roof{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,11 +891,11 @@
     874444
    ],
    "jp": "渡し板{end}",
-   "en": "",
+   "en": "Plank{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -905,11 +905,11 @@
     874448
    ],
    "jp": "建　物{end}",
-   "en": "",
+   "en": "House{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,11 +919,11 @@
     874452
    ],
    "jp": "石　畳{end}",
-   "en": "",
+   "en": "Paving{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,11 +933,11 @@
     874456
    ],
    "jp": "砂　地{end}",
-   "en": "",
+   "en": "Sand{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,11 +947,11 @@
     874460
    ],
    "jp": "台　座{end}",
-   "en": "",
+   "en": "Plinth{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -961,11 +961,11 @@
     874464
    ],
    "jp": "城　壁{end}",
-   "en": "",
+   "en": "Wall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -975,11 +975,11 @@
     874468
    ],
    "jp": "鉄　槌{end}",
-   "en": "",
+   "en": "Hammer{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -989,11 +989,11 @@
     874472
    ],
    "jp": "校　庭{end}",
-   "en": "",
+   "en": "Yard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,11 +1003,11 @@
     874476
    ],
    "jp": "屋　上{end}",
-   "en": "",
+   "en": "Roof{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,11 +1017,11 @@
     874480
    ],
    "jp": "地　蔵{end}",
-   "en": "",
+   "en": "Jizo{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1031,11 +1031,11 @@
     874484
    ],
    "jp": "本　堂{end}",
-   "en": "",
+   "en": "Temple{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,11 +1045,11 @@
     874488
    ],
    "jp": "手すり{end}",
-   "en": "",
+   "en": "Rail{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1059,11 +1059,11 @@
     874492
    ],
    "jp": "境　内{end}",
-   "en": "",
+   "en": "Court{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1073,11 +1073,11 @@
     874496
    ],
    "jp": "朝礼台{end}",
-   "en": "",
+   "en": "Podium{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1087,11 +1087,11 @@
     874500
    ],
    "jp": "銅　像{end}",
-   "en": "",
+   "en": "Statue{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,11 +1101,11 @@
     874504
    ],
    "jp": "花　壇{end}",
-   "en": "",
+   "en": "Garden{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1115,11 +1115,11 @@
     874508
    ],
    "jp": "ゴール{end}",
-   "en": "",
+   "en": "Goal{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,11 +1129,11 @@
     874512
    ],
    "jp": "道　路{end}",
-   "en": "",
+   "en": "Street{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1143,11 +1143,11 @@
     874516
    ],
    "jp": "歩　道{end}",
-   "en": "",
+   "en": "Walk{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,11 +1157,11 @@
     874520
    ],
    "jp": "噴　水{end}",
-   "en": "",
+   "en": "Fount{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1171,11 +1171,11 @@
     874524
    ],
    "jp": "タイル{end}",
-   "en": "",
+   "en": "Tile{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1185,11 +1185,11 @@
     874528
    ],
    "jp": "イ　ス{end}",
-   "en": "",
+   "en": "Chair{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,11 +1199,11 @@
     874532
    ],
    "jp": "　机　{end}",
-   "en": "",
+   "en": "Desk{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1213,11 +1213,11 @@
     874536
    ],
    "jp": "　机　{end}",
-   "en": "",
+   "en": "Desk{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,11 +1227,11 @@
     874540
    ],
    "jp": "ケース{end}",
-   "en": "",
+   "en": "Case{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1241,11 +1241,11 @@
     874544
    ],
    "jp": "鞍　馬{end}",
-   "en": "",
+   "en": "Horse{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1255,11 +1255,11 @@
     874548
    ],
    "jp": "踏み台{end}",
-   "en": "",
+   "en": "Board{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1269,11 +1269,11 @@
     874552
    ],
    "jp": "マット{end}",
-   "en": "",
+   "en": "Mat{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,11 +1283,11 @@
     874556
    ],
    "jp": "平均台{end}",
-   "en": "",
+   "en": "Beam{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1297,11 +1297,11 @@
     874560
    ],
    "jp": "飛び箱{end}",
-   "en": "",
+   "en": "Vault{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,11 +1311,11 @@
     874564
    ],
    "jp": "はしご{end}",
-   "en": "",
+   "en": "Ladder{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1325,11 +1325,11 @@
     874568
    ],
    "jp": "演　壇{end}",
-   "en": "",
+   "en": "Podium{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,11 +1339,11 @@
     874572
    ],
    "jp": "座　席{end}",
-   "en": "",
+   "en": "Seat{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,11 +1353,11 @@
     874576
    ],
    "jp": "足　場{end}",
-   "en": "",
+   "en": "Ledge{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1367,11 +1367,11 @@
     874580
    ],
    "jp": "鋼　材{end}",
-   "en": "",
+   "en": "Steel{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1381,11 +1381,11 @@
     874584
    ],
    "jp": "　穴　{end}",
-   "en": "",
+   "en": "Hole{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1395,11 +1395,11 @@
     874588
    ],
    "jp": "赤　土{end}",
-   "en": "",
+   "en": "Clay{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1409,11 +1409,11 @@
     874592
    ],
    "jp": "重　機{end}",
-   "en": "",
+   "en": "Digger{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,11 +1423,11 @@
     874596
    ],
    "jp": "　台　{end}",
-   "en": "",
+   "en": "Stand{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,11 +1437,11 @@
     874600
    ],
    "jp": "大　岩{end}",
-   "en": "",
+   "en": "Rock{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1451,11 +1451,11 @@
     874604
    ],
    "jp": "バス停{end}",
-   "en": "",
+   "en": "Bus{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1465,11 +1465,11 @@
     874608
    ],
    "jp": "植込み{end}",
-   "en": "",
+   "en": "Hedge{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1479,11 +1479,11 @@
     874612
    ],
    "jp": "ガード{end}",
-   "en": "",
+   "en": "Guard{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,11 +1493,11 @@
     874616
    ],
    "jp": "地　面{end}",
-   "en": "",
+   "en": "Ground{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,11 +1507,11 @@
     874620
    ],
    "jp": "　壁　{end}",
-   "en": "",
+   "en": "Wall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1521,11 +1521,11 @@
     874624
    ],
    "jp": "　芝　{end}",
-   "en": "",
+   "en": "Lawn{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1535,11 +1535,11 @@
     874628
    ],
    "jp": "街　灯{end}",
-   "en": "",
+   "en": "Lamp{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1549,11 +1549,11 @@
     874632
    ],
    "jp": "車止め{end}",
-   "en": "",
+   "en": "Post{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1563,11 +1563,11 @@
     874636
    ],
    "jp": "　門　{end}",
-   "en": "",
+   "en": "Gate{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1577,11 +1577,11 @@
     874640
    ],
    "jp": "警備室{end}",
-   "en": "",
+   "en": "Booth{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1591,11 +1591,11 @@
     874644
    ],
    "jp": "防犯窓{end}",
-   "en": "",
+   "en": "Window{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1605,11 +1605,11 @@
     874648
    ],
    "jp": "線　路{end}",
-   "en": "",
+   "en": "Tracks{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1619,11 +1619,11 @@
     874652
    ],
    "jp": "地下鉄{end}",
-   "en": "",
+   "en": "Subway{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1633,11 +1633,11 @@
     874656
    ],
    "jp": "信　号{end}",
-   "en": "",
+   "en": "Signal{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,11 +1647,11 @@
     874660
    ],
    "jp": "列車止{end}",
-   "en": "",
+   "en": "Buffer{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,11 +1661,11 @@
     874664
    ],
    "jp": "通　路{end}",
-   "en": "",
+   "en": "Aisle{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,11 +1675,11 @@
     874668
    ],
    "jp": "　車　{end}",
-   "en": "",
+   "en": "Car{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1689,11 +1689,11 @@
     874672
    ],
    "jp": "もやい{end}",
-   "en": "",
+   "en": "Mohai{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1703,11 +1703,11 @@
     874676
    ],
    "jp": "官　邸{end}",
-   "en": "",
+   "en": "Estate{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1717,11 +1717,11 @@
     874680
    ],
    "jp": "岩　肌{end}",
-   "en": "",
+   "en": "Cliff{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1731,11 +1731,11 @@
     874684
    ],
    "jp": "貨　物{end}",
-   "en": "",
+   "en": "Cargo{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1745,11 +1745,11 @@
     874688
    ],
    "jp": "倉　庫{end}",
-   "en": "",
+   "en": "Depot{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1759,11 +1759,11 @@
     874692
    ],
    "jp": "看　板{end}",
-   "en": "",
+   "en": "Sign{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1773,11 +1773,11 @@
     874696
    ],
    "jp": "遺　跡{end}",
-   "en": "",
+   "en": "Ruins{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1787,11 +1787,11 @@
     874700
    ],
    "jp": "　台　{end}",
-   "en": "",
+   "en": "Stand{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1801,11 +1801,11 @@
     874704
    ],
    "jp": "埠　頭{end}",
-   "en": "",
+   "en": "Wharf{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,11 +1815,11 @@
     874708
    ],
    "jp": "石　垣{end}",
-   "en": "",
+   "en": "Wall{end}",
    "max": 7,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,11 +1827,11 @@
    "offset": 1050836,
    "ptr": [],
    "jp": "決定{end}",
-   "en": "",
+   "en": "OK{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1851,11 +1851,11 @@
    "offset": 1050852,
    "ptr": [],
    "jp": "宝珠{end}",
-   "en": "",
+   "en": "Orb{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1863,11 +1863,11 @@
    "offset": 1050860,
    "ptr": [],
    "jp": "章{end}",
-   "en": "",
+   "en": "Ch.{end}",
    "max": 3,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1875,11 +1875,11 @@
    "offset": 1050864,
    "ptr": [],
    "jp": "前編{end}",
-   "en": "",
+   "en": "Part 1{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,11 +1887,11 @@
    "offset": 1050872,
    "ptr": [],
    "jp": "後編{end}",
-   "en": "",
+   "en": "Part 2{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1899,11 +1899,11 @@
    "offset": 1050880,
    "ptr": [],
    "jp": "陸上{end}",
-   "en": "",
+   "en": "Land{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1911,11 +1911,11 @@
    "offset": 1050888,
    "ptr": [],
    "jp": "霊的{end}",
-   "en": "",
+   "en": "Soul{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1923,11 +1923,11 @@
    "offset": 1050896,
    "ptr": [],
    "jp": "忍者{end}",
-   "en": "",
+   "en": "Ninja{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,11 +1935,11 @@
    "offset": 1050904,
    "ptr": [],
    "jp": "水中{end}",
-   "en": "",
+   "en": "Water{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,11 +1947,11 @@
    "offset": 1050912,
    "ptr": [],
    "jp": "低空{end}",
-   "en": "",
+   "en": "Low{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1959,11 +1959,11 @@
    "offset": 1050920,
    "ptr": [],
    "jp": "高空{end}",
-   "en": "",
+   "en": "High{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1971,11 +1971,11 @@
    "offset": 1050928,
    "ptr": [],
    "jp": "あり{end}",
-   "en": "",
+   "en": "On{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1983,11 +1983,11 @@
    "offset": 1050936,
    "ptr": [],
    "jp": "なし{end}",
-   "en": "",
+   "en": "Off{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1995,11 +1995,11 @@
    "offset": 1050944,
    "ptr": [],
    "jp": "ＭＰ{end}",
-   "en": "",
+   "en": "MP{end}",
    "max": 5,
    "box": "data_uistrs",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

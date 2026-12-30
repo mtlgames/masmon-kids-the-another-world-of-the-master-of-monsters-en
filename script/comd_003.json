@@ -10,11 +10,11 @@
     8344
    ],
    "jp": "{portrait:06}なんだにゃ？　今の奴？{end}",
-   "en": "",
+   "en": "{portrait:06}What was that guy, nya?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     8348
    ],
    "jp": "{portrait:02}・・・{nl}一応、エンケルの部下よ。{end}",
-   "en": "",
+   "en": "{portrait:02}...Enkel's underling.{nl}Technically.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     8352
    ],
    "jp": "{portrait:06}総動員だニャ。{end}",
-   "en": "",
+   "en": "{portrait:06}They're down to calling{nl}up everybody, nya.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     8356
    ],
    "jp": "{portrait:02}・・・{nl}そういう意味では、そうね、{nl}急ぎましょう。{end}",
-   "en": "",
+   "en": "{portrait:02}...In that sense, I suppose{nl}they are. Let's hurry.{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     8360
    ],
    "jp": "{portrait:04}ニャ！{end}",
-   "en": "",
+   "en": "{portrait:04}Nya!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

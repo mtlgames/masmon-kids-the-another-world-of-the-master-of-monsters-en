@@ -8,11 +8,11 @@
     988296
    ],
    "jp": "グレムリン{end}",
-   "en": "",
+   "en": "Gremlin{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     988320
    ],
    "jp": "マジシャン{end}",
-   "en": "",
+   "en": "Magician{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     988344
    ],
    "jp": "ゴースト{end}",
-   "en": "",
+   "en": "Ghost{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     988368
    ],
    "jp": "シャーマン{end}",
-   "en": "",
+   "en": "Shaman{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     988392
    ],
    "jp": "スケルトン{end}",
-   "en": "",
+   "en": "Skeleton{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     988440
    ],
    "jp": "バーバリアン{end}",
-   "en": "",
+   "en": "Barbarian{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     988512
    ],
    "jp": "バンシー{end}",
-   "en": "",
+   "en": "Banshee{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     988608
    ],
    "jp": "ガーゴイル{end}",
-   "en": "",
+   "en": "Gargoyle{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     988632
    ],
    "jp": "シャドウ{end}",
-   "en": "",
+   "en": "Shadow{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     988656
    ],
    "jp": "リザードマン{end}",
-   "en": "",
+   "en": "Lizardman{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     988680
    ],
    "jp": "バーサーカー{end}",
-   "en": "",
+   "en": "Berserker{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     988704
    ],
    "jp": "ハーピー{end}",
-   "en": "",
+   "en": "Harpy{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     988728
    ],
    "jp": "ヘルハウンド{end}",
-   "en": "",
+   "en": "Hellhound{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     988752
    ],
    "jp": "ファイアーバード{end}",
-   "en": "",
+   "en": "Firebird{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     988776
    ],
    "jp": "サンダーバード{end}",
-   "en": "",
+   "en": "Thunderbird{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     988800
    ],
    "jp": "ワーウルフ{end}",
-   "en": "",
+   "en": "Werewolf{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     988824
    ],
    "jp": "サラマンダー{end}",
-   "en": "",
+   "en": "Salamander{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     988848
    ],
    "jp": "サーペント{end}",
-   "en": "",
+   "en": "Serpent{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     988872
    ],
    "jp": "バージェスト{end}",
-   "en": "",
+   "en": "Barghest{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     988896
    ],
    "jp": "ファントム{end}",
-   "en": "",
+   "en": "Phantom{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     988920
    ],
    "jp": "コカトリス{end}",
-   "en": "",
+   "en": "Cockatrice{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     988944
    ],
    "jp": "オクトパス{end}",
-   "en": "",
+   "en": "Octopus{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     988992
    ],
    "jp": "デーモン{end}",
-   "en": "",
+   "en": "Demon{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,11 +330,11 @@
     989016
    ],
    "jp": "ヴァンパイア{end}",
-   "en": "",
+   "en": "Vampire{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,11 +344,11 @@
     989040
    ],
    "jp": "ニンジャ{end}",
-   "en": "",
+   "en": "Ninja{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,11 +358,11 @@
     989064
    ],
    "jp": "スライム{end}",
-   "en": "",
+   "en": "Slime{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,11 +372,11 @@
     989088
    ],
    "jp": "アシュラ{end}",
-   "en": "",
+   "en": "Asura{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,11 +386,11 @@
     989112
    ],
    "jp": "サッキュバス{end}",
-   "en": "",
+   "en": "Succubus{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,11 +400,11 @@
     989136
    ],
    "jp": "テンタクルス{end}",
-   "en": "",
+   "en": "Tentacles{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,11 +414,11 @@
     989160
    ],
    "jp": "デスナイト{end}",
-   "en": "",
+   "en": "Death Knight{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,11 +429,11 @@
     991920
    ],
    "jp": "ファイアドラゴン{end}",
-   "en": "",
+   "en": "Fire Dragon{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -443,11 +443,11 @@
     989208
    ],
    "jp": "ウィザード{end}",
-   "en": "",
+   "en": "Wizard{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -457,11 +457,11 @@
     989232
    ],
    "jp": "スペクター{end}",
-   "en": "",
+   "en": "Specter{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -471,11 +471,11 @@
     989256
    ],
    "jp": "ダークエルフ{end}",
-   "en": "",
+   "en": "Dark Elf{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -485,11 +485,11 @@
     989280
    ],
    "jp": "ケルベロス{end}",
-   "en": "",
+   "en": "Cerberus{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -499,11 +499,11 @@
     989304
    ],
    "jp": "ダークレイス{end}",
-   "en": "",
+   "en": "Dark Wraith{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -513,11 +513,11 @@
     989328
    ],
    "jp": "レッサーデーモン{end}",
-   "en": "",
+   "en": "Lesser Demon{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -527,11 +527,11 @@
     989352
    ],
    "jp": "ソーサラー{end}",
-   "en": "",
+   "en": "Sorcerer{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -541,11 +541,11 @@
     989376
    ],
    "jp": "フェニックス{end}",
-   "en": "",
+   "en": "Phoenix{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,11 +555,11 @@
     989400
    ],
    "jp": "デストロイヤー{end}",
-   "en": "",
+   "en": "Destroyer{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -569,11 +569,11 @@
     989424
    ],
    "jp": "クラーケン{end}",
-   "en": "",
+   "en": "Kraken{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,11 +583,11 @@
     989448
    ],
    "jp": "デスドラゴン{end}",
-   "en": "",
+   "en": "Death Dragon{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,11 +597,11 @@
     989472
    ],
    "jp": "グレートデーモン{end}",
-   "en": "",
+   "en": "Great Demon{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -611,11 +611,11 @@
     989496
    ],
    "jp": "ハイウィザード{end}",
-   "en": "",
+   "en": "High Wizard{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,11 +625,11 @@
     989520
    ],
    "jp": "デスダークエルフ{end}",
-   "en": "",
+   "en": "Death Dark Elf{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -639,11 +639,11 @@
     989544
    ],
    "jp": "リッチー{end}",
-   "en": "",
+   "en": "Lich{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -653,11 +653,11 @@
     989568
    ],
    "jp": "ティアマット{end}",
-   "en": "",
+   "en": "Tiamat{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -667,11 +667,11 @@
     989592
    ],
    "jp": "ルシフェル{end}",
-   "en": "",
+   "en": "Lucifer{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -681,11 +681,11 @@
     989616
    ],
    "jp": "シスター{end}",
-   "en": "",
+   "en": "Sister{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -695,11 +695,11 @@
     989640
    ],
    "jp": "ユニコーン{end}",
-   "en": "",
+   "en": "Unicorn{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -709,11 +709,11 @@
     989664
    ],
    "jp": "アマゾネス{end}",
-   "en": "",
+   "en": "Amazoness{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -723,11 +723,11 @@
     989688
    ],
    "jp": "マーメイド{end}",
-   "en": "",
+   "en": "Mermaid{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,11 +737,11 @@
     989712
    ],
    "jp": "フェアリー{end}",
-   "en": "",
+   "en": "Fairy{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -751,11 +751,11 @@
     989736
    ],
    "jp": "ピクシー{end}",
-   "en": "",
+   "en": "Pixie{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,11 +765,11 @@
     989760
    ],
    "jp": "ウィッチ{end}",
-   "en": "",
+   "en": "Witch{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -779,11 +779,11 @@
     989784
    ],
    "jp": "ペガサス{end}",
-   "en": "",
+   "en": "Pegasus{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,11 +793,11 @@
     989808
    ],
    "jp": "メガロドン{end}",
-   "en": "",
+   "en": "Megalodon{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,11 +807,11 @@
     989856
    ],
    "jp": "プリースト{end}",
-   "en": "",
+   "en": "Priest{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -821,11 +821,11 @@
     989880
    ],
    "jp": "エンジェル{end}",
-   "en": "",
+   "en": "Angel{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -835,11 +835,11 @@
     989952
    ],
    "jp": "プリーステス{end}",
-   "en": "",
+   "en": "Priestess{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -849,11 +849,11 @@
     989976
    ],
    "jp": "ソルジャー{end}",
-   "en": "",
+   "en": "Soldier{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -863,11 +863,11 @@
     990000
    ],
    "jp": "ファイター{end}",
-   "en": "",
+   "en": "Fighter{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -877,11 +877,11 @@
     990072
    ],
    "jp": "ネレイド{end}",
-   "en": "",
+   "en": "Nereid{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,11 +891,11 @@
     990096
    ],
    "jp": "シルファー{end}",
-   "en": "",
+   "en": "Sylpher{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -905,11 +905,11 @@
     990120
    ],
    "jp": "ハイエルフ{end}",
-   "en": "",
+   "en": "High Elf{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,11 +919,11 @@
     990144
    ],
    "jp": "ドラゴネア{end}",
-   "en": "",
+   "en": "Dragonair{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,11 +933,11 @@
     990216
    ],
    "jp": "グリフォン{end}",
-   "en": "",
+   "en": "Griffon{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -947,11 +947,11 @@
     990240
    ],
    "jp": "スプライト{end}",
-   "en": "",
+   "en": "Sprite{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -961,11 +961,11 @@
     990264
    ],
    "jp": "レディナイト{end}",
-   "en": "",
+   "en": "Lady Knight{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -975,11 +975,11 @@
     990288
    ],
    "jp": "ゴーレム{end}",
-   "en": "",
+   "en": "Golem{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -989,11 +989,11 @@
     990312
    ],
    "jp": "ケルビム{end}",
-   "en": "",
+   "en": "Cherubim{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,11 +1003,11 @@
     990336
    ],
    "jp": "ミスティック{end}",
-   "en": "",
+   "en": "Mystic{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,11 +1017,11 @@
     990360
    ],
    "jp": "エンジェルナイト{end}",
-   "en": "",
+   "en": "Angel Knight{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1031,11 +1031,11 @@
     990384
    ],
    "jp": "セイレーン{end}",
-   "en": "",
+   "en": "Siren{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,11 +1045,11 @@
     990432
    ],
    "jp": "ソードマン{end}",
-   "en": "",
+   "en": "Swordsman{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1059,11 +1059,11 @@
     990456
    ],
    "jp": "クレリック{end}",
-   "en": "",
+   "en": "Cleric{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1073,11 +1073,11 @@
     990480
    ],
    "jp": "パラディン{end}",
-   "en": "",
+   "en": "Paladin{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1087,11 +1087,11 @@
     990504
    ],
    "jp": "セラフィム{end}",
-   "en": "",
+   "en": "Seraphim{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,11 +1101,11 @@
     990528
    ],
    "jp": "イーフリート{end}",
-   "en": "",
+   "en": "Ifrit{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1115,11 +1115,11 @@
     990552
    ],
    "jp": "リンドブルム{end}",
-   "en": "",
+   "en": "Lindwurm{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,11 +1129,11 @@
     990576
    ],
    "jp": "ヤマタノオロチ{end}",
-   "en": "",
+   "en": "Yamata-no-Orochi{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1143,11 +1143,11 @@
     990600
    ],
    "jp": "エルフロード{end}",
-   "en": "",
+   "en": "Elf Lord{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,11 +1157,11 @@
     990624
    ],
    "jp": "ドラゴンスレイ{end}",
-   "en": "",
+   "en": "Dragon Slayer{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1171,11 +1171,11 @@
     990648
    ],
    "jp": "ワルキューレ{end}",
-   "en": "",
+   "en": "Valkyrie{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1185,11 +1185,11 @@
     990672
    ],
    "jp": "サムライ{end}",
-   "en": "",
+   "en": "Samurai{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,11 +1199,11 @@
     990720
    ],
    "jp": "アークエンジェル{end}",
-   "en": "",
+   "en": "Archangel{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1213,11 +1213,11 @@
     990744
    ],
    "jp": "ドラゴンナイト{end}",
-   "en": "",
+   "en": "Dragon Knight{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,11 +1227,11 @@
     990768
    ],
    "jp": "フレイア{end}",
-   "en": "",
+   "en": "Freya{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1241,11 +1241,11 @@
     990792
    ],
    "jp": "マスターエルフ{end}",
-   "en": "",
+   "en": "Master Elf{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1255,11 +1255,11 @@
     990840
    ],
    "jp": "エニシェント{end}",
-   "en": "",
+   "en": "Ancient{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1269,11 +1269,11 @@
     990864
    ],
    "jp": "ビショップ{end}",
-   "en": "",
+   "en": "Bishop{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,11 +1283,11 @@
     990888
    ],
    "jp": "ミカエル{end}",
-   "en": "",
+   "en": "Michael{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1297,11 +1297,11 @@
     990912
    ],
    "jp": "ティエンロン{end}",
-   "en": "",
+   "en": "Tianlong{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,11 +1311,11 @@
     990936
    ],
    "jp": "コボルト{end}",
-   "en": "",
+   "en": "Kobold{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1325,11 +1325,11 @@
     990960
    ],
    "jp": "ゴブリン{end}",
-   "en": "",
+   "en": "Goblin{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,11 +1339,11 @@
     990984
    ],
    "jp": "トロール{end}",
-   "en": "",
+   "en": "Troll{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,11 +1353,11 @@
     991008
    ],
    "jp": "ペリュトン{end}",
-   "en": "",
+   "en": "Peryton{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1367,11 +1367,11 @@
     991032
    ],
    "jp": "ワイアーム{end}",
-   "en": "",
+   "en": "Wyrm{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1381,11 +1381,11 @@
     991056
    ],
    "jp": "ミノタウロス{end}",
-   "en": "",
+   "en": "Minotaur{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1395,11 +1395,11 @@
     991104
    ],
    "jp": "バスタークラブ{end}",
-   "en": "",
+   "en": "Buster Crab{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1409,11 +1409,11 @@
     991128
    ],
    "jp": "ワイバーン{end}",
-   "en": "",
+   "en": "Wyvern{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,11 +1423,11 @@
     991152
    ],
    "jp": "ジャイアント{end}",
-   "en": "",
+   "en": "Giant{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,11 +1437,11 @@
     991176
    ],
    "jp": "サイクロプス{end}",
-   "en": "",
+   "en": "Cyclops{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1451,11 +1451,11 @@
     991200
    ],
    "jp": "シードラゴン{end}",
-   "en": "",
+   "en": "Sea Dragon{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1465,11 +1465,11 @@
     991224
    ],
    "jp": "フロストギガース{end}",
-   "en": "",
+   "en": "Frost Gigas{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1479,11 +1479,11 @@
     991272
    ],
    "jp": "マンティコア{end}",
-   "en": "",
+   "en": "Manticore{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,11 +1493,11 @@
     991296
    ],
    "jp": "ピポグリフォン{end}",
-   "en": "",
+   "en": "Hippogriff{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,11 +1507,11 @@
     991344
    ],
    "jp": "アイスコロサス{end}",
-   "en": "",
+   "en": "Ice Colossus{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1521,11 +1521,11 @@
     991368
    ],
    "jp": "コロサス{end}",
-   "en": "",
+   "en": "Colossus{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1535,11 +1535,11 @@
     991392
    ],
    "jp": "リバイアサン{end}",
-   "en": "",
+   "en": "Leviathan{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1549,11 +1549,11 @@
     991416
    ],
    "jp": "バハムート{end}",
-   "en": "",
+   "en": "Bahamut{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1563,11 +1563,11 @@
     991440
    ],
    "jp": "スフィンクス{end}",
-   "en": "",
+   "en": "Sphinx{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1577,11 +1577,11 @@
     991464
    ],
    "jp": "キングドラゴン{end}",
-   "en": "",
+   "en": "King Dragon{end}",
    "max": 15,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1591,11 +1591,11 @@
     991488
    ],
    "jp": "からす天狗{end}",
-   "en": "",
+   "en": "Karasu Tengu{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1605,11 +1605,11 @@
     991536
    ],
    "jp": "油すまし{end}",
-   "en": "",
+   "en": "Abura-sumashi{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1619,11 +1619,11 @@
     991560
    ],
    "jp": "アスタロト{end}",
-   "en": "",
+   "en": "Astaroth{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1633,11 +1633,11 @@
     991584
    ],
    "jp": "ウィルオウィスプ{end}",
-   "en": "",
+   "en": "Will-o'-Wisp{end}",
    "max": 17,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,11 +1647,11 @@
     991608
    ],
    "jp": "ガルーダ{end}",
-   "en": "",
+   "en": "Garuda{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,11 +1661,11 @@
     991680
    ],
    "jp": "バシリスク{end}",
-   "en": "",
+   "en": "Basilisk{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1675,11 +1675,11 @@
     991704
    ],
    "jp": "ハヌマーン{end}",
-   "en": "",
+   "en": "Hanuman{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1689,11 +1689,11 @@
     991728
    ],
    "jp": "バフォメット{end}",
-   "en": "",
+   "en": "Baphomet{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1703,11 +1703,11 @@
     991752
    ],
    "jp": "バルログ{end}",
-   "en": "",
+   "en": "Balrog{end}",
    "max": 9,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1717,11 +1717,11 @@
     991776
    ],
    "jp": "フォカロル{end}",
-   "en": "",
+   "en": "Focalor{end}",
    "max": 11,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1731,11 +1731,11 @@
     991800
    ],
    "jp": "ポリュペモス{end}",
-   "en": "",
+   "en": "Polyphemus{end}",
    "max": 13,
    "box": "data_monsters",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     164696
    ],
    "jp": "{portrait:0A}何じゃ？！{end}",
-   "en": "",
+   "en": "{portrait:0A}What is this!?{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     164700
    ],
    "jp": "{portrait:01}デューン！！{end}",
-   "en": "",
+   "en": "{portrait:01}Dune!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     164704
    ],
    "jp": "{portrait:07}カイリ殿、{nl}お待ちしておりました。{page}今こそ、賢者の与し時・・・。{nl}カイリ殿、{nl}下がってください！{end}",
-   "en": "",
+   "en": "{portrait:07}Kairi-dono, I have{nl}been waiting for you.{page}The time has come for{nl}the Sage to lend his{nl}aid... Kairi-dono,{nl}please stand back!{end}",
    "max": 95,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     164708
    ],
    "jp": "{portrait:00}デューン！{nl}あれは、アグネラでは！{end}",
-   "en": "",
+   "en": "{portrait:00}Dune! But that's Agnera!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     164712
    ],
    "jp": "{portrait:07}判っております。ガルードは{nl}鉄槌の魔力の渦に巻き込まれ{nl}たのを良いことに、{page}非物質状態でアグネラに同化{nl}したのでしょう。{end}",
-   "en": "",
+   "en": "{portrait:07}I am aware. Garude took{nl}advantage of being{nl}swept into the vortex{nl}of the Hammer's magic.{page}I believe he merged{nl}with Agnera in an{nl}immaterial state.{end}",
    "max": 119,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     164716
    ],
    "jp": "{portrait:04}小賢しい！{nl}青二才に何が出来るかっ！！{nl}我が力、思い知らせてやる！！{end}",
-   "en": "",
+   "en": "{portrait:04}Impudence! What can a{nl}mere greenhorn do!!{nl}You shall learn the{nl}might that is mine!!{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera(Garude)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     164720
    ],
    "jp": "{portrait:07}元とはいえ、呪文審議委員会{nl}の長老ともあろう者が、賢者{nl}隠棲の聖地で、古代呪文が無{nl}効化されることを{page}お忘れですか？！{end}",
-   "en": "",
+   "en": "{portrait:07}You were once an elder of{nl}the Spell Council. Can you{nl}of all people have forgotten{page}that ancient spells are{nl}nullified in the holy land{nl}of the Sage's seclusion!?{end}",
    "max": 117,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     164724
    ],
    "jp": "{portrait:02}・・・クッ！！{end}",
-   "en": "",
+   "en": "{portrait:02}...Kh!!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     164728
    ],
    "jp": "{portrait:07}それでは・・・。{end}",
-   "en": "",
+   "en": "{portrait:07}Now, then...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     164732
    ],
    "jp": "{portrait:08}等しき者、正しき者、聖なる{nl}姿を映す鏡、真なる姿をその{nl}天秤にて諮れ！！{end}",
-   "en": "",
+   "en": "{portrait:08}O mirror, fair and just,{nl}that reflects the holy{nl}form, weigh the true{nl}form upon your scales!!{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     164736
    ],
    "jp": "{portrait:00}アグネラ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Agnera!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     164740
    ],
    "jp": "{portrait:02}カイリ！！{page}{emotion:0207}ガルード！！{nl}よくもこの俺の体で好き放題{nl}してくれたな！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kairi!!{page}{emotion:0207}Garude!! You think you can{nl}just take over my body and{nl}do whatever you want!?{end}",
    "max": 73,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     164744
    ],
    "jp": "{portrait:00}ガルード、{nl}これであなたの始めた謀略も{nl}終わりね！{end}",
-   "en": "",
+   "en": "{portrait:00}Garude, this is the end{nl}of the plot you started!{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     164748
    ],
    "jp": "{portrait:09}カイリ殿、{nl}共に戦わせていただきます！！{end}",
-   "en": "",
+   "en": "{portrait:09}Kairi-dono, allow me to{nl}fight at your side!!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     164752
    ],
    "jp": "{portrait:0B}面白い！{nl}木っ端ども、ここを真・魔法{nl}世界の聖地にしてくれるわ！！{end}",
-   "en": "",
+   "en": "{portrait:0B}How amusing! You miserable{nl}wretches! I shall make this{nl}place the holy land of the{nl}True World of Magic!!{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   }
  ]

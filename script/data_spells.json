@@ -8,11 +8,11 @@
     1005296
    ],
    "jp": "フレイムアロー{end}",
-   "en": "",
+   "en": "Flame Arrow{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     1005308
    ],
    "jp": "サンダーシャワー{end}",
-   "en": "",
+   "en": "Thunder Shower{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     1005320
    ],
    "jp": "ライトニング{end}",
-   "en": "",
+   "en": "Lightning{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     1005332
    ],
    "jp": "デスライトニング{end}",
-   "en": "",
+   "en": "Death Lightning{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     1005344
    ],
    "jp": "サンダーアロー{end}",
-   "en": "",
+   "en": "Thunder Arrow{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     1005356
    ],
    "jp": "サンダーカノン{end}",
-   "en": "",
+   "en": "Thunder Cannon{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     1005368
    ],
    "jp": "ポイゾニックバブル{end}",
-   "en": "",
+   "en": "Poisonic Bubble{end}",
    "max": 19,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     1005380
    ],
    "jp": "アイススピア{end}",
-   "en": "",
+   "en": "Ice Spear{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     1005392
    ],
    "jp": "アイスニードル{end}",
-   "en": "",
+   "en": "Ice Needle{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     1005404
    ],
    "jp": "アイスヴァルカン{end}",
-   "en": "",
+   "en": "Ice Vulcan{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     1005416
    ],
    "jp": "アブソリュート０{end}",
-   "en": "",
+   "en": "Absolute 0{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     1005428
    ],
    "jp": "ウッドスピア{end}",
-   "en": "",
+   "en": "Wood Spear{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     1005440
    ],
    "jp": "ソニックソード{end}",
-   "en": "",
+   "en": "Sonic Sword{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     1005452
    ],
    "jp": "ファイア{end}",
-   "en": "",
+   "en": "Fire{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     1005464
    ],
    "jp": "デスファイア{end}",
-   "en": "",
+   "en": "Death Fire{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     1005476
    ],
    "jp": "スタンウェッブ{end}",
-   "en": "",
+   "en": "Stun Web{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     1005488
    ],
    "jp": "コールド{end}",
-   "en": "",
+   "en": "Cold{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     1005500
    ],
    "jp": "マイナス２７５{end}",
-   "en": "",
+   "en": "Minus 275{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     1005512
    ],
    "jp": "アイスブラスト{end}",
-   "en": "",
+   "en": "Ice Blast{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     1005524
    ],
    "jp": "フリーズロア{end}",
-   "en": "",
+   "en": "Freeze Roar{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     1005536
    ],
    "jp": "フリーズ{end}",
-   "en": "",
+   "en": "Freeze{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     1005548
    ],
    "jp": "フリーズヘル{end}",
-   "en": "",
+   "en": "Freeze Hell{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     1005560
    ],
    "jp": "カマイタチ{end}",
-   "en": "",
+   "en": "Kamaitachi{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,11 +330,11 @@
     1005572
    ],
    "jp": "ダークマダー{end}",
-   "en": "",
+   "en": "Dark Matter{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,11 +344,11 @@
     1005584
    ],
    "jp": "ブリンク{end}",
-   "en": "",
+   "en": "Blink{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,11 +358,11 @@
     1005596
    ],
    "jp": "女神の吐息{end}",
-   "en": "",
+   "en": "Divine Breath{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,11 +372,11 @@
     1005608
    ],
    "jp": "チャーム{end}",
-   "en": "",
+   "en": "Charm{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,11 +386,11 @@
     1005620
    ],
    "jp": "チャームシード{end}",
-   "en": "",
+   "en": "Charm Seed{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,11 +400,11 @@
     1005632
    ],
    "jp": "フィットンチッド{end}",
-   "en": "",
+   "en": "Phytoncide{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,11 +414,11 @@
     1005644
    ],
    "jp": "スリープシード{end}",
-   "en": "",
+   "en": "Sleep Seed{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -428,11 +428,11 @@
     1005656
    ],
    "jp": "パラライズシード{end}",
-   "en": "",
+   "en": "Stun Seed{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -442,11 +442,11 @@
     1005668
    ],
    "jp": "ストーンフラワー{end}",
-   "en": "",
+   "en": "Stone Flower{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -456,11 +456,11 @@
     1005680
    ],
    "jp": "ヒーリング{end}",
-   "en": "",
+   "en": "Healing{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -470,11 +470,11 @@
     1005692
    ],
    "jp": "ホーリーキュア{end}",
-   "en": "",
+   "en": "Holy Cure{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,11 +484,11 @@
     1005704
    ],
    "jp": "トゥルーラブ{end}",
-   "en": "",
+   "en": "True Love{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -498,11 +498,11 @@
     1005716
    ],
    "jp": "ホーリーシールド{end}",
-   "en": "",
+   "en": "Holy Shield{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -512,11 +512,11 @@
     1005728
    ],
    "jp": "ヘルズシールド{end}",
-   "en": "",
+   "en": "Hell's Shield{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -526,11 +526,11 @@
     1005740
    ],
    "jp": "ホーリーベール{end}",
-   "en": "",
+   "en": "Holy Veil{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,11 +540,11 @@
     1005752
    ],
    "jp": "ダークベール{end}",
-   "en": "",
+   "en": "Dark Veil{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -554,11 +554,11 @@
     1005764
    ],
    "jp": "ホーリーライツ{end}",
-   "en": "",
+   "en": "Holy Lights{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,11 +568,11 @@
     1005776
    ],
    "jp": "ホーリークルセイダ{end}",
-   "en": "",
+   "en": "Holy Crusader{end}",
    "max": 19,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,11 +582,11 @@
     1005788
    ],
    "jp": "神の裁き{end}",
-   "en": "",
+   "en": "Divine Judgment{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,11 +596,11 @@
     1005800
    ],
    "jp": "ヒートショック{end}",
-   "en": "",
+   "en": "Heat Shock{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -610,11 +610,11 @@
     1005812
    ],
    "jp": "モエサカルゴウカ{end}",
-   "en": "",
+   "en": "Raging Hellfire{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -624,11 +624,11 @@
     1005824
    ],
    "jp": "地獄の火炎{end}",
-   "en": "",
+   "en": "Flames of Hell{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,11 +638,11 @@
     1005836
    ],
    "jp": "デスインパクト{end}",
-   "en": "",
+   "en": "Death Impact{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -652,11 +652,11 @@
     1005848
    ],
    "jp": "ヘルズフレイム{end}",
-   "en": "",
+   "en": "Hell's Flame{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -666,11 +666,11 @@
     1005872
    ],
    "jp": "アイスストーム{end}",
-   "en": "",
+   "en": "Ice Storm{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -680,11 +680,11 @@
     1005884
    ],
    "jp": "デスブリザード{end}",
-   "en": "",
+   "en": "Death Blizzard{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -694,11 +694,11 @@
     1005896
    ],
    "jp": "テラブリザード{end}",
-   "en": "",
+   "en": "Tera Blizzard{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -708,11 +708,11 @@
     1005908
    ],
    "jp": "サイクロン{end}",
-   "en": "",
+   "en": "Cyclone{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -722,11 +722,11 @@
     1005920
    ],
    "jp": "トルネード{end}",
-   "en": "",
+   "en": "Tornado{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -736,11 +736,11 @@
     1005932
    ],
    "jp": "デスウェーブ{end}",
-   "en": "",
+   "en": "Death Wave{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,11 +750,11 @@
     1005944
    ],
    "jp": "サイレン{end}",
-   "en": "",
+   "en": "Siren{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -764,11 +764,11 @@
     1005956
    ],
    "jp": "エクスクライム{end}",
-   "en": "",
+   "en": "Exclaim{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,11 +778,11 @@
     1005968
    ],
    "jp": "ヘブンズゲート{end}",
-   "en": "",
+   "en": "Heaven's Gate{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,11 +792,11 @@
     1005980
    ],
    "jp": "ショッククライ{end}",
-   "en": "",
+   "en": "Shock Cry{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -806,11 +806,11 @@
     1005992
    ],
    "jp": "フォレストペイン{end}",
-   "en": "",
+   "en": "Forest Pain{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -820,11 +820,11 @@
     1006004
    ],
    "jp": "シーペイン{end}",
-   "en": "",
+   "en": "Sea Pain{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,11 +834,11 @@
     1006016
    ],
    "jp": "アースペイン{end}",
-   "en": "",
+   "en": "Earth Pain{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -848,11 +848,11 @@
     1006028
    ],
    "jp": "ヒートブラスト{end}",
-   "en": "",
+   "en": "Heat Blast{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -862,11 +862,11 @@
     1006040
    ],
    "jp": "ファイアボール{end}",
-   "en": "",
+   "en": "Fireball{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -876,11 +876,11 @@
     1006052
    ],
    "jp": "フレイムウイング{end}",
-   "en": "",
+   "en": "Flame Wing{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -890,11 +890,11 @@
     1006064
    ],
    "jp": "ファイアストーム{end}",
-   "en": "",
+   "en": "Firestorm{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -904,11 +904,11 @@
     1006076
    ],
    "jp": "プラズマボール{end}",
-   "en": "",
+   "en": "Plasma Ball{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -918,11 +918,11 @@
     1006100
    ],
    "jp": "メガフレア{end}",
-   "en": "",
+   "en": "Mega Flare{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,11 +932,11 @@
     1006112
    ],
    "jp": "女神の涙{end}",
-   "en": "",
+   "en": "Divine Tears{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,11 +946,11 @@
     1006124
    ],
    "jp": "ギガライトニング{end}",
-   "en": "",
+   "en": "Giga Lightning{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,11 +960,11 @@
     1006136
    ],
    "jp": "サンダーウェーブ{end}",
-   "en": "",
+   "en": "Thunder Wave{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -974,11 +974,11 @@
     1006148
    ],
    "jp": "エナジードライブ{end}",
-   "en": "",
+   "en": "Energy Drive{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -988,11 +988,11 @@
     1006160
    ],
    "jp": "ストーンシャワ{end}",
-   "en": "",
+   "en": "Stone Shower{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,11 +1002,11 @@
     1006172
    ],
    "jp": "アースシェイク{end}",
-   "en": "",
+   "en": "Earthshake{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1016,11 +1016,11 @@
     1006184
    ],
    "jp": "アースクエイク{end}",
-   "en": "",
+   "en": "Earthquake{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1030,11 +1030,11 @@
     1006196
    ],
    "jp": "マグマフレイム{end}",
-   "en": "",
+   "en": "Magma Flame{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1044,11 +1044,11 @@
     1006208
    ],
    "jp": "ファイアウォール{end}",
-   "en": "",
+   "en": "Fire Wall{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1058,11 +1058,11 @@
     1006220
    ],
    "jp": "メルトダウン{end}",
-   "en": "",
+   "en": "Meltdown{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1072,11 +1072,11 @@
     1006232
    ],
    "jp": "グラヴィトン{end}",
-   "en": "",
+   "en": "Graviton{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1086,11 +1086,11 @@
     1006244
    ],
    "jp": "デスインフェルノ{end}",
-   "en": "",
+   "en": "Death Inferno{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,11 +1100,11 @@
     1006256
    ],
    "jp": "ダークディメジョン{end}",
-   "en": "",
+   "en": "Dark Dimension{end}",
    "max": 19,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,11 +1114,11 @@
     1006268
    ],
    "jp": "フレイムシャワー{end}",
-   "en": "",
+   "en": "Flame Shower{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1128,11 +1128,11 @@
     1006292
    ],
    "jp": "ダウンバースト{end}",
-   "en": "",
+   "en": "Downburst{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,11 +1142,11 @@
     1006304
    ],
    "jp": "マグニチュード９{end}",
-   "en": "",
+   "en": "Magnitude 9{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1156,11 +1156,11 @@
     1006316
    ],
    "jp": "セインツハンド{end}",
-   "en": "",
+   "en": "Saint's Hand{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1170,11 +1170,11 @@
     1006328
    ],
    "jp": "ミューズタッチ{end}",
-   "en": "",
+   "en": "Muse's Touch{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1184,11 +1184,11 @@
     1006340
    ],
    "jp": "ヘブンリーライツ{end}",
-   "en": "",
+   "en": "Heavenly Lights{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1198,11 +1198,11 @@
     1006352
    ],
    "jp": "移動魔法{end}",
-   "en": "",
+   "en": "Teleport{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,11 +1212,11 @@
     1006364
    ],
    "jp": "インスタントＳ{end}",
-   "en": "",
+   "en": "Instant Summon{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1226,11 +1226,11 @@
     1006376
    ],
    "jp": "死の炎の書{end}",
-   "en": "",
+   "en": "Deathfire Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1240,11 +1240,11 @@
     1006392
    ],
    "jp": "死の炎の書{end}",
-   "en": "",
+   "en": "Deathfire Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,11 +1254,11 @@
     1006408
    ],
    "jp": "死の炎の書{end}",
-   "en": "",
+   "en": "Deathfire Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1268,11 +1268,11 @@
     1006424
    ],
    "jp": "死の波の書{end}",
-   "en": "",
+   "en": "Deathwave Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1282,11 +1282,11 @@
     1006440
    ],
    "jp": "死の波の書{end}",
-   "en": "",
+   "en": "Deathwave Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1296,11 +1296,11 @@
     1006456
    ],
    "jp": "死の波の書{end}",
-   "en": "",
+   "en": "Deathwave Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1310,11 +1310,11 @@
     1006472
    ],
    "jp": "暗黒の霧の書{end}",
-   "en": "",
+   "en": "Dark Mist Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,11 +1324,11 @@
     1006488
    ],
    "jp": "暗黒の霧の書{end}",
-   "en": "",
+   "en": "Dark Mist Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1338,11 +1338,11 @@
     1006504
    ],
    "jp": "暗黒の霧の書{end}",
-   "en": "",
+   "en": "Dark Mist Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1352,11 +1352,11 @@
     1006520
    ],
    "jp": "悪魔の唾液の書{end}",
-   "en": "",
+   "en": "Demon Drool Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,11 +1366,11 @@
     1006536
    ],
    "jp": "悪魔の唾液の書{end}",
-   "en": "",
+   "en": "Demon Drool Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1380,11 +1380,11 @@
     1006552
    ],
    "jp": "悪魔の唾液の書{end}",
-   "en": "",
+   "en": "Demon Drool Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1394,11 +1394,11 @@
     1006568
    ],
    "jp": "暗黒の誘惑の書{end}",
-   "en": "",
+   "en": "Dark Lure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,11 +1408,11 @@
     1006584
    ],
    "jp": "暗黒の誘惑の書{end}",
-   "en": "",
+   "en": "Dark Lure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,11 +1422,11 @@
     1006600
    ],
    "jp": "暗黒の誘惑の書{end}",
-   "en": "",
+   "en": "Dark Lure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1436,11 +1436,11 @@
     1006616
    ],
    "jp": "死の衝撃の書{end}",
-   "en": "",
+   "en": "Deathblow Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1450,11 +1450,11 @@
     1006632
    ],
    "jp": "死の衝撃の書{end}",
-   "en": "",
+   "en": "Deathblow Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1464,11 +1464,11 @@
     1006648
    ],
    "jp": "死の衝撃の書{end}",
-   "en": "",
+   "en": "Deathblow Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1478,11 +1478,11 @@
     1006664
    ],
    "jp": "狂気の叫びの書{end}",
-   "en": "",
+   "en": "Mad Scream Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1492,11 +1492,11 @@
     1006680
    ],
    "jp": "狂気の叫びの書{end}",
-   "en": "",
+   "en": "Mad Scream Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1506,11 +1506,11 @@
     1006696
    ],
    "jp": "狂気の叫びの書{end}",
-   "en": "",
+   "en": "Mad Scream Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1520,11 +1520,11 @@
     1006712
    ],
    "jp": "地獄の火炎の書{end}",
-   "en": "",
+   "en": "Hellfire Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1534,11 +1534,11 @@
     1006728
    ],
    "jp": "地獄の火炎の書{end}",
-   "en": "",
+   "en": "Hellfire Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1548,11 +1548,11 @@
     1006744
    ],
    "jp": "地獄の火炎の書{end}",
-   "en": "",
+   "en": "Hellfire Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,11 +1562,11 @@
     1006760
    ],
    "jp": "地獄の雷の書{end}",
-   "en": "",
+   "en": "Hellbolt Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1576,11 +1576,11 @@
     1006776
    ],
    "jp": "地獄の雷の書{end}",
-   "en": "",
+   "en": "Hellbolt Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1590,11 +1590,11 @@
     1006792
    ],
    "jp": "魔界の歪みの書{end}",
-   "en": "",
+   "en": "Hell Rift Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1604,11 +1604,11 @@
     1006808
    ],
    "jp": "魔界の歪みの書{end}",
-   "en": "",
+   "en": "Hell Rift Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1618,11 +1618,11 @@
     1006824
    ],
    "jp": "魔界の歪みの書{end}",
-   "en": "",
+   "en": "Hell Rift Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,11 +1632,11 @@
     1006840
    ],
    "jp": "地獄の書{end}",
-   "en": "",
+   "en": "Hell Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1646,11 +1646,11 @@
     1006856
    ],
    "jp": "地獄の書{end}",
-   "en": "",
+   "en": "Hell Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1660,11 +1660,11 @@
     1006872
    ],
    "jp": "地獄の書{end}",
-   "en": "",
+   "en": "Hell Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1674,11 +1674,11 @@
     1006888
    ],
    "jp": "暗黒の盾の書{end}",
-   "en": "",
+   "en": "Dark Shield Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1688,11 +1688,11 @@
     1006904
    ],
    "jp": "暗黒の盾の書{end}",
-   "en": "",
+   "en": "Dark Shield Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1702,11 +1702,11 @@
     1006920
    ],
    "jp": "暗黒の衣の書{end}",
-   "en": "",
+   "en": "Dark Veil Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,11 +1716,11 @@
     1006936
    ],
    "jp": "暗黒の衣の書{end}",
-   "en": "",
+   "en": "Dark Veil Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1730,11 +1730,11 @@
     1006984
    ],
    "jp": "爆炎の書{end}",
-   "en": "",
+   "en": "Blast Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1744,11 +1744,11 @@
     1007000
    ],
    "jp": "爆炎の書{end}",
-   "en": "",
+   "en": "Blast Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1758,11 +1758,11 @@
     1007016
    ],
    "jp": "火球の書{end}",
-   "en": "",
+   "en": "Fireball Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1772,11 +1772,11 @@
     1007032
    ],
    "jp": "火球の書{end}",
-   "en": "",
+   "en": "Fireball Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1786,11 +1786,11 @@
     1007048
    ],
    "jp": "火竜の吐息の書{end}",
-   "en": "",
+   "en": "Drakefire Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1800,11 +1800,11 @@
     1007064
    ],
    "jp": "火竜の吐息の書{end}",
-   "en": "",
+   "en": "Drakefire Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1814,11 +1814,11 @@
     1007080
    ],
    "jp": "炎の翼の書{end}",
-   "en": "",
+   "en": "Flame Wing Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1828,11 +1828,11 @@
     1007096
    ],
    "jp": "炎の翼の書{end}",
-   "en": "",
+   "en": "Flame Wing Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,11 +1842,11 @@
     1007112
    ],
    "jp": "炎の壁の書{end}",
-   "en": "",
+   "en": "Fire Wall Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1856,11 +1856,11 @@
     1007128
    ],
    "jp": "炎の壁の書{end}",
-   "en": "",
+   "en": "Fire Wall Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,11 +1870,11 @@
     1007144
    ],
    "jp": "炎の矢の書{end}",
-   "en": "",
+   "en": "Flame Arrow Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1884,11 +1884,11 @@
     1007160
    ],
    "jp": "炎の矢の書{end}",
-   "en": "",
+   "en": "Flame Arrow Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1898,11 +1898,11 @@
     1007176
    ],
    "jp": "炎の嵐の書{end}",
-   "en": "",
+   "en": "Firestorm Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1912,11 +1912,11 @@
     1007192
    ],
    "jp": "炎の嵐の書{end}",
-   "en": "",
+   "en": "Firestorm Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1926,11 +1926,11 @@
     1007208
    ],
    "jp": "劫火の書{end}",
-   "en": "",
+   "en": "Inferno Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1940,11 +1940,11 @@
     1007224
    ],
    "jp": "劫火の書{end}",
-   "en": "",
+   "en": "Inferno Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1954,11 +1954,11 @@
     1007240
    ],
    "jp": "火炎車の書{end}",
-   "en": "",
+   "en": "Fire Wheel Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1968,11 +1968,11 @@
     1007256
    ],
    "jp": "火炎車の書{end}",
-   "en": "",
+   "en": "Fire Wheel Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1982,11 +1982,11 @@
     1007272
    ],
    "jp": "高熱火球の書{end}",
-   "en": "",
+   "en": "Plasma Ball Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1996,11 +1996,11 @@
     1007288
    ],
    "jp": "高熱火球の書{end}",
-   "en": "",
+   "en": "Plasma Ball Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2010,11 +2010,11 @@
     1007304
    ],
    "jp": "高熱照射の書{end}",
-   "en": "",
+   "en": "Heat Ray Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,11 +2024,11 @@
     1007320
    ],
    "jp": "高熱照射の書{end}",
-   "en": "",
+   "en": "Heat Ray Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2038,11 +2038,11 @@
     1007336
    ],
    "jp": "天地崩壊の書{end}",
-   "en": "",
+   "en": "Cataclysm Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,11 +2052,11 @@
     1007352
    ],
    "jp": "天地崩壊の書{end}",
-   "en": "",
+   "en": "Cataclysm Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2066,11 +2066,11 @@
     1007368
    ],
    "jp": "灼熱地獄の書{end}",
-   "en": "",
+   "en": "Hell Blaze Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2080,11 +2080,11 @@
     1007384
    ],
    "jp": "灼熱地獄の書{end}",
-   "en": "",
+   "en": "Hell Blaze Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2094,11 +2094,11 @@
     1007400
    ],
    "jp": "魔星開放の書{end}",
-   "en": "",
+   "en": "Starbreak Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2108,11 +2108,11 @@
     1007416
    ],
    "jp": "魔星開放の書{end}",
-   "en": "",
+   "en": "Starbreak Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2122,11 +2122,11 @@
     1007432
    ],
    "jp": "魔星の怒りの書{end}",
-   "en": "",
+   "en": "Star Wrath Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2136,11 +2136,11 @@
     1007448
    ],
    "jp": "魔星の怒りの書{end}",
-   "en": "",
+   "en": "Star Wrath Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2150,11 +2150,11 @@
     1007464
    ],
    "jp": "冷気の書{end}",
-   "en": "",
+   "en": "Chill Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2164,11 +2164,11 @@
     1007480
    ],
    "jp": "冷気の書{end}",
-   "en": "",
+   "en": "Chill Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2178,11 +2178,11 @@
     1007496
    ],
    "jp": "氷槍の書{end}",
-   "en": "",
+   "en": "Ice Spear Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2192,11 +2192,11 @@
     1007512
    ],
    "jp": "氷槍の書{end}",
-   "en": "",
+   "en": "Ice Spear Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2206,11 +2206,11 @@
     1007528
    ],
    "jp": "氷槍の書{end}",
-   "en": "",
+   "en": "Ice Spear Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2220,11 +2220,11 @@
     1007544
    ],
    "jp": "氷結の書{end}",
-   "en": "",
+   "en": "Freeze Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2234,11 +2234,11 @@
     1007560
    ],
    "jp": "氷結の書{end}",
-   "en": "",
+   "en": "Freeze Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2248,11 +2248,11 @@
     1007576
    ],
    "jp": "氷結の書{end}",
-   "en": "",
+   "en": "Freeze Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2262,11 +2262,11 @@
     1007592
    ],
    "jp": "氷の嵐の書{end}",
-   "en": "",
+   "en": "Ice Storm Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2276,11 +2276,11 @@
     1007608
    ],
    "jp": "氷の嵐の書{end}",
-   "en": "",
+   "en": "Ice Storm Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2290,11 +2290,11 @@
     1007624
    ],
    "jp": "氷の竜巻の書{end}",
-   "en": "",
+   "en": "Ice Twister Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2304,11 +2304,11 @@
     1007640
    ],
    "jp": "氷の竜巻の書{end}",
-   "en": "",
+   "en": "Ice Twister Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2318,11 +2318,11 @@
     1007656
    ],
    "jp": "氷の竜巻の書{end}",
-   "en": "",
+   "en": "Ice Twister Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2332,11 +2332,11 @@
     1007672
    ],
    "jp": "氷竜の牙の書{end}",
-   "en": "",
+   "en": "Ice Fang Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2346,11 +2346,11 @@
     1007688
    ],
    "jp": "氷竜の牙の書{end}",
-   "en": "",
+   "en": "Ice Fang Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2360,11 +2360,11 @@
     1007704
    ],
    "jp": "氷竜の牙の書{end}",
-   "en": "",
+   "en": "Ice Fang Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2374,11 +2374,11 @@
     1007720
    ],
    "jp": "氷の衝撃の書{end}",
-   "en": "",
+   "en": "Ice Blast Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2388,11 +2388,11 @@
     1007736
    ],
    "jp": "氷の衝撃の書{end}",
-   "en": "",
+   "en": "Ice Blast Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2402,11 +2402,11 @@
     1007752
    ],
    "jp": "氷の衝撃の書{end}",
-   "en": "",
+   "en": "Ice Blast Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2416,11 +2416,11 @@
     1007768
    ],
    "jp": "死の吹雪の書{end}",
-   "en": "",
+   "en": "Deathfrost Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2430,11 +2430,11 @@
     1007784
    ],
    "jp": "死の吹雪の書{end}",
-   "en": "",
+   "en": "Deathfrost Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2444,11 +2444,11 @@
     1007800
    ],
    "jp": "死の吹雪の書{end}",
-   "en": "",
+   "en": "Deathfrost Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2458,11 +2458,11 @@
     1007816
    ],
    "jp": "氷の弾丸の書{end}",
-   "en": "",
+   "en": "Ice Bullet Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2472,11 +2472,11 @@
     1007832
    ],
    "jp": "氷の弾丸の書{end}",
-   "en": "",
+   "en": "Ice Bullet Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2486,11 +2486,11 @@
     1007848
    ],
    "jp": "氷の弾丸の書{end}",
-   "en": "",
+   "en": "Ice Bullet Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2500,11 +2500,11 @@
     1007864
    ],
    "jp": "絶対零度の書{end}",
-   "en": "",
+   "en": "Absolute 0 Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2514,11 +2514,11 @@
     1007880
    ],
    "jp": "絶対零度の書{end}",
-   "en": "",
+   "en": "Absolute 0 Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2528,11 +2528,11 @@
     1007896
    ],
    "jp": "絶対零度の書{end}",
-   "en": "",
+   "en": "Absolute 0 Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2542,11 +2542,11 @@
     1007912
    ],
    "jp": "瞬間凍結の書{end}",
-   "en": "",
+   "en": "Flashfreeze Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2556,11 +2556,11 @@
     1007928
    ],
    "jp": "瞬間凍結の書{end}",
-   "en": "",
+   "en": "Flashfreeze Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2570,11 +2570,11 @@
     1007944
    ],
    "jp": "瞬間凍結の書{end}",
-   "en": "",
+   "en": "Flashfreeze Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2584,11 +2584,11 @@
     1007960
    ],
    "jp": "女神の吐息の書{end}",
-   "en": "",
+   "en": "Divine Sigh Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2598,11 +2598,11 @@
     1007976
    ],
    "jp": "女神の吐息の書{end}",
-   "en": "",
+   "en": "Divine Sigh Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2612,11 +2612,11 @@
     1007992
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2626,11 +2626,11 @@
     1008008
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2640,11 +2640,11 @@
     1008024
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2654,11 +2654,11 @@
     1008040
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2668,11 +2668,11 @@
     1008056
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2682,11 +2682,11 @@
     1008072
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2696,11 +2696,11 @@
     1008088
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2710,11 +2710,11 @@
     1008104
    ],
    "jp": "回復の書{end}",
-   "en": "",
+   "en": "Healing Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2724,11 +2724,11 @@
     1008120
    ],
    "jp": "聖なる光の書{end}",
-   "en": "",
+   "en": "Holy Light Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2738,11 +2738,11 @@
     1008136
    ],
    "jp": "聖なる光の書{end}",
-   "en": "",
+   "en": "Holy Light Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2752,11 +2752,11 @@
     1008152
    ],
    "jp": "聖なる癒しの書{end}",
-   "en": "",
+   "en": "Holy Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2766,11 +2766,11 @@
     1008168
    ],
    "jp": "聖なる癒しの書{end}",
-   "en": "",
+   "en": "Holy Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,11 +2780,11 @@
     1008184
    ],
    "jp": "聖なる癒しの書{end}",
-   "en": "",
+   "en": "Holy Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2794,11 +2794,11 @@
     1008200
    ],
    "jp": "聖なる盾の書{end}",
-   "en": "",
+   "en": "Holy Shield Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2808,11 +2808,11 @@
     1008216
    ],
    "jp": "聖なる盾の書{end}",
-   "en": "",
+   "en": "Holy Shield Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2822,11 +2822,11 @@
     1008232
    ],
    "jp": "聖なる盾の書{end}",
-   "en": "",
+   "en": "Holy Shield Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2836,11 +2836,11 @@
     1008248
    ],
    "jp": "聖なる衣の書{end}",
-   "en": "",
+   "en": "Holy Veil Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2850,11 +2850,11 @@
     1008264
    ],
    "jp": "聖なる衣の書{end}",
-   "en": "",
+   "en": "Holy Veil Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2864,11 +2864,11 @@
     1008280
    ],
    "jp": "聖なる衣の書{end}",
-   "en": "",
+   "en": "Holy Veil Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2878,11 +2878,11 @@
     1008296
    ],
    "jp": "聖十字軍の書{end}",
-   "en": "",
+   "en": "Crusade Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2892,11 +2892,11 @@
     1008312
    ],
    "jp": "聖十字軍の書{end}",
-   "en": "",
+   "en": "Crusade Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2906,11 +2906,11 @@
     1008328
    ],
    "jp": "魅惑の書{end}",
-   "en": "",
+   "en": "Charm Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2920,11 +2920,11 @@
     1008344
    ],
    "jp": "奪心の書{end}",
-   "en": "",
+   "en": "Heartsteal Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2934,11 +2934,11 @@
     1008360
    ],
    "jp": "混乱の書{end}",
-   "en": "",
+   "en": "Confusion Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2948,11 +2948,11 @@
     1008376
    ],
    "jp": "神の裁きの書{end}",
-   "en": "",
+   "en": "Judgment Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,11 +2962,11 @@
     1008392
    ],
    "jp": "神の裁きの書{end}",
-   "en": "",
+   "en": "Judgment Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2976,11 +2976,11 @@
     1008408
    ],
    "jp": "天国の門の書{end}",
-   "en": "",
+   "en": "Heaven Gate Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2990,11 +2990,11 @@
     1008424
    ],
    "jp": "天国の門の書{end}",
-   "en": "",
+   "en": "Heaven Gate Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3004,11 +3004,11 @@
     1008472
    ],
    "jp": "女神の涙の書{end}",
-   "en": "",
+   "en": "Divine Tear Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3018,11 +3018,11 @@
     1008488
    ],
    "jp": "女神の涙の書{end}",
-   "en": "",
+   "en": "Divine Tear Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3032,11 +3032,11 @@
     1008504
    ],
    "jp": "神軍降臨の書{end}",
-   "en": "",
+   "en": "Holy Host Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3046,11 +3046,11 @@
     1008520
    ],
    "jp": "神軍降臨の書{end}",
-   "en": "",
+   "en": "Holy Host Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3060,11 +3060,11 @@
     1008536
    ],
    "jp": "聖者の癒しの書{end}",
-   "en": "",
+   "en": "Saint Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3074,11 +3074,11 @@
     1008552
    ],
    "jp": "聖者の癒しの書{end}",
-   "en": "",
+   "en": "Saint Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3088,11 +3088,11 @@
     1008568
    ],
    "jp": "聖者の癒しの書{end}",
-   "en": "",
+   "en": "Saint Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3102,11 +3102,11 @@
     1008584
    ],
    "jp": "女神の癒しの書{end}",
-   "en": "",
+   "en": "Divine Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3116,11 +3116,11 @@
     1008600
    ],
    "jp": "女神の癒しの書{end}",
-   "en": "",
+   "en": "Divine Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3130,11 +3130,11 @@
     1008616
    ],
    "jp": "女神の癒しの書{end}",
-   "en": "",
+   "en": "Divine Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3144,11 +3144,11 @@
     1008632
    ],
    "jp": "祝福の光の書{end}",
-   "en": "",
+   "en": "Blest Light Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3158,11 +3158,11 @@
     1008648
    ],
    "jp": "祝福の光の書{end}",
-   "en": "",
+   "en": "Blest Light Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3172,11 +3172,11 @@
     1008664
    ],
    "jp": "祝福の光の書{end}",
-   "en": "",
+   "en": "Blest Light Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3186,11 +3186,11 @@
     1008680
    ],
    "jp": "電撃の書{end}",
-   "en": "",
+   "en": "Shock Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3200,11 +3200,11 @@
     1008696
    ],
    "jp": "電撃の書{end}",
-   "en": "",
+   "en": "Shock Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3214,11 +3214,11 @@
     1008712
    ],
    "jp": "風刃の書{end}",
-   "en": "",
+   "en": "Wind Blade Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3228,11 +3228,11 @@
     1008728
    ],
    "jp": "風刃の書{end}",
-   "en": "",
+   "en": "Wind Blade Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3242,11 +3242,11 @@
     1008744
    ],
    "jp": "雷撃の書{end}",
-   "en": "",
+   "en": "Thunder Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3256,11 +3256,11 @@
     1008760
    ],
    "jp": "雷撃の書{end}",
-   "en": "",
+   "en": "Thunder Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3270,11 +3270,11 @@
     1008776
    ],
    "jp": "竜巻の書{end}",
-   "en": "",
+   "en": "Tornado Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3284,11 +3284,11 @@
     1008792
    ],
    "jp": "竜巻の書{end}",
-   "en": "",
+   "en": "Tornado Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3298,11 +3298,11 @@
     1008808
    ],
    "jp": "千の落雷の書{end}",
-   "en": "",
+   "en": "1000 Bolts Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3312,11 +3312,11 @@
     1008824
    ],
    "jp": "千の落雷の書{end}",
-   "en": "",
+   "en": "1000 Bolts Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3326,11 +3326,11 @@
     1008840
    ],
    "jp": "マヒの網の書{end}",
-   "en": "",
+   "en": "Stun Web Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3340,11 +3340,11 @@
     1008856
    ],
    "jp": "マヒの網の書{end}",
-   "en": "",
+   "en": "Stun Web Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3354,11 +3354,11 @@
     1008872
    ],
    "jp": "放電の書{end}",
-   "en": "",
+   "en": "Discharge Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3368,11 +3368,11 @@
     1008888
    ],
    "jp": "放電の書{end}",
-   "en": "",
+   "en": "Discharge Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3382,11 +3382,11 @@
     1008904
    ],
    "jp": "放電の書{end}",
-   "en": "",
+   "en": "Discharge Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3396,11 +3396,11 @@
     1008920
    ],
    "jp": "雷神の怒りの書{end}",
-   "en": "",
+   "en": "Raijin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3410,11 +3410,11 @@
     1008936
    ],
    "jp": "雷神の怒りの書{end}",
-   "en": "",
+   "en": "Raijin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3424,11 +3424,11 @@
     1008952
    ],
    "jp": "雷神の怒りの書{end}",
-   "en": "",
+   "en": "Raijin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3438,11 +3438,11 @@
     1008968
    ],
    "jp": "飛竜の吐息の書{end}",
-   "en": "",
+   "en": "Wyvern Gale Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3452,11 +3452,11 @@
     1008984
    ],
    "jp": "飛竜の吐息の書{end}",
-   "en": "",
+   "en": "Wyvern Gale Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3466,11 +3466,11 @@
     1009000
    ],
    "jp": "飛竜の吐息の書{end}",
-   "en": "",
+   "en": "Wyvern Gale Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3480,11 +3480,11 @@
     1009016
    ],
    "jp": "衝撃の剣の書{end}",
-   "en": "",
+   "en": "Shock Sword Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3494,11 +3494,11 @@
     1009032
    ],
    "jp": "衝撃の剣の書{end}",
-   "en": "",
+   "en": "Shock Sword Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,11 +3508,11 @@
     1009048
    ],
    "jp": "いかづちの書{end}",
-   "en": "",
+   "en": "Lightning Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3522,11 +3522,11 @@
     1009064
    ],
    "jp": "いかづちの書{end}",
-   "en": "",
+   "en": "Lightning Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3536,11 +3536,11 @@
     1009080
    ],
    "jp": "いかづちの書{end}",
-   "en": "",
+   "en": "Lightning Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3550,11 +3550,11 @@
     1009096
    ],
    "jp": "古代呪文{end}",
-   "en": "",
+   "en": "Ancient Spell{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3564,11 +3564,11 @@
     1009112
    ],
    "jp": "古代呪文{end}",
-   "en": "",
+   "en": "Ancient Spell{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3578,11 +3578,11 @@
     1009128
    ],
    "jp": "古代呪文{end}",
-   "en": "",
+   "en": "Ancient Spell{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3592,11 +3592,11 @@
     1009144
    ],
    "jp": "風神の怒りの書{end}",
-   "en": "",
+   "en": "Fujin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3606,11 +3606,11 @@
     1009160
    ],
    "jp": "風神の怒りの書{end}",
-   "en": "",
+   "en": "Fujin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3620,11 +3620,11 @@
     1009176
    ],
    "jp": "風神の怒りの書{end}",
-   "en": "",
+   "en": "Fujin Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3634,11 +3634,11 @@
     1009192
    ],
    "jp": "瞬間移動の書{end}",
-   "en": "",
+   "en": "Teleport Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3648,11 +3648,11 @@
     1009208
    ],
    "jp": "瞬間移動の書{end}",
-   "en": "",
+   "en": "Teleport Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3662,11 +3662,11 @@
     1009224
    ],
    "jp": "瞬間移動の書{end}",
-   "en": "",
+   "en": "Teleport Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3676,11 +3676,11 @@
     1009240
    ],
    "jp": "木の槍の書{end}",
-   "en": "",
+   "en": "Wood Spear Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,11 +3690,11 @@
     1009256
    ],
    "jp": "木の槍の書{end}",
-   "en": "",
+   "en": "Wood Spear Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3704,11 +3704,11 @@
     1009272
    ],
    "jp": "回復の香気の書{end}",
-   "en": "",
+   "en": "Aroma Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3718,11 +3718,11 @@
     1009288
    ],
    "jp": "回復の香気の書{end}",
-   "en": "",
+   "en": "Aroma Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3732,11 +3732,11 @@
     1009304
    ],
    "jp": "回復の香気の書{end}",
-   "en": "",
+   "en": "Aroma Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3746,11 +3746,11 @@
     1009320
    ],
    "jp": "回復の香気の書{end}",
-   "en": "",
+   "en": "Aroma Cure Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3760,11 +3760,11 @@
     1009336
    ],
    "jp": "木々の痛みの書{end}",
-   "en": "",
+   "en": "Forest Pain Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3774,11 +3774,11 @@
     1009352
    ],
    "jp": "木々の痛みの書{end}",
-   "en": "",
+   "en": "Forest Pain Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3788,11 +3788,11 @@
     1009368
    ],
    "jp": "眠りの種子の書{end}",
-   "en": "",
+   "en": "Sleep Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3802,11 +3802,11 @@
     1009384
    ],
    "jp": "眠りの種子の書{end}",
-   "en": "",
+   "en": "Sleep Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3816,11 +3816,11 @@
     1009400
    ],
    "jp": "海の痛みの書{end}",
-   "en": "",
+   "en": "Sea Pain Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3830,11 +3830,11 @@
     1009416
    ],
    "jp": "海の痛みの書{end}",
-   "en": "",
+   "en": "Sea Pain Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3844,11 +3844,11 @@
     1009432
    ],
    "jp": "マヒの種子の書{end}",
-   "en": "",
+   "en": "Stun Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3858,11 +3858,11 @@
     1009448
    ],
    "jp": "マヒの種子の書{end}",
-   "en": "",
+   "en": "Stun Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3872,11 +3872,11 @@
     1009464
    ],
    "jp": "地震の書{end}",
-   "en": "",
+   "en": "Quake Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3886,11 +3886,11 @@
     1009480
    ],
    "jp": "地震の書{end}",
-   "en": "",
+   "en": "Quake Tome{end}",
    "max": 9,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3900,11 +3900,11 @@
     1009496
    ],
    "jp": "盲目の種子の書{end}",
-   "en": "",
+   "en": "Blind Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3914,11 +3914,11 @@
     1009512
    ],
    "jp": "盲目の種子の書{end}",
-   "en": "",
+   "en": "Blind Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3928,11 +3928,11 @@
     1009528
    ],
    "jp": "岩石の弾丸の書{end}",
-   "en": "",
+   "en": "Rock Bullet Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3942,11 +3942,11 @@
     1009544
    ],
    "jp": "岩石の弾丸の書{end}",
-   "en": "",
+   "en": "Rock Bullet Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3956,11 +3956,11 @@
     1009560
    ],
    "jp": "魅惑の種子の書{end}",
-   "en": "",
+   "en": "Charm Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3970,11 +3970,11 @@
     1009576
    ],
    "jp": "魅惑の種子の書{end}",
-   "en": "",
+   "en": "Charm Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3984,11 +3984,11 @@
     1009592
    ],
    "jp": "大地震の書{end}",
-   "en": "",
+   "en": "Big Quake Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3998,11 +3998,11 @@
     1009608
    ],
    "jp": "大地震の書{end}",
-   "en": "",
+   "en": "Big Quake Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4012,11 +4012,11 @@
     1009624
    ],
    "jp": "石化の種子の書{end}",
-   "en": "",
+   "en": "Stone Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4026,11 +4026,11 @@
     1009640
    ],
    "jp": "石化の種子の書{end}",
-   "en": "",
+   "en": "Stone Seed Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4040,11 +4040,11 @@
     1009656
    ],
    "jp": "大地の痛みの書{end}",
-   "en": "",
+   "en": "Earth Pain Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,11 +4054,11 @@
     1009672
    ],
    "jp": "大地の痛みの書{end}",
-   "en": "",
+   "en": "Earth Pain Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4068,11 +4068,11 @@
     1009688
    ],
    "jp": "溶岩流の書{end}",
-   "en": "",
+   "en": "Lava Flow Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4082,11 +4082,11 @@
     1009704
    ],
    "jp": "溶岩流の書{end}",
-   "en": "",
+   "en": "Lava Flow Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4096,11 +4096,11 @@
     1009720
    ],
    "jp": "重力集中の書{end}",
-   "en": "",
+   "en": "Gravity Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4110,11 +4110,11 @@
     1009736
    ],
    "jp": "重力集中の書{end}",
-   "en": "",
+   "en": "Gravity Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4124,11 +4124,11 @@
     1009752
    ],
    "jp": "重力集中の書{end}",
-   "en": "",
+   "en": "Gravity Tome{end}",
    "max": 13,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4138,11 +4138,11 @@
     1009768
    ],
    "jp": "大地の怒りの書{end}",
-   "en": "",
+   "en": "Earth Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4152,11 +4152,11 @@
     1009784
    ],
    "jp": "大地の怒りの書{end}",
-   "en": "",
+   "en": "Earth Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4166,11 +4166,11 @@
     1009800
    ],
    "jp": "大地の怒りの書{end}",
-   "en": "",
+   "en": "Earth Fury Tome{end}",
    "max": 15,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4180,11 +4180,11 @@
     1009816
    ],
    "jp": "魔法陣作成法の書{end}",
-   "en": "",
+   "en": "Circlecraft Tome{end}",
    "max": 17,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4194,11 +4194,11 @@
     1009832
    ],
    "jp": "氷の嵐の書{end}",
-   "en": "",
+   "en": "Ice Storm Tome{end}",
    "max": 11,
    "box": "data_spells",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

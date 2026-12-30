@@ -6,11 +6,11 @@
    "offset": 84924,
    "ptr": [],
    "jp": "呪文書{nl}ショップ{nl}セーブ{nl}ロード{nl}コンフィグ{nl}ミッション{end}",
-   "en": "",
+   "en": "Spellbooks{nl}Shop{nl}Save{nl}Load{nl}Options{nl}Mission{end}",
    "max": 52,
    "box": "pre_menu",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -18,11 +18,11 @@
    "offset": 85092,
    "ptr": [],
    "jp": "装備{nl}調べる{nl}捨てる{end}",
-   "en": "",
+   "en": "Equip{nl}Check{nl}Drop{end}",
    "max": 19,
    "box": "pre_menu",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -30,11 +30,11 @@
    "offset": 85112,
    "ptr": [],
    "jp": "装備{nl}はずす{end}",
-   "en": "",
+   "en": "Equip{nl}Remove{end}",
    "max": 12,
    "box": "pre_menu",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

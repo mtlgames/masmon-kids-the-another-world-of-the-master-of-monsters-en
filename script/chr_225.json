@@ -10,11 +10,11 @@
     4048988
    ],
    "jp": "{portrait:02}カイリ、{nl}撤退するニャー！{nl}すまんニャ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kairi, I'm pulling out,{nl}nyaa! Sorry, nya!!{end}",
    "max": 43,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     4048992
    ],
    "jp": "{portrait:01}きゃーっ！！{nl}まだまだ先は長いのにっ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Eeeek!! And we still have{nl}such a long way to go!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

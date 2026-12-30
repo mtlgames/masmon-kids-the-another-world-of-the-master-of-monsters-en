@@ -8,11 +8,11 @@
     1010448
    ],
    "jp": "{portrait:02}・・・{end}",
-   "en": "",
+   "en": "{portrait:02}...{end}",
    "max": 9,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,11 +22,11 @@
     1010452
    ],
    "jp": "{portrait:02}相手も、必死だニャ。{end}",
-   "en": "",
+   "en": "{portrait:02}They're desperate too, nya.{end}",
    "max": 23,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,11 +36,11 @@
     1010456
    ],
    "jp": "{portrait:02}カイリ殿・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}Kairi-dono...{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,11 +50,11 @@
     1010460
    ],
    "jp": "{portrait:02}・・・あの魔道師ガルードと、{nl}将軍エンケルの起こした{nl}{color14}改革{color15}が、ここまでひどい{nl}内戦になるとは・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...To think the {color14}reforms{color15} of{nl}that Magus Garude and{nl}General Enkel would lead to{nl}a civil war this terrible...{end}",
    "max": 102,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,11 +64,11 @@
     1010464
    ],
    "jp": "{portrait:02}私にも、あの平和だった{nl}ロッタイトが内戦だなんて、{nl}いまだに信じられない{nl}気持ちです・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}I feel the same. Lottite{nl}was so peaceful. Even{nl}now, I cannot believe it{nl}is at war with itself...{end}",
    "max": 92,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
     1010468
    ],
    "jp": "{portrait:02}彼らの言う{color14}真・魔法世界{nl}{color15}など、魔力の{color14}氾濫{color15}に{nl}過ぎぬというのに。{end}",
-   "en": "",
+   "en": "{portrait:02}Their {color14}True World of Magic{color15}{nl}is nothing more than a{nl}{color14}flood{color15} of magical power.{end}",
    "max": 67,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     1010472
    ],
    "jp": "{portrait:02}そんなのは、{nl}力だけの世界だニャ。{end}",
-   "en": "",
+   "en": "{portrait:02}A world like that's got{nl}nothing but power, nya.{end}",
    "max": 36,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     1010476
    ],
    "jp": "{portrait:02}世界は波打ち変動します、{nl}人は揺らぎそのものです。{nl}あなたの見つめている世界に、{nl}私たちは{color14}光{color15}を感じます。{end}",
-   "en": "",
+   "en": "{portrait:02}The world surges and{nl}shifts, and people are ever{nl}wavering. In the world you{nl}envision, we see a {color14}light{color15}.{end}",
    "max": 106,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     1010480
    ],
    "jp": "{portrait:02}そうだニャ、カイリ、{nl}元気出すニャ。{end}",
-   "en": "",
+   "en": "{portrait:02}That's right, nya.{nl}Cheer up, Kairi, nya.{end}",
    "max": 38,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     1010484
    ],
    "jp": "{portrait:02}ありがとう・・・。{nl}バール、ボルト。{end}",
-   "en": "",
+   "en": "{portrait:02}Thank you... Barl, Bolt.{end}",
    "max": 38,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     1010488
    ],
    "jp": "{portrait:02}さぁ、仲間が待っています、{nl}行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:02}Come, our friends are{nl}waiting. Let us go!{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     1014052
    ],
    "jp": "{portrait:01}んぎゃ～～～{end}",
-   "en": "",
+   "en": "{portrait:01}Ngyaaah~{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     1014056
    ],
    "jp": "{portrait:01}おさき～～～っす{end}",
-   "en": "",
+   "en": "{portrait:01}'Scuse me, I'm off~!{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     1014060
    ],
    "jp": "{portrait:01}ロッパー！{end}",
-   "en": "",
+   "en": "{portrait:01}Roppa!{end}",
    "max": 13,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     1014064
    ],
    "jp": "{portrait:01}猿も木から棒立ち{end}",
-   "en": "",
+   "en": "{portrait:01}Monkey see, monkey...{nl}stand still!{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     1014068
    ],
    "jp": "{portrait:01}犬も歩けば棒立ち{end}",
-   "en": "",
+   "en": "{portrait:01}Let sleeping dogs...{nl}stand still!{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     1014072
    ],
    "jp": "{portrait:00}クククッ、{nl}聖騎士を解凍しても{nl}この世の中は{nl}変わりはしないわー。{end}",
-   "en": "",
+   "en": "{portrait:00}Kukuku, you can thaw{nl}aaall the Holy Knights{nl}you like, but this{nl}world's not gonna change.{end}",
    "max": 66,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     1014076
    ],
    "jp": "{portrait:00}じゃあまたねー。{page}クククッ{end}",
-   "en": "",
+   "en": "{portrait:00}See you laaater, then.{page}Kukuku!{end}",
    "max": 28,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     1014080
    ],
    "jp": "{portrait:00}クククッ、{nl}なかなかがんばるんだー。{page}エンケル様に{nl}報告しておこーっと。{end}",
-   "en": "",
+   "en": "{portrait:00}Kukuku, you're{nl}trying sooo hard.{page}I'll go tell Enkel-sama{nl}aaall about it.{end}",
    "max": 72,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     1014084
    ],
    "jp": "{portrait:00}クッ！{nl}ここはひとまず退却だ！{end}",
-   "en": "",
+   "en": "{portrait:00}Kh! We fall back for now!{end}",
    "max": 32,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     1014088
    ],
    "jp": "{portrait:00}なぜこの”魔力”が{nl}破られるのだ！？{page}カイリ、次は負けんぞ！！{end}",
-   "en": "",
+   "en": "{portrait:00}How can this \"magic\"{nl}of mine be broken!?{page}Kairi, I won't{nl}lose next time!!{end}",
    "max": 63,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     1014092
    ],
    "jp": "{portrait:03}逃げたニャ！{end}",
-   "en": "",
+   "en": "{portrait:03}They ran away, nya!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     1014096
    ],
    "jp": "{portrait:00}・・・クアトロ様・・・{nl}スミマ・・セ・・・ン。{end}",
-   "en": "",
+   "en": "{portrait:00}...Quattro-sama...{nl}For...give... me...{end}",
    "max": 48,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,11 +330,11 @@
     1014100
    ],
    "jp": "{portrait:03}クッ！　ストレイガ！{page}・・・仇は、私が必ず討って{nl}やるからな！{end}",
-   "en": "",
+   "en": "{portrait:03}Kh! Strega!{page}...I shall avenge you!{nl}You have my word!{end}",
    "max": 63,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,11 +344,11 @@
     1014104
    ],
    "jp": "{portrait:02}ストレイガ！{nl}すまん、私は退くぞ！{page}お前たちの命、{nl}次は無い物と思え！{end}",
-   "en": "",
+   "en": "{portrait:02}Strega! Forgive me,{nl}I must withdraw!{page}As for you lot, next time{nl}your lives are forfeit!{end}",
    "max": 70,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,11 +358,11 @@
     1014108
    ],
    "jp": "{portrait:01}クアトロ様、ご安心を！{page}このストレイガが、{nl}刺し違えてでもお前らを倒す！{end}",
-   "en": "",
+   "en": "{portrait:01}Rest easy, Quattro-sama!{page}I, Strega, will take you{nl}all down with me if I must!{end}",
    "max": 73,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,11 +372,11 @@
     1014112
    ],
    "jp": "{portrait:04}ストレイガ！{nl}無理はするな・・・{end}",
-   "en": "",
+   "en": "{portrait:04}Strega! Do nothing rash...{end}",
    "max": 34,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,11 +386,11 @@
     1014116
    ],
    "jp": "{portrait:00}・・・魔法騎士団を{nl}仕切っていたのはダテじゃ{nl}なさそうね。{page}今回は見逃してあげるわ！{end}",
-   "en": "",
+   "en": "{portrait:00}...Hmm, so you weren't{nl}running the Magic{nl}Knights just for show.{page}I'll let you off this time!{end}",
    "max": 84,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,11 +400,11 @@
     1014120
    ],
    "jp": "{portrait:01}クッ！　ぬかったか！{nl}ここは退却だ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Kh! I slipped{nl}up! Fall back!!{end}",
    "max": 40,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,11 +414,11 @@
     1014124
    ],
    "jp": "{portrait:02}カイリ殿、お見事です！{end}",
-   "en": "",
+   "en": "{portrait:02}Splendidly done, Kairi-dono!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -428,11 +428,11 @@
     1014128
    ],
    "jp": "{portrait:01}ぬかったか！{end}",
-   "en": "",
+   "en": "{portrait:01}I slipped up!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -442,11 +442,11 @@
     1014132
    ],
    "jp": "{portrait:02}待て！！{end}",
-   "en": "",
+   "en": "{portrait:02}Wait!!{end}",
    "max": 11,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -456,11 +456,11 @@
     1014136
    ],
    "jp": "{portrait:03}あとは、人形使いの{nl}ガリが始末をつけるだろう。{page}我々はエンケルの直衛に{nl}向かう！{end}",
-   "en": "",
+   "en": "{portrait:03}Gari the Puppeteer should{nl}finish things here.{page}We're off to guard{nl}Enkel himself!{end}",
    "max": 80,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -470,11 +470,11 @@
     1014140
    ],
    "jp": "{portrait:05}ピィーッ！！{end}",
-   "en": "",
+   "en": "{portrait:05}Screee!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,11 +484,11 @@
     1014144
    ],
    "jp": "{portrait:02}カイリ殿、お見事です！{end}",
-   "en": "",
+   "en": "{portrait:02}Splendidly done, Kairi-dono!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -498,11 +498,11 @@
     1014148
    ],
    "jp": "{portrait:00}グアーッ{nl}ミラ、退くぞー！{end}",
-   "en": "",
+   "en": "{portrait:00}Gwaaah! Mira, fall back!{end}",
    "max": 28,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -512,11 +512,11 @@
     1014152
    ],
    "jp": "{portrait:00}キャーッ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Eeeek!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -526,11 +526,11 @@
     1014156
    ],
    "jp": "{plain}{portrait:FF}クヒヒヒヒヒッ！{nl}また会いましょう。{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}Kuhihihihi! Let{nl}us meet again.{end}",
    "max": 39,
    "box": "data_events",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,11 +540,11 @@
     1014160
    ],
    "jp": "{plain}{portrait:FF}もうこれくらいで{nl}許してあげましょう。{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}I do believe I shall{nl}let you off with that.{end}",
    "max": 41,
    "box": "data_events",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -554,11 +554,11 @@
     1014164
    ],
    "jp": "{portrait:00}クッ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Kh!!{end}",
    "max": 11,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,11 +568,11 @@
     1014168
    ],
    "jp": "{portrait:02}とんだ邪魔が入りおったが、{nl}これさえ手に入れば{nl}用はないわい！{page}わしは退くぞ、ラガマリン！{end}",
-   "en": "",
+   "en": "{portrait:02}What a pesky{nl}interruption, eh? But now{nl}that I have this, I've no{nl}more business here!{page}I'm off, Ragamarin!{end}",
    "max": 90,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,11 +582,11 @@
     1014172
    ],
    "jp": "{portrait:01}・・・いい気なものね！{end}",
-   "en": "",
+   "en": "{portrait:01}...How very carefree of you!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -596,11 +596,11 @@
     1014176
    ],
    "jp": "{portrait:00}勝ったと思うなよ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Don't think you've won!!{end}",
    "max": 23,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -610,11 +610,11 @@
     1014180
    ],
    "jp": "{portrait:01}ガルード様がいま鉄槌の{nl}封印を解かれたな！{page}騎士団長、理想世界で{nl}また逢おう！{end}",
-   "en": "",
+   "en": "{portrait:01}Garude-sama has just broken{nl}the seal on the Hammer!{page}Captain, let us meet{nl}again in the ideal world!{end}",
    "max": 78,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -624,11 +624,11 @@
     1014184
    ],
    "jp": "{portrait:06}カイリ！！{nl}準備は出来たぞ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Kairi!! We're ready!!{end}",
    "max": 32,
    "box": "data_events",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,11 +638,11 @@
     1014188
    ],
    "jp": "{portrait:07}愚かな・・・！！{page}鉄槌の力・・・、開放半ばで{nl}断ち切ろうなど・・・{page}魔道の支配も、{nl}愚かゆえの平安も・・・、{nl}これでなくなるわ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Fools...!!{page}To cut off the power of{nl}the Hammer... when it is{nl}but half unleashed...{page}The rule of magic, and the{nl}peace born of folly... Now{nl}all of it shall vanish!!{end}",
    "max": 128,
    "box": "data_events",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -652,11 +652,11 @@
     1014192
    ],
    "jp": "{portrait:00}なんでこんな力があるの？{end}",
-   "en": "",
+   "en": "{portrait:00}How come you're this strong?{end}",
    "max": 27,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -666,11 +666,11 @@
     1014196
    ],
    "jp": "{portrait:00}キャーッ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Eeeek!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -680,11 +680,11 @@
     1014200
    ],
    "jp": "{portrait:04}マサミッ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Masami!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -694,11 +694,11 @@
     1014204
    ],
    "jp": "{portrait:05}大丈夫よ、{nl}気絶しているだけ{end}",
-   "en": "",
+   "en": "{portrait:05}It's all right, she's{nl}only passed out.{end}",
    "max": 30,
    "box": "data_events",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -708,11 +708,11 @@
     1014208
    ],
    "jp": "{portrait:00}グエーッ！　セ、先生・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Gwehhh! S-Sensei...{end}",
    "max": 31,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -722,11 +722,11 @@
     1014212
    ],
    "jp": "{portrait:00}クッ、この次こそ、{nl}お前らを倒して見せる！{end}",
-   "en": "",
+   "en": "{portrait:00}Kh, next time I'll{nl}beat you for sure!{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -736,11 +736,11 @@
     1014216
    ],
    "jp": "{portrait:00}きゃーっ！{end}",
-   "en": "",
+   "en": "{portrait:00}Eeeek!{end}",
    "max": 13,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,11 +750,11 @@
     1014220
    ],
    "jp": "{portrait:02}きゃーっ！{end}",
-   "en": "",
+   "en": "{portrait:02}Eeeek!{end}",
    "max": 13,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -764,11 +764,11 @@
     1014224
    ],
    "jp": "{portrait:01}アンナ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Anna!!{end}",
    "max": 13,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,11 +778,11 @@
     1014228
    ],
    "jp": "{portrait:03}ミラ！！{end}",
-   "en": "",
+   "en": "{portrait:03}Mira!!{end}",
    "max": 11,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,11 +792,11 @@
     1014232
    ],
    "jp": "{portrait:00}グッ！{nl}・・・奴等の力、{nl}読み誤ったか・・・。{page}エ・エクリ・・プス様・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Gh! ...I misjudged...{nl}their strength...{page}E-E...clipse-sama...{end}",
    "max": 76,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -806,11 +806,11 @@
     1014236
    ],
    "jp": "{portrait:02}キール・・・！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kiel...!!{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -820,11 +820,11 @@
     1014240
    ],
    "jp": "{portrait:00}グッ！{nl}・・・奴等の力、{nl}読み誤ったか・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}Gh! ...I misjudged...{nl}their strength...{end}",
    "max": 47,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,11 +834,11 @@
     1014244
    ],
    "jp": "{portrait:02}思ってた以上に手強いな！{nl}キール、私は退く！{nl}手に負えないようだったら{nl}離脱しろ！！{end}",
-   "en": "",
+   "en": "{portrait:02}They're tougher than I{nl}thought! Kiel, I'm{nl}withdrawing! If they're too{nl}much for you, break away!!{end}",
    "max": 84,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -848,11 +848,11 @@
     1014248
    ],
    "jp": "{portrait:03}！！{page}・・・うっ・・・、{page}ギモヂワルーイ・・・。{end}",
-   "en": "",
+   "en": "{portrait:03}!!{page}...Urgh...{page}I feel shooo shick...{end}",
    "max": 49,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -862,11 +862,11 @@
     1014252
    ],
    "jp": "{portrait:01}クッ！{nl}俺の運もここまで{nl}みたいだな・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}Kh! Guess that's{nl}my luck run out...{end}",
    "max": 45,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -876,11 +876,11 @@
     1014256
    ],
    "jp": "{portrait:05}グフッ！{nl}・・・姐さん・・・{end}",
-   "en": "",
+   "en": "{portrait:05}Guhf! ...Boss...{end}",
    "max": 30,
    "box": "data_events",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -890,11 +890,11 @@
     1014260
    ],
    "jp": "{portrait:03}シャダム！！{end}",
-   "en": "",
+   "en": "{portrait:03}Shadam!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -904,11 +904,11 @@
     1014264
    ],
    "jp": "{portrait:04}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
-   "en": "",
+   "en": "{portrait:04}S-sorry... Bo...ss...{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -918,11 +918,11 @@
     1014268
    ],
    "jp": "{portrait:04}グフッ！{nl}すみ・・・ません、{nl}姐・・さ・・ん・・・。{end}",
-   "en": "",
+   "en": "{portrait:04}Guhf! S-sorry... Bo...ss...{end}",
    "max": 53,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,11 +932,11 @@
     1014272
    ],
    "jp": "{portrait:03}この私がやられるとは・・・{page}シャダム・・・{nl}エスカル・・・ドゥ・・・{end}",
-   "en": "",
+   "en": "{portrait:03}They beat me...? Me...?{page}Shadam... Escar...du...{end}",
    "max": 69,
    "box": "data_events",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,11 +946,11 @@
     1014276
    ],
    "jp": "{portrait:05}姐さんッ！！{end}",
-   "en": "",
+   "en": "{portrait:05}Boss!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,11 +960,11 @@
     1014280
    ],
    "jp": "{portrait:02}元の・・・世界に・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}Back to... our own world...{end}",
    "max": 27,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -974,11 +974,11 @@
     1014284
    ],
    "jp": "{portrait:05}姐さーんッ！！{nl}貴様ら許さん！！{end}",
-   "en": "",
+   "en": "{portrait:05}Booooss!! I'll never{nl}forgive you bastards!!{end}",
    "max": 34,
    "box": "data_events",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -988,11 +988,11 @@
     1014288
    ],
    "jp": "{portrait:02}エスカルドゥ・・・、{nl}あとは・・頼んだ・・よ・・。{end}",
-   "en": "",
+   "en": "{portrait:02}Escardu... The rest...{nl}is up to you...{end}",
    "max": 52,
    "box": "data_events",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,11 +1002,11 @@
     1014292
    ],
    "jp": "{plain}{portrait:FF}この世界の人間の{nl}習得できる魔法など{nl}所詮限界があったか。{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}So the magic that people{nl}of this world can learn{nl}has its limits after all.{end}",
    "max": 60,
    "box": "data_events",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1016,11 +1016,11 @@
     1014296
    ],
    "jp": "{portrait:00}グッ！{end}",
-   "en": "",
+   "en": "{portrait:00}Gh!{end}",
    "max": 9,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1030,11 +1030,11 @@
     1014300
    ],
    "jp": "{portrait:01}グヘッ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Gweh!!{end}",
    "max": 13,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1044,11 +1044,11 @@
     1014304
    ],
    "jp": "{portrait:00}ガァァァァァァァァ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Gaaaaaaaah!!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1058,11 +1058,11 @@
     1014308
    ],
    "jp": "{portrait:00}グッ！・・・{nl}ストレイガァァァッ・・・！！{end}",
-   "en": "",
+   "en": "{portrait:00}Gh!... Stregaaa...!!{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1072,11 +1072,11 @@
     1014312
    ],
    "jp": "{portrait:00}キャーッ！！{end}",
-   "en": "",
+   "en": "{portrait:00}Eeeek!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1086,11 +1086,11 @@
     1014316
    ],
    "jp": "{portrait:00}この私が・・・{nl}やられるなんて！！・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}To think that I...{nl}could be beaten!!...{end}",
    "max": 44,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,11 +1100,11 @@
     1014320
    ],
    "jp": "{portrait:00}何故だ？！{nl}何故・・・貴様らに{nl}こんな力が・・・！！{end}",
-   "en": "",
+   "en": "{portrait:00}Why!? How can the likes of{nl}you... be this powerful...!!{end}",
    "max": 53,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,11 +1114,11 @@
     1014324
    ],
    "jp": "{portrait:01}グァッ！{nl}・・・我利様ぁぁぁーっ！{end}",
-   "en": "",
+   "en": "{portrait:01}Gwah! ...Gari-samaaa!{end}",
    "max": 36,
    "box": "data_events",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1128,11 +1128,11 @@
     1014328
    ],
    "jp": "{portrait:00}グォォォッ！・・・{end}",
-   "en": "",
+   "en": "{portrait:00}Gwoooh!...{end}",
    "max": 21,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,11 +1142,11 @@
     1014332
    ],
    "jp": "{portrait:00}・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}...{end}",
    "max": 11,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1156,11 +1156,11 @@
     1014336
    ],
    "jp": "{portrait:00}・・・{nl}姐さん！！・・・{end}",
-   "en": "",
+   "en": "{portrait:00}... Boss!!...{end}",
    "max": 26,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1170,11 +1170,11 @@
     1014340
    ],
    "jp": "{portrait:00}・・・{nl}グワッ！！{end}",
-   "en": "",
+   "en": "{portrait:00}... Gwah!!{end}",
    "max": 20,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1184,11 +1184,11 @@
     1014344
    ],
    "jp": "{portrait:09}早く、エレベーターへ！！{end}",
-   "en": "",
+   "en": "{portrait:09}Quick, to the elevator!!{end}",
    "max": 27,
    "box": "data_events",
    "speaker": "portrait_09",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1198,11 +1198,11 @@
     1014348
    ],
    "jp": "{portrait:09}早くドアを！！{end}",
-   "en": "",
+   "en": "{portrait:09}Quick, the door!!{end}",
    "max": 17,
    "box": "data_events",
    "speaker": "portrait_09",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,11 +1212,11 @@
     1014352
    ],
    "jp": "{portrait:00}グッ・・・こ、これで・・・{nl}私・・・おわり・・・なのか？{page}エ、エクリ・・・プ・・・ス{nl}グォォォォーーーーー！！{end}",
-   "en": "",
+   "en": "{portrait:00}Gh... I-is this...{nl}the end... for me...?{page}E-Ecli...pse... Gwoooooh!!{end}",
    "max": 110,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1226,11 +1226,11 @@
     1014356
    ],
    "jp": "{portrait:0D}！！{end}",
-   "en": "",
+   "en": "{portrait:0D}!!{end}",
    "max": 7,
    "box": "data_events",
    "speaker": "portrait_0D",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1240,11 +1240,11 @@
     1014360
    ],
    "jp": "{portrait:0E}何故だ！？{nl}何故起動しないっ？{end}",
-   "en": "",
+   "en": "{portrait:0E}Why!? Why won't it start!?{end}",
    "max": 32,
    "box": "data_events",
    "speaker": "portrait_0E",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,11 +1254,11 @@
     1014364
    ],
    "jp": "{plain}{portrait:FF}{nl}　うわーーー！！！{end}",
-   "en": "",
+   "en": "{plain}{portrait:FF}{nl}Uwaaaah!!!{end}",
    "max": 23,
    "box": "data_events",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1268,11 +1268,11 @@
     1014368
    ],
    "jp": "{portrait:06}うおおっーー！！{end}",
-   "en": "",
+   "en": "{portrait:06}Uoooh!!{end}",
    "max": 19,
    "box": "data_events",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1282,11 +1282,11 @@
     1014372
    ],
    "jp": "{portrait:07}きゃーー！！{end}",
-   "en": "",
+   "en": "{portrait:07}Eeeek!!{end}",
    "max": 15,
    "box": "data_events",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1296,11 +1296,11 @@
     1014376
    ],
    "jp": "{portrait:04}馬鹿な・・・、{nl}このワシ・・・が・・・。{end}",
-   "en": "",
+   "en": "{portrait:04}Impossible... Me...{nl}of all people...{end}",
    "max": 42,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1310,11 +1310,11 @@
     1014380
    ],
    "jp": "{portrait:04}うぉぉぉぉぉぉぉぉ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Uooooooooh!!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,11 +1324,11 @@
     1014384
    ],
    "jp": "{portrait:00}しまった！{nl}鉄槌が！！{end}",
-   "en": "",
+   "en": "{portrait:00}Oh no! The Hammer!!{end}",
    "max": 24,
    "box": "data_events",
    "speaker": "portrait_00",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1338,11 +1338,11 @@
     1014388
    ],
    "jp": "{portrait:0E}エクリプス！{nl}やったぞ！！{nl}鉄槌が起動したぞっ！！{end}",
-   "en": "",
+   "en": "{portrait:0E}Eclipse! We've done it!!{nl}The Hammer has started!!{end}",
    "max": 51,
    "box": "data_events",
    "speaker": "portrait_0E",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1352,11 +1352,11 @@
     1014392
    ],
    "jp": "{portrait:0A}早く、エレベーターに！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Quick, into the elevator!!{end}",
    "max": 27,
    "box": "data_events",
    "speaker": "portrait_0A",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,11 +1366,11 @@
     1014396
    ],
    "jp": "{portrait:0A}早くドアを！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Quick, the door!!{end}",
    "max": 17,
    "box": "data_events",
    "speaker": "portrait_0A",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1380,11 +1380,11 @@
     1014400
    ],
    "jp": "{portrait:0B}エレベーターへ急ぐのよー！！{end}",
-   "en": "",
+   "en": "{portrait:0B}Hurry to the{nl}elevator, okaaay!!{end}",
    "max": 31,
    "box": "data_events",
    "speaker": "portrait_0B",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1394,11 +1394,11 @@
     1014404
    ],
    "jp": "{portrait:0B}早くドアを閉めてー！！{end}",
-   "en": "",
+   "en": "{portrait:0B}Quick, shut the doooor!!{end}",
    "max": 25,
    "box": "data_events",
    "speaker": "portrait_0B",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,11 +1408,11 @@
     1014408
    ],
    "jp": "{portrait:0C}エレベーターへ急ぐギャ！！{end}",
-   "en": "",
+   "en": "{portrait:0C}Hurry to the{nl}elevator, gyah!!{end}",
    "max": 29,
    "box": "data_events",
    "speaker": "portrait_0C",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,11 +1422,11 @@
     1014412
    ],
    "jp": "{portrait:0C}早くドアを！！{end}",
-   "en": "",
+   "en": "{portrait:0C}Quick, the door!!{end}",
    "max": 17,
    "box": "data_events",
    "speaker": "portrait_0C",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1436,11 +1436,11 @@
     1014416
    ],
    "jp": "{portrait:0D}早く、エレベーターへ！！{end}",
-   "en": "",
+   "en": "{portrait:0D}Quick, to the elevator!!{end}",
    "max": 27,
    "box": "data_events",
    "speaker": "portrait_0D",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1450,11 +1450,11 @@
     1014420
    ],
    "jp": "{portrait:0D}ドアを、はやく！！{end}",
-   "en": "",
+   "en": "{portrait:0D}The door, quick!!{end}",
    "max": 21,
    "box": "data_events",
    "speaker": "portrait_0D",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1464,11 +1464,11 @@
     1014424
    ],
    "jp": "{portrait:0E}エレベーターへ急ぐんだ！！{end}",
-   "en": "",
+   "en": "{portrait:0E}Hurry to the elevator!!{end}",
    "max": 29,
    "box": "data_events",
    "speaker": "portrait_0E",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1478,11 +1478,11 @@
     1014428
    ],
    "jp": "{portrait:0E}早くドアを！！{end}",
-   "en": "",
+   "en": "{portrait:0E}Quick, the door!!{end}",
    "max": 17,
    "box": "data_events",
    "speaker": "portrait_0E",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     50372
    ],
    "jp": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}（我声音で我を認知し{nl}我を受け入れよ！）{end}",
-   "en": "",
+   "en": "{portrait:10}☆Ж○Й▽б■ф◇Θ▲Π∞Ω{nl}〇ξ◆ω◎Ц□Ю●Д★Я△δ{nl}(Know me by my voice, and{nl}accept me!){end}",
    "max": 100,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     50376
    ],
    "jp": "{portrait:10}・・・いいぞ・・・！{end}",
-   "en": "",
+   "en": "{portrait:10}...Yes...!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     50380
    ],
    "jp": "{portrait:0F}皆のもの聞くがよい、{nl}鉄槌は今、我の元でその力の{nl}鍵を開きつつある！{page}にえに捧じた１２体のモンス{nl}ターの魔力と、我が極めたる{nl}魔道の英知により、{page}古代の魔道器に封じられた{nl}無限の魔力を今こそ解き放つ{nl}時が来たのだ！！{page}そして、真の魔法王国たる{nl}秩序を我々の手で築き上げる{nl}のだ！！{end}",
-   "en": "",
+   "en": "{portrait:0F}Hear me, all of you! Here in{nl}my hands, the Hammer is even{nl}now unlocking its power!{page}With the magic of twelve{nl}monsters offered up and{nl}all the arcane wisdom I{nl}have mastered...{page}...the time has come to{nl}unleash the infinite{nl}magic sealed within this{nl}ancient arcane relic!!{page}And with our own hands, we{nl}shall build the order of a{nl}true kingdom of magic!!{end}",
    "max": 272,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     50384
    ],
    "jp": "{plain}{portrait:00}そんなのまやかしだわ！！{end}",
-   "en": "",
+   "en": "{plain}{portrait:00}That's nothing but a sham!!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     50388
    ],
    "jp": "{portrait:12}ン？！{end}",
-   "en": "",
+   "en": "{portrait:12}Hm!?{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     50392
    ],
    "jp": "{portrait:00}人はいまでも十分に魔法の{nl}恩恵を受け、共存している{nl}わ！！{page}過剰な魔力など、{nl}争いの元になるだけよ！！{end}",
-   "en": "",
+   "en": "{portrait:00}People already enjoy the{nl}blessings of magic! They{nl}live alongside it!!{page}Too much magical power will{nl}only lead to conflict!!{end}",
    "max": 101,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     50396
    ],
    "jp": "{portrait:0F}ホルツの娘か・・・？{nl}我々が魔力と共存しているだ{nl}と？{page}人間は進化するものだ、{nl}進化に応じた文化、能力、{nl}技術を手に入れるのが{nl}必然ではないのか？！{end}",
-   "en": "",
+   "en": "{portrait:0F}The daughter of Holtz...?{nl}We live alongside magic,{nl}you say?{page}Mankind evolves. Is it not{nl}inevitable that our culture,{nl}abilities and technology{nl}should advance with us!?{end}",
    "max": 145,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     50400
    ],
    "jp": "{portrait:00}そのために安定した世界を、{nl}力で改革する必要まである{nl}の？！{end}",
-   "en": "",
+   "en": "{portrait:00}Is that worth taking a{nl}stable world and{nl}reforming it by force!?{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     50404
    ],
    "jp": "{portrait:0F}力は求められているのだ。{end}",
-   "en": "",
+   "en": "{portrait:0F}Power is what the{nl}people desire.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     50408
    ],
    "jp": "{portrait:00}無理強いしているだけだわ！{end}",
-   "en": "",
+   "en": "{portrait:00}You're just forcing{nl}it on them!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     50412
    ],
    "jp": "{portrait:0F}私に賛同する者を見れば{nl}明らかだ。{end}",
-   "en": "",
+   "en": "{portrait:0F}One need only look upon{nl}those who stand with{nl}me. It is plain to see.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     50416
    ],
    "jp": "{portrait:00}理想に酔っているだけだわ、{nl}一部の人間の為だけの理想{nl}世界など、人々は誰も受け{nl}入れてくれないわ！{end}",
-   "en": "",
+   "en": "{portrait:00}You're just drunk on your{nl}ideals! Nobody will ever{nl}accept an ideal world{nl}made for only a few!{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     50420
    ],
    "jp": "{portrait:0F}愚かな・・・{nl}何とでもほざくがいい、{nl}もう幕は上がったのだ。{end}",
-   "en": "",
+   "en": "{portrait:0F}Foolish girl... Bark all{nl}you please. The curtain{nl}has already risen.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     50424
    ],
    "jp": "{portrait:00}ボルト、バール、{nl}リーマー、クランク！{nl}私が召喚して敵を引き付け{nl}ます、{page}その間に・・・、{nl}鉄槌を封印して！{end}",
-   "en": "",
+   "en": "{portrait:00}Bolt, Barl, Reamer, Crank!{nl}I'll summon monsters and{nl}draw the enemy to me!{page}While I do...{nl}seal the Hammer!{end}",
    "max": 106,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     50428
    ],
    "jp": "{portrait:09}まかせとけ！　カイリ！{end}",
-   "en": "",
+   "en": "{portrait:09}Leave it to us, Kairi!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     50432
    ],
    "jp": "{portrait:05}死力を尽くします！{end}",
-   "en": "",
+   "en": "{portrait:05}I will give it{nl}all that I have!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     50436
    ],
    "jp": "{portrait:04}ニャーッ！{end}",
-   "en": "",
+   "en": "{portrait:04}Nyaaah!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     50440
    ],
    "jp": "{portrait:06}行くぞ！{end}",
-   "en": "",
+   "en": "{portrait:06}Let's go!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   }
  ]

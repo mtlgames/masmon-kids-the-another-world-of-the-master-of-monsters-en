@@ -10,11 +10,11 @@
     118764
    ],
    "jp": "{portrait:14}ミラ！{nl}良かったですわ無事で。{end}",
-   "en": "",
+   "en": "{portrait:14}Mira! Oh, thank{nl}goodness you are safe!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     118768
    ],
    "jp": "{portrait:17}アンナ！{end}",
-   "en": "",
+   "en": "{portrait:17}Anna!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_17",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     118772
    ],
    "jp": "{portrait:04}ミラ、ありがとう！{end}",
-   "en": "",
+   "en": "{portrait:04}Mira, thank you!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     118776
    ],
    "jp": "{portrait:0D}クランク！{end}",
-   "en": "",
+   "en": "{portrait:0D}Crank!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     118780
    ],
    "jp": "{portrait:10}バール、{emotion:0722}・・・カイリ、{nl}久しぶりだな・・・。{end}",
-   "en": "",
+   "en": "{portrait:10}Hey, Barl. {emotion:0722}...Kairi. Been{nl}a long time, ain't it...{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     118784
    ],
    "jp": "{portrait:07}久しぶりって・・・？！{end}",
-   "en": "",
+   "en": "{portrait:07}A long time...!?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     118788
    ],
    "jp": "{portrait:11}俺は・・・この世界に来て、{nl}もう５年になるのさ。{end}",
-   "en": "",
+   "en": "{portrait:11}Me... It's been five{nl}years now since I{nl}came to this world.{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     118792
    ],
    "jp": "{portrait:0C}５年も・・・！{end}",
-   "en": "",
+   "en": "{portrait:0C}Five whole years...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     118796
    ],
    "jp": "{portrait:09}おっ！{nl}クランクだニャ！{end}",
-   "en": "",
+   "en": "{portrait:09}Oh! It's Crank, nya!{end}",
    "max": 26,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     118800
    ],
    "jp": "{portrait:10}ボルト！{nl}元気そうだな！{end}",
-   "en": "",
+   "en": "{portrait:10}Bolt! Hey, you're{nl}lookin' well!{end}",
    "max": 26,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     118804
    ],
    "jp": "{portrait:0A}おうっ！　カイリ、{nl}有子は大丈夫だニャ！{end}",
-   "en": "",
+   "en": "{portrait:0A}You bet! Kairi, Yuko's{nl}just fine, nya!{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     118808
    ],
    "jp": "{portrait:18}怪我は私が治しておいたわ。{end}",
-   "en": "",
+   "en": "{portrait:18}I have healed her wounds.{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     118812
    ],
    "jp": "{portrait:04}ありがとう、モーリン。{nl}有子のお父さんは？{end}",
-   "en": "",
+   "en": "{portrait:04}Thank you, Maureen. What{nl}about Yuko's father?{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     118816
    ],
    "jp": "{portrait:08}父には、家に帰ってもらいま{nl}した！あの、不良坊主・・・、{nl}娘ながらあきれてしまうわ・{nl}・・。{end}",
-   "en": "",
+   "en": "{portrait:08}I made Dad go home! That{nl}no-good monk... I'm his{nl}own daughter, and even I{nl}can't believe him...{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     118820
    ],
    "jp": "{portrait:0A}ニャハハハ！{end}",
-   "en": "",
+   "en": "{portrait:0A}Nyahahaha!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     118824
    ],
    "jp": "{portrait:00}これで残りの聖騎士は{nl}リーマーだけね。宝珠がある{nl}から、石像化しているわ。{page}クランク、何かうわさ聞かな{nl}かった？{end}",
-   "en": "",
+   "en": "{portrait:00}That leaves only one{nl}Holy Knight, Reamer. His{nl}orb is here, so he{nl}must've turned to stone.{page}Crank, have you{nl}heard any rumors?{end}",
    "max": 111,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     118828
    ],
    "jp": "{portrait:11}・・・。{end}",
-   "en": "",
+   "en": "{portrait:11}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     118832
    ],
    "jp": "{portrait:02}クランク？！{end}",
-   "en": "",
+   "en": "{portrait:02}Crank!?{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     118836
    ],
    "jp": "{portrait:11}カイリ、話があるんだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:11}Kairi, there's somethin'{nl}I gotta tell ya...{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     118840
    ],
    "jp": "{portrait:0E}カイリ、実はな・・・・・・{nl}俺、・・・・・・{nl}結婚してしまったんだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0E}Kairi, the thing is... I...{nl}I went and got married...{end}",
    "max": 75,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     118844
    ],
    "jp": "{portrait:07}・・・えぇーーーーーっ！{end}",
-   "en": "",
+   "en": "{portrait:07}...Whaaaaaat!?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     118848
    ],
    "jp": "{portrait:0B}どうしたニャ？！{end}",
-   "en": "",
+   "en": "{portrait:0B}What's wrong, nya!?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     118852
    ],
    "jp": "{portrait:06}な、な、な、何でもないわ！！{end}",
-   "en": "",
+   "en": "{portrait:06}N-n-n-nothing at all!!{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     118856
    ],
    "jp": "{portrait:05}・・・だ、だ、誰とっ！！{end}",
-   "en": "",
+   "en": "{portrait:05}Y-y-you married who!?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     118860
    ],
    "jp": "{portrait:0E}この世界の人だ・・・、{nl}娘も一人いるんだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0E}Someone from this world...{nl}We've got a daughter, too...{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     118864
    ],
    "jp": "{portrait:01}・・・娘！・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}...A daughter!...{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     118868
    ],
    "jp": "{portrait:0E}・・・カイリ心配するな！{nl}俺は聖騎士だ、お前に従って{nl}戦うのが俺の宿命だ。{end}",
-   "en": "",
+   "en": "{portrait:0E}...Hey, don't you worry,{nl}Kairi! I'm a Holy{nl}Knight. Followin' you{nl}into battle is my fate.{end}",
    "max": 75,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,11 +388,11 @@
     118872
    ],
    "jp": "{portrait:02}でも、奥さんには・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}But what about your wife...?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,11 +402,11 @@
     118876
    ],
    "jp": "{portrait:11}話したさ、・・・。{nl}でも信じてはいないだろうな{nl}・・・。{end}",
-   "en": "",
+   "en": "{portrait:11}I told her... But I{nl}bet she don't believe{nl}a word of it...{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,11 +416,11 @@
     118880
    ],
    "jp": "{portrait:01}・・・娘さん、いくつなの？{end}",
-   "en": "",
+   "en": "{portrait:01}...How old is your daughter?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,11 +430,11 @@
     118884
    ],
    "jp": "{portrait:0E}今年で３歳だ。・・・もう、{nl}皆に会うことも無いかもしれ{nl}ないと思ってな。{page}名前は、カイリからもらって{nl}海里（かいり）というんだ。{end}",
-   "en": "",
+   "en": "{portrait:0E}She turns three this year.{nl}...Ya see, I figured I might{nl}never see any of you again.{page}I named her after ya.{nl}She's Kairi too, written{nl}with the characters for{nl}\"sea\" and \"village\".{end}",
    "max": 127,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,11 +444,11 @@
     118888
    ],
    "jp": "{portrait:00}・・・海里・・・。{page}{emotion:0001}・・・ダメだわ、{nl}・・・クランク。{page}いくら聖騎士でも、あなた{nl}をこの戦いに巻き込めない{nl}・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}...Kairi...{page}{emotion:0001}...No. I can't do{nl}this... Crank.{page}Holy Knight or not, I can't{nl}drag you into this fight...{end}",
    "max": 117,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -458,11 +458,11 @@
     118892
    ],
    "jp": "{portrait:0F}カイリ！よく聞いてくれ、{nl}俺もこの世界に来たときは{nl}悩んださ。しかしな、これも{nl}俺の宿命だと思ったんだ。{page}聖騎士として戦うのも宿命なら{nl}、この世界で石像化しなかった{nl}のも、俺に与えられた宿命、{page}嫁さんと、カイリを待つ宿命{nl}なんだ。{end}",
-   "en": "",
+   "en": "{portrait:0F}Kairi! Hear me out. I was{nl}damn torn when I first{nl}got here, too. But I{nl}figured it was my fate.{page}If fightin' as a Holy{nl}Knight is fate, then{nl}so is not turnin' to{nl}stone in this world.{page}It was my fate to wait for{nl}ya here, with my wife.{end}",
    "max": 225,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -472,11 +472,11 @@
     118896
    ],
    "jp": "{portrait:02}・・・クランク。{end}",
-   "en": "",
+   "en": "{portrait:02}...Crank.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,11 +486,11 @@
     118900
    ],
    "jp": "{portrait:0F}一緒に戦わせてくれ。{nl}そして、元の世界に戻れたら、{nl}それも俺の宿命さ。{end}",
-   "en": "",
+   "en": "{portrait:0F}Let me fight alongside{nl}ya. And if we make it{nl}back to our own world,{nl}well, that's my fate too.{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -500,11 +500,11 @@
     118904
    ],
    "jp": "{portrait:02}でも、・・・あなたは{nl}それでいいの？！{end}",
-   "en": "",
+   "en": "{portrait:02}But... are you really{nl}all right with that!?{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,11 +514,11 @@
     118908
    ],
    "jp": "{portrait:0F}・・・カイリ、俺は妻も子も{nl}愛している。元の世界も、{nl}この世界も愛しているんだ。{end}",
-   "en": "",
+   "en": "{portrait:0F}...Kairi, I love my{nl}wife and my kid. I love{nl}our old world, and I{nl}love this one too.{end}",
    "max": 81,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,11 +528,11 @@
     118912
    ],
    "jp": "{portrait:02}・・・クランク・・・{end}",
-   "en": "",
+   "en": "{portrait:02}...Crank...{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,11 +542,11 @@
     118916
    ],
    "jp": "{portrait:01}・・・わかったわ・・・。{end}",
-   "en": "",
+   "en": "{portrait:01}...All right...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,11 +556,11 @@
     118920
    ],
    "jp": "{portrait:12}さぁ、行こう、カイリ。{end}",
-   "en": "",
+   "en": "{portrait:12}C'mon, Kairi, let's go.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,11 +570,11 @@
     118924
    ],
    "jp": "{portrait:0B}何の話かニャ？{end}",
-   "en": "",
+   "en": "{portrait:0B}What are you{nl}talking about, nya?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,11 +584,11 @@
     118928
    ],
    "jp": "{portrait:03}何でもないのよ、ボルト。{end}",
-   "en": "",
+   "en": "{portrait:03}It's nothing, Bolt.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,11 +598,11 @@
     118932
    ],
    "jp": "{portrait:09}しかし、なんだかやたら{nl}増えたニャ。{end}",
-   "en": "",
+   "en": "{portrait:09}There sure are a whole{nl}lot of us nyow, though.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

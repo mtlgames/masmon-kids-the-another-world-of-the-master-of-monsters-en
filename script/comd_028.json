@@ -10,11 +10,11 @@
     64300
    ],
    "jp": "{portrait:00}やはりお前だったのね！{end}",
-   "en": "",
+   "en": "{portrait:00}So it was you, after all!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     64304
    ],
    "jp": "{portrait:07}先生！{end}",
-   "en": "",
+   "en": "{portrait:07}Sensei!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     64308
    ],
    "jp": "{portrait:09}先生？！{nl}コイツが？{end}",
-   "en": "",
+   "en": "{portrait:09}Sensei!? This guy!?{end}",
    "max": 22,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     64312
    ],
    "jp": "{portrait:0D}そう、生徒に慕われている{color14}{nl}我利先生{color15}とは、{nl}私のことです。{nl}クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}Indeed, the teacher so{nl}adored by his pupils,{nl}{color14}Gari-sensei{color15}, is none other{nl}than myself. Kuhihihihi!{end}",
    "max": 74,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     64316
    ],
    "jp": "{portrait:0B}すごくいやな奴なんだよ、{nl}あいつ！{nl}{emotion:0109}誰も慕ってなんかいるもんか！{nl}ベーッ！{end}",
-   "en": "",
+   "en": "{portrait:0B}He's a total creep, that{nl}guy! {emotion:0109}Like anybody would{nl}ever adore him! Bleeeh!{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     64320
    ],
    "jp": "{portrait:00}マサミの様に、そうやって{nl}生徒を{color14}人形{color15}にしているのね！{end}",
-   "en": "",
+   "en": "{portrait:00}So this is how you{nl}turn your pupils into{nl}{color14}puppets{color15}, like Masami!{end}",
    "max": 56,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     64324
    ],
    "jp": "{portrait:0D}この国の将来を背負う若者に、{nl}誰が一番エライのか、教えて{nl}おく必要がありましてね、{nl}クヒヒヒッ！{page}それでは、私の一番の教え子に{nl}登場してもらいましょう。{end}",
-   "en": "",
+   "en": "{portrait:0D}These youngsters carry this{nl}nation's future. They must{nl}be taught who is greatest{nl}of all, you see. Kuhihihi!{page}And now, allow me to call{nl}upon my very best pupil.{end}",
    "max": 150,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     64328
    ],
    "jp": "{portrait:08}あいつ、気をつけて、{nl}すごい不良なんだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:08}Watch out for him. He's{nl}a total delinquent...{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     64332
    ],
    "jp": "{portrait:0A}不良？　不良でも近衛兵団長{nl}には勝てないだろ。{end}",
-   "en": "",
+   "en": "{portrait:0A}A delinquent? C'mon,{nl}no delinquent's going{nl}to beat the Captain{nl}of the Royal Guard.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     64336
    ],
    "jp": "{portrait:0C}何言ってんのよ、{nl}ラーメン屋のくせに！{end}",
-   "en": "",
+   "en": "{portrait:0C}What are you talking about?{nl}You're just a ramen guy!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     64340
    ],
    "jp": "{portrait:0D}そこのラーメン屋、何処かで{nl}見たと思えばアグネラではな{nl}いですか？{end}",
-   "en": "",
+   "en": "{portrait:0D}You there, the ramen{nl}man. I thought I had{nl}seen you somewhere.{nl}Might you be Agnera?{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     64344
    ],
    "jp": "{portrait:0F}そうだよ！{nl}気が付けよ！！{end}",
-   "en": "",
+   "en": "{portrait:0F}Yeah, that's me! About{nl}time you noticed!!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     64348
    ],
    "jp": "{portrait:0D}ロッタイトを裏切った男が、{nl}また裏切りですか。{nl}まぁ、いいでしょう。{page}タケル！{nl}お前の魔力で奴等を葬りなさ{nl}い、クヒヒヒヒッ！{end}",
-   "en": "",
+   "en": "{portrait:0D}The man who betrayed{nl}Lottite, turning traitor yet{nl}again? Ah well, no matter.{page}Takeru! Bury them with{nl}that magic of yours, if{nl}you please. Kuhihihihi!{end}",
    "max": 124,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Gari",
+   "status": "done",
    "notes": ""
   }
  ]

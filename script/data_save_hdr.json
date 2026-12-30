@@ -7,11 +7,11 @@
    "offset": 875796,
    "ptr": [],
    "jp": "マスモンＫＩＤＳのセーブ・データです。{nul}",
-   "en": "",
+   "en": "ＭａｓＭｏｎ　Ｋｉｄｓ　Ｄａｔａ　　　{nul}",
    "max": 39,
    "box": "data_save_hdr",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

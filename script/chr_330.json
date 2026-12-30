@@ -10,11 +10,11 @@
     5290436
    ],
    "jp": "{portrait:01}{knight}、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}{knight}, I'm falling back!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     5290440
    ],
    "jp": "{portrait:02}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
-   "en": "",
+   "en": "{portrait:02}{knight}, this is as far as{nl}I go! I'm pulling out!!{end}",
    "max": 36,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     5290444
    ],
    "jp": "{portrait:04}いや～ん、{nl}撤退させていただきますわ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Oh nooo! I simply{nl}must take my leave!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     5290448
    ],
    "jp": "{portrait:05}{knight}、{nl}無念だが撤退する！{end}",
-   "en": "",
+   "en": "{portrait:05}{knight}, it pains me,{nl}but I must withdraw!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     5290452
    ],
    "jp": "{portrait:07}{knight}、{nl}後は任せたギャ！！{end}",
-   "en": "",
+   "en": "{portrait:07}{knight}, the rest is{nl}up to you, gyah!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     5290456
    ],
    "jp": "{portrait:06}クックック！{nl}{knight}、{nl}わたしは下がるよー！！{end}",
-   "en": "",
+   "en": "{portrait:06}Kukuku! {knight}, I'm{nl}backing off nooow!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     5290460
    ],
    "jp": "{portrait:03}キャーッ！！{nl}アンナ、ごめん、{nl}私、一緒に帰れないっ！！{end}",
-   "en": "",
+   "en": "{portrait:03}Eeeek!! Anna, I'm sorry! I{nl}can't go home with you!!{end}",
    "max": 57,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     5290464
    ],
    "jp": "{portrait:08}グォーッ！！{nl}カ、カイリ！{nl}娘に・・・！！{end}",
-   "en": "",
+   "en": "{portrait:08}Gaaah!! K-Kairi! Tell{nl}my daughter...!!{end}",
    "max": 43,
    "box": "battle_quote",
    "speaker": "portrait_08",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     5290484
    ],
    "jp": "{portrait:01}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     5290488
    ],
    "jp": "{portrait:02}クッ！！{nl}無念っ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kh!! Damn it all!!{end}",
    "max": 22,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     5290492
    ],
    "jp": "{portrait:04}きゃーっ！！{nl}ミラー！！{end}",
-   "en": "",
+   "en": "{portrait:04}Eeeek!! Miraaa!!{end}",
    "max": 26,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     5290496
    ],
    "jp": "{portrait:07}グワッ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Gwah!!{end}",
    "max": 13,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     5290500
    ],
    "jp": "{portrait:06}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:06}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_06",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     5290504
    ],
    "jp": "{portrait:03}きゃーっ！！{nl}アンナー！！{end}",
-   "en": "",
+   "en": "{portrait:03}Eeeek!! Annaaa!!{end}",
    "max": 28,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

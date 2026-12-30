@@ -10,11 +10,11 @@
     90956
    ],
    "jp": "{portrait:03}！！{nl}どうしたの？{end}",
-   "en": "",
+   "en": "{portrait:03}!! What happened?{end}",
    "max": 20,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     90960
    ],
    "jp": "{portrait:1A}私、帰る・・・。{end}",
-   "en": "",
+   "en": "{portrait:1A}I'm goin' home...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_1A",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     90964
    ],
    "jp": "{portrait:01}ベル！{end}",
-   "en": "",
+   "en": "{portrait:01}Belle!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     90968
    ],
    "jp": "{portrait:07}ひでー目にあったぜ・・・。{end}",
-   "en": "",
+   "en": "{portrait:07}Man, that was awful...{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     90972
    ],
    "jp": "{portrait:0F}あの女、本当に正体わから{nl}ないニャ。{end}",
-   "en": "",
+   "en": "{portrait:0F}I really can't figure{nl}that woman out, nya.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     90976
    ],
    "jp": "{portrait:0B}！！{nl}とうさん？！　大丈夫？{end}",
-   "en": "",
+   "en": "{portrait:0B}!! Dad!? Are you okay?{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     90980
    ],
    "jp": "{portrait:13}わしはだめだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:13}I'm done for, I tell ya...{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     90984
    ],
    "jp": "{portrait:0D}・・・どうせ、{nl}自業自得でしょうけど・・・。{end}",
-   "en": "",
+   "en": "{portrait:0D}...I bet you brought it{nl}on yourself, though...{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     90988
    ],
    "jp": "{portrait:14}私が見ましょう。{end}",
-   "en": "",
+   "en": "{portrait:14}Please let me have{nl}a look at him.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     90992
    ],
    "jp": "{portrait:13}有子、わしの事は心配するな、{nl}カイリさんを助けてあげる{nl}がよい・・・。{end}",
-   "en": "",
+   "en": "{portrait:13}Yuko, my girl, don't{nl}you worry about me. Go{nl}and help Kairi-san...{end}",
    "max": 71,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     90996
    ],
    "jp": "{portrait:0C}とうさん。{end}",
-   "en": "",
+   "en": "{portrait:0C}Dad.{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     91000
    ],
    "jp": "{portrait:13}わしの事はこの看護婦さん{nl}に任せて、皆、先を急ぐが{nl}よい。{end}",
-   "en": "",
+   "en": "{portrait:13}Leave me to this nurse{nl}here, eh? The rest of{nl}you had best hurry on.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     91004
    ],
    "jp": "{portrait:0D}・・・とうさん！{end}",
-   "en": "",
+   "en": "{portrait:0D}...Dad!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     91008
    ],
    "jp": "{portrait:02}・・・それじゃ、モーリン、{nl}有子のお父さんを頼むわ！{end}",
-   "en": "",
+   "en": "{portrait:02}...All right. Maureen,{nl}please take care of{nl}Yuko's father!{end}",
    "max": 54,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     91012
    ],
    "jp": "{portrait:14}わかりました。{end}",
-   "en": "",
+   "en": "{portrait:14}I will.{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     91016
    ],
    "jp": "{portrait:02}ボルト、行くわよ、{nl}大丈夫？{end}",
-   "en": "",
+   "en": "{portrait:02}Bolt, we're going.{nl}Are you all right?{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     91020
    ],
    "jp": "{portrait:0F}ぜんぜん、大丈夫だニャ。{nl}コシュカット族は酒には{nl}滅法強いんだニャ！{end}",
-   "en": "",
+   "en": "{portrait:0F}Never better, nya! We{nl}Koshkat can outdrink{nl}anyone, nya!{end}",
    "max": 69,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     91024
    ],
    "jp": "{portrait:04}・・・あなたは大丈夫なの？{end}",
-   "en": "",
+   "en": "{portrait:04}...And what about you?{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     91028
    ],
    "jp": "{portrait:07}ぜ・ん・ぜ・ん、{nl}らいじょうぶ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Nev-er... bet-terrr!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     91032
    ],
    "jp": "{portrait:05}・・・。{nl}忠誠も、酒と女にはもろそ{nl}うね・・・。{end}",
-   "en": "",
+   "en": "{portrait:05}...So much for loyalty. It{nl}doesn't seem to hold up well{nl}against drink and women...{end}",
    "max": 49,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     91036
    ],
    "jp": "{portrait:08}おぅ？！{nl}カイリ、やきもち焼いてん{nl}ろか？！{end}",
-   "en": "",
+   "en": "{portrait:08}Ohh!? Kairi, are{nl}you jealoush!?{end}",
    "max": 45,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     91040
    ],
    "jp": "{portrait:06}・・・！{nl}こ・ん・な・馬・鹿！{end}",
-   "en": "",
+   "en": "{portrait:06}...! You! Complete! Idiot!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     91044
    ],
    "jp": "{portrait:01}置いといて、行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:01}Just leave him{nl}here. Let's go!{end}",
    "max": 29,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

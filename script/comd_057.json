@@ -10,11 +10,11 @@
     138184
    ],
    "jp": "{portrait:12}クッ！{end}",
-   "en": "",
+   "en": "{portrait:12}Kh!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     138188
    ],
    "jp": "{portrait:02}ベル！　大丈夫？！{end}",
-   "en": "",
+   "en": "{portrait:02}Belle! Are you all right!?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     138192
    ],
    "jp": "{portrait:08}気が済んだニャか！？{end}",
-   "en": "",
+   "en": "{portrait:08}Feel better nyow!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     138196
    ],
    "jp": "{portrait:12}・・・レイマーは、鉄槌を{nl}起動させる気だよ・・・。{end}",
-   "en": "",
+   "en": "{portrait:12}...Reima's planning to{nl}start up the Hammer...{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     138200
    ],
    "jp": "{portrait:02}ベル・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}Belle...{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     138204
    ],
    "jp": "{portrait:12}どうやら、エクリプスが{nl}魔道鍵となって、鉄槌の封印{nl}を破るつもりでいるらしいよ{nl}・・・！！{end}",
-   "en": "",
+   "en": "{portrait:12}It looks like Eclipse{nl}means to become the{nl}arcane key and break the{nl}seal on the Hammer...!!{end}",
    "max": 90,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     138208
    ],
    "jp": "{portrait:0F}・・・さってっと。{nl}・・・わたしもさぁ、この世{nl}界にいるの疲れちゃったから、{nl}さっさと帰ろうよ。{end}",
-   "en": "",
+   "en": "{portrait:0F}...Well, then. ...You know,{nl}I'm sooo tired of being in{nl}this world too, so let's{nl}hurry up and go home.{end}",
    "max": 96,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     138212
    ],
    "jp": "{portrait:03}・・・うん！{end}",
-   "en": "",
+   "en": "{portrait:03}...Yes!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     138216
    ],
    "jp": "{portrait:14}何だかんだ言っても、{nl}仲間になるんじゃんか！{end}",
-   "en": "",
+   "en": "{portrait:14}After all that talk,{nl}you're joining us anyway!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     138220
    ],
    "jp": "{portrait:13}やかましー！{end}",
-   "en": "",
+   "en": "{portrait:13}Oh, shut uuup!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     138224
    ],
    "jp": "{portrait:08}ニャハハハハ！{end}",
-   "en": "",
+   "en": "{portrait:08}Nyahahaha!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     138228
    ],
    "jp": "{portrait:04}くすっ・・・。{end}",
-   "en": "",
+   "en": "{portrait:04}Heehee...{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     138232
    ],
    "jp": "{portrait:00}それじゃ、早くリーマーを{nl}解凍しましょう！{end}",
-   "en": "",
+   "en": "{portrait:00}Now then, let's hurry{nl}and thaw Reamer!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     138236
    ],
    "jp": "{portrait:15}{color14}アル{nl}エイデ{nl}ネ{nl}リーマー・ダグ！{page}{color15}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
-   "en": "",
+   "en": "{portrait:15}{color14}Al{nl}Eide{nl}Ne{nl}Reamer Dag!{color15}{page}Ancient Holy Knight, answer{nl}my prayer. Wake from your{nl}guardian slumber!!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     138240
    ],
    "jp": "{portrait:0D}・・・・・・・・・{end}",
-   "en": "",
+   "en": "{portrait:0D}.........{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     138244
    ],
    "jp": "{portrait:0C}・・・なんだ、{nl}この人だかりは・・・？！{end}",
-   "en": "",
+   "en": "{portrait:0C}...What's with{nl}this crowd...!?{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     138248
    ],
    "jp": "{portrait:05}くすっ！・・・、{nl}きゃははは、おかしーの！{end}",
-   "en": "",
+   "en": "{portrait:05}Pfft!... Ahahaha, this{nl}is, like, too funny!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     138252
    ],
    "jp": "{portrait:09}みんな、驚いていますね。{end}",
-   "en": "",
+   "en": "{portrait:09}Everyone is quite{nl}surprised, it seems.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     138256
    ],
    "jp": "{portrait:0D}どうなっているんだ？！{end}",
-   "en": "",
+   "en": "{portrait:0D}What's going on here!?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     138260
    ],
    "jp": "{portrait:06}これから敵の本拠地に乗り込{nl}むニャ！{end}",
-   "en": "",
+   "en": "{portrait:06}We're about to storm{nl}the enemy's base, nya!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     138264
    ],
    "jp": "{portrait:0E}・・・そ、そうか・・・。{end}",
-   "en": "",
+   "en": "{portrait:0E}...I-I see...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     138268
    ],
    "jp": "{portrait:0D}・・・しかし、{nl}・・・増えたなぁ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0D}...Still... there are a{nl}lot more of us now...{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     138272
    ],
    "jp": "{portrait:09}後で説明しますよ！{end}",
-   "en": "",
+   "en": "{portrait:09}I will explain it all later!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     138276
    ],
    "jp": "{portrait:16}・・・頼む。{end}",
-   "en": "",
+   "en": "{portrait:16}...Please do.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_16",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     138280
    ],
    "jp": "{portrait:04}さぁ、{nl}みんなで帰りましょう！{end}",
-   "en": "",
+   "en": "{portrait:04}Come on, let's all go home!{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     138284
    ],
    "jp": "{portrait:08}行くニャ！{end}",
-   "en": "",
+   "en": "{portrait:08}Let's go, nya!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

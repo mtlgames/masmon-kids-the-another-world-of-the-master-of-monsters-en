@@ -10,11 +10,11 @@
     16992
    ],
    "jp": "{portrait:02}・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     16996
    ],
    "jp": "{portrait:03}相手も、必死だニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}They're desperate too, nya.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     17000
    ],
    "jp": "{portrait:0C}カイリ殿・・・。{end}",
-   "en": "",
+   "en": "{portrait:0C}Kairi-dono...{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     17004
    ],
    "jp": "{portrait:02}・・・あの魔道師ガルードと、{nl}執政官レイマーの起こした{nl}{color14}改革{color15}が、ここまでひどい{nl}内戦になるとは・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...To think the {color14}reforms{color15}{nl}Magus Garude and Chancellor{nl}Reima began would lead to{nl}such a terrible civil war...{end}",
    "max": 104,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     17008
    ],
    "jp": "{portrait:0C}私にも、あの平和だった{nl}ロッタイトが内戦だなんて、{nl}いまだに信じられない{nl}気持ちです・・・。{end}",
-   "en": "",
+   "en": "{portrait:0C}I feel the same. Lottite{nl}was so peaceful. Even{nl}now, I cannot believe it{nl}is at war with itself...{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     17012
    ],
    "jp": "{portrait:02}彼らの言う{color14}真・魔法世界{nl}{color15}など、魔力の{color14}氾濫{color15}に{nl}過ぎぬというのに。{end}",
-   "en": "",
+   "en": "{portrait:02}Their {color14}True World of Magic{color15}{nl}is nothing more than a{nl}{color14}flood{color15} of magical power.{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     17016
    ],
    "jp": "{portrait:03}そんなのは、{nl}力だけの世界だニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}A world like that's got{nl}nyothing but power, nya.{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     17020
    ],
    "jp": "{portrait:09}世界は波打ち変動します、{nl}人は揺らぎそのものです。{nl}あなたの見つめている世界に、{nl}私たちは{color14}光{color15}を感じます。{end}",
-   "en": "",
+   "en": "{portrait:09}The world surges and{nl}shifts, and people{nl}are ever wavering.{page}In the world that you look{nl}toward, we sense a {color14}light{color15}.{end}",
    "max": 106,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     17024
    ],
    "jp": "{portrait:05}そうだニャ、カイリ、{nl}元気出すニャ。{end}",
-   "en": "",
+   "en": "{portrait:05}That's right, nya.{nl}Cheer up, Kairi, nya.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     17028
    ],
    "jp": "{portrait:00}ありがとう・・・。{nl}バール、ボルト。{end}",
-   "en": "",
+   "en": "{portrait:00}Thank you... Barl, Bolt.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     17032
    ],
    "jp": "{portrait:0D}さぁ、仲間が待っています、{nl}行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:0D}Come, our friends are{nl}waiting. Let us go!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   }
  ]

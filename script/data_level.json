@@ -7,11 +7,11 @@
    "offset": 968080,
    "ptr": [],
    "jp": "{tab}ＬＶ．{half}００{nl}",
-   "en": "",
+   "en": "{tab}LV.   {half}００{nl}",
    "max": 13,
    "box": "data_level",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     143744
    ],
    "jp": "{portrait:0A}レイマー！　今だ！　頼む！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Reima! Now! Do it!!{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     143748
    ],
    "jp": "{portrait:0A}レイマー！！・・・{end}",
-   "en": "",
+   "en": "{portrait:0A}Reima!!...{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     143752
    ],
    "jp": "{plain}{portrait:0C}・・・ご苦労！{end}",
-   "en": "",
+   "en": "{plain}{portrait:0C}...Well done!{end}",
    "max": 18,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     143756
    ],
    "jp": "{portrait:0A}レ、レイマー！{nl}早くしてくれっ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}R-Reima! Hurry!!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     143760
    ],
    "jp": "{plain}{portrait:0C}・・・鉄槌の起動は目前だ、{nl}お前の役目は終わったのだ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:0C}...The Hammer is on the{nl}very verge of starting.{nl}Your role is over.{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     143764
    ],
    "jp": "{portrait:0A}なっ、何故だ！！{nl}は、計ったかっ！！{nl}レイマーッ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Wh-why!! Y-you set{nl}me up!! Reimaaa!!{end}",
    "max": 53,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     143768
    ],
    "jp": "{portrait:0A}ウォォォォォッ！・・・{end}",
-   "en": "",
+   "en": "{portrait:0A}Uooooooh!...{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     143772
    ],
    "jp": "{plain}{portrait:0C}お前らも残念だったな、{nl}この世界で残りの人生を全う{nl}するがいい・・・。{end}",
-   "en": "",
+   "en": "{plain}{portrait:0C}How unfortunate for{nl}you as well. Do live{nl}out the rest of your{nl}days in this world...{end}",
    "max": 72,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reima",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     143776
    ],
    "jp": "{portrait:06}みんな、ヤバイよ！{end}",
-   "en": "",
+   "en": "{portrait:06}Guys, we're in{nl}serious trouble!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Yuko?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     143780
    ],
    "jp": "{portrait:00}急ぎましょう！！{end}",
-   "en": "",
+   "en": "{portrait:00}Let's hurry!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

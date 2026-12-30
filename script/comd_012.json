@@ -10,11 +10,11 @@
     28312
    ],
    "jp": "{portrait:00}賢者様！{nl}アルガー様！{end}",
-   "en": "",
+   "en": "{portrait:00}Sage! Algar-sama!{end}",
    "max": 24,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     28316
    ],
    "jp": "{portrait:05}誰もいニャいのか？{end}",
-   "en": "",
+   "en": "{portrait:05}Is nyobody home?{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     28320
    ],
    "jp": "{portrait:06}さぁ・・・、{nl}いや、誰か出てきた！{end}",
-   "en": "",
+   "en": "{portrait:06}I wonder... No, wait,{nl}someone is coming out!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     28324
    ],
    "jp": "{portrait:00}デューン！{end}",
-   "en": "",
+   "en": "{portrait:00}Dune!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     28328
    ],
    "jp": "{portrait:0D}カイリ殿、{nl}お久しぶりです！{end}",
-   "en": "",
+   "en": "{portrait:0D}Kairi-dono, it has{nl}been a long time!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     28332
    ],
    "jp": "{portrait:00}デューン、{nl}アルガー様を呼んで{nl}いただける？{end}",
-   "en": "",
+   "en": "{portrait:00}Dune, could you call{nl}Algar-sama for us?{end}",
    "max": 45,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     28336
    ],
    "jp": "{portrait:0E}そちらの方は？{end}",
-   "en": "",
+   "en": "{portrait:0E}And who might{nl}these people be?{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     28340
    ],
    "jp": "{portrait:00}伝説の聖騎士達よ。{end}",
-   "en": "",
+   "en": "{portrait:00}They're the legendary{nl}Holy Knights.{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     28344
    ],
    "jp": "{portrait:0F}聖騎士殿！！{nl}・・・カイリ殿・・・、{nl}・・・実はアルガー様は、{page}お亡くなりに{nl}なったのです・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}The honored Holy Knights!!{nl}...Kairi-dono... The truth{nl}is... Algar-sama...{page}...has passed away...{end}",
    "max": 97,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     28348
    ],
    "jp": "{portrait:02}！{end}",
-   "en": "",
+   "en": "{portrait:02}!{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     28352
    ],
    "jp": "{portrait:03}我々が石像化しても、{nl}それは見通せなかったニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}Even as statues, we{nl}couldn't see that, nya.{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     28356
    ],
    "jp": "{portrait:09}石像化している間は、{nl}世の中のほとんどの{nl}出来事を、見通せる筈{nl}なのですが・・・。{end}",
-   "en": "",
+   "en": "{portrait:09}While turned to stone, we{nl}should be able to see almost{nl}everything that happens in{nl}the world, and yet...{end}",
    "max": 82,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     28360
    ],
    "jp": "{portrait:0F}そのはずです、{nl}アルガー様は、自分が死んだ{nl}ことをレイマーに知られれば、{nl}賢者に伝わる秘術も、{page}奪われる事を見通して{nl}おりました。{nl}そして、聖騎士を率いる者{nl}がここを訪れるまで、{page}自分の死を伏せるように{nl}私に言い置いて・・・、{nl}自分が死ぬ直前に石像化の{nl}秘術を使ったのです。{end}",
-   "en": "",
+   "en": "{portrait:0F}Indeed you should.{page}Algar-sama foresaw that if{nl}Reima learned of his{nl}death, the secret arts of{nl}the sages would be stolen.{page}And so he bade me conceal{nl}his death until the one{nl}who leads the Holy Knights{nl}should come here...{page}Then, just before he died,{nl}he used the secret art of{nl}petrification on himself.{end}",
    "max": 266,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     28364
    ],
    "jp": "{portrait:0C}なるほど・・・、{nl}石像化した者が、{nl}ゆいいつ見通せないのは、{nl}石像化した者だからな。{end}",
-   "en": "",
+   "en": "{portrait:0C}I see... The only ones{nl}we can't see while{nl}turned to stone are{nl}others turned to stone.{end}",
    "max": 84,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     28368
    ],
    "jp": "{portrait:07}でも、石像化なら{nl}”誓約の石”の力で{nl}解凍できるのでは！{end}",
-   "en": "",
+   "en": "{portrait:07}But if he is only turned{nl}to stone, could we not{nl}thaw him with the power{nl}of the Oath Stone?{end}",
    "max": 57,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     28372
    ],
    "jp": "{portrait:0F}・・・それは{nl}・・・無駄です、{nl}アルガー様は死を目前にして{nl}石像化なされたので・・・。{end}",
-   "en": "",
+   "en": "{portrait:0F}...That would be... in{nl}vain. Algar-sama turned{nl}himself to stone on the{nl}very brink of death...{end}",
    "max": 86,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     28376
    ],
    "jp": "{portrait:0C}解凍すれば、即、{nl}死を迎えるわけだ・・・。{end}",
-   "en": "",
+   "en": "{portrait:0C}Thaw him, and he{nl}dies on the spot...{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     28380
    ],
    "jp": "{portrait:02}デューン！{nl}あなたは賢者としての{nl}秘術を継いだの？{end}",
-   "en": "",
+   "en": "{portrait:02}Dune! Did you inherit the{nl}secret arts of the sage?{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     28384
    ],
    "jp": "{portrait:0D}未熟ながら、{nl}アルガー様の命により{nl}継がせていただきました。{end}",
-   "en": "",
+   "en": "{portrait:0D}Inexperienced though I am,{nl}I have inherited them, by{nl}Algar-sama's command.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     28388
    ],
    "jp": "{portrait:01}それなら、{nl}私たちに力を貸して！{end}",
-   "en": "",
+   "en": "{portrait:01}Then lend us your strength!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     28392
    ],
    "jp": "{portrait:10}それはできません。{end}",
-   "en": "",
+   "en": "{portrait:10}That I cannot do.{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     28396
    ],
    "jp": "{portrait:01}なんで！{end}",
-   "en": "",
+   "en": "{portrait:01}Why not!?{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     28400
    ],
    "jp": "{portrait:10}・・・これも、{nl}アルガー様の遺志なのです。{page}確かに、我々はレイマーに{nl}ロッタイトを追放されたも{nl}同然ですが、{page}賢者が政治に関与すべきでは{nl}ないというのは、{nl}アルガー様も同意見でした。{end}",
-   "en": "",
+   "en": "{portrait:10}...This, too, is{nl}Algar-sama's dying wish.{page}It is true that Reima{nl}as good as banished{nl}us from Lottite.{page}Even so, Algar-sama himself{nl}agreed that a sage ought{nl}not to meddle in politics.{end}",
    "max": 178,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     28404
    ],
    "jp": "{portrait:01}でも！{end}",
-   "en": "",
+   "en": "{portrait:01}But!{end}",
    "max": 9,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     28408
    ],
    "jp": "{portrait:0D}待ってください、{nl}アルガー様はこうも{nl}おっしゃってました。{page}『もし、聖騎士を率いる者が{nl}訪れたら、賢者の秘術を{nl}使って力を試せ、{page}その力を認めることが出来た{nl}暁には、我が遺志を{nl}伝えよ。』と。」{end}",
-   "en": "",
+   "en": "{portrait:0D}Please wait. Algar-sama{nl}also said this:{page}\"Should the one who leads{nl}the Holy Knights come, test{nl}their strength with the{nl}secret arts of the sage.{page}When you can acknowledge{nl}that strength, convey to{nl}them my dying wish.\"{end}",
    "max": 189,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     28412
    ],
    "jp": "{portrait:10}聖騎士殿、{nl}これはカイリ殿の試練です、{nl}手出し無用でお願いします。{end}",
-   "en": "",
+   "en": "{portrait:10}Honored Holy Knights, this{nl}trial is Kairi-dono's{nl}alone. I must ask you not{nl}to interfere.{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Dune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,11 +374,11 @@
     28416
    ],
    "jp": "{portrait:01}デューン！{end}",
-   "en": "",
+   "en": "{portrait:01}Dune!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

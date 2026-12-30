@@ -10,11 +10,11 @@
     35524
    ],
    "jp": "{portrait:02}{color14}アル{nl}エイデ{nl}ネ{nl}クランク・シャフト！、{page}{color15}古代の聖騎士よ我の祈りに答え{nl}守護の眠りより目覚めよ！！{end}",
-   "en": "",
+   "en": "{portrait:02}{color14}Al{nl}Eide{nl}Ne{nl}Crank Shaft!{color15}{page}Ancient Holy Knight, answer{nl}my prayer. Wake from your{nl}guardian slumber!!{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     35528
    ],
    "jp": "{portrait:13}ブー！{nl}ペッペッペッ！{end}",
-   "en": "",
+   "en": "{portrait:13}Pbbbt! Ptoo, ptoo, ptoo!{end}",
    "max": 24,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     35532
    ],
    "jp": "{portrait:05}ニャはははは！{end}",
-   "en": "",
+   "en": "{portrait:05}Nyahahaha!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     35536
    ],
    "jp": "{portrait:14}おまえら、{nl}起こしてくれても{nl}いいじゃねーか！{end}",
-   "en": "",
+   "en": "{portrait:14}Hey, you guys! Ya could've{nl}woken me up sooner, damn it!{end}",
    "max": 47,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     35540
    ],
    "jp": "{portrait:0A}久しぶりだな、{nl}クランク。{end}",
-   "en": "",
+   "en": "{portrait:0A}It's been a while, Crank.{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     35544
    ],
    "jp": "{portrait:12}おう、リーマー、{nl}元気そうだな。{end}",
-   "en": "",
+   "en": "{portrait:12}Hey, Reamer! Ya look well.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     35548
    ],
    "jp": "{portrait:09}バラバラにされなくて、{nl}よかったですね。{end}",
-   "en": "",
+   "en": "{portrait:09}I am glad you were not{nl}smashed to pieces.{end}",
    "max": 42,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     35552
    ],
    "jp": "{portrait:12}お前らが、{nl}早く来てくれないかと、{nl}ヒヤヒヤもんだったぜ。{end}",
-   "en": "",
+   "en": "{portrait:12}Man, I was in a cold{nl}sweat, hopin' you guys{nl}would get here soon.{end}",
    "max": 59,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     35556
    ],
    "jp": "{portrait:0A}こちらはご存知だろう。{end}",
-   "en": "",
+   "en": "{portrait:0A}I take it you{nl}know who this is.{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     35560
    ],
    "jp": "{portrait:10}あぁ、{nl}魔法騎士団長さんだな。{end}",
-   "en": "",
+   "en": "{portrait:10}Yeah, you're the Captain of{nl}the Magic Knights, ain't ya?{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     35564
    ],
    "jp": "{portrait:00}私のことはカイリと{nl}呼んでください。{nl}これで聖騎士が{nl}全員そろったわね。{end}",
-   "en": "",
+   "en": "{portrait:00}Please, call me Kairi.{nl}Now we have all the{nl}Holy Knights together.{end}",
    "max": 72,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     35568
    ],
    "jp": "{portrait:11}喜んではいられないぜ、{nl}カイリ。{nl}解凍される直前に{nl}イーズルが、{page}軍を率いて北進するのが{nl}見えたぜ。{end}",
-   "en": "",
+   "en": "{portrait:11}Ain't time to celebrate{nl}yet, Kairi. Right before{nl}ya thawed me, I saw Easel.{page}He was leadin'{nl}an army north.{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     35572
    ],
    "jp": "{portrait:01}それでは、城に！{end}",
-   "en": "",
+   "en": "{portrait:01}Then he's headed{nl}for the castle!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     35576
    ],
    "jp": "{portrait:0B}その可能性は大だな。{end}",
-   "en": "",
+   "en": "{portrait:0B}Very likely.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     35580
    ],
    "jp": "{portrait:06}それじゃ、{nl}早く戻らニャ！{end}",
-   "en": "",
+   "en": "{portrait:06}Then we gotta get{nl}back there, nyow!{end}",
    "max": 28,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     35584
    ],
    "jp": "{portrait:08}行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:08}Let us go!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   }
  ]

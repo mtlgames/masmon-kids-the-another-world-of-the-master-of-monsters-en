@@ -10,11 +10,11 @@
     141868
    ],
    "jp": "{portrait:08}遅かったな。{end}",
-   "en": "",
+   "en": "{portrait:08}You're too late.{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     141872
    ],
    "jp": "{portrait:01}エンケル！！{end}",
-   "en": "",
+   "en": "{portrait:01}Enkel!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     141876
    ],
    "jp": "{portrait:08}残念だったな、{nl}もう鉄槌は起動するぞ。{end}",
-   "en": "",
+   "en": "{portrait:08}A pity. The Hammer{nl}is about to start.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     141880
    ],
    "jp": "{portrait:05}あなたもこんな所にいたら、{nl}帰れませんわよ！{end}",
-   "en": "",
+   "en": "{portrait:05}Oh my, you simply{nl}won't get home either{nl}if you stay here!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     141884
    ],
    "jp": "{portrait:08}フッ{nl}帰れぬとわかっていたら、{nl}こんな所まで出向きはせんよ。{end}",
-   "en": "",
+   "en": "{portrait:08}Hmph. If I knew I{nl}couldn't get back, I'd{nl}never have come out here.{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     141888
    ],
    "jp": "{portrait:04}・・・ということは、{nl}鉄槌が起動するまでまだ、{nl}時間がかかるということだな。{end}",
-   "en": "",
+   "en": "{portrait:04}...Which means the{nl}Hammer still needs{nl}time before it starts.{end}",
    "max": 77,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Reamer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     141892
    ],
    "jp": "{portrait:02}それで、エンケルは時間稼ぎ{nl}をしているわけか！{end}",
-   "en": "",
+   "en": "{portrait:02}So Enkel's just{nl}stalling for time!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Agnera?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     141896
    ],
    "jp": "{portrait:03}図星じゃねぇのか！{end}",
-   "en": "",
+   "en": "{portrait:03}Hey, we nailed{nl}it, didn't we!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Crank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     141900
    ],
    "jp": "{portrait:09}・・・！{end}",
-   "en": "",
+   "en": "{portrait:09}...!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     141904
    ],
    "jp": "{portrait:0D}これこそ、馬鹿丸出しだニャ。{end}",
-   "en": "",
+   "en": "{portrait:0D}Nyow that's how you make{nl}a fool of yourself!{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     141908
    ],
    "jp": "{portrait:09}こざかしいな・・・！！{nl}まぁ、どうでもいい。{nl}どちらにしろオマエらには、{nl}勝利の目はないのだからな。{page}フッ、この魔戦師団長の力、{nl}オマエらに思い出させてやろ{nl}う！！{end}",
-   "en": "",
+   "en": "{portrait:09}Impudent wretches...!! Well,{nl}no matter. Either way, you{nl}have no chance of victory.{page}Hmph. I command the{nl}Battle Mages. Let{nl}me remind you why!!{end}",
    "max": 161,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Enkel",
+   "status": "done",
    "notes": ""
   }
  ]

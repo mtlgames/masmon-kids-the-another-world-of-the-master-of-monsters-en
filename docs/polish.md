@@ -1,0 +1,29 @@
+- [x] `comd_00A2A4` - Kairi entrusts the pursuit to Reamer and Barl - "Please do!" sounds oddly polite during the siege and weakens her commanding voice - "I'm counting on you!"
+- [x] `comd_00C084` - Garude invokes the sacrifices and his mastery of sorcery - The isolated page containing "that I have mastered..." interrupts the momentum of his grand proclamation - "With the magic of twelve monsters offered up and all the arcane wisdom I have mastered..."
+- [x] comd_00D878 - Some people's magical power has increased since arriving in this world - "Grown more powerful" slightly weakens the setup for Egsine's interruption and Quattro's later boast about his magic. - "Funny thing is, some of us seem to have stronger magic since we came here."
+- [x] comd_010ABC - The abbot invokes a proverb about a brazen thief - The literal explanation makes his deadpan interruption awkward and slows the joke before Quattro's stunned silence. - "Trying to rob us, then crying revenge? Now that's a brazen thief, eh?"
+- [x] `comd_01627C` - Agnera drunkenly repeats Bolt's assurance that he's perfectly fine - The English loses the verbal echo of `comd_016214`, slightly weakening the contrast between Bolt's sobriety and Agnera's slurring - Suggested EN: "Nev-er... bet-terrr!!"
+- [x] `comd_01A99C` - Anna urgently tells Mira to wait at the harbor - The elaborate courtesy loses the sudden shift to familiar speech between sisters. - "Oh! ...Mira!? ...Got it, the harbor! We'll be right there! Wait for us!!"
+- [x] `comd_01AA0C` - Anna doesn't know whom Mira found - "I simply do not know" prolongs the overly formal register during the emergency. - "I don't know! She said to hurry to the harbor!"
+- [x] `comd_021B40` - Reamer dryly observes how much the party has grown - The consecutive ellipses interrupt his comic timing - "...Still... there are a lot more of us now..."
+- [x] `comd_024FE4` - Crank hesitates over leaving Kairi - "But hey..." sounds a little too casual for his sudden conflict between duty and family - "...! But... I..."
+- [x] `comd_027830` - Barl realizes they have finally returned - "We have come back" feels emotionally flat after the long journey - "We really are home."
+- [x] exe_0F740C - Freese can hardly believe that she herself has been defeated - "They got me after all..." sounds resigned, losing a little of her wounded pride before she calls out to her men - "They beat me...? Me...?{page}Shadam... Escar...du..."
+- [x] `chr_565980`, `chr_580180`, `chr_593180`, `chr_5A5180` - Belle announces her retreat and entrusts the rest to the leader - "I've had enough!!" suggests she's quitting out of irritation, slightly weakening her commitment to her new allies - "{knight}, I'm pulling out!! The rest is on you, got it!?"
+- [x] `comd_00784C` - later story-review Minor - applied
+- [x] `comd_00D0B8` - later story-review Minor - applied
+- [x] `comd_00E03C` - later story-review Minor - applied
+- [x] `comd_01541C` - later story-review Minor - applied
+- [x] `comd_017C6C` - later story-review Minor - applied
+- [x] `comd_01818C` - later story-review Minor - applied
+- [x] `comd_01C978` - later story-review Minor - applied
+- [x] `comd_024AB0` - later story-review Minor - applied
+- [x] `comd_024D40` - later story-review Minor - applied
+- [x] `exe_0F69FC` - later story-review Minor - applied
+- [x] `chr_50B914` - later story-review Minor - applied
+- [x] `comd_00B9AC` - later story-review Minor - applied
+- [x] `comd_01CC8C` - later story-review Minor - applied
+- [x] `comd_022988` - later story-review Minor - applied
+- [x] `comd_024118` - later story-review Minor - applied
+- [x] `exe_0ECCE0` - later story-review Minor - applied
+- [x] `exe_0ECA14` - later story-review Minor - applied

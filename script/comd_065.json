@@ -10,11 +10,11 @@
     162808
    ],
    "jp": "{portrait:02}・・・終わったの・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...So it's over...{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     162812
    ],
    "jp": "{portrait:1D}あぁ・・・。{end}",
-   "en": "",
+   "en": "{portrait:1D}Yes...{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_1D",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     162816
    ],
    "jp": "{portrait:18}戻って来たんですね。{end}",
-   "en": "",
+   "en": "{portrait:18}We really are home.{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_18",
-   "status": "new",
+   "speaker": "Barl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     162820
    ],
    "jp": "{portrait:13}あぁ、レイマーも倒したニャ。{end}",
-   "en": "",
+   "en": "{portrait:13}Yeah, and we beat{nl}Reima too, nya.{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_13",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     162824
    ],
    "jp": "{portrait:29}・・・カイリ様。{end}",
-   "en": "",
+   "en": "{portrait:29}...Kairi-sama.{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_29",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     162828
    ],
    "jp": "{portrait:2C}やっぱ、こっちの世界の方が{nl}いいわね。{end}",
-   "en": "",
+   "en": "{portrait:2C}Mmm, this world really{nl}is better, after all.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_2C",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     162832
    ],
    "jp": "{portrait:25}アンナ！　魔星が！！{end}",
-   "en": "",
+   "en": "{portrait:25}Anna! The Magic Stars!!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_25",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     162836
    ],
    "jp": "{portrait:21}ちゃんと、ふたつありますわ！！{end}",
-   "en": "",
+   "en": "{portrait:21}Oh my, there are two{nl}of them, just as{nl}there should be!!{end}",
    "max": 33,
    "box": "dialogue",
-   "speaker": "portrait_21",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     162840
    ],
    "jp": "{portrait:23}アンナ・・・、{nl}魔星はふたつあるのに・・・。{end}",
-   "en": "",
+   "en": "{portrait:23}Anna... Both Magic{nl}Stars are here, but...{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_23",
-   "status": "new",
+   "speaker": "Mira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     162844
    ],
    "jp": "{portrait:22}ミラ・・・、{nl}魔星はふたつありますのに・・・。{end}",
-   "en": "",
+   "en": "{portrait:22}Mira... Both Magic Stars{nl}are here, and yet...{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_22",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     162848
    ],
    "jp": "{portrait:11}エグシーヌ、{nl}帰ってきたんだ、グワッ！{end}",
-   "en": "",
+   "en": "{portrait:11}Egsine, we made{nl}it back, gwah!{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     162852
    ],
    "jp": "{portrait:0F}クックックッ、{nl}帰ってきたねー。{end}",
-   "en": "",
+   "en": "{portrait:0F}Kukuku, we're baaack.{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     162856
    ],
    "jp": "{portrait:12}あいつ・・・、{nl}帰ってこれなかった・・・{nl}グワッ！{end}",
-   "en": "",
+   "en": "{portrait:12}She... couldn't make{nl}it back... Gwah!{end}",
    "max": 51,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     162860
    ],
    "jp": "{portrait:0D}・・・。{end}",
-   "en": "",
+   "en": "{portrait:0D}...{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     162864
    ],
    "jp": "{portrait:06}まぁ、{nl}こんなモノじゃろう・・・。{end}",
-   "en": "",
+   "en": "{portrait:06}Well, I daresay that{nl}will suffice...{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Agnera(Garude)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     162868
    ],
    "jp": "{portrait:03}？！{end}",
-   "en": "",
+   "en": "{portrait:03}!?{end}",
    "max": 7,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     162872
    ],
    "jp": "{portrait:08}あの裏切り者共を始末してく{nl}れた上に、鉄槌まで持って帰{nl}ってくれるとは、{page}貴様には礼をせねばならんな{nl}ぁ、騎士団長・・・。{end}",
-   "en": "",
+   "en": "{portrait:08}You disposed of those{nl}traitors for me, and{nl}you even brought the{nl}Hammer back.{page}I really must reward you{nl}for that, Captain...{end}",
    "max": 121,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Agnera(Garude)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     162876
    ],
    "jp": "{portrait:03}・・・アグネラ・・・？！{nl}・・・・いや！{nl}ガルード？！{end}",
-   "en": "",
+   "en": "{portrait:03}...Agnera...!?{nl}...No! Garude!?{end}",
    "max": 55,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     162880
    ],
    "jp": "{portrait:2A}こいつ、{nl}・・・ガルード！！{end}",
-   "en": "",
+   "en": "{portrait:2A}This guy... He's Garude!!{end}",
    "max": 30,
    "box": "dialogue",
-   "speaker": "portrait_2A",
-   "status": "new",
+   "speaker": "Belle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     162884
    ],
    "jp": "{portrait:1E}まさか・・・！{end}",
-   "en": "",
+   "en": "{portrait:1E}It can't be...!{end}",
    "max": 17,
    "box": "dialogue",
-   "speaker": "portrait_1E",
-   "status": "new",
+   "speaker": "Reamer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     162888
    ],
    "jp": "{portrait:02}・・・そんな！！{end}",
-   "en": "",
+   "en": "{portrait:02}...Oh no!!{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     162892
    ],
    "jp": "{portrait:33}今ごろ気づきおったか？{nl}まぁよい、先ずは鉄槌を再び{nl}起動させてからじゃな、{nl}ハッハッハッハッハ！！{end}",
-   "en": "",
+   "en": "{portrait:33}Only now do you notice?{nl}No matter. First, I{nl}must start the Hammer{nl}once more. Hahahahaha!!{end}",
    "max": 98,
    "box": "dialogue",
-   "speaker": "portrait_33",
-   "status": "new",
+   "speaker": "Garude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     162896
    ],
    "jp": "{portrait:01}これからが大変ね・・・。{nl}我々の力で、この国を復興さ{nl}せなければ。{end}",
-   "en": "",
+   "en": "{portrait:01}The hard part starts{nl}now... We have to rebuild{nl}this country ourselves.{end}",
    "max": 67,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     162900
    ],
    "jp": "{portrait:00}みんな、いきましょう！{end}",
-   "en": "",
+   "en": "{portrait:00}Everyone, let's go!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,11 +346,11 @@
     162904
    ],
    "jp": "{portrait:14}ニャッ！{end}",
-   "en": "",
+   "en": "{portrait:14}Nya!{end}",
    "max": 11,
    "box": "dialogue",
-   "speaker": "portrait_14",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,11 +360,11 @@
     162908
    ],
    "jp": "{portrait:02}みんな・・・、{nl}私がんばるから！{end}",
-   "en": "",
+   "en": "{portrait:02}Everyone... I'll do my best!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

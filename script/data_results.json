@@ -18,11 +18,11 @@
    "offset": 873760,
    "ptr": [],
    "jp": "コンプリート日数{end}",
-   "en": "",
+   "en": "Days to Clear{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -30,11 +30,11 @@
    "offset": 873780,
    "ptr": [],
    "jp": "撃破モンスター数{end}",
-   "en": "",
+   "en": "Monsters Defeated{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,11 +42,11 @@
    "offset": 873800,
    "ptr": [],
    "jp": "送還モンスター数{end}",
-   "en": "",
+   "en": "Monsters Dismissed{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,11 +54,11 @@
    "offset": 873820,
    "ptr": [],
    "jp": "Ｃｏｍｐｌｅｔｅ{end}",
-   "en": "",
+   "en": "Complete{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
    "offset": 873840,
    "ptr": [],
    "jp": "トレジャー　ボーナス{end}",
-   "en": "",
+   "en": "Treasure Bonus{end}",
    "max": 21,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -78,11 +78,11 @@
    "offset": 873864,
    "ptr": [],
    "jp": "Ｔｏｔａｌ　Ｂｏｎｕｓ{end}",
-   "en": "",
+   "en": "Total Bonus{end}",
    "max": 23,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -92,11 +92,11 @@
     874208
    ],
    "jp": "代議士秘書{end}",
-   "en": "",
+   "en": "Diet Aide{end}",
    "max": 11,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,11 +106,11 @@
     874212
    ],
    "jp": "妖魔将軍{end}",
-   "en": "",
+   "en": "Dark General{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,11 +120,11 @@
     874232
    ],
    "jp": "人形使い{end}",
-   "en": "",
+   "en": "Puppeteer{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,11 +134,11 @@
     874236
    ],
    "jp": "高校教師{end}",
-   "en": "",
+   "en": "Teacher{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,11 +148,11 @@
     874244
    ],
    "jp": "保健室の先生{end}",
-   "en": "",
+   "en": "School Nurse{end}",
    "max": 13,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,11 +162,11 @@
     874332
    ],
    "jp": "女子高生{end}",
-   "en": "",
+   "en": "Schoolgirl{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,11 +176,11 @@
     874248
    ],
    "jp": "サラリーマン{end}",
-   "en": "",
+   "en": "Salaryman{end}",
    "max": 13,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,11 +190,11 @@
     874256
    ],
    "jp": "組の幹部{end}",
-   "en": "",
+   "en": "Underboss{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -204,11 +204,11 @@
     874260
    ],
    "jp": "竜騎士団首長{end}",
-   "en": "",
+   "en": "Dragoon Boss{end}",
    "max": 13,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,11 +218,11 @@
     874272
    ],
    "jp": "ヒットマン{end}",
-   "en": "",
+   "en": "Hitman{end}",
    "max": 11,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -232,11 +232,11 @@
     874280
    ],
    "jp": "魔星使い{end}",
-   "en": "",
+   "en": "Star Mage{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -246,11 +246,11 @@
     874284
    ],
    "jp": "ファミレスの店員{end}",
-   "en": "",
+   "en": "Diner Waitress{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,11 +260,11 @@
     874288
    ],
    "jp": "不良少年{end}",
-   "en": "",
+   "en": "Delinquent{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,11 +274,11 @@
     874296
    ],
    "jp": "ラーメン屋{end}",
-   "en": "",
+   "en": "Ramen Cook{end}",
    "max": 11,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -288,11 +288,11 @@
     874300
    ],
    "jp": "超魔戦士{end}",
-   "en": "",
+   "en": "Arch Battle Mage{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,11 +302,11 @@
     874308
    ],
    "jp": "妖魔使い{end}",
-   "en": "",
+   "en": "Demon Master{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -316,11 +316,11 @@
     874320
    ],
    "jp": "ホステス{end}",
-   "en": "",
+   "en": "Hostess{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,11 +330,11 @@
     874324
    ],
    "jp": "超魔剣士{end}",
-   "en": "",
+   "en": "Arch Spellblade{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,11 +344,11 @@
     874328
    ],
    "jp": "聖騎士団リーダー{end}",
-   "en": "",
+   "en": "Lead Holy Knight{end}",
    "max": 17,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,11 +358,11 @@
     874336
    ],
    "jp": "相乗寺の和尚{end}",
-   "en": "",
+   "en": "Aijoji Abbot{end}",
    "max": 13,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,11 +372,11 @@
     874348
    ],
    "jp": "港湾作業者{end}",
-   "en": "",
+   "en": "Dockworker{end}",
    "max": 11,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -386,11 +386,11 @@
     874352
    ],
    "jp": "モハイ像{end}",
-   "en": "",
+   "en": "Mohai Statue{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -398,11 +398,11 @@
    "offset": 874184,
    "ptr": [],
    "jp": "ドラゴン{end}",
-   "en": "",
+   "en": "Dragon{end}",
    "max": 9,
    "box": "data_results",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

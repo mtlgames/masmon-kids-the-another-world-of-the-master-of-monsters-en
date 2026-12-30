@@ -10,11 +10,11 @@
     87380
    ],
    "jp": "{portrait:04}なんとか洗脳講演会を阻止{nl}することは出来たな。{end}",
-   "en": "",
+   "en": "{portrait:04}Well, we managed to stop{nl}the brainwashing lecture.{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     87384
    ],
    "jp": "{portrait:01}そうね。{nl}しかし・・・、レイマーに{nl}たどり着くには大変そうね。{end}",
-   "en": "",
+   "en": "{portrait:01}Yes. But... getting to{nl}Reima is going to be hard.{end}",
    "max": 63,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     87388
    ],
    "jp": "{portrait:07}なんといっても、{nl}総理大臣だからね。{end}",
-   "en": "",
+   "en": "{portrait:07}Well, he is the prime{nl}minister, you know.{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     87392
    ],
    "jp": "{portrait:0C}そんなにエライのかニャ？{end}",
-   "en": "",
+   "en": "{portrait:0C}Is he that important, nya?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     87396
    ],
    "jp": "{portrait:0E}この国で一番偉いんじゃか{nl}らな。{end}",
-   "en": "",
+   "en": "{portrait:0E}He's the most important{nl}man in this country,{nl}after all, eh?{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     87400
    ],
    "jp": "{portrait:0B}警備も厳しいだろうニャ。{end}",
-   "en": "",
+   "en": "{portrait:0B}Then he'll be well{nl}guarded, nya.{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     87404
    ],
    "jp": "{portrait:06}でも、なんで人々を洗脳す{nl}るつもりだったんだろう？{end}",
-   "en": "",
+   "en": "{portrait:06}But why was he trying{nl}to brainwash people?{end}",
    "max": 52,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     87408
    ],
    "jp": "{portrait:01}もしかすると、洗脳して、{nl}有子の学校の生徒のように、{nl}魔力を持てる人間を探して{nl}いたのかもしれないわね。{end}",
-   "en": "",
+   "en": "{portrait:01}Maybe he was brainwashing{nl}them to find people with{nl}a gift for magic, like{nl}the students at your{page}school, Yuko.{end}",
    "max": 104,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     87412
    ],
    "jp": "{portrait:0C}ガルードはどうしたんニャ？！{end}",
-   "en": "",
+   "en": "{portrait:0C}And what happened{nl}to Garude, nya!?{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_0C",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     87416
    ],
    "jp": "{portrait:05}・・・魔力のフィードバックに{nl}あって灰にでもなったか・・・。{nl}この世界で魔力を使っていない{nl}と言うことは、{page}もしかすると、魔力を失ってい{nl}るのかもしれないな・・・。{end}",
-   "en": "",
+   "en": "{portrait:05}...Maybe he got hit by the{nl}magic feedback and burned{nl}to ash... If he's not{nl}using magic in this world,{page}then it could be he's{nl}lost his magical power...{end}",
    "max": 162,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     87420
    ],
    "jp": "{portrait:00}そうね、今はレイマーから{nl}鉄槌の在処を聞き出すしか、{nl}我々に残された道はなさそ{nl}うね・・・。{end}",
-   "en": "",
+   "en": "{portrait:00}You're right. For now,{nl}the only path left to us{nl}is to make Reima tell us{nl}where the Hammer is...{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     87424
    ],
    "jp": "{portrait:0E}しかし、まぁ、勝ったんじゃ{nl}からエエじゃろう。{nl}取りあえず、祝杯でも{nl}どうじゃ？{end}",
-   "en": "",
+   "en": "{portrait:0E}But bless me, we won, so{nl}all's well, eh? How about{nl}a drink to celebrate?{end}",
    "max": 80,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     87428
    ],
    "jp": "{portrait:0A}とうさん！{end}",
-   "en": "",
+   "en": "{portrait:0A}Dad!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     87432
    ],
    "jp": "{portrait:05}いいねぇー！　祝杯！{end}",
-   "en": "",
+   "en": "{portrait:05}Now you're talking! Drinks!{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     87436
    ],
    "jp": "{portrait:0D}賛成だニャ！{end}",
-   "en": "",
+   "en": "{portrait:0D}I'm in, nya!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,11 +220,11 @@
     87440
    ],
    "jp": "{portrait:0E}よしよし、ワシの行き付けの{nl}店でも行こうかの！{end}",
-   "en": "",
+   "en": "{portrait:0E}Good, good! Then let's head{nl}to my regular place, eh?{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Abbot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -234,11 +234,11 @@
     87444
    ],
    "jp": "{portrait:09}・・・とうさん・・・。{end}",
-   "en": "",
+   "en": "{portrait:09}...Dad...{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_09",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -248,11 +248,11 @@
     87448
    ],
    "jp": "{portrait:02}・・・。　まぁ、緊張の連{nl}続だもの、少しは大目に見{nl}てあげましょう・・・。{page}心配なのはラガマリンを追っ{nl}ているミラね・・・。{end}",
-   "en": "",
+   "en": "{portrait:02}...Well, we've been on{nl}edge this whole time.{nl}Let's go easy on them,{nl}just a little...{page}It's Mira I'm worried about,{nl}off chasing Ragamarin...{end}",
    "max": 123,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -262,11 +262,11 @@
     87452
    ],
    "jp": "{portrait:10}大丈夫ですわ。{nl}私とミラとは魔星の力で交{nl}信できるのですわ。{page}きっと、聖騎士が見つかった{nl}ら連絡が来ると思いますわ。{end}",
-   "en": "",
+   "en": "{portrait:10}She will be quite all{nl}right. Mira and I can speak{nl}to each other through the{nl}power of our Magic Star.{page}I dare say she will{nl}contact us as soon as{nl}she finds a Holy Knight.{end}",
    "max": 115,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,11 +276,11 @@
     87456
    ],
    "jp": "{portrait:12}この世界にも、一つだけでも{nl}魔星があったのが救いですね。{end}",
-   "en": "",
+   "en": "{portrait:12}It is a mercy that there{nl}was even one Magic Star{nl}in this world as well.{end}",
    "max": 58,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Maureen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,11 +290,11 @@
     87460
    ],
    "jp": "{portrait:08}それじゃ、わたしたちは？{end}",
-   "en": "",
+   "en": "{portrait:08}So, like, what do we do?{end}",
    "max": 27,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,11 +304,11 @@
     87464
    ],
    "jp": "{portrait:10}それでは、パフェでも食べに{nl}行きましょう！{end}",
-   "en": "",
+   "en": "{portrait:10}In that case, let us{nl}go and have parfaits!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -318,11 +318,11 @@
     87468
    ],
    "jp": "{portrait:03}ぱ？・・・ぱふぇ？！{end}",
-   "en": "",
+   "en": "{portrait:03}Par...? ...Par-fay!?{end}",
    "max": 23,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -332,11 +332,11 @@
     87472
    ],
    "jp": "{plain}{portrait:10}とても甘くて美味しいので{nl}すわ。{end}",
-   "en": "",
+   "en": "{plain}{portrait:10}They are simply delicious,{nl}and ever so sweet.{end}",
    "max": 35,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   }
  ]

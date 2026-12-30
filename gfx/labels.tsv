@@ -1,0 +1,226 @@
+#sheet	x,y,w,h	style	English	Japanese
+pause	14,190,76,12	lit	Retry Mission	章の始めから
+pause	14,210,76,12	lit	Load Data	データロード
+pause	14,230,76,12	lit	Quit	終了する
+pause	118,178,75,12	dim	Load Data	データロード
+hud	3,3,55,9	plate	SAVE	セーブ
+hud	3,19,55,9	plate	LOAD	ロード
+hud	3,35,48,9	plate	CARD	メモリーカード１
+hud	3,51,48,9	plate	CARD	メモリーカード２
+hud	2,114,44,12	dim	Retry	リトライ
+hud	50,114,44,12	dim	Save	セーブ
+hud	2,130,44,12	dim	Load	ロード
+hud	50,130,44,12	dim	Options	コンフィグ
+hud	98,114,28,12	lit4	Magic	魔法
+hud	98,130,28,12	dim4	Magic	魔法
+hud	210,130,44,12	lit	Orbs	宝珠
+hud	210,146,44,12	lit	Units	ユニット
+hud	210,162,44,12	lit	Map	マップ
+hud	210,178,44,12	lit	Army	部隊
+hud	98,210,44,12	lit	Army	部隊
+hud	210,194,44,12	lit	Save	セーブ
+hud	210,210,44,12	lit	Load	ロード
+hud	210,226,44,12	lit	Options	コンフィグ
+hud	210,242,44,12	lit	Retry	リトライ
+hud	2,194,28,12	lit4	Move	移動
+hud	34,194,28,12	lit4	Spell	呪文
+hud	2,210,28,12	lit4	Attack	攻撃
+hud	34,210,28,12	lit4	Info	情報
+hud	2,226,28,12	lit4	Summon	召喚
+hud	34,226,28,12	lit4	Setup	設定
+hud	2,242,28,12	lit4	Dismiss	送還
+hud	34,242,28,12	lit4	Wait	待機
+hud	66,194,28,12	dim4	Move	移動
+hud	98,194,28,12	dim4	Spell	呪文
+hud	66,210,28,12	dim4	Attack	攻撃
+hud	66,226,28,12	dim4	Summon	召喚
+hud	66,242,28,12	dim4	Dismiss	送還
+hud	178,194,28,12	lit4	Sea	水上
+hud	178,210,28,12	lit4	Under	水中
+hud	178,226,28,12	lit4	Air	空中
+hud	178,242,28,12	lit4	Land	地上
+hud	144,193,30,14	white	Land	陸上
+hud	144,209,30,14	white	Sea	水上
+hud	144,225,30,14	white	Soul	心霊
+hud	113,241,30,14	white	Low	低空
+hud	144,241,30,14	white	High	高空
+hud	104,225,40,15	plain1	Land	地上
+hud	90,82,12,12	badge	St	石
+hud	106,82,12,12	badge	Cf	混
+hud	122,82,12,12	badge	Sl	睡
+hud	138,82,12,12	badge	Bl	盲
+hud	154,82,12,12	badge	Pa	麻
+hud	170,82,12,12	badge	Po	毒
+hud	0,160,31,16	pop	Para	マヒ
+hud	32,160,34,16	pop	Miss	ミス
+hud	0,176,34,16	pop	Poison	どく
+titlemenu	32,0,74,16	menu	New Game	はじめから
+titlemenu	32,16,68,16	menu	Continue	つづきから
+titlemenu	32,32,56,16	menu	Sound	サウンド
+titlemenu	108,0,108,32	menuc	No|Memory Card	メモリーカードがありません
+titlemenu	184,64,56,16	menu	Stereo	ステレオ
+titlemenu	184,80,56,16	menu	Mono	モノラル
+savebox	8,8,103,16	box	Save?	セーブしますか？
+savebox	8,41,32,14	box	Yes	はい
+savebox	64,41,48,14	box	No	いいえ
+select	0,3,112,26	bluer	Choose a	マスター
+select	112,3,106,26	gold	Master!	をえらんでネ！
+select	0,35,96,26	bluer	Choose a	キャラ
+select	96,35,122,26	gold	Fighter!	をえらんでネ！
+select	0,70,100,26	blue	Selecting	セレクト中
+select	128,130,32,30	blue		人
+select	161,130,60,28	blue	Left:	あと
+select	0,168,152,24	blue	Is this OK?	よろしいですか？
+select	0,193,48,24	gold	Yes	はい
+select	56,193,70,24	gold	No	いいえ
+masters	0,0,70,16	name	Kairi	カイリ
+masters	0,16,70,16	name	Agnera	アグネラ
+masters	0,32,70,16	name	Anna	アンナ
+masters	0,48,70,16	name	Maureen	モーリン
+masters	0,64,70,16	name	Barsa	バーサ
+masters	0,80,70,16	name	Egsine	エグシーヌ
+masters	0,96,70,16	name	Mira	ミラ
+masters	0,112,70,16	name	Belle	ベル
+masters	0,128,70,16	name	Dune	デューン
+masters	0,144,70,16	name	Bolt	ボルト
+masters	0,160,70,16	name	Barl	バール
+masters	0,176,70,16	name	Reamer	リーマー
+masters	0,192,70,16	name	Crank	クランク
+masters	0,208,70,16	name	Yuko	有子
+masters	0,224,70,16	name	Shuho	衆法
+prep	8,8,44,12	lit	Books	呪文書
+prep	8,27,44,12	lit	Shop	ショップ
+prep	8,46,44,12	lit	Deploy	出撃
+prep	96,8,44,12	lit	Equip	装備
+prep	96,27,44,12	lit	Examine	調べる
+prep	96,46,44,12	lit	Discard	捨てる
+prep	160,8,28,12	lit4	Equip	装備
+prep	160,27,28,12	lit4	Remove	外す
+prep	104,80,44,12	lit	Books	呪文書
+prep	168,80,44,12	dim	Books	呪文書
+shop	8,8,44,12	dim	Orbs	宝珠
+shop	8,27,44,12	dim	Books	呪文書
+shop	192,8,44,12	lit	Orbs	宝珠
+shop	192,27,44,12	lit	Books	呪文書
+shop	168,176,28,12	dim	Buy	買う
+shop	168,195,28,12	dim	Sell	売る
+shop	216,176,28,12	lit	Buy	買う
+shop	216,195,28,12	lit	Sell	売る
+shop	216,213,28,12	lit	Exit	出る
+talk1	0,0,40,13	talk	Buy	買う
+talk1	96,0,40,13	talk	Orbs	宝珠
+talk1	0,16,40,13	talk	Sell	売る
+talk1	96,16,42,13	talk	Books	呪文書
+talk1	176,16,40,13	talk	Total:	合計で
+talk1	0,32,97,13	talk	Leave the shop	ショップを出る
+talk1	128,32,95,13	talk	Which will it be?	どちらかしら？
+talk1	0,48,137,13	talk	Welcome, welcome!	いらっしゃいまーせ！
+talk1	160,48,70,13	talk	MK in all.	になるけど
+talk1	0,64,123,13	talk	Which would you like?	どれがいいかしら？
+talk1	175,64,28,13	talk	Yes	はい
+talk1	0,80,123,13	talk	Is this orb OK?	この宝珠でいいの？
+talk1	159,80,42,13	talk	No	いいえ
+talk1	0,96,109,13	talk	How many, dear?	いくつ欲しいの？
+talk1	143,96,82,13	talk	Is that OK?	いいかしら？
+talk1	0,128,95,13	talk	Thanks a bunch!	まいどあり～！
+talk1	128,128,98,13	talk	MK is my offer.	で買い取るけど
+talk1	0,144,137,13	talk	Is this spellbook OK?	この呪文書でいいの？
+talk1	0,160,111,13	talk	You can afford	いまの所持金だと
+talk1	111,160,16,13	talk		個
+talk1	0,176,193,13	talk	of these. How many do you want?	買えるけど、いくつ欲しいの？
+talk1	0,192,137,13	talk	You're short on cash!	お金、足りないわよ！
+talk1	0,208,151,13	talk	Which orb will you sell?	どの宝珠を売りたいの？
+talk1	0,224,181,13	talk	Sorry, I can't buy that orb.	この宝珠は買い取れないわよ
+talk2	0,16,123,13	talk	How many to sell?	いくつ売りたいの？
+talk2	0,32,165,13	talk	Which spellbook will you sell?	どの呪文書を売りたいの？
+talk2	0,48,153,13	talk	You can't buy this orb.	この宝珠は買えないわよ
+book	202,24,13,13	times	x	回
+news	0,0,256,88	news	NEWS FLASH|At around 1:48 p.m. today, a large|explosion destroyed the Prime Minister's|official residence. PM Reima and his|secretary are missing, and 13 guards and|passers-by are reported injured.	《ニュース速報》...
+quake	110,0,86,16	quakec	Quake Alert	〈地震速報〉
+quake	80,16,126,16	quake	An earthquake is now	ただ今、この地域で
+quake	80,64,96,16	quake	hitting this area!	地震が発生中!
+quake	110,80,86,16	quakec	Tsunami Alert	〈津波速報〉
+quake	80,32,128,16	quake	The biggest tsunami	ただ今、史上最大の
+quake	80,48,96,16	quake	ever is coming!	津波が発生中!
+card	141,2,100,21	header	Objectives:	クリア条件:
+credits1	0,0,248,18	credit	"Master of Monsters"	「マスター・オブ・モンスターズ」
+credits1	0,54,247,18	credit	Kokomahi with Akai Kutsu CLUB	ここまひ with 赤い靴CLUB
+credits1	0,72,100,18	staff	Seiki Sasaki	佐々木 誠毅
+credits1	0,90,100,18	staff	Kazuhiro Tanaka	田中 一弘
+credits1	0,108,100,18	staff	Hiroyuki Nasu	那須 寛之
+credits1	0,126,100,18	staff	Tamaki Okita	沖田 環
+credits1	0,144,107,18	staff	Studio Hibari	スタジオ雲雀
+credits1	0,162,100,18	staff	Junji Fujita	藤田 純二
+credits1	0,180,100,18	staff	Hirofumi Chiba	千葉 洋史
+credits1	0,198,100,18	staff	Chisa Tanabe	田辺 智沙
+credits1	0,216,100,18	staff	Nozomu Kaji	梶 望
+credits1	0,234,100,18	staff	Takeshi Fukuoka	福岡 武史
+credits1	128,72,92,18	staff	Kingo Hiraku	平工 欽悟
+credits1	128,90,92,18	staff	Keiko Tamura	田村 敬子
+credits1	128,108,92,18	staff	chihiro 6	chihiro ６
+credits1	128,126,100,18	staff	Hiroaki Hasegawa	長谷川 博章
+credits1	128,144,92,18	staff	Akisato Saito	斎藤 明達
+credits1	128,162,92,18	staff	Masamichi Amano	天野 正道
+credits1	128,180,92,18	staff	Shoko Omori	大森 祥子
+credits1	128,198,92,18	staff	Masaaki Endoh	遠藤 正明
+credits1	128,216,92,18	staff	Wataru Terada	寺田 渉
+credits1	128,234,92,18	staff	Michimasa Takagi	高木 道雅
+credits2	0,0,100,18	staff	Naoyuki Kudo	工藤 直之
+credits2	0,18,100,18	staff	Takashi Baba	馬場 崇
+credits2	0,36,100,18	staff	Masayuki Yamazoe	山添 政幸
+credits2	0,54,100,18	staff	Mayumi Yokota	横田 真由美
+credits2	0,72,100,18	staff	Isao Urata	浦田 功
+credits2	128,0,92,18	staff	Naoki Goto	後藤 直樹
+credits2	128,18,92,18	staff	Noriyuki Tabata	田端 紀行
+credits2	128,36,92,18	staff	Ryo Inoue	井上 亮
+credits2	128,54,92,18	staff	Sho Kumagai	熊谷 将
+credits2	128,72,92,18	staff	Masato Okabe	岡部 雅人
+credits2	124,90,118,18	credit	"Wild Wind"	「 Wild Wind 」
+credits2	0,108,208,18	credit	"Stray Night's Courage"	「Stray Night's Courage」
+credits2	0,126,164,18	credit	TOSHIBA EMI Ltd.	東芝ＥＭＩ株式会社
+credits3	0,0,29,14	role	From	原作
+credits3	40,0,141,14	role	Character Design	キャラクターデザイン
+credits3	192,0,57,14	role	Concept	企画原案
+credits3	0,14,96,14	role	Planning & Story	企画・シナリオ
+credits3	104,14,83,14	role	BG Design	ＢＧデザイン
+credits3	200,14,38,14	role	Music:	作曲：
+credits3	0,28,152,14	role	Character Digitizing	キャラクターデジタイズ
+credits3	160,28,82,14	role	Programmer	プログラマー
+credits3	0,42,180,14	role	BG Design & Textures	ＢＧデザイン＆テクスチャー
+credits3	192,42,38,14	role	Lyrics:	作詞：
+credits3	0,56,153,14	role	Title Animation	タイトルアニメーション
+credits3	160,56,38,14	role	Arr.:	編曲：
+credits3	208,56,24,14	role	Vo.:	歌：
+credits3	0,70,167,14	role	Assistant Programmer	アシスタントプログラマー
+credits3	176,70,66,14	role	Promotion	プロモート
+credits3	0,84,174,14	role	BGM / Sound Effects	Ｂ．Ｇ．Ｍ． / Sound Effects
+credits3	184,84,56,14	role	Debugging	デバッグ
+credits3	0,98,112,14	role	Sound Design	サウンドデザイン
+credits3	120,98,96,14	role	Recording	レコーディング
+credits3	0,112,153,14	role	Sound Producer	サウンドプロデューサー
+credits3	0,126,188,14	role	Opening / Ending	オープニング / エンディング
+credits3	200,126,29,14	role	With	協力
+credits3	0,140,139,14	role	Sound Director	サウンドディレクター
+credits3	152,140,97,14	role	Ending Theme	エンディング曲
+credits3	0,154,97,14	role	Opening Theme	オープニング曲
+credits3	104,154,70,14	role	CD Publisher	ＣＤ発売元
+credits3	0,168,96,14	role	Producer	プロデューサー
+credits3	104,168,83,14	role	Director	ディレクター
+credits3	0,182,195,14	role	Executive Producer	エクゼクティブプロデューサー
+credits3	0,196,167,14	role	Assistant Director	アシスタントディレクター
+credits3	56,210,107,14	role	(Pole To Win)	（ポールトゥウィン）
+credits3	0,224,55,14	role	CD No.	ＣＤ番号
+banner	4,102,246,23	banner	Our Future with Prime Minister Reima	嶺間首相と未来を考える
+station	0,225,127,30	station	Masmon Sta.	間守門駅
+park	232,74,17,33	park	P|A|R|K	公園
+safety	126,25,124,19	shutter	SAFETY + FIRST	安全＋第一
+safety	130,104,43,14	fence	SAFETY	安全
+safety	178,104,43,14	fence	FIRST	第一
+slow	37,196,84,22	slow	GO SLOW	構内徐行
+sale	143,97,16,51	sale	S|A|L|E	セール
+sale	173,97,14,51	deals	D|E|A|L|S	ーゲン
+banner	130,41,28,14	smoke	SMOKE|FREE	禁煙
+banner	226,83,28,9	plaque	AKASAKA	赤坂園
+station	192,101,32,8	entry	NO ENTRY	通行止め
+hud	24,64,23,13	plain1		スウジ
+hud	104,241,9,14	plain1		グコ

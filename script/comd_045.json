@@ -10,11 +10,11 @@
     109200
    ],
    "jp": "{portrait:0E}コイツを殺るなら{nl}俺から殺れッ！{end}",
-   "en": "",
+   "en": "{portrait:0E}If you're gonna kill{nl}her, kill me first!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_0E",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     109204
    ],
    "jp": "{portrait:0B}！{end}",
-   "en": "",
+   "en": "{portrait:0B}!{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     109208
    ],
    "jp": "{portrait:0A}やめてー！{end}",
-   "en": "",
+   "en": "{portrait:0A}Stooop it!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     109212
    ],
    "jp": "{portrait:0F}！{end}",
-   "en": "",
+   "en": "{portrait:0F}!{end}",
    "max": 5,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     109216
    ],
    "jp": "{portrait:00}殺しはしないわ。{nl}もう、よしましょう。{end}",
-   "en": "",
+   "en": "{portrait:00}We're not going to kill{nl}you. Let's end this now.{end}",
    "max": 40,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     109220
    ],
    "jp": "{portrait:11}そう、我々の目的は、レイマー{nl}から鉄槌の在処を聞き出して、{nl}元の世界に戻れるようにする{nl}こと。{end}",
-   "en": "",
+   "en": "{portrait:11}Right. We just want Reima{nl}to tell us where the{nl}Hammer is, so we can go{nl}back to our own world.{end}",
    "max": 94,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Agnera?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     109224
    ],
    "jp": "{portrait:0B}もどれるのー？！{end}",
-   "en": "",
+   "en": "{portrait:0B}We can go baaack!?{end}",
    "max": 19,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Egsine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     109228
    ],
    "jp": "{portrait:00}そのために力を合わせなけれ{nl}ばならないのよ！{end}",
-   "en": "",
+   "en": "{portrait:00}To do that, we have{nl}to join forces!{end}",
    "max": 46,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     109232
    ],
    "jp": "{portrait:0D}・・・わかった、{nl}俺とエグシーヌも連れてかえ{nl}ってくれ！そう約束してくれ{nl}るなら、俺たちも力を貸す！！{end}",
-   "en": "",
+   "en": "{portrait:0D}...Got it. Take me and{nl}Egsine back with ya too!{nl}Promise me that, and we'll{nl}lend ya our strength!!{end}",
    "max": 102,
    "box": "dialogue",
-   "speaker": "portrait_0D",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -136,11 +136,11 @@
     109236
    ],
    "jp": "{portrait:02}わかったわ！{nl}約束する！{end}",
-   "en": "",
+   "en": "{portrait:02}All right! I promise!{end}",
    "max": 26,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,11 +150,11 @@
     109240
    ],
    "jp": "{portrait:15}あっ！{nl}・・・ミラ！？{nl}・・・わかった、港ね、{nl}すぐ行くから待ってて！！{end}",
-   "en": "",
+   "en": "{portrait:15}Oh! ...Mira!? ...Got it,{nl}the harbor! We'll be right{nl}there! Wait for us!!{end}",
    "max": 72,
    "box": "dialogue",
-   "speaker": "portrait_15",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,11 +164,11 @@
     109244
    ],
    "jp": "{portrait:01}ミラね！{nl}誰が見つかったの？！{end}",
-   "en": "",
+   "en": "{portrait:01}That's Mira! Who{nl}did she find!?{end}",
    "max": 32,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,11 +178,11 @@
     109248
    ],
    "jp": "{portrait:12}わからない、{nl}急いで港に来てって！{end}",
-   "en": "",
+   "en": "{portrait:12}I don't know! She said{nl}to hurry to the harbor!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_12",
-   "status": "new",
+   "speaker": "Anna",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,11 +192,11 @@
     109252
    ],
    "jp": "{portrait:0F}グェヘ！{nl}港なら、こっちが近いぞ！{end}",
-   "en": "",
+   "en": "{portrait:0F}Gweheh! If it's the harbor{nl}ya want, this way's quicker!{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_0F",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,11 +206,11 @@
     109256
    ],
    "jp": "{portrait:02}ありがとう、バーサ！{nl}みんな、急ぎましょう！！{end}",
-   "en": "",
+   "en": "{portrait:02}Thank you, Barsa!{nl}Everyone, let's hurry!!{end}",
    "max": 48,
    "box": "dialogue",
-   "speaker": "portrait_02",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

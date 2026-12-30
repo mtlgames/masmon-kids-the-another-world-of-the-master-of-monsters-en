@@ -10,11 +10,11 @@
     6480
    ],
    "jp": "{portrait:00}ボルト、{nl}本当にこの方角でいいの？{end}",
-   "en": "",
+   "en": "{portrait:00}Bolt, are you sure{nl}this is the right way?{end}",
    "max": 36,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     6484
    ],
    "jp": "{portrait:03}任せてください、カイリ殿、{nl}バ－ルは王墓メドゥクを{nl}守っているはずだニャ。{end}",
-   "en": "",
+   "en": "{portrait:03}Leave it to me, Kairi-dono.{nl}Barl should be guarding{nl}Meduk, the royal tomb, nya.{end}",
    "max": 75,
    "box": "dialogue",
-   "speaker": "portrait_03",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     6488
    ],
    "jp": "{portrait:08}ギェーッヘッェヘッヘーッ！{nl}とうとう見っけたぞ！{end}",
-   "en": "",
+   "en": "{portrait:08}Gyehhh-heh-heh-heh!{nl}Found ya at last!{end}",
    "max": 50,
    "box": "dialogue",
-   "speaker": "portrait_08",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     6492
    ],
    "jp": "{portrait:06}なんだニャー、貴様は！{end}",
-   "en": "",
+   "en": "{portrait:06}Who the nyeck are you!?{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     6496
    ],
    "jp": "{portrait:01}気をつけて、{nl}エンケルの追っ手だわ！{end}",
-   "en": "",
+   "en": "{portrait:01}Be careful, he's one{nl}of Enkel's hunters!{end}",
    "max": 38,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     6500
    ],
    "jp": "{portrait:05}ニャるほど！{end}",
-   "en": "",
+   "en": "{portrait:05}Nyow I get it!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     6504
    ],
    "jp": "{portrait:07}グフフ！{nl}エンケル様の一番弟子、{nl}この魔戦士バーサ様が{nl}お命頂戴仕るぅーっ！{end}",
-   "en": "",
+   "en": "{portrait:07}Gufufu! I'm Enkel-sama's{nl}number one pupil, the great{nl}Battle Mage Barsa-sama!{page}Allow me the honor of{nl}takin' your heaaads!{end}",
    "max": 76,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Barsa",
+   "status": "done",
    "notes": ""
   }
  ]

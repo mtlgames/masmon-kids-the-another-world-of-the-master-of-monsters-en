@@ -7,11 +7,11 @@
    "offset": 84980,
    "ptr": [],
    "jp": "　カイリ　　",
-   "en": "",
+   "en": "       Kairi",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -19,11 +19,11 @@
    "offset": 84992,
    "ptr": [],
    "jp": "　アグネラ　",
-   "en": "",
+   "en": "      Agnera",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -31,11 +31,11 @@
    "offset": 85004,
    "ptr": [],
    "jp": "　アンナ　　",
-   "en": "",
+   "en": "        Anna",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -43,11 +43,11 @@
    "offset": 85016,
    "ptr": [],
    "jp": "　モーリン　",
-   "en": "",
+   "en": "     Maureen",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,11 +55,11 @@
    "offset": 85028,
    "ptr": [],
    "jp": "　バーサ　　",
-   "en": "",
+   "en": "       Barsa",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -67,11 +67,11 @@
    "offset": 85040,
    "ptr": [],
    "jp": "　エグシーヌ",
-   "en": "",
+   "en": "      Egsine",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,11 +79,11 @@
    "offset": 85052,
    "ptr": [],
    "jp": "　　ミラ　　",
-   "en": "",
+   "en": "        Mira",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -91,11 +91,11 @@
    "offset": 85064,
    "ptr": [],
    "jp": "　　ベル　　",
-   "en": "",
+   "en": "       Belle",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,11 +103,11 @@
    "offset": 85076,
    "ptr": [],
    "jp": "　デューン　",
-   "en": "",
+   "en": "        Dune",
    "max": 12,
    "box": "pre_knights",
    "speaker": "",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]

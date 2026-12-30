@@ -10,11 +10,11 @@
     102496
    ],
    "jp": "{portrait:06}カイリ！　ボルト！{end}",
-   "en": "",
+   "en": "{portrait:06}Kairi! Bolt!{end}",
    "max": 21,
    "box": "dialogue",
-   "speaker": "portrait_06",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     102500
    ],
    "jp": "{portrait:00}それより、有子とアグネラが！{end}",
-   "en": "",
+   "en": "{portrait:00}Never mind that! Yuko{nl}and Agnera are...!{end}",
    "max": 31,
    "box": "dialogue",
-   "speaker": "portrait_00",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     102504
    ],
    "jp": "{portrait:05}こっちから降りられそうだ{nl}ニャ！{end}",
-   "en": "",
+   "en": "{portrait:05}Looks like we can get{nl}down this way, nya!{end}",
    "max": 34,
    "box": "dialogue",
-   "speaker": "portrait_05",
-   "status": "new",
+   "speaker": "Bolt",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,11 +10,11 @@
     131456
    ],
    "jp": "{portrait:01}ここは、いっきに{nl}エレベーターまで{nl}逃げ込むしかないわね！！{end}",
-   "en": "",
+   "en": "{portrait:01}We'll just have to make a{nl}break for the elevator,{nl}all in one go!!{end}",
    "max": 61,
    "box": "dialogue",
-   "speaker": "portrait_01",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     131460
    ],
    "jp": "{portrait:0A}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:0A}Eeeek!!{end}",
    "max": 15,
    "box": "dialogue",
-   "speaker": "portrait_0A",
-   "status": "new",
+   "speaker": "Yuko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     131464
    ],
    "jp": "{portrait:11}みんな、離れないで！！{end}",
-   "en": "",
+   "en": "{portrait:11}Stick together, everybody!!{end}",
    "max": 25,
    "box": "dialogue",
-   "speaker": "portrait_11",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     131468
    ],
    "jp": "{portrait:07}こりゃヤバイぜ！{nl}床が落ちる前に脱出だ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Damn, this ain't good!{nl}Let's get out before{nl}the floor goes!!{end}",
    "max": 44,
    "box": "dialogue",
-   "speaker": "portrait_07",
-   "status": "new",
+   "speaker": "Crank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     131472
    ],
    "jp": "{portrait:0B}カイリ！　奴は俺達と心中を{nl}決め込むつもりだ！{nl}さっさとエレベーターに乗り{nl}込んじまおう！！{end}",
-   "en": "",
+   "en": "{portrait:0B}Kairi! That guy's dead set{nl}on taking us down with him!{nl}C'mon, let's pile into that{nl}elevator, quick!!{end}",
    "max": 92,
    "box": "dialogue",
-   "speaker": "portrait_0B",
-   "status": "new",
+   "speaker": "Agnera",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     131476
    ],
    "jp": "{portrait:10}・・・姐さん、{nl}このエスカルドゥ、必ずカタキ{nl}を討って見せます！！{page}シャダムよ、俺の死に様を見{nl}ててくれ・・・。{end}",
-   "en": "",
+   "en": "{portrait:10}...Boss, as sure as{nl}my name's Escardu,{nl}I'll avenge you!!{page}Shadam, watch how I die...{end}",
    "max": 111,
    "box": "dialogue",
-   "speaker": "portrait_10",
-   "status": "new",
+   "speaker": "Escardu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     131480
    ],
    "jp": "{portrait:04}くるわ！！{end}",
-   "en": "",
+   "en": "{portrait:04}Here he comes!!{end}",
    "max": 13,
    "box": "dialogue",
-   "speaker": "portrait_04",
-   "status": "new",
+   "speaker": "Kairi",
+   "status": "done",
    "notes": ""
   }
  ]

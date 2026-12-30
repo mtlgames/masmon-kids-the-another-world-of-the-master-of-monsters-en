@@ -10,11 +10,11 @@
     4815080
    ],
    "jp": "{portrait:01}{knight}、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:01}{knight}, I'm falling back!!{end}",
    "max": 25,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -24,11 +24,11 @@
     4815084
    ],
    "jp": "{portrait:02}{knight}、{nl}俺はここまでだ、{nl}撤退する！！{end}",
-   "en": "",
+   "en": "{portrait:02}{knight}, this is as far as{nl}I go! I'm pulling out!!{end}",
    "max": 36,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -38,11 +38,11 @@
     4815088
    ],
    "jp": "{portrait:03}{knight}、{nl}ごめん、{nl}私は撤退するわ！！{end}",
-   "en": "",
+   "en": "{portrait:03}{knight}, sorry! I{nl}have to fall back!!{end}",
    "max": 34,
    "box": "battle_quote",
    "speaker": "portrait_03",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -52,11 +52,11 @@
     4815092
    ],
    "jp": "{portrait:04}歳には勝てんわい、{nl}すまんのぅ。{end}",
-   "en": "",
+   "en": "{portrait:04}Can't beat old age,{nl}eh? Sorry about this.{end}",
    "max": 34,
    "box": "battle_quote",
    "speaker": "portrait_04",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,11 +66,11 @@
     4815096
    ],
    "jp": "{portrait:05}{knight}、{nl}すまんニャ、{nl}オイラ撤退するニャ！！{end}",
-   "en": "",
+   "en": "{portrait:05}{knight}, sorry, nya!{nl}I'm pulling out, nya!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_05",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,11 +80,11 @@
     4815100
    ],
    "jp": "{portrait:07}いや～ん、{nl}撤退させていただきますわ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Oh nooo! I simply{nl}must take my leave!!{end}",
    "max": 42,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,11 +94,11 @@
     4815172
    ],
    "jp": "{portrait:01}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:01}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_01",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,11 +108,11 @@
     4815176
    ],
    "jp": "{portrait:02}クッ！！{nl}無念っ！！{end}",
-   "en": "",
+   "en": "{portrait:02}Kh!! Damn it all!!{end}",
    "max": 22,
    "box": "battle_quote",
    "speaker": "portrait_02",
-   "status": "new",
+   "status": "done",
    "notes": ""
   },
   {
@@ -122,11 +122,11 @@
     4815180
    ],
    "jp": "{portrait:07}きゃーっ！！{end}",
-   "en": "",
+   "en": "{portrait:07}Eeeek!!{end}",
    "max": 15,
    "box": "battle_quote",
    "speaker": "portrait_07",
-   "status": "new",
+   "status": "done",
    "notes": ""
   }
  ]
