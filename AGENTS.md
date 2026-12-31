@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Setup:    `python -X utf8 tools/check_setup.py` (doctor + smoke on the original disc)
-- Build:    `python -X utf8 tools/build.py --marker` -> build/masmon_kids_en.bin + .cue (no flag = identity). `python -X utf8 tools/check_marker.py` rebuilds and tours. See `docs/re/marker.md`.
+- Build:    `python -X utf8 tools/build.py --en` (English; `--marker` = ID probes, no flag = identity) -> build/masmon_kids_en.bin + .cue. Phase 7 gate: `tools/check_build.py`. `python -X utf8 tools/check_marker.py` rebuilds and tours. See `docs/re/marker.md`.
 - Check:    `python -X utf8 tools/check.py` (tests + lint in parallel; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/masmon_kids_en.cue --out work/qa/smoke --frames 1500 --smoke`
 - Warp:     `python -X utf8 tools/debug/check_phase2.py [--rom "<cue>"] [--resume]` (wraps `scene_states.py regen tools/debug/scenes.tsv --warp tools/debug/warp.lua --out work/states` + `work/saves/test_*.mcd`); string viewer: `tools/debug/view_strings.py`; save editor: `tools/debug/save.py` (never ask the user to play to a scene)

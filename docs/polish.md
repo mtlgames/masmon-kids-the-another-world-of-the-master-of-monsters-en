@@ -152,3 +152,4 @@
 - [x] `exe_001F30` - rest3 Minor - kept: "Unit Information Order" is 22 letters for 20, and "Info" would be an abbreviation
 - [x] `exe_0F73A4` - rest4 Minor - applied: reworded since that review
 - [x] `exe_0F73D4` - rest4 Minor - applied: reworded since that review
+- [x] `pre_014C78` - phase 7 Minor - kept: 'Remove' is one byte over the slot and nothing points to the string; the game never draws this template

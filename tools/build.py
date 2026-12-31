@@ -34,9 +34,13 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--marker", action="store_true", help="Install the English font and ID probes")
+    parser.add_argument("--en", action="store_true", help="The English patch")
     args = parser.parse_args()
     edit = None
-    if args.marker:
+    if args.en:
+        import insert
+        edit = insert.install
+    elif args.marker:
         import marker
         edit = marker.install
     image = rebuild(OUTPUT, edit)

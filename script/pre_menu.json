@@ -30,7 +30,7 @@
    "offset": 85112,
    "ptr": [],
    "jp": "装備{nl}はずす{end}",
-   "en": "Equip{nl}Remove{end}",
+   "en": "Equip{nl}Doff{end}",
    "max": 12,
    "box": "pre_menu",
    "speaker": "",
