@@ -54,7 +54,7 @@ SHEETS = {  # name: every (file, offset) that holds this image
     "banner": [("MAP.BIN", 0x320800)],
     "station": [("MAP.BIN", 0x2C9000)],
     "park": [("MAP.BIN", 0x43800)],
-    "safety": [("MAP.BIN", 0x35A000)],
+    "safety": [("MAP.BIN", 0x35A000), ("MAP.BIN", 0x387000)],
     "slow": [("MAP.BIN", 0x3D0000)],
     "sale": [("MAP.BIN", 0x473800)],
     "logo": [("SEL.BIN", 0x1A0000)],
@@ -107,7 +107,7 @@ STYLES = {
     "banner": dict(font="LiberationSans-Bold.ttf", size=13, ink=(11, 14, 4), bg=(3,) * 3 + (2,) * 10 + (1,) * 10),
     "station": dict(font="LiberationSans-Bold.ttf", size=16, ink=(1, 1, 2, 2, 2, 4, 4, 0), outline=14, drop=13,
                     bg=(9, 9, 9, 10, 9, 10, 9, 10, 7, 10, 7, 10, 7, 7, 7, 7, 5, 7, 5, 7, 5, 5, 5, 8, 5, 8, 5, 8, 8, 8)),
-    "goal": dict(font=SANS, size=13, ink=15, bg=0, leading=16),
+    "goal": dict(font=SANS, size=13, ink=15, bg=0, leading=16, y_off=-1),
     "smoke": dict(font="small", ink=0, bg=(11, 11, 11, 11, 13, 13, 7, 7, 7, 7, 5, 5, 9, 9), leading=7),
     "plaque": dict(font="small", ink=0, bg=(7,) * 5 + (12,) * 4),
     "entry": dict(font="small", ink=15, bg=3),
@@ -212,7 +212,7 @@ def draw(idx, rect, style, text, palette=None):
     right = max(1 if "shadow" in s else 0, edge + (1 if "drop" in s else 0)) + s.get("pad_r", 0)
     top, bottom = cap_rows(font, size)
     step = s.get("leading", masks[0].shape[0] + 1)
-    first = (h - (bottom - top) - step * (len(lines) - 1) - right + edge) // 2 - top
+    first = (h - (bottom - top) - step * (len(lines) - 1) - right + edge) // 2 - top + s.get("y_off", 0)
     ink = np.zeros((h, w), bool)
     level = np.zeros((h, w), int)
     colors = s["ink"] if isinstance(s["ink"], tuple) else (s["ink"],)

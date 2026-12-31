@@ -89,3 +89,7 @@ lines: data_prologue.json exe_0ECA14 bad ending
 ## Retreat quotes
 Lines when a unit falls or retreats, one set per stage. {knight} is the player's chosen leader.
 scripts: chr_*.json
+
+## Non-story tables
+Menus, names, spells, monsters, shop, results, and system strings (reviewed in pairs reports, not a story chapter).
+tables: data_bosses.json data_hero_vars.json data_level.json data_memcard.json data_misc.json data_monsters.json data_results.json data_save_hdr.json data_spells.json data_uistrs.json pre_*.json rdata_*.json

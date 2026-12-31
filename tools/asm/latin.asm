@@ -30,6 +30,13 @@
 .org 0x80117490
     jal 0x8014a780
 
+; Memory card save/load chapter label: draw "Ch." to the left of the chapter number
+; ("Ch." at +56px, tens digit at +76px, ones digit at +84px).
+.org 0x8011c960
+    addiu a1, a1, 0x54
+.org 0x8011c9a4
+    addiu v0, v0, 0x38
+
 ; Last part of the retired level-1 kanji bitmap. Preserve full-width numbers.
 .org 0x801c9000
 .area 0x100

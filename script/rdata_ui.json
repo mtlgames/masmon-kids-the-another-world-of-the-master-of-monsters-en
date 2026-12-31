@@ -78,7 +78,7 @@
    "offset": 7764,
    "ptr": [],
    "jp": "は　い　　いいえ{end}",
-   "en": "Yes       No{end}",
+   "en": "Yes         No{end}",
    "max": 17,
    "box": "rdata_ui",
    "speaker": "",

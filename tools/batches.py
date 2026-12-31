@@ -662,7 +662,11 @@ def chapters(synopsis, out):
     written, placed = chapter_files(synopsis)
     for name, text in written.items():
         (out / name).write_text(text, encoding="utf-8", newline="\n")
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    script = {p.name: es for p, _, es in docs()}
+    excluded = {entry_key(e) for line in synopsis.read_text(encoding="utf-8").splitlines()
+                if line.startswith("tables:") for g in line.partition(":")[2].split()
+                for path in sorted(SCRIPT.glob(g)) for e in script[path.name]}
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and k not in excluded]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

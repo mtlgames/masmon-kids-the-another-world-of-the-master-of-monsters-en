@@ -23,7 +23,8 @@ BASE = extract.BASE
 # and the freed level-1 kanji bitmap (moved strings, both fonts and their code).
 ENGINE = [(0x80149B48, 12), (0x80149CAC, 8), (0x8014A780, 8), (0x801BA20C, 0x801CA0D8 - 0x801BA20C),
           *((a, 4) for a in (0x8011242C, 0x80112478, 0x80112F90, 0x80112FDC,
-                             0x801152A0, 0x801152EC, 0x80117444, 0x80117490))]
+                             0x801152A0, 0x801152EC, 0x80117444, 0x80117490,
+                             0x8011C960, 0x8011C9A4))]
 
 
 def run(cmd):
@@ -134,16 +135,27 @@ def verify_ranges(old, new, allowed):
     print("no writes outside the allowed ranges")
 
 
-def main():
-    run(PY + ["tools/check.py"])
-    image = build.rebuild(build.OUTPUT, insert.install)
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--verify-only", action="store_true",
+                    help="Verify existing build/masmon_kids_en.bin without rebuilding or booting smoke")
+    args = ap.parse_args(argv)
+    if args.verify_only:
+        image = build.OUTPUT / build.IMAGE
+        if not image.exists():
+            sys.exit(f"Missing built image: {image}")
+    else:
+        run(PY + ["tools/check.py"])
+        image = build.rebuild(build.OUTPUT, insert.install)
     with disc.BIN.open("rb") as f, image.open("rb") as g:
         if [n for n, _, _ in disc.listing(f)] != [n for n, _, _ in disc.listing(g)]:
             raise ValueError("the disc's file list changed")
     old, new = read_disc(disc.BIN), read_disc(image)
     verify_ranges(old, new, verify_text(old, new))
-    cue = build.OUTPUT / build.CUE
-    run(PY + ["tools/skill.py", "emu.py", str(cue), "--out", "work/qa/smoke", "--frames", "1500", "--smoke"])
+    if not args.verify_only:
+        cue = build.OUTPUT / build.CUE
+        run(PY + ["tools/skill.py", "emu.py", str(cue), "--out", "work/qa/smoke", "--frames", "1500", "--smoke"])
 
 
 if __name__ == "__main__":
