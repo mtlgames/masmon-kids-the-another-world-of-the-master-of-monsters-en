@@ -62,7 +62,7 @@
     875560
    ],
    "jp": "メモリーカードを選んでください{end}",
-   "en": "Select a memory card.{end}",
+   "en": "      Select a memory card.{end}",
    "max": 31,
    "box": "data_memcard",
    "speaker": "",
@@ -76,7 +76,7 @@
     875568
    ],
    "jp": "メモリーカード・チェック中{end}",
-   "en": "Checking memory card...{end}",
+   "en": "       Checking memory card...{end}",
    "max": 27,
    "box": "data_memcard",
    "speaker": "",
@@ -300,7 +300,7 @@
     875680
    ],
    "jp": "メモリーカードを選んでください{end}",
-   "en": "Select a memory card.{end}",
+   "en": "      Select a memory card.{end}",
    "max": 31,
    "box": "data_memcard",
    "speaker": "",

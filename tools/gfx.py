@@ -79,12 +79,14 @@ STYLES = {
     "box": dict(font="rows", ink=15, shadow=8, bg=0),
     "menu": dict(font="LiberationSans-Bold.ttf", size=12, ink=(1, 2, 3, 4, 5, 6, 7, 8, 9), outline=15, bg=0,
                  align="l"),
+    "menuc1": dict(font="LiberationSans-Bold.ttf", size=12, ink=(1, 2, 3, 4, 5, 6, 7, 8, 9), outline=15, bg=0),
     "gold": dict(font="LilitaOne-Regular.ttf", size=21, ink=(1, 1, 1, 2, 2, 3, 3, 4, 5), outline=12, drop=12, bg=0,
                  align="l"),
     "blue": dict(font="LilitaOne-Regular.ttf", size=21, ink=(14, 6, 6, 7, 7, 8, 8, 9, 9, 10), outline=12, drop=12,
                  bg=0, align="l"),
     "name": dict(font="rows", ink=15, bg=0, align="l"),
     "talk": dict(font="rows", ink=1, bg=0, align="l"),
+    "talkc": dict(font="rows", ink=1, bg=0),
     "news": dict(font=SANS, size=12, ink=15, bg=7, align="l", leading=14),
     "quake": dict(font=SANS, size=12, ink=13, bg=0, align="l"),
     "quakec": dict(font=SANS, size=12, ink=13, bg=0),
@@ -96,16 +98,16 @@ STYLES = {
     "menuc": dict(font="LiberationSans-Bold.ttf", size=12, ink=(1, 2, 3, 4, 5, 6, 7, 8, 9), outline=15, bg=0,
                   leading=16),
     "bluer": dict(font="LilitaOne-Regular.ttf", size=21, ink=(14, 6, 6, 7, 7, 8, 8, 9, 9, 10), outline=12, drop=12,
-                  bg=0, align="r"),
+                  bg=0, align="r", pad_r=5),
     "header": dict(font="LiberationSans-BoldItalic.ttf", size=17, ink=1, bg=0, smooth=1),
-    "credit": dict(font=SANS, size=15, ink=1, bg=2, align="l"),
-    "staff": dict(font=SANS, size=11, ink=1, bg=2, align="l"),
-    "role": dict(font="rows", ink=1, bg=2, align="l"),
-    "role4": dict(font="small", ink=1, bg=2, align="l"),
+    "credit": dict(font=SANS, size=15, ink=1, bg=2),
+    "staff": dict(font=SANS, size=11, ink=1, bg=2),
+    "role": dict(font="rows", ink=1, bg=2),
+    "role4": dict(font="small", ink=1, bg=2),
     "banner": dict(font="LiberationSans-Bold.ttf", size=13, ink=(11, 14, 4), bg=(3,) * 3 + (2,) * 10 + (1,) * 10),
     "station": dict(font="LiberationSans-Bold.ttf", size=16, ink=(1, 1, 2, 2, 2, 4, 4, 0), outline=14, drop=13,
                     bg=(9, 9, 9, 10, 9, 10, 9, 10, 7, 10, 7, 10, 7, 7, 7, 7, 5, 7, 5, 7, 5, 5, 5, 8, 5, 8, 5, 8, 8, 8)),
-    "goal": dict(font=SANS, size=13, ink=15, bg=0, align="l", leading=16),
+    "goal": dict(font=SANS, size=13, ink=15, bg=0, leading=16),
     "smoke": dict(font="small", ink=0, bg=(11, 11, 11, 11, 13, 13, 7, 7, 7, 7, 5, 5, 9, 9), leading=7),
     "plaque": dict(font="small", ink=0, bg=(7,) * 5 + (12,) * 4),
     "entry": dict(font="small", ink=15, bg=3),
@@ -207,7 +209,7 @@ def draw(idx, rect, style, text, palette=None):
     lines = text.split("|")
     masks = [line_mask(t, font, size) for t in lines]
     edge = 1 if "outline" in s else 0
-    right = max(1 if "shadow" in s else 0, edge + (1 if "drop" in s else 0))
+    right = max(1 if "shadow" in s else 0, edge + (1 if "drop" in s else 0)) + s.get("pad_r", 0)
     top, bottom = cap_rows(font, size)
     step = s.get("leading", masks[0].shape[0] + 1)
     first = (h - (bottom - top) - step * (len(lines) - 1) - right + edge) // 2 - top
@@ -279,8 +281,13 @@ EXE_BASE = 0x800E0000 - 0x800
 CARD_POINTERS = 0x800E594C
 TITLE = ("LiberationSans-BoldItalic.ttf", 23)
 HEADER = ("LiberationSans-BoldItalic.ttf", 17)
-# colour of each 1/14 of the capitals' height, read off the Japanese titles (palette row 0)
-TITLE_INK = (15, 7, 7, 7, 7, 10, 10, 10, 11, 5, 5, 13, 13, 9)
+# Target gold gradient RGBs from top to bottom of card title capitals (matched per-card against each card's palette,
+# since MISTAI.BIN cards shuffle palette row 0 indices across sheets).
+TITLE_RGB = (
+    (255, 255, 255), (255, 246, 213), (255, 246, 213), (255, 246, 213), (255, 242, 190),
+    (255, 238, 156), (255, 234, 140), (255, 230, 123), (255, 222, 106), (255, 222, 90),
+    (255, 213, 60), (246, 206, 48), (238, 197, 41), (222, 184, 36),
+)
 
 
 def aa_mask(text, font, size, xscale=1.0):
@@ -297,10 +304,11 @@ def aa_mask(text, font, size, xscale=1.0):
 
 
 def shade(area, m, top, inks, height, palette, y0, x0):
-    """Anti-aliased gradient text over black, in the palette's nearest colours."""
+    """Anti-aliased gradient text over black, in the palette's nearest colours (inks = palette indices or RGB tuples)."""
     pal = palette.astype(float)
     for r in np.where((m > 0.15).any(1))[0]:
-        base = pal[inks[min(max(0, (r - top) * len(inks) // height), len(inks) - 1)]]
+        spec = inks[min(max(0, (r - top) * len(inks) // height), len(inks) - 1)]
+        base = np.array(spec, float) if isinstance(spec, tuple) else pal[spec]
         for c in np.where(m[r] > 0.15)[0]:
             d = ((pal[1:] - base * m[r, c]) ** 2).sum(1)
             area[y0 + r, x0 + c] = 1 + int(d.argmin())
@@ -333,7 +341,7 @@ def card(i, t, exe, problems):
     width = max(m.shape[1] for m in masks) + 2
     for n, m in enumerate(masks):
         lead = (32 - (bottom - top)) // 2 - top
-        shade(idx, m, top, TITLE_INK, bottom - top, palette, y + n * 32 + lead, (width - m.shape[1]) // 2)
+        shade(idx, m, top, TITLE_RGB, bottom - top, palette, y + n * 32 + lead, (width - m.shape[1]) // 2)
     place(at + 2, width, 32 * len(masks))
     y += 32 * len(masks)
     record = at + 8

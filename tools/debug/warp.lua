@@ -84,6 +84,18 @@ local SCENES = {
   prep_shop_sell     = { kind = "prep", stage = 10, gold = 50000, give_books = true,
                          inputs = { {380,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {260,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {130,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {120,"-"} } },
 
+  -- Stress-test prep scenes (max numbers/widest books, zero gold/books, late stage widest master)
+  stress_max_books   = { kind = "prep", stage = 10, gold = 999999, stress = "max",
+                         inputs = { {380,"-"}, {8,"circle"}, {90,"-"}, {8,"circle"}, {90,"-"}, {8,"circle"}, {90,"-"} } },
+  stress_max_shop    = { kind = "prep", stage = 10, gold = 999999, stress = "max",
+                         inputs = { {380,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {260,"-"}, {8,"circle"}, {130,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {120,"-"} } },
+  stress_zero_books  = { kind = "prep", stage = 5, gold = 0, stress = "zero",
+                         inputs = { {380,"-"}, {8,"circle"}, {90,"-"}, {8,"down"}, {30,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {90,"-"} } },
+  stress_zero_shop   = { kind = "prep", stage = 5, gold = 0, stress = "zero",
+                         inputs = { {380,"-"}, {8,"down"}, {30,"-"}, {8,"circle"}, {260,"-"}, {8,"circle"}, {130,"-"}, {8,"circle"}, {120,"-"}, {8,"circle"}, {120,"-"} } },
+  stress_late_prep   = { kind = "prep", stage = 33, master = 44, gold = 999999, stress = "late",
+                         inputs = { {380,"-"}, {8,"circle"}, {90,"-"}, {8,"circle"}, {90,"-"} } },
+
   mission_card_00    = { kind = "card", stage = 0 },
   mission_card_20    = { kind = "card", stage = 20 },
   mission_card_31    = { kind = "card", stage = 33 },
@@ -113,11 +125,13 @@ local function get_scene(name)
   local n = name:match("^event_(%d+)$")
   if n then local ev = tonumber(n); return { kind = "event", stage = math.floor(ev/2), event = ev } end
   n = name:match("^card_(%d+)$")
-  if n then return { kind = "card", stage = tonumber(n) } end
+  if n then local c = tonumber(n); return { kind = "card", stage = math.min(c, 33), card = c } end
   n = name:match("^battle_(%d+)$")
   if n then return { kind = "battle", stage = tonumber(n) } end
   n = name:match("^prep_(%d+)$")
   if n then return { kind = "prep", stage = tonumber(n), gold = 50000 } end
+  n = name:match("^select_monster_(%d+)$")
+  if n then return { kind = "select", stage = tonumber(n), which = 1 } end
   return nil
 end
 
@@ -164,6 +178,10 @@ local function apply_patch(sc)
     emit(lui(2, math.floor(gold / 65536)))
     emit(ori(2, 2, gold % 65536))
     emit(sw(2, 1, 0x05BC))              -- sw  $v0, 0x05BC($at)
+  end
+  if sc.kind == "prep" then
+    emit(ori(2, 0, MASTER or sc.master or 52)) -- 52 = Kairi (PRE 0x1020 table)
+    emit(sb(2, 1, 0x053C))              -- sb  $v0, 0x053C($at)
   end
   if sc.kind == "narration" then
     -- Call 0x80169714(narr) directly, then loop forever at 0x800E6E10
@@ -217,6 +235,13 @@ local function apply_patch(sc)
     w32(0x800E6F50, 0)
     w32(0x800E7164, j_insn(0x800E7174)) -- skip prep -> Mission Card!
     w32(0x800E7168, 0)
+    if sc.card ~= nil then
+      -- Force MISTAI.BIN card index (0..35) directly into 0xb90($sp) inside 0x80177DAC
+      w32(0x80177FA4, ori(3, 0, sc.card)) -- ori $v1, $zero, sc.card
+      w32(0x80177FA8, sb(3, 29, 0x0B90))  -- sb  $v1, 0xb90($sp)
+      w32(0x80177FAC, 0)
+      w32(0x80177FB0, 0)
+    end
   elseif sc.kind == "battle" or sc.kind == "results" then
     w32(0x800E6F08, 0)                  -- skip event
     w32(0x800E6F4C, j_insn(0x800E6FB0)) -- skip select
@@ -239,8 +264,12 @@ local function cheats()
     if r32(0x801E05BC) < 99999 then w32(0x801E05BC, 99999) end
   end
   if FAST then
-    -- Instant text rendering when dialogue box is active (typewriter flag at 0x801E09E7 = 0)
-    if peek(0x801E09E7) == 1 then poke(0x801E09E7, 0) end
+    -- Speed up dialogue typewriter delay without breaking done_flag
+    local p = r32(0x801E0864)
+    if p >= 0x80020000 and p < 0x801F0000 and peek(p + 0x10C) == 4 and peek(p + 0x10D) == 1 and peek(p + 0x110) == 0 then
+      poke(p + 0x10E, 1)
+      poke(p + 0x10F, 1)
+    end
   end
 end
 
@@ -264,12 +293,40 @@ L.on_frame(function(n)
     L.log("WARP " .. SCENE .. " frame " .. n)
   end
 
-  -- Populate 8 spellbooks in 0x801CBDA0 once stage setup has run (around frame 950)
-  if warped and sc and sc.give_books and not gave_books and n >= 950 then
+  -- Populate spellbooks / orbs once stage setup has run (around frame 950)
+  if warped and sc and (sc.give_books or sc.stress) and not gave_books and n >= 950 then
     gave_books = true
-    for i = 0, 7 do
-      poke(0x801CBDA0 + i * 2, i)
-      poke(0x801CBDA0 + i * 2 + 1, 5)
+    if sc.stress == "max" then
+      for i = 0, 5 do w16(0x801EAEB8 + i * 2, 99) end
+      local top = {10, 11, 12, 100, 132, 139, 168, 194, 202}
+      for i = 0, 63 do
+        local bid = top[i + 1] or i
+        poke(0x801CBDA0 + i * 2, bid)
+        poke(0x801CBDA0 + i * 2 + 1, 9)
+      end
+    elseif sc.stress == "zero" then
+      for i = 0, 5 do w16(0x801EAEB8 + i * 2, 0) end
+      for i = 0, 63 do
+        poke(0x801CBDA0 + i * 2, 0xFF)
+        poke(0x801CBDA0 + i * 2 + 1, 0)
+      end
+    elseif sc.stress == "late" then
+      for i = 0, 5 do w16(0x801EAEB8 + i * 2, 1) end
+      local top = {10, 194, 202, 100, 132, 139, 168, 0}
+      for i = 0, 63 do
+        if top[i + 1] then
+          poke(0x801CBDA0 + i * 2, top[i + 1])
+          poke(0x801CBDA0 + i * 2 + 1, 1)
+        else
+          poke(0x801CBDA0 + i * 2, 0xFF)
+          poke(0x801CBDA0 + i * 2 + 1, 0)
+        end
+      end
+    else
+      for i = 0, 7 do
+        poke(0x801CBDA0 + i * 2, i)
+        poke(0x801CBDA0 + i * 2 + 1, 5)
+      end
     end
   end
 

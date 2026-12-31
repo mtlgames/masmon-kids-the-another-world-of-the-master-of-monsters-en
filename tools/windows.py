@@ -107,7 +107,7 @@ def rows(markers=True, lang="en"):
             yield key + "#2", "prep_book", name, en[:-2].rstrip()
             yield key + "#3", "pre_counter", jp[-1:], en[-2:]
         elif b == "data_level":
-            yield key, b, jp[:3], en
+            yield key, b, jp[:3], en[:6]
         else:
             yield key, b, jp, en
             if b == "unit_name":

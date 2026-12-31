@@ -102,14 +102,132 @@ def big(idx, palette, clear):
     return new, changed
 
 
+SMALL_GLYPHS = {
+    "M": [
+        "11000011",
+        "11100111",
+        "11111111",
+        "11011011",
+        "11011011",
+        "11000011",
+        "11000011",
+        "11000011",
+        "11000011",
+        "11000011",
+        "11000011",
+        "11000011",
+        "11000011",
+    ],
+    "A": [
+        "0011100",
+        "0111110",
+        "1110111",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1111111",
+        "1111111",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+    ],
+    "S": [
+        "0111110",
+        "1111111",
+        "1100011",
+        "1100000",
+        "1110000",
+        "0111100",
+        "0011110",
+        "0000111",
+        "0000011",
+        "1100011",
+        "1100011",
+        "1111111",
+        "0111110",
+    ],
+    "O": [
+        "0111110",
+        "1111111",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1111111",
+        "0111110",
+    ],
+    "N": [
+        "1100011",
+        "1110011",
+        "1110011",
+        "1111011",
+        "1111011",
+        "1101111",
+        "1101111",
+        "1100111",
+        "1100111",
+        "1100011",
+        "1100011",
+        "1100011",
+        "1100011",
+    ],
+}
+
+
 def small(idx, rect, palette, clear, logo_rgb, changed, keep):
-    """Reduce the new logo over idx[rect]. `keep` maps the big logo's own box onto rect."""
+    """Draw pixel-crisp MASMON over idx[rect] (replaces blurred downsampling that merged M/N into H)."""
     x, y, w, h = rect
     bx, by, bw, bh = keep
     pick = lambda a, how: np.asarray(Image.fromarray(a).crop((bx, by, bx + bw, by + bh)).resize((w, h), how))
-    rgb = pick(logo_rgb, Image.Resampling.BOX)
     where = pick((changed * 255).astype(np.uint8), Image.Resampling.BOX) > 60
     area = idx[y:y + h, x:x + w]
     where &= area != 0
     allowed = [i for i in range(1, len(palette)) if not clear[i]]
-    area[where] = nearest(rgb[where], palette, allowed)
+    # Clear old katakana inside the plate to dark plate interior
+    dark = int(nearest(np.array([[16, 16, 20]]), palette, allowed)[0])
+    area[where] = dark
+
+    # Render crisp pixel-art MASMON matching KIDS' red-to-yellow gradient and dark outline
+    fill = np.zeros((h, w), bool)
+    row_level = np.zeros((h, w), float)
+    cx = 9
+    for idx_ch, ch in enumerate(LETTERS):
+        g = SMALL_GLYPHS[ch]
+        gh, gw = len(g), len(g[0])
+        # Slight upward slant from left (y=7) to right (y=5) matching the plate baseline
+        cy = 7 - (idx_ch * 2) // 5
+        for ry, line in enumerate(g):
+            for rx, bit in enumerate(line):
+                if bit == "1":
+                    py, px = cy + ry, cx + rx
+                    if 0 <= py < h and 0 <= px < w:
+                        fill[py, px] = True
+                        row_level[py, px] = ry / max(1, gh - 1)
+        cx += gw + 1
+
+    outline = shift_or(fill, [(dy, dx) for dy in (-1, 0, 1) for dx in (-1, 0, 1)]) & ~fill
+    # Sample KIDS' own vertical flame gradient from the right half of logo_rgb (red -> orange -> cream-yellow)
+    grad = np.array([
+        (218, 28, 12),
+        (232, 64, 16),
+        (244, 112, 24),
+        (252, 164, 48),
+        (255, 212, 96),
+        (255, 244, 172),
+    ], dtype=float)
+    edge_idx = int(nearest(np.array([[20, 16, 16]]), palette, allowed)[0])
+    area[outline & (area != 0)] = edge_idx
+    ys, xs = np.where(fill)
+    t = row_level[ys, xs] * (len(grad) - 1)
+    lo = np.floor(t).astype(int)
+    hi = np.minimum(lo + 1, len(grad) - 1)
+    frac = (t - lo)[:, None]
+    rgb = grad[lo] * (1 - frac) + grad[hi] * frac
+    area[ys, xs] = nearest(rgb.round(), palette, allowed)

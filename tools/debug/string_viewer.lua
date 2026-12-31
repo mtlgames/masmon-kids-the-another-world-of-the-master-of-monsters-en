@@ -29,16 +29,19 @@ local function exe_loaded()
   return r32(0x800E6E10) == 0x0C056611 and r32(0x801E0158) == 0x30307562
 end
 
--- Parse VIEW_LIST: lines of "id<TAB>hexbytes" (or "id<TAB>@80xxxxxx" to copy from RAM)
+-- Parse VIEW_LIST: lines of "id<TAB>hexbytes[<TAB>cover_hex]" (or "id<TAB>@80xxxxxx[<TAB>cover_hex]")
 local items = {}
 if not VIEW_LIST or VIEW_LIST == "" then error("string_viewer.lua: set --var VIEW_LIST='path'") end
 local fh = assert(io.open(VIEW_LIST, "r"), "cannot open VIEW_LIST: " .. tostring(VIEW_LIST))
 for line in fh:lines() do
   line = line:gsub("\r$", "")
   if line ~= "" and line:sub(1, 1) ~= "#" then
-    local id, spec = line:match("^([^\t]+)\t(.+)$")
+    local id, spec, cover = line:match("^([^\t]+)\t([^\t]+)\t([^\t]+)$")
+    if not id then
+      id, spec = line:match("^([^\t]+)\t(.+)$")
+    end
     if id and spec then
-      items[#items + 1] = { id = id, spec = spec }
+      items[#items + 1] = { id = id, spec = spec, cover = cover }
     end
   end
 end
@@ -179,7 +182,11 @@ L.on_frame(function(n)
     poke(dlg_ptr + 0x110, 0)
     poke(dlg_ptr + 0x114, 0)
     poke(dlg_ptr + 0x116, 0) -- disable camera pan to actor so dlg goes straight to state 3->4!
-    L.log("TEXT " .. it.id)
+    if it.cover then
+      L.log("TEXT " .. it.cover .. " " .. it.id)
+    else
+      L.log("TEXT " .. it.id)
+    end
     state = "wait_render"
     wait_frames = 10
     return

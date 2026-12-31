@@ -14,6 +14,7 @@ import extract
 import gfx
 import latin
 import layout
+import windows
 
 # The part of the level-1 kanji bitmap below the compact font (tools/asm/latin.asm owns 801C8000 upward).
 FREE = (0x801BA20C, 0x801C8000)
@@ -91,7 +92,7 @@ def put(data, pos, end, raw):
     data[pos:end] = raw.ljust(end - pos, b"\0")
 
 
-def resident(files):
+def resident(files, addrs=None):
     """EXE and PRE strings, in place."""
     exe = files[extract.EXE]
     base = extract.BASE[extract.EXE]
@@ -109,10 +110,14 @@ def resident(files):
                 if len(raw) != e["max"]:
                     raise ValueError(f"{e['id']}: fixed record needs {e['max']} bytes, got {len(raw)}")
                 data[pos:pos + len(raw)] = raw
+                if addrs is not None:
+                    addrs[e["id"]] = extract.BASE[name] + pos
                 continue
             end = slot_end(data, e)
             if len(raw) <= end - pos:
                 put(data, pos, end, raw)
+                if addrs is not None:
+                    addrs[e["id"]] = extract.BASE[name] + pos
                 continue
             if not refs:
                 raise ValueError(f"{e['id']}: {len(raw)} bytes, its slot holds {end - pos} and nothing points to it")
@@ -121,13 +126,16 @@ def resident(files):
             put(data, pos, end, b"")
             for ref in refs:
                 struct.pack_into("<I", data, ref, base + new)
+            if addrs is not None:
+                addrs[e["id"]] = base + new
             moved += 1
     return moved
 
 
-def chunked(exe, name, data, docs):
+def chunked(exe, name, data, docs, addrs=None):
     """The chunks of COMD.BIN or CHR.BIN that hold text, as {index: (start, new bytes)}."""
     blocks = {index: (start, block) for index, start, block in extract.chunks(exe, name, data)}
+    tag = 0x10000000 if name == extract.COMD else 0x20000000
     out = {}
     for doc, rows in docs:
         if doc["file"] != name:
@@ -155,6 +163,8 @@ def chunked(exe, name, data, docs):
             block[new:new + len(raw)] = raw
             for ref in refs:
                 struct.pack_into("<I", block, ref - start, extract.BASE[name] + new)
+            if addrs is not None:
+                addrs[e["id"]] = tag | (index << 16) | new
         length = -(-end_of_data // extract.disc.USER) * extract.disc.USER
         if name == extract.CHR and length != extract.disc.USER:
             raise ValueError(f"CHR[{index}] no longer fits one sector")
@@ -162,16 +172,16 @@ def chunked(exe, name, data, docs):
     return out
 
 
-def apply(files):
+def apply(files, addrs=None):
     """{name: bytearray} of the four text files, edited in place. Returns a summary."""
     docs = list(scripts())
-    moved = resident(files)
+    moved = resident(files, addrs)
 
     exe = files[extract.EXE]
     table = COMD_TABLE - extract.BASE[extract.EXE]
     sectors = list(struct.unpack_from(f"<{COMD_CHUNKS}h", exe, table))
     comd = files[extract.COMD]
-    new = chunked(exe, extract.COMD, comd, docs)
+    new = chunked(exe, extract.COMD, comd, docs, addrs)
     out, starts, grown = bytearray(), [0], 0
     for index, (first, last) in enumerate(zip(sectors, sectors[1:])):
         old = comd[first * extract.disc.USER:last * extract.disc.USER]
@@ -183,16 +193,26 @@ def apply(files):
     struct.pack_into(f"<{COMD_CHUNKS}h", exe, table, *starts)
 
     chr_ = files[extract.CHR]
-    for start, block in chunked(exe, extract.CHR, chr_, docs).values():
+    for start, block in chunked(exe, extract.CHR, chr_, docs, addrs).values():
         chr_[start:start + len(block)] = block
     return f"{moved} EXE/PRE strings moved, {grown} event chunks grew"
+
+
+def write_strings(path, addrs):
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    lines = ["# id\taddr\n"] + [f"{k}\t{addrs[k]:08X}\n" for k in sorted(addrs)]
+    Path(path).write_text("".join(lines), encoding="utf-8", newline="\n")
 
 
 def install(tree):
     tree = Path(tree)
     files = {name: bytearray((tree / name).read_bytes()) for name in extract.BASE}
-    print(apply(files))
+    addrs = {}
+    print(apply(files, addrs))
     for name, data in files.items():
         (tree / name).write_bytes(data)
     latin.install(tree)
     gfx.install(tree)
+    out = extract.disc.ROOT / "build"
+    write_strings(out / "strings.tsv", addrs)
+    windows.export(out / "text.tsv", markers=False, lang="en")

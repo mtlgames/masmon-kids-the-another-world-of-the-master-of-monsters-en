@@ -58,14 +58,14 @@ titlemenu	32,0,74,16	menu	New Game	はじめから
 titlemenu	32,16,68,16	menu	Continue	つづきから
 titlemenu	32,32,56,16	menu	Sound	サウンド
 titlemenu	108,0,108,32	menuc	No|Memory Card	メモリーカードがありません
-titlemenu	184,64,56,16	menu	Stereo	ステレオ
-titlemenu	184,80,56,16	menu	Mono	モノラル
+titlemenu	184,64,56,16	menuc1	Stereo	ステレオ
+titlemenu	184,80,56,16	menuc1	Mono	モノラル
 savebox	8,8,103,16	box	Save?	セーブしますか？
 savebox	8,41,32,14	box	Yes	はい
 savebox	64,41,48,14	box	No	いいえ
-select	0,3,112,26	bluer	Choose a	マスター
+select	0,3,112,26	bluer	Choose  a	マスター
 select	112,3,106,26	gold	Master!	をえらんでネ！
-select	0,35,96,26	bluer	Choose a	キャラ
+select	0,35,96,26	bluer	Choose  a	キャラ
 select	96,35,122,26	gold	Fighter!	をえらんでネ！
 select	0,70,100,26	blue	Selecting	セレクト中
 select	128,130,32,30	blue		人
@@ -117,9 +117,9 @@ talk1	128,32,95,13	talk	Which will it be?	どちらかしら？
 talk1	0,48,137,13	talk	Welcome, welcome!	いらっしゃいまーせ！
 talk1	160,48,70,13	talk	MK in all.	になるけど
 talk1	0,64,123,13	talk	Which would you like?	どれがいいかしら？
-talk1	175,64,28,13	talk	Yes	はい
+talk1	176,64,24,13	talkc	Yes	はい
 talk1	0,80,123,13	talk	Is this orb OK?	この宝珠でいいの？
-talk1	159,80,42,13	talk	No	いいえ
+talk1	160,80,38,13	talkc	No	いいえ
 talk1	0,96,109,13	talk	How many, dear?	いくつ欲しいの？
 talk1	143,96,82,13	talk	Is that OK?	いいかしら？
 talk1	0,128,95,13	talk	Thanks a bunch!	まいどあり～！
@@ -152,7 +152,7 @@ quake	80,64,96,16	quake	hitting this area!	地震が発生中!
 quake	110,80,86,16	quakec	Tsunami Alert	〈津波速報〉
 quake	80,32,128,16	quake	The biggest tsunami	ただ今、史上最大の
 quake	80,48,96,16	quake	ever is coming!	津波が発生中!
-card	141,2,100,21	header	Objectives:	クリア条件:
+card	144,2,96,21	header	Objectives:	クリア条件:
 credits1	0,0,248,18	credit	"Master of Monsters"	「マスター・オブ・モンスターズ」
 credits1	0,54,247,18	credit	Kokomahi with Akai Kutsu CLUB	ここまひ with 赤い靴CLUB
 credits1	0,72,100,18	staff	Seiki Sasaki	佐々木 誠毅

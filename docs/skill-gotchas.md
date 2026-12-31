@@ -13,3 +13,5 @@
 - translation.md (§Review): `qa_gate.py check` answers only for the rows in its manifest. Compare the manifest with the generated chapter list, or a dropped row passes.
 - graphics.md (§Survey): "the Japanese is gone" also passes for a label nobody translated. Fail on an empty English cell unless a list gives the reason.
 - translation.md (§Story pass): labels that say when a branch is shown need the interpreter's own jump commands. Intersecting conditions called common lines the last alternative; a bit set over every party combination tells them apart.
+- emulator-qa.md (§Text coverage): `textcover.py` matches only hex tokens (`^TEXT ([0-9A-Fa-f]+)`), so string-viewer logs that print alphanumeric IDs (`comd_000004`) are silently ignored unless mapped to unique 32-bit hex tags in `build/strings.tsv`.
+- graphics.md (§Edit and re-import): multi-sheet TIM sets (`MISTAI.BIN`) can shuffle palette row indices per sheet; gradient text must match target RGBs against each sheet's own palette rather than hardcoding palette indices from sheet 0.

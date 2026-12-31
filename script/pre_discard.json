@@ -6,7 +6,7 @@
    "offset": 76924,
    "ptr": [],
    "jp": "この呪文書を捨ててよろしいですか？{nl}　　　　　　　　　　　　　　　　　{nl}　　　　は　い　　　いいえ　　　　{end}",
-   "en": "Discard this spellbook?           {nl}                                  {nl}        Yes         No            {end}",
+   "en": "Discard this spellbook?           {nl}                                  {nl}           Yes            No      {end}",
    "max": 105,
    "box": "pre_discard",
    "speaker": "",
