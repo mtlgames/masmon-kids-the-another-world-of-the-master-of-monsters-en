@@ -11,8 +11,8 @@
     lw v0, 0x18(s0)
 
 ; Terrain names: always upload the whole 48px field. The game took 8px per source byte, which cut English at six
-; letters and left the tail of a longer name behind a shorter one. Draw them in the 4px face of the unit name above
-; them: an orb covers the field from pixel 45.
+; letters and left the tail of a longer name behind a shorter one. Draw them with the unit name's renderer below: an
+; orb covers the field from pixel 45.
 .org 0x8011242c
     addiu v0, zero, 12
 .org 0x80112478
@@ -71,7 +71,9 @@ wide:
 .org 0x801c9100
 .incbin "latin.raw"
 
-; The six battle name callers size their texture at 4px per source byte.
+; Unit names (72x11) and terrain (48x12, 45px visible). Draw them in the 6px face when it fits, else in the 4px face.
+; Terrain is centred between its two orbs, as the Japanese was. Names always upload the whole 72px field, which the
+; game did only for eight bosses: it sized the rest at 4px per source byte.
 ; Use the supplied name even for the eight former tile-sheet overrides.
 .org 0x8014a780
     j compact
@@ -79,12 +81,66 @@ wide:
 .org 0x801c8000
 .incbin "compact.raw"
 .org 0x801c8c00
-.area 0x100
+.area 0x200
 compact:
     sw ra, 0x28(sp)
+    sw a0, 0x10(sp)
     move t2, a1
+    move t1, zero
+count:
+    lbu v0, 0(a0)
+    addiu a0, a0, 1
+    addiu v0, v0, -32
+    sltiu v0, v0, 95
+    bnez v0, count
+    addiu t1, t1, 1
+    addiu t1, t1, -1            ; letters
     lui a3, 0x801e
     addiu a3, a3, 0x9d8
+    addiu v0, zero, 15          ; white on transparent, as the original tiles
+    sb v0, 0xc(a3)
+    sb zero, 0xd(a3)
+    lhu v0, 6(a3)
+    addiu v1, zero, 12
+    beq v0, v1, terrain
+    move t9, zero               ; 4px face: indent in bytes
+    addiu v0, zero, 18
+    sh v0, 4(a3)
+    b choose
+    sltiu t7, t1, 13
+terrain:
+    sll v0, t1, 1
+    addu v0, v0, t1
+    addiu v1, zero, 23
+    subu v0, v1, v0             ; (45 - (6n - 1)) / 2
+    sltiu t7, t1, 8
+    beqz t7, choose
+    addiu v1, zero, 11
+    sb v0, 8(a3)
+choose:
+    jal 0x80149690              ; clear the field. Leaves the t registers and a3 alone
+    move a0, t2
+    lw a0, 0x10(sp)
+    beqz t7, small
+    move a1, t2
+    jal 0x80149734
+    nop
+    lui a3, 0x801e
+    sb zero, 0x9e0(a3)          ; no indent for the next draw
+    lw ra, 0x28(sp)
+    nop
+    jr ra
+    addiu sp, sp, 0x30
+small:
+    lhu v0, 6(a3)
+    addiu v1, zero, 12
+    bne v0, v1, draw_small
+    addiu v0, zero, 11
+    subu v0, v0, t1             ; (44 - 4n) / 2 px, whole 4px steps
+    srl v0, v0, 1
+    sll t9, v0, 1
+draw_small:
+    addu a1, a1, t9
     lhu t3, 4(a3)
     lui t4, 0x801c
     sll t3, t3, 1

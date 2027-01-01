@@ -116,7 +116,7 @@ def verify():
             for j in range(lines):
                 check_ink(shot, 112, 40+16*j, marker.ruler(tags[key], 27) + "|")
     check_ink(RUN / "event/final.png", 112, 40, f"[{tags['comd_000004']}]")
-    check_ink(RUN / "battle/final.png", 32, 136, f"[{tags['exe_0EFEEC']}]", tiny=True)
+    check_ink(RUN / "battle/final.png", 32, 136, f"[{tags['exe_0EFEEC']}]")
     check_ink(RUN / "labels/f002250.png", 180, 216, TERRAIN, tiny=True)
     check_ink(RUN / "narration/final.png", 40, 56, f"[{tags['exe_0EC6AC']}]")
     card = (RUN / "save/memcard1.mcd").read_bytes()

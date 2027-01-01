@@ -4,7 +4,7 @@ Unofficial English fan translation of **MasMon Kids: The Another World of the Ma
 Toshiba EMI / SystemSoft, 1998, `SLPS-01426`): complete source script, redrawn graphics tables, build tools, and
 xdelta3 patch pipeline.
 
-**Status:** Release v1.0 ready (local release zip built and verified; no pre-patched discs are distributed).
+**Status:** v1.0 is out: get the patch from [Releases](https://github.com/mtlgames/masmon-kids-the-another-world-of-the-master-of-monsters-en/releases) (no pre-patched discs are distributed).
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, or crashes. Attaching a
 memory card (`.mcd`) or savestate helps most.

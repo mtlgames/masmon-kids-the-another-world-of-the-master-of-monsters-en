@@ -10,9 +10,9 @@ roster_class	none	12	work/qa/marker/run/units/final.png	12-byte fixed second col
 alignment	none	6	work/qa/marker/run/fields/1/fields1.png	Third tabbed field, 36px	1
 roster_number	none	4	work/qa/marker/run/fields/1/fields1.png	Final tabbed field, 24px	1
 data_level	none	6	work/qa/marker/run/units/final.png	6 bytes before half-space and two live numeric slots	1
-unit_list	none	18	work/qa/marker/run/battle/final.png	Compact, 4px per byte up to 72px	1
-unit_name	none	18	work/qa/marker/run/battle/f002250.png	HUD, same 4px face, 72px	1
-terrain	none	11	work/qa/marker/run/labels/f002250.png	Compact, 4px per byte in a 48x12 texture, an orb covers it from pixel 45	1
+unit_list	none	18	work/qa/marker/run/battle/final.png	72px: 6px face to 12 letters, then 4px	1
+unit_name	none	18	work/qa/marker/run/battle/f002250.png	HUD, 72px: 6px face to 12 letters, then 4px	1
+terrain	none	11	work/qa/marker/run/labels/f002250.png	48x12, an orb covers it from pixel 45: centred, 6px face to 7 letters, then 4px	1
 movement	none	5	work/qa/marker/run/labels/final.png	29px between two icons, last column of the fifth cell is blank	1
 toggle	none	4	work/qa/marker/run/config/final.png	32x12 each, yes and no	1
 config	none	20	work/qa/marker/run/config/final.png	160,112,112,64px uploads, retain per-label byte caps	1

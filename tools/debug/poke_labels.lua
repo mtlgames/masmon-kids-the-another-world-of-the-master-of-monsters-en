@@ -1,7 +1,7 @@
 -- Try longer battle labels without a rebuild: movement in its 8-byte slots, every terrain name through its pointer.
 -- emu.py build/masmon_kids_en.cue --script tools/debug/warp.lua --var "SCENE='battle_unit_info'"
 --        --script tools/debug/poke_labels.lua --var "TERRAIN='Bus Stop'" --frames 2800 --shots 2250
--- Terrain is a 48px field (tools/asm/latin.asm fixes its upload width): eight 6px letters.
+-- Terrain is a 48px field (tools/asm/latin.asm): seven 6px letters, or eleven 4px ones.
 local mem = PCSX.getMemPtr()
 local function put(at, text)
   for i = 1, #text do mem[at + i - 1] = text:byte(i) end
